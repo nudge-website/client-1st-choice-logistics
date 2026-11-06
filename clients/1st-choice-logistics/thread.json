@@ -1,0 +1,32 @@
+{
+  "_comment": [
+    "The studio board's thread for this client: what was said, every typed",
+    "question an operator was asked, what they answered and when, and every",
+    "stage run with how it ended and what it cost.",
+    "",
+    "Written by the board (server/thread.mjs) whenever it commits, so it is",
+    "a snapshot rather than a running log. The live copy is on the host at",
+    "server/data/<slug>/thread.json; a host with none reads this one back.",
+    "Run transcripts are not here: they stay on the host.",
+    "",
+    "Nothing reads this file to decide anything. The pipeline's state is",
+    "pipeline.json, the checkpoints are dashboard.json, and the artifacts",
+    "are themselves."
+  ],
+  "slug": "1st-choice-logistics",
+  "created": "2026-11-06T10:08:49Z",
+  "paused": false,
+  "rerun": null,
+  "fresh": null,
+  "messages": [
+    {
+      "id": "d053f6f3aa88",
+      "at": "2026-11-06T10:08:49Z",
+      "from": "system",
+      "text": "Created by kushal. Repository nudge-website/client-1st-choice-logistics. Inputs saved: intake/client.md.",
+      "kind": "note"
+    }
+  ],
+  "asks": [],
+  "runs": []
+}
