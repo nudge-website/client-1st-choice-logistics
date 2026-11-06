@@ -1,0 +1,46 @@
+# A client repository's own ignores.
+#
+# The studio monorepo held these centrally as clients/*/... paths, which do not
+# travel with a client when it becomes its own repository. Without this file a
+# `git add -A` in here would commit several hundred megabytes of node_modules
+# and build output, so it is written at adopt time by scripts/clients.mjs.
+#
+# What is deliberately NOT tracked, and why, is studio rule 8: assets/ and
+# source/assets/ are untracked working copies. The pixels a site ships are
+# tracked in site/src/assets/, because the Vercel root is the site folder.
+# assets/manifest.json is tracked and holds the catalogue.
+
+# Build output and dependencies, for the site and for the sample.
+node_modules/
+site/node_modules/
+site/dist/
+site/.astro/
+sample/node_modules/
+sample/dist/
+sample/.astro/
+
+# Adapter output and Vercel's local project state. @astrojs/vercel does not move
+# the build: it copies dist/ into .vercel/output/static/, so committing this
+# would commit a second copy of every image the site ships. .vercel/ also holds
+# project.json and, if anyone runs `vercel env pull`, .env.*.local with real
+# secrets in it. Ignored before the adapter was ever installed, deliberately.
+site/.vercel/
+sample/.vercel/
+
+# Verify output: the JSON and Markdown reports are tracked as evidence, the
+# captures are not. A full run writes hundreds of megabytes of frames.
+reports/verify*/**/screenshots/
+reports/verify*/**/*.png
+reports/verify*/**/*.jpg
+reports/verify*/**/*.jpeg
+reports/verify*/**/*.webp
+
+# Images are tracked. They used to be untracked working copies, on the theory
+# that the manifest recorded them so nothing was lost. That was not true:
+# removing a checkout removed the only copy, and the manifest gate then failed on
+# every entry. Only the incoming folder stays out, because it holds downloads
+# that have not been ingested and named yet.
+assets/incoming/
+
+.env
+.DS_Store

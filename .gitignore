@@ -1,0 +1,15 @@
+# The studio, cloned by ./setup.sh. Not tracked here: it is its own repository,
+# and pinning it per client is what we are deliberately not doing, so that an
+# agent level change reaches every client with a pull.
+studio/
+
+# Credentials. scripts/intake.mjs and the db tools read .env from the root of
+# whatever checkout they run in, and that is this directory when a stage is run
+# from here. Without this line, publishing a form from a client checkout would
+# leave the database password and the blob token committable in a client
+# repository.
+.env
+.env.*
+!.env.example
+
+.DS_Store
