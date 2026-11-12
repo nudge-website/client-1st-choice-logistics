@@ -134,12 +134,18 @@ parts:
             page: "references/site-references/shots/freight-logistics/maersk@1440-full.jpg"
             mobile: "references/site-references/shots/freight-logistics/maersk@390-full.jpg"
           - key: d
-            label: "Schneider"
-            tag: "Bold"
-            url: "https://schneider.com/"
-            image: "references/site-references/shots/freight-logistics/schneider@1440-fold.png"
-            page: "references/site-references/shots/freight-logistics/schneider@1440-full.jpg"
-            mobile: "references/site-references/shots/freight-logistics/schneider@390-full.jpg"
+            label: "ArcBest"
+            tag: "Direct"
+            url: "https://arcb.com/"
+            image: "references/site-references/shots/freight-logistics/arcbest@1440-fold.png"
+            page: "references/site-references/shots/freight-logistics/arcbest@1440-full.jpg"
+            mobile: "references/site-references/shots/freight-logistics/arcbest@390-full.jpg"
+        # Schneider was the operator's fourth site. Taken off by the operator on
+        # 2026-11-12: its hero video is bot-blocked from the studio server and the
+        # capture showed a black "couldn't verify your connection" panel.
+        omitted:
+          - url: "https://schneider.com/"
+            why: "Could not be captured cleanly (hero video blocked from our server); operator chose ArcBest, their fifth site, instead"
         own_option:
           label: "None of these. The site I like is:"
           url_placeholder: "https://..."
