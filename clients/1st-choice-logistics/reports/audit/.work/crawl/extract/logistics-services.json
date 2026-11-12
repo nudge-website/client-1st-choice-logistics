@@ -1,0 +1,355 @@
+{
+ "file": "logistics-services.html",
+ "bytes": 67309,
+ "title": "Transportation | Freight Broker",
+ "meta_description": "With our highly-qualified freight specialists, you can guarantee that your goods will be loaded and unloaded in a safe and timely manner.",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/logistics-services"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "Transportation | Freight Broker",
+  "og:description": "With our highly-qualified freight specialists, you can guarantee that your goods will be loaded and unloaded in a safe and timely manner.",
+  "og:url": "https://www.1stchoicelogistics.us/logistics-services",
+  "og:site_name": "1st Choice Logistics",
+  "og:image": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg",
+  "og:image:width": "1700",
+  "og:image:height": "2200",
+  "og:image:type": "image/jpeg"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [
+  "Transportation in South San Francisco, California"
+ ],
+ "h2": [
+  "Services"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.1stchoicelogistics.us/logistics-services",
+     "url": "https://www.1stchoicelogistics.us/logistics-services",
+     "name": "Transportation | Freight Broker",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/logistics-services#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/logistics-services#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg",
+     "datePublished": "2018-09-18T02:06:21+00:00",
+     "dateModified": "2026-05-07T15:33:01+00:00",
+     "description": "With our highly-qualified freight specialists, you can guarantee that your goods will be loaded and unloaded in a safe and timely manner.",
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/logistics-services#breadcrumb"
+     },
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.1stchoicelogistics.us/logistics-services"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en",
+     "@id": "https://www.1stchoicelogistics.us/logistics-services#primaryimage",
+     "url": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg",
+     "contentUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/logistics-services#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.1stchoicelogistics.us/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Services"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:23:40",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:23:40",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 10,
+  "missing_alt": 2,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/thumb_2514238.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/south_san_francisco.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fb-icon.png"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   66
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "Transportation | Freight Broker Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents Services Transportation in South San Francisco, California 1st Choice Logistics offers nation-wide logistics services. With our highly-qualified freight specialists, your goods are guaranteed to be loaded and unloaded in a safe and timely manner. Please call us at +1-702-946-3700 to discuss how we can help. You Are Our Top Priority Contact Details FCL LLC dba 1st Choice Logistics 2831 St Rose Pkwy, Suite 200/284 Henderson, NV 89052 Phone: 702-946-3700 Email: info@1stchoicelogistics.us --> Stay Connected! Home About Us Services Blog Industries Contact Us Privacy Notice 1st Choice Logistics \u00a9 Copyright 2018 - 2026 | Terms & Conditions | Designed by Proweaver Do Not Sell/Share My Personal Information You are using an old version of IE. To fully enjoy the site, download the latest version of Internet Explorer. You are using an outdated browser. Please upgrade your browser to improve your experience. Get Internet Explorer 11 Image used is a brand logo owned by Microsoft .",
+ "word_count": 182
+}

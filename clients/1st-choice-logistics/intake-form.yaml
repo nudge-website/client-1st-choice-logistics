@@ -1,0 +1,211 @@
+# The onboarding form: the canonical six questions
+#
+# This file is the source of truth for what every client is asked. It is copied
+# to clients/<slug>/intake-form.yaml at intake, where the per client parts are
+# filled in, and from there two things are generated:
+#
+#   node scripts/intake.mjs render <slug>     clients/<slug>/intake-form.md
+#   node scripts/intake.mjs publish <slug>    the row the web form serves from
+#
+# The markdown is the reviewable document: it diffs, and it is where the answers
+# come home to. The published row is what onboarding.nudge.new/<slug> renders.
+# Neither is edited by hand. Edit the yaml.
+#
+# Four questions, the same four for every client. What is written per client is
+# the cards in question 1, the help text in question 2 and the placeholders in
+# question 4, all of them from the call summary and the stage 0 audit, so the
+# client is confirming or correcting rather than composing. Question 3 is
+# identical for everyone. Question 4 has no options at all, because a list of
+# twenty things to consider is not how anybody remembers what they cannot stand.
+# Question 1, the reference pick, is the only one that has to be answered.
+#
+# Everything factual (files, domain, tools, prices, the source behind a number)
+# is chased in the recommendations report's "what we need from you", where each
+# ask carries an owner and says what it blocks. This form asks only preference.
+#
+# ---------------------------------------------------------------------------
+# Question types, and the shape each one stores in studio_intake_responses.value
+# ---------------------------------------------------------------------------
+#
+#   upload    buckets of files, plus optional text fields and a folder link.
+#             { uploads: <count>, fields: {key: text}, folder_url: text }
+#             The files themselves are rows in studio_intake_uploads.
+#
+#   fields    a group of labelled boxes, every one optional.
+#             { fields: {key: text} }
+#             A field may carry prefill_from, which the publish step resolves
+#             against the audit. A prefill is shown as a suggestion the client
+#             accepts or overwrites, never as a filled in box, because an unread
+#             box that looks answered becomes a fact nobody checked.
+#
+#   rank      tick what applies, then drag into order of importance.
+#             { ranked: [key, key], other: text }
+#             In the engine, used by none of the four. The actions question was
+#             ranked, then a tick list, and is now off the form entirely: which
+#             action the site is built around is derived from the call and from
+#             what their current site already pushes hardest, and written into
+#             brief.actions with one marked primary.
+#
+#   cards     pick exactly one, from cards with a screenshot and a live link.
+#             { choice: key, own_url: text, own_why: text, why: text }
+#             choice: "own" means they named their own site instead.
+#
+#   checks    one or more groups of tickable options, each with Other.
+#             { groups: {group_key: {choices: [key], other: text}} }
+#             In the engine, used by none of the four. The constraints question was
+#             two of these and is now two free text boxes, because a list of twenty
+#             things to consider is not how anybody remembers what they cannot stand.
+#
+#   text      one free text answer. { text: text }
+#
+# Every type also accepts { skipped: true } when the client moves past it.
+
+form_version: 1
+title: "Getting your site started"
+subtitle: "A few questions about how you want the site to look and feel. Your progress saves as you go, so you can stop and come back on any device."
+intro: |
+  We have already read every page of your current site and we have your call
+  notes, so we are not asking you to explain your business. This is the one set of
+  answers we cannot work out for ourselves, because it is preference rather than
+  evidence.
+
+  Only the starred question has to be answered. Where we have to assume something,
+  we will tell you what we assumed.
+closing: |
+  That is everything. We build your site from these answers and show it to you,
+  finished and working, at a private address. You tell us what to change there,
+  and nothing goes live until you have said it is right. There is nothing to sign:
+  the scope, what we need from you and the timeline are all in the audit and
+  recommendations report you already have.
+required: [reference]
+
+parts:
+  - key: direction
+    number: 1
+    title: "The direction"
+    blurb: "The one set of answers we cannot work out from your site or your call, because it is preference rather than evidence."
+
+    questions:
+      - key: reference
+        number: 1
+        type: cards
+        required: true
+        title: "Which of these feels closest to what you want?"
+        # No note. The cards are the question: four screenshots and four
+        # sentences saying what is on each screen. A paragraph underneath
+        # explaining what we will do with the answer is us talking about our
+        # own process, which is not what was asked and not what they are
+        # here to read. Do not add one back, per client or otherwise.
+        # PER CLIENT: two to four real sites in their trade, from
+        # `python3 scripts/library.py refs <category>` where the library has them,
+        # otherwise two sites opened and filed at basis: visited. Each needs a
+        # screenshot and a short label. Choose them so every answer tells you
+        # something different.
+        #
+        # No description under the card. A paragraph describing what is in a
+        # screenshot the client is already looking at tells them nothing they
+        # cannot see, and it reads as us deciding for them what to notice. The
+        # picture is the question. `description` is still honoured by the
+        # renderer for older forms, so this is a rule rather than a schema
+        # change, and it is not to be added back per client.
+        # The operator's five reference sites (intake/client.md), the first four
+        # on the form. All filed under freight-logistics in
+        # references/site-references/professional-services.json at basis human.
+        options:
+          - key: a
+            label: "Flexport"
+            tag: "Technical"
+            url: "https://www.flexport.com/"
+            image: "references/site-references/shots/freight-logistics/flexport@1440-fold.png"
+            page: "references/site-references/shots/freight-logistics/flexport@1440-full.jpg"
+            mobile: "references/site-references/shots/freight-logistics/flexport@390-full.jpg"
+          - key: b
+            label: "First Point Logistics"
+            tag: "Friendly"
+            url: "https://firstpointlogistics.co.uk/"
+            image: "references/site-references/shots/freight-logistics/first-point-logistics@1440-fold.png"
+            page: "references/site-references/shots/freight-logistics/first-point-logistics@1440-full.jpg"
+            mobile: "references/site-references/shots/freight-logistics/first-point-logistics@390-full.jpg"
+          - key: c
+            label: "Maersk"
+            tag: "Cinematic"
+            url: "https://www.maersk.com/"
+            image: "references/site-references/shots/freight-logistics/maersk@1440-fold.png"
+            page: "references/site-references/shots/freight-logistics/maersk@1440-full.jpg"
+            mobile: "references/site-references/shots/freight-logistics/maersk@390-full.jpg"
+          - key: d
+            label: "Schneider"
+            tag: "Bold"
+            url: "https://schneider.com/"
+            image: "references/site-references/shots/freight-logistics/schneider@1440-fold.png"
+            page: "references/site-references/shots/freight-logistics/schneider@1440-full.jpg"
+            mobile: "references/site-references/shots/freight-logistics/schneider@390-full.jpg"
+        own_option:
+          label: "None of these. The site I like is:"
+          url_placeholder: "https://..."
+          why_label: "and what I like about it is"
+        why:
+          label: "In your own words, what do you like about the one you picked?"
+          help: "Not \"it looks professional\", but the actual thing: the big photographs, the small quiet type, how much sits on one screen, the way they handle reviews."
+
+      # ---------------------------------------------------------------- 6
+
+      - key: customers
+        number: 2
+        type: text
+        title: "Describe your typical customers in one sentence"
+        help: |
+          Who actually sends you freight. Not who you wish would: who does. From
+          our call we have it as mostly 3PLs and forwarders who resell your
+          service, and about a quarter shippers who come to you directly,
+          including millwork companies with high end project deliveries into
+          Seattle, Colorado and Portland, nearly all between $1M and $100M a
+          year. Correct whatever we have wrong, in one sentence.
+        placeholder: "The companies that actually send you loads, in your own words"
+
+      - key: character
+        number: 3
+        type: pairs
+        title: "Pick the one that fits your brand better in each pair"
+        help: |
+          Neither is wrong and neither is better. Go with your gut: the drawing is
+          there so you are choosing something you can see rather than a word we
+          both have to agree on. Skip any pair that does not feel like a choice.
+        pairs:
+          - key: price
+            left:  { key: premium,    label: "Premium" }
+            right: { key: affordable, label: "Affordable" }
+          - key: energy
+            left:  { key: calm,       label: "Calm" }
+            right: { key: energetic,  label: "Energetic" }
+          - key: density
+            left:  { key: minimal,    label: "Minimal" }
+            right: { key: rich,       label: "Rich" }
+          - key: tone
+            left:  { key: serious,    label: "Serious" }
+            right: { key: playful,    label: "Playful" }
+          - key: era
+            left:  { key: classic,    label: "Classic" }
+            right: { key: trendy,     label: "Trendy" }
+
+      - key: constraints
+        number: 4
+        type: fields
+        title: "Anything that must be on the site, or must be avoided?"
+        help: |
+          In your own words, and a sentence in each box is plenty. Either one
+          can be left blank.
+
+          The second box is the one that earns this question. Nobody volunteers
+          what they do not want, so it tends to surface at the preview, as "oh,
+          we never wanted that", after it has been built.
+        fields:
+          - key: must_have
+            label: "Anything that must be on the site"
+            kind: textarea
+            placeholder: "The truck size guide and credit application your customers download, your WBENC certification, a millwork project you are proud of"
+          - key: must_avoid
+            label: "Anything that must be avoided"
+            kind: textarea
+            placeholder: "Naming the 3PLs you work behind, a colour you do not want, the Photo Gallery page, anything that says trucking company when you are not one"
+        pages_note: "If there is a page on your current site you want gone, or one your customers rely on and would miss, this is the place to say so."

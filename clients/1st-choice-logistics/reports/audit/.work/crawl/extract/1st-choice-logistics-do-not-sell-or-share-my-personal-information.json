@@ -1,0 +1,359 @@
+{
+ "file": "1st-choice-logistics-do-not-sell-or-share-my-personal-information.html",
+ "bytes": 70332,
+ "title": "1st Choice Logistics - Do Not Sell or Share My Personal Information | 1st Choice Logistics",
+ "meta_description": "",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "1st Choice Logistics - Do Not Sell or Share My Personal Information | 1st Choice Logistics",
+  "og:description": "1st Choice Logistics respects your privacy. We do not sell your personal information for money. Some limited information may be shared with service providers (such as analytics tools or advertising platforms), which may use it for analytics or cross-context behavioral advertising (for example, showing ads across different websites). California residents have the right to opt &hellip; Continue reading &rarr;",
+  "og:url": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+  "og:site_name": "1st Choice Logistics",
+  "og:image": "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+  "og:image:width": "1920",
+  "og:image:height": "500",
+  "og:image:type": "image/jpeg"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [],
+ "h2": [
+  "1st Choice Logistics \u2013 Do Not Sell or Share My Personal Information",
+  "Your Rights",
+  "How We Use and Protect Information",
+  "How to Opt Out",
+  "Updates"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+     "url": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+     "name": "1st Choice Logistics - Do Not Sell or Share My Personal Information | 1st Choice Logistics",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+     "datePublished": "2026-08-06T05:57:56+00:00",
+     "dateModified": "2026-08-06T06:02:39+00:00",
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information#breadcrumb"
+     },
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en",
+     "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information#primaryimage",
+     "url": "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+     "contentUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+     "width": 1920,
+     "height": 500,
+     "caption": "A person in a blue shirt interacts with digital security icons and a globe, emphasizing cybersecurity and data protection."
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.1stchoicelogistics.us/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "1st Choice Logistics &#8211; Do Not Sell or Share My Personal Information"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:23:43",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:23:43",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 9,
+  "missing_alt": 1,
+  "lazy": 1,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/south_san_francisco.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fb-icon.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/linkedin-icon.png"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   60
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "1st Choice Logistics - Do Not Sell or Share My Personal Information | 1st Choice Logistics Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents 1st Choice Logistics \u2013 Do Not Sell or Share My Personal Information 1st Choice Logistics respects your privacy. We do not sell your personal information for money. Some limited information may be shared with service providers (such as analytics tools or advertising platforms), which may use it for analytics or cross-context behavioral advertising (for example, showing ads across different websites). California residents have the right to opt out of this sharing at any time. California law (the California Consumer Privacy Act and California Privacy Rights Act) gives California residents the right to opt out of the sale or sharing of their personal information. This page explains those rights and how you can exercise them. Your Rights If you are a California resident, you have the right to: Know whether your personal information is being sold or shared. Opt out of the sale or sharing of your personal information at any time. Request confirmation regarding how your data is collected, used, and whether it is sold or shared We will not discriminate against you for exercising these rights. How We Use and Protect Information We may share your information only in these limited circumstances: Service providers who support our ",
+ "word_count": 518
+}

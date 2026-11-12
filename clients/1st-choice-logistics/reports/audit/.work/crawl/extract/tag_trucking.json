@@ -1,0 +1,331 @@
+{
+ "file": "tag_trucking.html",
+ "bytes": 69406,
+ "title": "trucking Archives | 1st Choice Logistics",
+ "meta_description": "",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/tag/trucking"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "trucking Archives | 1st Choice Logistics",
+  "og:url": "https://www.1stchoicelogistics.us/tag/trucking",
+  "og:site_name": "1st Choice Logistics"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [
+  "Freight Forwarder Service in South San Francisco, California",
+  "Tag Archives: trucking"
+ ],
+ "h2": [
+  "Blog",
+  "Break Safety Week to start August 21st",
+  "The 2022 Operation Safe Driver Week",
+  "Resources on the New Entry-Level Driver Training Provider Regulations",
+  "FCL celebrates being a TIA Member"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "https://www.1stchoicelogistics.us/tag/trucking",
+     "url": "https://www.1stchoicelogistics.us/tag/trucking",
+     "name": "trucking Archives | 1st Choice Logistics",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/tag/trucking#breadcrumb"
+     },
+     "inLanguage": "en"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/tag/trucking#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.1stchoicelogistics.us/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "trucking"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:24:07",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:24:07",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/blog-page.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 13,
+  "missing_alt": 1,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/thumb_2514238.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/2022-break-safety-week-1024x535.jpg\n",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg\n",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2022/01/Trainer-provider-registry-1024x355.jpg\n"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   74
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "trucking Archives | 1st Choice Logistics Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents Blog Freight Forwarder Service in South San Francisco, California Tag Archives: trucking Break Safety Week to start August 21st As part of Operation Airbrake, the Commercial Vehicle Safety Alliance will be holding their Brake Safety Week from Sunday, August 21st through Saturday, August 27th. Inspectors will be focusing on brake hose and tubing chafing violations in particula... Read More \u203a By 1st Choice Logistics August 16, 2022 The 2022 Operation Safe Driver Week The 2022 Operation Safe Driver Week (OSDW) will be held from Sunday, July 10th through Saturday, July 16th. This event is hosted by the Commercial Vehicle Safety Alliance (CVSA) and will focus on speeding incidents and will be carried out by law en... Read More \u203a By 1st Choice Logistics July 4, 2022 Resources on the New Entry-Level Driver Training Provider Regulations On February 7th, the Federal Motor Carrier Safety Administration (FMCSA) will be enacting new Entry-Level Driving Training regulations. These regulations aim to standardize commercial driver training (CDLT) practices and will affect trainers and new ... Read More \u203a By 1st Choice Logistics January 31, 2022 FCL celebrates being a TIA Member Did you know? FCL is Performance Certified by the Transportation Intermediaries Association! The Transpor",
+ "word_count": 368
+}

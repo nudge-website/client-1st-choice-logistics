@@ -1,0 +1,1379 @@
+{
+  "input": {
+    "url": "https://www.1stchoicelogistics.us/",
+    "resolvedUrl": "https://www.1stchoicelogistics.us/"
+  },
+  "budget": "prerun",
+  "tier": "fetch+browser",
+  "cadence": {
+    "pattern": "abandoned",
+    "totalPosts": 20,
+    "latest": "2022-08-16",
+    "earliest": "2020-07-21",
+    "daysSinceLatest": 1548,
+    "postsLast12Months": 0,
+    "postsLast3Months": 0,
+    "perMonthLast12": 0,
+    "longestGapMonths": 3,
+    "consecutiveMonths": 2,
+    "summary": "20 posts, but nothing new 4.2 years ago — someone was publishing here and stopped."
+  },
+  "lastmod": {
+    "trustworthy": true,
+    "reason": "edit dates are spread out, so they look like real changes",
+    "dominantDate": "2023-06-09",
+    "dominantShare": 0.5714285714285714,
+    "withLastmod": 21,
+    "total": 21
+  },
+  "crawledPages": [
+    "https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+    "https://www.1stchoicelogistics.us/industries/",
+    "https://www.1stchoicelogistics.us/logistics-contact-us",
+    "https://www.1stchoicelogistics.us/logistics-divisions",
+    "https://www.1stchoicelogistics.us/logistics-expedited"
+  ],
+  "copy": {
+    "wordCount": 222,
+    "youCount": 9,
+    "weCount": 19,
+    "youWeRatio": 0.47,
+    "showsPrices": false,
+    "priceExamples": [],
+    "avgSentenceWords": 20.18,
+    "longestSentenceWords": 42,
+    "jargon": [],
+    "trademarkedHeadings": []
+  },
+  "duplication": {
+    "pagesCompared": 6,
+    "medianShared": 0.25,
+    "worst": {
+      "url": "https://www.1stchoicelogistics.us/logistics-contact-us",
+      "shared": 0.71
+    },
+    "templateShinglesExcluded": 0
+  },
+  "browser": {
+    "url": "https://www.1stchoicelogistics.us/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lcpMs": 1732,
+    "desktopLcpMs": 1500,
+    "domContentLoadedMs": 2068,
+    "requests": [
+      {
+        "url": "https://www.1stchoicelogistics.us/",
+        "resourceType": "document",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/1.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/2.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/3.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/3.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img1.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img2.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img3.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main_img.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/btm1_img.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/WBE_Seal_CMYK.jpg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/logos/logo3.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/logos/logo4.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fb-icon.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/linkedin-icon.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://s7.addthis.com/js/300/addthis_widget.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widget.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.google-analytics.com/analytics.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/icon-quote-hdr.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/email.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/phone.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7DQk6YvM.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/teko/v23/LYjNdG7kmE0gfaN9pQlCpVo.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/locate.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/phone2.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fnav_before.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?tid=G-03J1RDMH3H",
+        "resourceType": "fetch",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVj2ZhZI2eCN5jzbjEETS9weq8-19eLDwM9QPFUew.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/images/revisit.svg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/2026-11-10-17-02-01/widget_app_base_1794330121165.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.google-analytics.com/j/collect?tid=UA-108346307-1",
+        "resourceType": "xhr",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-GZ43MMG9EL",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://api.userway.org/api/v1/tunings/m1Y1yHo0MY",
+        "resourceType": "fetch",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://analytics.google.com/g/collect?tid=G-GZ43MMG9EL",
+        "resourceType": "fetch",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://stats.g.doubleclick.net/g/collect?tid=G-GZ43MMG9EL",
+        "resourceType": "ping",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/2026-11-10-17-02-01/locales/en-US.json",
+        "resourceType": "xhr",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/2026-11-10-17-02-01/remediation/remediation_1794330121165.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/styles/2026-11-10-17-02-01/widget_base.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/images/body_wh.svg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/images/spin_wh.svg",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/back_top.png",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.1stchoicelogistics.us%2F/MOBILE/WIDGET_OFF/status",
+        "resourceType": "fetch",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://cdn.userway.org/widgetapp/2026-11-10-17-02-01/scan/scan_1794330121165.js",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.1stchoicelogistics.us%2F/MOBILE/contrib",
+        "resourceType": "xhr",
+        "method": "PUT",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?tid=G-03J1RDMH3H",
+        "resourceType": "fetch",
+        "method": "POST",
+        "phase": "booking-path"
+      }
+    ],
+    "consoleErrors": [
+      {
+        "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "source": "https://s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c:0"
+      }
+    ],
+    "pageErrors": [],
+    "rendered": {
+      "text": "We value your privacy We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. Customize Reject All Accept All Menu Home About Us Services Blog Industries Contact Us Documents Stay Connected! Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: A PARTNER YOU CAN COUNT ON OUR SERVICES HOT SHOT EXPEDITED Let our freight specialists deliver manage your shipments safely and on time. › Click Here FULL TRUCKLOAD We provide logistics services that deliver huge items to your desired destination safely. › Click Here HEAVY HAUL/ FLATBED Allow our professionals to ship your oversized shipments using our heavy haul transportation! › Click Here Recent Blog Posts Break Safety Week to start August 21st August 16, 2022 CERTIFICATIONS 1st Choice Logistics, is a women-owned logistics company in Henderson, Nevada, that is certified by the following: Send Us a Message Got inquiries about our menu and services? We’d love to hear from you. You Are Our Top Priority CONTACT DETAILS FCL LLC dba 1st Choice Logistics 2831 St Rose Pkwy, Suite 200/284 Henderson, NV 89052 Phone: 702-946-3700 Email: info@1stchoicelogistics.us Stay Connected! Home About Us Services Blog Industries Contact Us Privacy Notice 1st Choice Logistics © Copyright 2018 - 2026 Terms & Conditions Designed by Proweaver Do Not Sell/Share My Personal Information",
+      "wordCount": 232,
+      "truncated": false
+    },
+    "aboveFold": {
+      "text": "Menu Get a Free Quote! info@1stchoicelogistics.us 702-946-3700 Search for: A PARTNER YOU",
+      "headings": [
+        "A PARTNER YOU CAN COUNT ON"
+      ],
+      "overlayHeadings": [],
+      "actions": [
+        {
+          "label": "Accessibility Menu",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 400,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 44,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Customize",
+          "hasVisibleText": true,
+          "href": null,
+          "top": 725,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 340,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Reject All",
+          "hasVisibleText": true,
+          "href": null,
+          "top": 779,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 340,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Accept All",
+          "hasVisibleText": true,
+          "href": null,
+          "top": 671,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 340,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "1st Choice Logistics",
+          "hasVisibleText": false,
+          "href": "https://www.1stchoicelogistics.us",
+          "top": 10,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 140,
+          "height": 87,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Get a Free Quote!",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-get-a-free-quote",
+          "top": 119,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 178,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "info@1stchoicelogistics.us",
+          "hasVisibleText": true,
+          "href": "mailto:info@1stchoicelogistics.us",
+          "top": 252,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 213,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:7029463700",
+          "top": 341,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 203,
+          "height": 35,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Search",
+          "hasVisibleText": true,
+          "href": null,
+          "top": 395,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 58,
+          "height": 21,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Translations Menu",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Consent Preferences",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Close",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1288,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 24,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Show more",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1419,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 70,
+          "height": 28,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Necessary",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1470,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 73,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Functional",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1579,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 71,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Analytics",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1688,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 63,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Performance",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1797,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 90,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Advertisement",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1906,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 102,
+          "height": 24,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Reject All",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 2044,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 797,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Save My Preferences",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1990,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 797,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Accept All",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 1936,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 797,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "javascript:;",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 390,
+          "height": 844,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "1st Choice Logistics",
+          "hasVisibleText": false,
+          "href": "https://www.1stchoicelogistics.us",
+          "top": 13,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 130,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Home",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/",
+          "top": 121,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "About Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+          "top": 169,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Services",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-services",
+          "top": 217,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Blog",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-blog",
+          "top": 265,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Industries",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/industries",
+          "top": 313,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Contact Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-contact-us",
+          "top": 361,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Documents",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-contact-us/documents",
+          "top": 409,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 258,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Facebook",
+          "hasVisibleText": false,
+          "href": "https://www.facebook.com/1stchoicelogistics/",
+          "top": 510,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 50,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Linkedin",
+          "hasVisibleText": false,
+          "href": "https://www.linkedin.com/company/1st-choice-logistics-llc",
+          "top": 510,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 50,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Home",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "About Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Services",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-services",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Blog",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-blog",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Industries",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/industries",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Contact Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-contact-us",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Documents",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-contact-us/documents",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "1st Choice Logistics",
+          "hasVisibleText": false,
+          "href": "https://www.1stchoicelogistics.us",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "› Click Here",
+          "hasVisibleText": true,
+          "href": "logistics-expedited",
+          "top": 1353,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 84,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "› Click Here",
+          "hasVisibleText": true,
+          "href": "logistics-full-truckload",
+          "top": 1807,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 84,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "› Click Here",
+          "hasVisibleText": true,
+          "href": "logistics-heavy-haul",
+          "top": 2261,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 84,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Break Safety Week to start August 21st",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/break-safety-week-to-start-august-21st",
+          "top": 2412,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 288,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Submit",
+          "hasVisibleText": true,
+          "href": null,
+          "top": 3515,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 370,
+          "height": 47,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:7029463700",
+          "top": 3936,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 88,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "info@1stchoicelogistics.us",
+          "hasVisibleText": true,
+          "href": "mailto:info@1stchoicelogistics.us",
+          "top": 3959,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Facebook",
+          "hasVisibleText": false,
+          "href": "https://www.facebook.com/1stchoicelogistics/",
+          "top": 4052,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 50,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Linkedin",
+          "hasVisibleText": false,
+          "href": "https://www.linkedin.com/company/1st-choice-logistics-llc",
+          "top": 4052,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 50,
+          "height": 19,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Home",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/",
+          "top": 4153,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "About Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+          "top": 4201,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Services",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-services",
+          "top": 4249,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Blog",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-blog",
+          "top": 4297,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Industries",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/industries",
+          "top": 4345,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Contact Us",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/logistics-contact-us",
+          "top": 4393,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Privacy Notice",
+          "hasVisibleText": true,
+          "href": "https://www.1stchoicelogistics.us/privacy-notice",
+          "top": 4441,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 368,
+          "height": 40,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Terms & Conditions",
+          "hasVisibleText": true,
+          "href": "/terms-and-conditions",
+          "top": 4580,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 126,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Proweaver",
+          "hasVisibleText": true,
+          "href": "https://www.proweaver.com",
+          "top": 4604,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 68,
+          "height": 22,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Do Not Sell/Share My Personal Information",
+          "hasVisibleText": true,
+          "href": "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+          "top": 4629,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 274,
+          "height": 19,
+          "coveredByOverlay": false
+        }
+      ],
+      "brokenImages": [],
+      "imageCount": 24
+    },
+    "mobile": {
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowingElements": [
+        "<div.cky-preference-center>",
+        "<div.cky-preference-header>",
+        "<button.cky-btn-close>",
+        "<img>",
+        "<div.cky-preference-body-wrapper>",
+        "<div.cky-preference-content-wrapper>",
+        "<p>",
+        "<div.cky-accordion-wrapper>"
+      ],
+      "tinyTextCount": 0,
+      "smallTapTargets": 38,
+      "tapTargetsTotal": 47
+    },
+    "design": {
+      "fontFamilies": [
+        "roboto condensed",
+        "teko",
+        "montserrat"
+      ],
+      "bodyFontIsDefault": false,
+      "bodyFontFamily": "roboto condensed",
+      "textColours": [
+        "rgb(255, 255, 255)",
+        "rgb(64, 64, 64)",
+        "rgb(255, 162, 11)",
+        "rgb(110, 110, 110)",
+        "rgb(15, 100, 167)",
+        "rgb(33, 33, 33)",
+        "rgb(24, 99, 220)",
+        "rgb(68, 68, 68)",
+        "rgb(26, 26, 26)"
+      ],
+      "headingsOverImages": [],
+      "foldHasHeading": true
+    },
+    "accessibility": {
+      "pageLanguage": "en-US",
+      "lowContrastCount": 9,
+      "contrastSampled": 52,
+      "worstContrast": {
+        "ratio": 2.01,
+        "text": "Menu"
+      },
+      "unlabelledInputs": 4,
+      "inputsTotal": 5,
+      "unnamedControls": 1,
+      "headingOrderBroken": false,
+      "headingOutline": [
+        "h3 Stay Connected!",
+        "h3 A PARTNER YOU CAN COUNT ON",
+        "h3 OUR SERVICES",
+        "h4 HOT SHOT EXPEDITED",
+        "h4 FULL TRUCKLOAD",
+        "h4 HEAVY HAUL/ FLATBED",
+        "h3 CERTIFICATIONS",
+        "h2 Send Us a Message",
+        "h3 You Are Our Top Priority CONTACT DETAILS",
+        "h3 Stay Connected!"
+      ]
+    },
+    "resources": {
+      "transferBytes": 2393616,
+      "requestCount": 58,
+      "imageBytes": 1399727,
+      "scriptBytes": 800675,
+      "renderBlockingCount": 8,
+      "oversizedImages": 3,
+      "worstOversizedImage": {
+        "url": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/WBE_Seal_CMYK.jpg",
+        "naturalWidth": 1426,
+        "renderedWidth": 175
+      },
+      "partial": false
+    },
+    "floatingWidgets": [
+      {
+        "label": "We value your privacy",
+        "viewportShare": 0.3767772511848341,
+        "coversLowerThird": true,
+        "coversFoldAction": null
+      },
+      {
+        "label": "<span>",
+        "viewportShare": 0.05924170616113744,
+        "coversLowerThird": true,
+        "coversFoldAction": null
+      }
+    ],
+    "bookingPath": {
+      "taps": 1,
+      "outcome": "contact-form-only",
+      "trail": [
+        "open menu"
+      ],
+      "landedOn": "https://www.1stchoicelogistics.us/",
+      "vendor": null,
+      "requiredFields": 3,
+      "stoppedBecause": null
+    },
+    "footerYear": 2026,
+    "durationMs": 12951,
+    "degraded": null
+  },
+  "network": {
+    "tags": [
+      {
+        "id": "ga4",
+        "vendor": "Google Analytics 4",
+        "category": "analytics",
+        "accountId": "G-03J1RDMH3H",
+        "evidenceUrl": "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H"
+      },
+      {
+        "id": "universal-analytics",
+        "vendor": "Google Analytics (old version)",
+        "category": "analytics",
+        "accountId": "UA-108346307-1",
+        "evidenceUrl": "https://www.google-analytics.com/j/collect?tid=UA-108346307-1"
+      },
+      {
+        "id": "ga4",
+        "vendor": "Google Analytics 4",
+        "category": "analytics",
+        "accountId": "G-GZ43MMG9EL",
+        "evidenceUrl": "https://www.googletagmanager.com/gtag/js?id=G-GZ43MMG9EL"
+      }
+    ],
+    "thirdPartyHosts": [
+      {
+        "host": "cdn.userway.org",
+        "requests": 8
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "requests": 4
+      },
+      {
+        "host": "fonts.gstatic.com",
+        "requests": 4
+      },
+      {
+        "host": "www.google-analytics.com",
+        "requests": 3
+      },
+      {
+        "host": "api.userway.org",
+        "requests": 3
+      },
+      {
+        "host": "fonts.googleapis.com",
+        "requests": 2
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "requests": 1
+      },
+      {
+        "host": "s7.addthis.com",
+        "requests": 1
+      },
+      {
+        "host": "analytics.google.com",
+        "requests": 1
+      },
+      {
+        "host": "stats.g.doubleclick.net",
+        "requests": 1
+      }
+    ],
+    "requestCount": 64
+  },
+  "checks": [
+    {
+      "name": "homepage",
+      "status": "ok",
+      "durationMs": 672
+    },
+    {
+      "name": "robots.txt",
+      "status": "ok",
+      "durationMs": 451
+    },
+    {
+      "name": "sitemap.xml",
+      "status": "ok",
+      "durationMs": 504
+    },
+    {
+      "name": "llms.txt",
+      "status": "ok",
+      "durationMs": 948,
+      "detail": "exists=false"
+    },
+    {
+      "name": "post-sitemap",
+      "status": "ok",
+      "durationMs": 460
+    },
+    {
+      "name": "page-sitemap",
+      "status": "ok",
+      "durationMs": 4
+    },
+    {
+      "name": "page:/industries",
+      "status": "ok",
+      "durationMs": 17
+    },
+    {
+      "name": "page:/logistics-divisions",
+      "status": "ok",
+      "durationMs": 983
+    },
+    {
+      "name": "page:/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+      "status": "ok",
+      "durationMs": 1008
+    },
+    {
+      "name": "page:/logistics-expedited",
+      "status": "ok",
+      "durationMs": 1068
+    },
+    {
+      "name": "page:/logistics-contact-us",
+      "status": "ok",
+      "durationMs": 1084
+    },
+    {
+      "name": "cadence",
+      "status": "ok",
+      "durationMs": 4537,
+      "detail": "read datePublished from 20 of 21 posts"
+    },
+    {
+      "name": "browser",
+      "status": "ok",
+      "durationMs": 12951,
+      "detail": "65 requests, 1 errors, LCP 1732ms"
+    }
+  ],
+  "errors": [],
+  "durationMs": 13771,
+  "fatal": null
+}

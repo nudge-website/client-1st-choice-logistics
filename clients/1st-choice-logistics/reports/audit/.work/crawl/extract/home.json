@@ -1,0 +1,390 @@
+{
+ "file": "home.html",
+ "bytes": 71312,
+ "title": "Logistics | 1st Choice Logistics",
+ "meta_description": "1st Choice Logistics is a proud women-owned and government-certified freight forwarding service.",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "website",
+  "og:title": "Logistics | 1st Choice Logistics",
+  "og:description": "1st Choice Logistics is a proud women-owned and government-certified freight forwarding service.",
+  "og:url": "https://www.1stchoicelogistics.us/",
+  "og:site_name": "1st Choice Logistics"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [
+  "",
+  ""
+ ],
+ "h2": [
+  "Welcome to 1st Choice Logistics",
+  "Send Us a Message"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.1stchoicelogistics.us/",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "Logistics | 1st Choice Logistics",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "datePublished": "2018-09-18T02:02:48+00:00",
+     "dateModified": "2024-07-09T22:50:07+00:00",
+     "description": "1st Choice Logistics is a proud women-owned and government-certified freight forwarding service.",
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/#breadcrumb"
+     },
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.1stchoicelogistics.us/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:23:32",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:23:32",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  },
+  {
+   "method": "post",
+   "action": "#",
+   "id": null,
+   "class": "btm3_form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "First_Name",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": "First Name*"
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "Last_Name",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": "Last Name*"
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "Email_Address",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": "Email Address*"
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": "Question_or_Comment",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Message"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": "submit_info",
+     "id": null,
+     "value": "Submit",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 21,
+  "missing_alt": 1,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/1.jpg?2026:11:12:08:23:32",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/2.jpg?2026:11:12:08:23:32",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/3.jpg?2026:11:12:08:23:32",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/3.jpg"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   72
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "Logistics | 1st Choice Logistics Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents A Partner You Can Count On Available 24/7 Single Point Contact A Partner You Can Count On Our Services Hot Shot Expedited Let our freight specialists deliver manage your shipments safely and on time. \u203a Click Here Full Truckload We provide logistics services that deliver huge items to your desired destination safely. \u203a Click Here Heavy Haul/ Flatbed Allow our professionals to ship your oversized shipments using our heavy haul transportation! \u203a Click Here Welcome to 1st Choice Logistics Do you a have a huge amount of loads that need to be shipped? Are you looking for a logistics company that offers shipping services? Then look no further! We are your reliable trucking and logistics provider, transporting any kind of goods to your chosen destination any time of the day. With us, you can assure that your loads are transported properly and professionally. Recent Blog Posts Break Safety Week to start August 21st August 16, 2022 --> Set an Appointment Let\u2019s have a clear discussion about your trucking service options. \u203a Click Here Reach Us for Details For more information about us and the services we offer, don\u2019t hesitate to call us any time. \u203a Click Here --> Get a Free Quote Request an estimate to know the cost of our services. \u203a Click Here --> --> Certifications 1st Choice Logisti",
+ "word_count": 391
+}

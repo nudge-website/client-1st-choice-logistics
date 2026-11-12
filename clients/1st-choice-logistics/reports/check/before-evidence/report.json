@@ -1,0 +1,635 @@
+{
+  "url": "https://www.1stchoicelogistics.us/",
+  "business": {
+    "kind": "a women-owned freight brokerage in Henderson, Nevada, arranging expedited, truckload, flatbed and LTL freight across the US",
+    "primaryAction": "ask for a freight quote"
+  },
+  "letter": "D",
+  "score": 41,
+  "headline": "Two pages on your own domain, one of them in your main menu, are showing a Turkish betting site instead of your business.",
+  "rubricNote": "The quote button is in the right place and the site is quick, which keeps it out of the F band. It is a D and not a C because a hacked page sits in the main menu and the privacy footer, five service pages still send callers to a San Francisco number, the Photo Gallery says \"Insert photos here..\", and the millwork work you most want more of is not on the site at all.",
+  "categories": [
+    {
+      "key": "booking",
+      "applies": true,
+      "score": 0.45,
+      "read": "Read this section as asking for a quote, since that is how a shipper starts with you. The Get a Free Quote bar and a tap-to-call number are both in the first phone screen, which is right. What follows is weaker: five service pages give a different phone number, the homepage form asks about a menu, and a cookie panel covers the lower third of the first screen until it is dismissed."
+    },
+    {
+      "key": "seo",
+      "applies": true,
+      "score": 0.35,
+      "read": "Google can read your address and phone from the structured data on every page, which is a good base. Against that, the homepage has no main heading, its title is the single word Logistics, the About page still lives at an address naming South San Francisco, and the blog stopped in August 2022. The betting pages on your domain are the bigger risk: search engines judge a site partly by what else lives on it."
+    },
+    {
+      "key": "design",
+      "applies": true,
+      "score": 0.35,
+      "read": "On a laptop the first screen is clear: a truck, your name and a quote button. On a phone it is a logo, an email address, a phone number and a search box stacked on top of each other, with the photo and headline pushed below. One page still shows the designer's placeholder text, which is the kind of thing a buyer remembers."
+    },
+    {
+      "key": "trust",
+      "applies": true,
+      "score": 0.4,
+      "read": "Your WBENC, SmartWay and TIA certifications are on the homepage and three named customers vouch for you on the About page, which is real proof most brokers do not have. The betting pages undo a lot of that: a shipper who taps Industries lands on a gambling site under your address, and a procurement team checking your Privacy Notice sees the same thing."
+    },
+    {
+      "key": "performance",
+      "applies": true,
+      "score": 0.7,
+      "read": "The homepage drew its main picture in 1.7 seconds on a phone and 1.5 seconds on a laptop in our test, at 2.4 MB, which is respectable. One script from a sharing service that has closed down fails on every page, which costs a little time and fills the error log."
+    },
+    {
+      "key": "tracking",
+      "applies": true,
+      "score": 0.4,
+      "read": "Google Analytics is installed, so you have some history to look at. It is installed three times over: two separate current Google Analytics properties and the retired older version all fire on every visit, which usually means nobody is sure which one holds the real numbers."
+    },
+    {
+      "key": "copy",
+      "applies": true,
+      "score": 0.3,
+      "read": "The About page says what you actually offer well: you act as the customer's shipping department, with one point of contact. Elsewhere the words read as a template that was never finished, with a restaurant line on the homepage and sentences with a word missing. The site also never says plainly whether you run your own trucks or arrange carriers, which is the first thing a shipper wants to know."
+    },
+    {
+      "key": "retention",
+      "applies": true,
+      "score": 0.2,
+      "read": "Your customers come back because of how you look after them, and your tracking system already emails them links. The website plays no part in that yet: there is nothing for a visitor who is not ready to quote today except the LinkedIn and Facebook links in the footer."
+    },
+    {
+      "key": "accessibility",
+      "applies": true,
+      "score": 0.4,
+      "read": "The page declares its language and there is an accessibility widget in the corner. Underneath it, most of the form fields have no label a screen reader can announce, the orange Menu text is hard to read on white, and most of the things you tap on a phone are smaller than a fingertip."
+    }
+  ],
+  "findings": [
+    {
+      "id": "quote-in-first-screen",
+      "category": "booking",
+      "status": "pass",
+      "label": "Get a Free Quote is the first thing under your logo on a phone",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "\"Get a Free Quote!\" bar, 178 by 22 px at 119 px from the top of a 390 by 844 phone screen, linking to /logistics-get-a-free-quote",
+        "verifiedAgainst": "mobileFold",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "A shipper with a load to move can ask for a price without hunting for it.",
+      "fix": "Keep it exactly there, and make the same label the button at the end of every service page.",
+      "offering": "website"
+    },
+    {
+      "id": "tap-to-call",
+      "category": "booking",
+      "status": "pass",
+      "label": "Your 702 number is tap-to-call in the first phone screen",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "702-946-3700 links to tel:7029463700, 203 by 35 px at 341 px from the top",
+        "verifiedAgainst": "mobileFold",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Expedited freight is often a phone call made in a hurry, and one tap gets them to you.",
+      "fix": "Keep it, and use this one number everywhere on the site.",
+      "offering": "website"
+    },
+    {
+      "id": "sf-phone-number",
+      "category": "booking",
+      "status": "fail",
+      "weight": 2,
+      "label": "Five service pages tell visitors to call 415-590-0211, not the 702 number in your header",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-heavy-haul",
+        "detail": "\"please don't hesitate to reach us at +1-415-590-0211\" on Heavy Haul; the same number on LTL, Intermodal, Trade Shows and Divisions. The header, footer, About and Services pages give 702-946-3700",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "A shipper reading about heavy haul is the one most ready to call, and they are handed the number from your San Francisco years. If it no longer rings through to you, that call is lost.",
+      "fix": "One number, 702-946-3700, on every page, and every mention of it tappable.",
+      "offering": "website"
+    },
+    {
+      "id": "cookie-panel-covers-fold",
+      "category": "booking",
+      "status": "fail",
+      "label": "A cookie panel covers the lower third of the first phone screen until it is dismissed",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "\"We value your privacy\" panel with Accept All, Customize and Reject All covers 38% of the 390 by 844 phone screen, including where the photo and headline begin",
+        "verifiedAgainst": "mobileFold",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "The first thing a new visitor does is deal with a privacy question, before they have seen what you do.",
+      "fix": "A slim bar along the bottom edge that leaves the headline and the quote button in view.",
+      "offering": "website"
+    },
+    {
+      "id": "home-form-no-load-details",
+      "category": "booking",
+      "status": "fail",
+      "label": "The homepage message form asks for a name, an email and a message, and none of the details a quote needs",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Fields: First Name, Last Name, Email Address, Message. No pickup, delivery, freight type, weight or phone field. The form posts back to the same page",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Every message that arrives this way needs an email back asking where, when and what before you can price it, and a slow first reply is how a shipper ends up with the next broker.",
+      "fix": "One quote form, the same on every page, asking for origin, destination, ready date, freight type and a phone number.",
+      "offering": "website"
+    },
+    {
+      "id": "quote-form-unopened",
+      "category": "booking",
+      "status": "unknown",
+      "unknownReason": "The quote form sits in a separate frame, and your site's firewall blocked further visits from us partway through the check, so we could not open it to count its fields.",
+      "label": "We could not open the quote form itself",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-get-a-free-quote",
+        "detail": "The page holds one frame, /forms/GetQuote.php. Requests after 08:23 UTC on 12 November returned \"Access Denied, GoDaddy Website Firewall\"",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "It is the most important form on the site and we would rather say we could not see it than guess.",
+      "fix": "Send us a test request from it, or let us open it once the firewall has released us.",
+      "offering": "website"
+    },
+    {
+      "id": "homepage-no-h1",
+      "category": "seo",
+      "status": "fail",
+      "label": "Your homepage has two main heading tags and both are empty",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Two <h1 class=h1_hdng> tags with no text. The heading outline a search engine reads starts with \"Stay Connected!\"",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "The main heading is one of the strongest hints Google has about what a page is for. Yours tells it nothing, so it falls back on guessing.",
+      "fix": "One heading that says what you do and where: freight brokerage for expedited, truckload and flatbed loads, from Henderson, Nevada.",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "title-one-word",
+      "category": "seo",
+      "status": "fail",
+      "label": "The homepage title Google shows is \"Logistics | 1st Choice Logistics\"",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "<title>Logistics | 1st Choice Logistics</title>. Service pages read \"Transportation | Freight Broker\", \"Trucking Company | LTL\" and \"Full Truck Load | Heavy Haul\"",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "The title is the blue line in a search result. One generic word gives a shipper comparing brokers no reason to click yours.",
+      "fix": "Titles that name the service and the place, such as \"Hot Shot and Expedited Freight, Henderson NV | 1st Choice Logistics\".",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "about-is-san-francisco",
+      "category": "seo",
+      "status": "fail",
+      "label": "Your About page address and your Photo Gallery title still say South San Francisco",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+        "detail": "About Us lives at /logistics-in-south-san-francisco-california. Photo Gallery's title is \"Trucking Service | Photo Gallery | South San Francisco, California\". Every footer gives 2831 St Rose Pkwy, Henderson, NV",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Search engines and AI assistants read the address of a page as a claim about where you are, so yours is telling them two different cities.",
+      "fix": "One location everywhere, Henderson, with the old addresses redirected so nothing that links to them breaks.",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "structured-data",
+      "category": "seo",
+      "status": "pass",
+      "label": "Every page tells Google your business name, address and phone in structured data",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "LocalBusiness structured data on 80 of the 83 pages fetched, with the Henderson address and 702-946-3700",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "It is how a map listing and an AI answer get your details right without guessing.",
+      "fix": "Keep it, and add the services you offer to it.",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "blog-stopped-2022",
+      "category": "seo",
+      "status": "fail",
+      "label": "The blog has 20 posts and the newest is from August 2022",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-blog",
+        "detail": "20 posts between 21 July 2020 and 16 August 2022. The homepage's Recent Blog Posts box shows \"Break Safety Week to start August 21st, August 16, 2022\"",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "A dated post on the homepage tells a visitor the site has not been looked after for three years, and they wonder what else has not.",
+      "fix": "Either a short piece every month on the freight you actually move, or the dates and the homepage box taken off until there is.",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "millwork-not-mentioned",
+      "category": "seo",
+      "status": "fail",
+      "weight": 2,
+      "label": "Millwork and high-end project deliveries are not mentioned on any page",
+      "evidence": {
+        "detail": "\"millwork\" appears on 0 of the 83 pages fetched, including all 20 blog posts. On our call you named millwork deliveries in Seattle, Colorado and Portland as the higher-margin work you want more of",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "A millwork company searching for a carrier that handles finished cabinetry carefully, or asking an AI assistant for one, cannot find you for it.",
+      "fix": "A page about millwork and project deliveries: what you protect, how you schedule to the job site, and the regions you run.",
+      "offering": "seo-geo"
+    },
+    {
+      "id": "laptop-first-screen",
+      "category": "design",
+      "status": "pass",
+      "label": "On a laptop, the first screen shows a truck, your name and the quote button together",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Desktop first screen: logo, Get a Free Quote bar, phone, the menu and \"A PARTNER YOU CAN COUNT ON\" over a truck photograph",
+        "verifiedAgainst": "desktopFold",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Someone at a desk understands what kind of company you are in a second.",
+      "fix": "Keep the order, and give the headline more than four words.",
+      "offering": "website"
+    },
+    {
+      "id": "phone-first-screen",
+      "category": "design",
+      "status": "fail",
+      "label": "On a phone, the first screen is a logo, an email address, a phone number and a search box",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Text in the first 390 by 844 phone screen: \"Menu Get a Free Quote! info@1stchoicelogistics.us 702-946-3700 Search for: A PARTNER YOU\". The headline is cut off at the bottom edge",
+        "verifiedAgainst": "mobileFold",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Most people who look you up after a referral do it on a phone, and the first screen does not tell them what you move or where.",
+      "fix": "A first phone screen with one sentence on what you do, the quote button and the phone number, and the search box gone.",
+      "offering": "website"
+    },
+    {
+      "id": "gallery-placeholder",
+      "category": "design",
+      "status": "fail",
+      "weight": 2,
+      "label": "Your Photo Gallery page says \"Insert photos here..\"",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-photo-gallery",
+        "detail": "\"Take a look at our featured photos below to get an overview of us and how we operate our transportation and logistics services.\" followed by \"Insert photos here..\". Unchanged since 19 September 2018 by the sitemap",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "It is the designer's note from 2018, still live, and a buyer reads it as a site nobody checks.",
+      "fix": "Real photographs of loads you have moved, or the page removed until there are some.",
+      "offering": "website"
+    },
+    {
+      "id": "betting-pages",
+      "category": "trust",
+      "status": "fail",
+      "weight": 4,
+      "label": "Your Industries page and your Privacy Notice show a Turkish betting site under your address",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/industries/",
+        "detail": "Fetched on 12 November 2026: /industries/ has the title \"Holiganbet Giriş - Holiganbet Tek Adres - Holiganbet Erişim\" and /privacy-notice/ has the title \"Kralbet 2026 Güncel Giriş - Kralbet Resmi Adres - Kralbet\", both Turkish betting sites. The Industries link in your menu and the Privacy Notice link in your footer both redirect there. A public web archive already had the Industries one on 22 October 2026",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Industries is in your main menu and Privacy Notice is in every footer, so customers, carriers and procurement teams checking you out can land on a gambling site. It usually means someone has access to your hosting, and search engines can flag a site for it.",
+      "fix": "Both pages back to your own content, the hosting cleaned and its passwords changed, and Google told the site is clean.",
+      "offering": "website"
+    },
+    {
+      "id": "certifications",
+      "category": "trust",
+      "status": "pass",
+      "label": "Your WBENC, SmartWay and TIA certifications are on the homepage",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "\"1st Choice Logistics, is a women-owned logistics company in Henderson, Nevada, that is certified by the following:\" with the WBENC, SmartWay Transport Partnership and TIA Member Performance Certified seals",
+        "verifiedAgainst": "mobileFull",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Supplier diversity programmes and procurement teams look for exactly these, and they are hard to earn.",
+      "fix": "Keep them, nearer the top, with a line on what each one means for a shipper.",
+      "offering": "website"
+    },
+    {
+      "id": "named-testimonials",
+      "category": "trust",
+      "status": "pass",
+      "label": "Three named customers vouch for you on your About page",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+        "detail": "Justin Bain, Distribution Manager, Butter London: \"The communication and responsiveness of 1st Choice Logistics is heads and shoulders above the industry norm.\" Also Leon Roswess, Service by Air, and Rob Mccord, Keep Rockin'",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "A named shipping manager saying you communicate better than anyone is the proof a referral is looking for.",
+      "fix": "Keep all three, with permission confirmed.",
+      "offering": "website"
+    },
+    {
+      "id": "testimonials-buried",
+      "category": "trust",
+      "status": "fail",
+      "label": "The three customer quotes appear only on the About page, under its last heading",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Homepage text runs Our Services, Recent Blog Posts, Certifications, Send Us a Message, Contact Details. None of the three quotes appears on it",
+        "verifiedAgainst": "mobileFull",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Your best proof is on a page most visitors never open.",
+      "fix": "One of the quotes on the homepage, next to the quote button.",
+      "offering": "website"
+    },
+    {
+      "id": "fast-first-paint",
+      "category": "performance",
+      "status": "pass",
+      "label": "The homepage drew its main picture in 1.7 seconds on a phone in our test",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Largest contentful paint 1,732 ms on a phone and 1,500 ms on a laptop, 58 requests, 2.4 MB. One sample: further samples were refused by the site's firewall. Measured from a server, so a best case",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Speed is the one thing on a site that is expensive to win back later.",
+      "fix": "Keep the page about this size when it is rebuilt.",
+      "offering": "website"
+    },
+    {
+      "id": "dead-share-script",
+      "category": "performance",
+      "status": "fail",
+      "weight": 0.5,
+      "label": "Every page loads a sharing script from AddThis, which has shut down, and it fails",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Console error: \"Failed to load resource: net::ERR_NAME_NOT_RESOLVED\" for s7.addthis.com/js/300/addthis_widget.js",
+        "verifiedAgainst": "networkLog",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Each visit waits on a request that can never succeed.",
+      "fix": "Removed, so every page loads only what it uses.",
+      "offering": "website"
+    },
+    {
+      "id": "analytics-installed",
+      "category": "tracking",
+      "status": "pass",
+      "label": "Google Analytics records visits to the site",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Google Analytics 4 property G-03J1RDMH3H loaded and sent a hit",
+        "verifiedAgainst": "networkLog",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "There is history to compare against once the new site is live.",
+      "fix": "Keep the property that holds your history.",
+      "offering": "paid-ads"
+    },
+    {
+      "id": "three-analytics",
+      "category": "tracking",
+      "status": "fail",
+      "label": "Three Google Analytics tags fire on every visit: two current properties and the retired old version",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "G-03J1RDMH3H and G-GZ43MMG9EL (Google Analytics 4) and UA-108346307-1 (Universal Analytics, which Google stopped processing in 2024)",
+        "verifiedAgainst": "networkLog",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Your visits are split across accounts, so any number you look at is probably part of the picture.",
+      "fix": "One Analytics property, owned by you, counting every quote request as a result.",
+      "offering": "paid-ads"
+    },
+    {
+      "id": "quote-counted",
+      "category": "tracking",
+      "status": "unknown",
+      "unknownReason": "Seeing whether a quote request is counted means sending one, and we never submit a real business's forms.",
+      "label": "We could not tell whether a quote request is counted as a result",
+      "evidence": {
+        "detail": "The quote form sits in a frame at /forms/GetQuote.php; we did not submit it",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Without it you cannot tell which visits turned into work.",
+      "fix": "Each quote request recorded once, as a result you can see by month.",
+      "offering": "paid-ads"
+    },
+    {
+      "id": "shipping-department",
+      "category": "copy",
+      "status": "pass",
+      "label": "The About page says what you really offer: you act as the customer's shipping department",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california",
+        "detail": "\"At 1st Choice Logistics, we become an extension of your business by acting as your shipping department\" and \"Best of all, we will be your single point of contact.\"",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "It is the promise a small manufacturer without a logistics team is looking for, in plain words.",
+      "fix": "Move it to the top of the homepage.",
+      "offering": "website"
+    },
+    {
+      "id": "menu-line",
+      "category": "copy",
+      "status": "fail",
+      "label": "The homepage form asks \"Got inquiries about our menu and services?\"",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "\"Send Us a Message. Got inquiries about our menu and services? We'd love to hear from you.\"",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "It is a line left over from a restaurant template, and a shipper reading it wonders who wrote the rest.",
+      "fix": "A line about freight: tell us what you need moved and we will come back with a price.",
+      "offering": "website"
+    },
+    {
+      "id": "missing-words",
+      "category": "copy",
+      "status": "fail",
+      "label": "Several service sentences have a word too many: \"deliver manage your shipments\", \"ship arrange your oversized shipments\"",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-heavy-haul",
+        "detail": "Homepage: \"Let our freight specialists deliver manage your shipments safely and on time.\" Heavy Haul: \"Let our logistics personnel ship arrange your oversized shipments now!\"",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Small errors on a page about handling freight carefully cost more than they would elsewhere.",
+      "fix": "Every service page read through once and corrected.",
+      "offering": "website"
+    },
+    {
+      "id": "broker-or-carrier",
+      "category": "copy",
+      "status": "fail",
+      "label": "The site says both that you have your own drivers and that you arrange loads through partners",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/logistics-divisions",
+        "detail": "Divisions: \"Our professional drivers and dispatchers are responsible for monitoring and transporting different kinds of goods\". LTL: \"arrange the pickup and delivery for your LTL shipment with one of our trusted partners\". Full Truckload: \"tap into a vast network of carriers\"",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Whether you are the carrier or the broker is the first thing a shipper or a reseller needs to know, and the site answers it both ways.",
+      "fix": "One plain sentence near the top saying how you move freight, and the Divisions page rewritten to match.",
+      "offering": "website"
+    },
+    {
+      "id": "social-links",
+      "category": "retention",
+      "status": "pass",
+      "label": "Your LinkedIn and Facebook pages are linked from every footer",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "linkedin.com/company/1st-choice-logistics-llc and facebook.com/1stchoicelogistics in the footer",
+        "verifiedAgainst": "mobileFull",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "LinkedIn is where your buyers are, and it is the one place a visitor can follow you today.",
+      "fix": "Keep the LinkedIn link, and post there what goes on the site.",
+      "offering": "retention"
+    },
+    {
+      "id": "no-way-to-stay-in-touch",
+      "category": "retention",
+      "status": "fail",
+      "label": "A visitor who is not ready to quote today has no way to hear from you again",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "Homepage text holds no sign-up, guide or rate update. The four PDFs on the Documents page (truck guide, credit application, bill of lading, claim form) download with no contact asked",
+        "verifiedAgainst": "renderedText",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Freight buyers often look months before a project ships, and the ones who leave without asking are gone.",
+      "fix": "One reason to leave an email, such as the truck size guide you already made, and a short note to those people when there is something worth saying.",
+      "offering": "retention"
+    },
+    {
+      "id": "language-declared",
+      "category": "accessibility",
+      "status": "pass",
+      "label": "The page tells screen readers it is in English",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "<html lang=\"en-US\">",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Screen readers pronounce the page correctly.",
+      "fix": "Keep it.",
+      "offering": "website"
+    },
+    {
+      "id": "unlabelled-fields",
+      "category": "accessibility",
+      "status": "fail",
+      "label": "4 of the 5 form fields on the homepage have no label a screen reader can announce",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "4 unlabelled inputs of 5; the fields rely on placeholder text such as \"First Name*\" that disappears when typing starts",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Someone using a screen reader cannot tell which box is which, and anyone can lose track once the placeholder vanishes.",
+      "fix": "A visible label above every field.",
+      "offering": "website"
+    },
+    {
+      "id": "small-targets-contrast",
+      "category": "accessibility",
+      "status": "fail",
+      "label": "38 of 47 things you can tap on the homepage are smaller than a fingertip, and 9 text samples are hard to read",
+      "evidence": {
+        "url": "https://www.1stchoicelogistics.us/",
+        "detail": "38 of 47 tap targets under 44 px. 9 of 52 text samples below the contrast minimum; the worst is the orange \"Menu\" label at 2.01 to 1",
+        "checkedAt": "2026-11-12"
+      },
+      "why": "Mis-taps on a phone send people to the wrong page, and low contrast is hard to read outdoors, which is where a lot of freight decisions get made.",
+      "fix": "Tap targets at least a fingertip wide and text that passes the contrast minimum.",
+      "offering": "website"
+    }
+  ],
+  "strengths": [
+    {
+      "findingId": "certifications",
+      "note": "WBENC, SmartWay and TIA certification are hard to earn and exactly what supplier diversity buyers screen for, and they are already on your homepage."
+    },
+    {
+      "findingId": "named-testimonials",
+      "note": "A distribution manager at Butter London saying your communication is heads and shoulders above the norm is the proof most brokers wish they had, and it names Destiny."
+    },
+    {
+      "findingId": "quote-in-first-screen",
+      "note": "The quote button and a tap-to-call number are both in the first phone screen, which is the single most important thing for a site like yours to get right."
+    },
+    {
+      "findingId": "fast-first-paint",
+      "note": "1.7 seconds on a phone in our test is quick for a site of this age, and it means a rebuild starts from a fast base rather than a slow one."
+    }
+  ],
+  "priorities": [
+    {
+      "findingId": "betting-pages",
+      "impact": "Customers and procurement teams stop landing on a gambling site under your name, and search engines stop seeing it.",
+      "effort": "Urgent, and usually a day with your hosting provider's security team: clean the two pages, change every hosting and WordPress password."
+    },
+    {
+      "findingId": "sf-phone-number",
+      "impact": "Every caller from a service page reaches you on the number you answer.",
+      "effort": "Under an hour. Five sentences changed."
+    },
+    {
+      "findingId": "gallery-placeholder",
+      "impact": "The most obvious sign of a site nobody checks disappears.",
+      "effort": "Ten minutes to hide the page, or an afternoon with real photographs."
+    },
+    {
+      "findingId": "millwork-not-mentioned",
+      "impact": "Millwork companies searching for a careful carrier, and the AI assistants they ask, can find you for the work you most want.",
+      "effort": "One new page and a line on the homepage."
+    }
+  ],
+  "couldntCheck": [
+    {
+      "what": "The quote form's fields and where its requests go",
+      "reason": "It sits in a separate frame, the site's firewall blocked us partway through, and we never submit a real business's forms.",
+      "kind": "honest"
+    },
+    {
+      "what": "More than one speed sample",
+      "reason": "The firewall refused further visits after the first measurement, so the speed figures are a single reading.",
+      "kind": "honest"
+    },
+    {
+      "what": "Whether 415-590-0211 still reaches you",
+      "reason": "We do not call a business's numbers.",
+      "kind": "honest"
+    },
+    {
+      "what": "Whether Google has already indexed the betting pages",
+      "reason": "Search results change daily and we could not confirm it without access to your Search Console.",
+      "kind": "honest"
+    }
+  ],
+  "repNotes": {
+    "leadWith": "website",
+    "opener": "Your Industries menu item opens a Turkish betting page (Holiganbet) and your Privacy Notice opens another (Kralbet). Confirmed by fetching both on 12 November; the archive had the first on 22 October. It is the kind of thing an owner has no way of knowing until someone tells them, and it is fixable this week.",
+    "second": "Five service pages still give the 415 San Francisco number, and the About page URL says South San Francisco. A minute's check on their own phone confirms it.",
+    "objections": [
+      {
+        "objection": "All our work is referrals, nobody looks at the website.",
+        "response": "Referrals are exactly who looks: a referred shipper checks you out before calling, and today one in seven menu items sends them to a gambling site."
+      },
+      {
+        "objection": "Our web person handles that.",
+        "response": "Footer says Designed by Proweaver and the gallery placeholder has been live since 2018. Ask who has the hosting login today and when they last changed the password."
+      }
+    ],
+    "careful": [
+      "The site says Women and Minority owned in four places but the minority certification seal is commented out of the homepage. Ask, do not assert.",
+      "Our crawl tripped the GoDaddy firewall (Sucuri TMP022 block) at 08:23 UTC; if the client sees an alert, that was us.",
+      "98.5% on-time and 50 years combined experience are on the About page; ask for their source before reusing them."
+    ]
+  }
+}

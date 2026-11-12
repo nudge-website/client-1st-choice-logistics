@@ -1,0 +1,433 @@
+{
+ "file": "2022-operation-safe-driver-week.html",
+ "bytes": 73819,
+ "title": "The 2022 Operation Safe Driver Week | 1st Choice Logistics",
+ "meta_description": "",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "The 2022 Operation Safe Driver Week | 1st Choice Logistics",
+  "og:description": "The 2022 Operation Safe Driver Week (OSDW) will be held from Sunday, July 10th through Saturday, July 16th. This event is hosted by the Commercial Vehicle Safety Alliance (CVSA)\u00a0 and will focus on speeding incidents and will be carried out by law enforcement officers across the United States, Canada, and Mexico. As noted on the &hellip; Continue reading &rarr;",
+  "og:url": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week",
+  "og:site_name": "1st Choice Logistics",
+  "og:image": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [
+  "The 2022 Operation Safe Driver Week"
+ ],
+ "h2": [
+  "Blog"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Article",
+     "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#article",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week"
+     },
+     "author": {
+      "name": "1st Choice Logistics",
+      "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09"
+     },
+     "headline": "The 2022 Operation Safe Driver Week",
+     "datePublished": "2022-07-04T09:49:39+00:00",
+     "dateModified": "2022-07-05T13:42:23+00:00",
+     "mainEntityOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week"
+     },
+     "wordCount": 273,
+     "commentCount": 0,
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+     "keywords": [
+      "safety",
+      "transportation",
+      "trucking"
+     ],
+     "articleSection": [
+      "Industry News"
+     ],
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "CommentAction",
+       "name": "Comment",
+       "target": [
+        "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#respond"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week",
+     "url": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week",
+     "name": "The 2022 Operation Safe Driver Week | 1st Choice Logistics",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+     "datePublished": "2022-07-04T09:49:39+00:00",
+     "dateModified": "2022-07-05T13:42:23+00:00",
+     "author": {
+      "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09"
+     },
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#breadcrumb"
+     },
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en",
+     "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#primaryimage",
+     "url": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+     "contentUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+     "width": 1799,
+     "height": 1200
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/2022-operation-safe-driver-week#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.1stchoicelogistics.us/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.1stchoicelogistics.us/logistics-blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "The 2022 Operation Safe Driver Week"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09",
+     "name": "1st Choice Logistics",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en",
+      "@id": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "url": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "contentUrl": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "caption": "1st Choice Logistics"
+     },
+     "url": "https://www.1stchoicelogistics.us/author/firstchoicel"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js",
+  "https://www.1stchoicelogistics.us/wp-includes/js/comment-reply.min.js?ver=7.1.4"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:23:21",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:23:21",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/blog-single.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 10,
+  "missing_alt": 2,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/thumb_2514238.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/south_san_francisco.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fb-icon.png"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.cvsa.org/news/2019-osd-week-results/",
+   "https://www.cvsa.org/news/2020-osd-week-results/",
+   "https://www.cvsa.org/news/2021-osd-week-results/]",
+   "https://www.cvsa.org/programs/operation-safe-driver/",
+   "https://www.cvsa.org/programs/operation-safe-driver/operation-safe-driver-week/",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.nsc.org/newsroom/motor-vehicle-deaths-2020-estimated-to-be-highest",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   78
+  ],
+  [
+   "www.cvsa.org",
+   6
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.nsc.org",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "The 2022 Operation Safe Driver Week | 1st Choice Logistics Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents Blog The 2022 Operation Safe Driver Week Posted on July 4, 2022 by 1st Choice Logistics The 2022 Operation Safe Driver Week (OSDW) will be held from Sunday, July 10th through Saturday, July 16th. This event is hosted by the Commercial Vehicle Safety Alliance (CVSA) and will focus on speeding incidents and will be carried out by law enforcement officers across the United States, Canada, and Mexico. As noted on the CVSA\u2019s page for the event , \u201cRoadway fatalities increased 24% [in 2020] over the previous 12-month period, despite miles driven dropping 13%. With the decrease in the number of vehicles on our roadways last year due to the pandemic, we expected a decrease in roadway fatalities; however, not only did the rate of roadway deaths increase, that increase is the highest estimated year-over-year jump the National Safety Council has calculated in 96 years.\u201d Last year\u2019s OSDW also focused on speeding, as overall combined speeding violations (i.e. commercial and passenger vehicles) have been on the rise for several years. Commercial vehicle speeding citations during the 2020 event rose by 60% from the preceding year despite reduced traffic during the pandemic. Moreover, speeding citations made up 50% of the total violations given during the 2020 OSDW.",
+ "word_count": 472
+}

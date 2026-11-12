@@ -1,0 +1,115 @@
+{
+ "file": "_404.html",
+ "bytes": 3021,
+ "title": "Page not Found",
+ "meta_description": "",
+ "canonical": [],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [],
+ "og": {},
+ "twitter": {},
+ "h1": [
+  "Oops! This is Awkward"
+ ],
+ "h2": [],
+ "jsonld": [],
+ "jsonld_types": [],
+ "scripts": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/vendor/jquery-1.9.0.min.js"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/404.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/Internet_Explorer.png"
+  ]
+ },
+ "links": {
+  "internal": [],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx"
+  ],
+  "tel": [],
+  "mailto": []
+ },
+ "emails": [],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   6
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Page not Found 404 Oops! This is Awkward Something has gone wrong. The page you were looking for doesn't exist. Search for: You are using an old version of IE. To fully enjoy the site, download the latest version of Internet Explorer. You are using an outdated browser. Please upgrade your browser to improve your experience. Get Internet Explorer 11 Image used is a brand logo owned by Microsoft .",
+ "word_count": 70
+}

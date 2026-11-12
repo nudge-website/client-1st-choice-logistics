@@ -1,0 +1,52 @@
+{
+ "file": "industries.html",
+ "bytes": 293,
+ "title": "301 Moved Permanently",
+ "meta_description": "",
+ "canonical": [],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [],
+ "hreflang": [],
+ "og": {},
+ "twitter": {},
+ "h1": [
+  "Moved Permanently"
+ ],
+ "h2": [],
+ "jsonld": [],
+ "jsonld_types": [],
+ "scripts": [],
+ "stylesheets": [],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 0,
+  "missing_alt": 0,
+  "lazy": 0,
+  "sample": []
+ },
+ "links": {
+  "internal": [],
+  "external": [],
+  "tel": [],
+  "mailto": []
+ },
+ "emails": [],
+ "external_domains": [
+  [
+   "www.w3.org",
+   1
+  ],
+  [
+   "www.1stchoicelogistics.us",
+   1
+  ]
+ ],
+ "tech": [],
+ "integrations": [],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "301 Moved Permanently Moved Permanently The document has moved here .",
+ "word_count": 11
+}

@@ -1,0 +1,18 @@
+HTTP/2 200 
+date: Thu, 12 Nov 2026 08:23:48 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+x-sucuri-id: 14007
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: upgrade-insecure-requests;
+link: <https://www.1stchoicelogistics.us/wp-json/>; rel="https://api.w.org/", <https://www.1stchoicelogistics.us/wp-json/wp/v2/categories/17>; rel="alternate"; title="JSON"; type="application/json"
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: PHPSESSID=4u7kkaog4jtbgrs4ml34eh9d9h; path=/; secure; HttpOnly
+vary: Accept-Encoding
+server: Sucuri/Cloudproxy
+x-sucuri-cache: MISS
+alt-svc: h3=":443"; ma=86400
+

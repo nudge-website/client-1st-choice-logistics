@@ -1,0 +1,36 @@
+{
+  "attempts": [
+    {
+      "at": "2026-11-12T08:16:21.250Z",
+      "ok": true,
+      "found": 78,
+      "added": 71,
+      "skipped": 5,
+      "failed": 2
+    },
+    {
+      "at": "2026-11-12T08:20:58.600Z",
+      "ok": true,
+      "found": 78,
+      "added": 0,
+      "skipped": 5,
+      "failed": 2
+    },
+    {
+      "at": "2026-11-12T08:21:31.810Z",
+      "ok": true,
+      "found": 78,
+      "added": 0,
+      "skipped": 5,
+      "failed": 2
+    }
+  ],
+  "url": "https://www.1stchoicelogistics.us/",
+  "status": "done",
+  "embeds": [],
+  "done": "2026-11-12T08:21:31.810Z",
+  "unfetched": [
+    "https://www.1stchoicelogistics.us/industries/og-image.jpg: HTTP 404",
+    "https://www.1stchoicelogistics.us/privacy-notice/og-image.jpg: HTTP 404"
+  ]
+}

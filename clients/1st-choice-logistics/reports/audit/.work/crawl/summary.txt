@@ -1,0 +1,215 @@
+=== TARGET ===
+url=https://www.1stchoicelogistics.us host=www.1stchoicelogistics.us bare=1stchoicelogistics.us date=2026-11-12T08:23:12Z
+
+=== HOMEPAGE ===
+200	https://www.1stchoicelogistics.us/	71392	text/html; charset=UTF-8
+--- response headers ---
+HTTP/2 200 
+date: Thu, 12 Nov 2026 08:23:13 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+x-sucuri-id: 14007
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: upgrade-insecure-requests;
+link: <https://www.1stchoicelogistics.us/wp-json/>; rel="https://api.w.org/", <https://www.1stchoicelogistics.us/wp-json/wp/v2/pages/6>; rel="alternate"; title="JSON"; type="application/json", <https://www.1stchoicelogistics.us/>; rel=shortlink
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: PHPSESSID=4gdnnchm40kaocn9etkv0bb08m; path=/; secure; HttpOnly
+vary: Accept-Encoding
+server: Sucuri/Cloudproxy
+x-sucuri-cache: MISS
+alt-svc: h3=":443"; ma=86400
+
+
+=== DNS ===
+[1stchoicelogistics.us A] 192.124.249.157 
+[1stchoicelogistics.us AAAA] 
+[1stchoicelogistics.us CNAME] 
+[1stchoicelogistics.us NS] ns34.domaincontrol.com. ns33.domaincontrol.com. 
+[1stchoicelogistics.us MX] 5 alt1.aspmx.l.google.com. 5 alt2.aspmx.l.google.com. 1 aspmx.l.google.com. 10 aspmx2.googlemail.com. 10 aspmx3.googlemail.com. 
+[1stchoicelogistics.us TXT] "v=spf1 include:_spf.google.com ~all" "google-site-verification=XYJ101DtOoKwr-UpoCMjQScBVQCPB_4BIBSa5lQFBIo" "google-site-verification=4GtGXQY5J2UtryB-www6gh2_gHncGLVg_A-C8IC9zMc" "google-site-verification=VDMbIFuUFA8y_a6Xypw5yX1ZhmHe4srg4cGlIE-EQ60" 
+[www.1stchoicelogistics.us A] 1stchoicelogistics.us. 192.124.249.157 
+[www.1stchoicelogistics.us CNAME] 1stchoicelogistics.us. 
+[_dmarc.1stchoicelogistics.us TXT] 
+
+=== HOST / SCHEME VARIANTS (code -> redirect) ===
+301	https://www.1stchoicelogistics.us/	http://1stchoicelogistics.us/
+301	https://www.1stchoicelogistics.us/	http://www.1stchoicelogistics.us/
+301	https://www.1stchoicelogistics.us/	https://1stchoicelogistics.us/
+200		https://www.1stchoicelogistics.us/
+
+=== robots.txt ===
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: http://www.1stchoicelogistics.us/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
+
+Disallow: /wp-content/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /?*
+=== SITEMAPS ===
+urls.txt lines: 82
+
+=== STATUS OF SITEMAP URLS (code  redirect  bytes  content-type  url) ===
+200		73266	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-blog
+200		71985	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/the-smartway-partnership-program
+200		74674	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/how-to-choose-communication
+200		72485	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/cvsa-2022-roadcheck
+200		73903	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/2022-operation-safe-driver-week
+200		73028	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/break-safety-week-to-start-august-21st
+200		74661	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/how-logistics-can-benefit-supply-chains
+200		75052	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/marketing-your-logistics-business-online
+200		75825	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-insights-ways-to-streamline-your-delivery-service
+200		75439	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/the-best-practices-to-prevent-cargo-damage
+200		73933	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/3-ways-to-streamline-your-logistic-services
+200		77524	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions
+200		73939	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/fcl-is-tia-performance-certificated-member
+200		74937	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/how-to-choose-a-freight-broker-part-ii-customer-service
+200		73955	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/how-to-choose-a-freight-broker-transparency
+200		74474	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-partner-networks
+200		75210	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/new-eldt-regulations
+200		72683	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/wbenc-certified
+200		73093	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery
+200		70283	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/happy-new-year
+200		73440	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/4-ways-to-prevent-cargo-damage
+200		71392	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/
+200		67172	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/sitemap
+200		65492	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-photo-gallery
+200		65731	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-get-a-free-quote
+200		65523	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-set-an-appointment
+200		66714	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-full-truckload
+200		66847	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-expedited
+200		65652	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-contact-us
+200		67061	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-divisions
+200		66046	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-heavy-haul
+301	https://www.1stchoicelogistics.us/industries/	293	text/html; charset=iso-8859-1	https://www.1stchoicelogistics.us/industries
+200		66117	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-intermodal
+200		66435	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-less-than-truckload-ltl
+200		66099	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-trade-shows
+200		67387	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-services
+200		67441	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-contact-us/documents
+200		71912	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california
+200		78051	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/terms-and-conditions
+200		70409	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/1st-choice-logistics-do-not-sell-or-share-my-personal-information
+301	https://www.1stchoicelogistics.us/privacy-notice/	297	text/html; charset=iso-8859-1	https://www.1stchoicelogistics.us/privacy-notice
+200		65620	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/about-fcl
+200		65858	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/about-fcl/did-you-know
+200		73607	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/freight-broker
+200		66040	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/global-shipping-disruptions
+200		70886	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/freight-broker/how-to-choose-a-freight-broker
+200		69797	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/industry-news
+200		73567	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/logistics
+200		70564	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/logistics-business-online
+200		73525	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/logistics-insights
+200		67282	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/prevent-cargo-damage
+200		67282	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/shipping-cost-insights
+200		65309	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/category/uncategorized
+200		65446	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/3pl
+200		65677	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/business
+200		71469	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/business-logistics
+200		65602	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/carbon-footprint
+200		65443	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/cdl
+200		67266	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/customer-service
+200		65648	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/dedicated-workforce
+200		69992	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/delivery-service
+200		68739	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/freight-broker
+200		65751	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/freight-forwarding
+200		72920	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/freight-services
+200		73105	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/logistics
+200		71410	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/logistics-provider
+200		65693	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/national-logistics-day
+200		65703	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/networking
+200		65656	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/package-shipping
+200		65609	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/product-delivery
+200		65529	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/road-safety
+200		65430	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/safety
+200		66978	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/shipping
+200		67175	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/shipping-cost
+200		65570	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/supply-chains
+200		66887	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/transportation
+200		69486	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/trucking
+200		65468	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/wbenc
+200		65624	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/women-in-business
+200		65690	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/tag/womens-history-month
+200		74298	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/author/firstchoicel
+200		73851	text/html; charset=UTF-8	https://www.1stchoicelogistics.us/author/louise
+pages downloaded: 82
+
+=== 404 BEHAVIOUR ===
+404	3048	text/html; charset=UTF-8
+HTTP/2 404 
+cache-control: no-cache, must-revalidate, max-age=0, no-store, private
+server: Sucuri/Cloudproxy
+
+=== PROBE PATHS (non-invasive GET/HEAD; existence only) ===
+404	text/html; charset=UTF-8	3048		/.well-known/security.txt
+404	text/html; charset=UTF-8	3048		/security.txt
+404	text/html; charset=UTF-8	3048		/humans.txt
+404	text/html; charset=UTF-8	3048		/manifest.json
+404	text/html; charset=UTF-8	3048		/site.webmanifest
+200	application/rss+xml; charset=UTF-8	43953		/feed
+404	text/html; charset=UTF-8	3048		/rss.xml
+404	text/html; charset=UTF-8	3048		/blog
+404	text/html; charset=UTF-8	3048		/search
+302	text/html; charset=UTF-8	0	https://www.1stchoicelogistics.us/wp-login.php	/login
+404	text/html; charset=UTF-8	3048		/signin
+404	text/html; charset=UTF-8	3048		/account
+404	text/html; charset=UTF-8	3048		/my-account
+404	text/html; charset=UTF-8	3048		/cart
+404	text/html; charset=UTF-8	3048		/checkout
+200	text/html; charset=UTF-8	7273		/wp-login.php
+200	application/json; charset=UTF-8	247624		/wp-json/
+405	text/plain;charset=UTF-8	42		/xmlrpc.php
+200	text/html; charset=UTF-8	0		/wp-content/
+404	text/html; charset=UTF-8	3048		/user/login
+404	text/html; charset=UTF-8	3048		/node
+302	text/html; charset=UTF-8	0	https://www.1stchoicelogistics.us/wp-admin/	/admin
+404	text/html; charset=UTF-8	3048		/administrator/
+404	text/html; charset=UTF-8	3048		/api
+404	text/html; charset=UTF-8	3048		/api/
+404	text/html; charset=UTF-8	3048		/graphql
+404	text/html; charset=UTF-8	3048		/_next/static/
+404	text/html; charset=UTF-8	3048		/_nuxt/
+404	text/html; charset=UTF-8	3048		/__webpack_hmr
+403	text/html	6561		/sitemap.xml
+403	text/html	6567		/sitemap_index.xml
+403	text/html	6559		/index.php
+403	text/html	6560		/index.html
+403	text/html	6554		/home
+403	text/html	6575		/runtime-service-worker.js
+403	text/html	6584		/_dm/s/rt/widgets/dmform.submit.jsp
+403	text/html	6554		/.env
+403	text/html	6559		/.git/HEAD
+403	text/html	6562		/package.json
+403	text/html	6563		/composer.json
+403	text/html	6561		/config.json
+
+=== SECURITY HEADERS (homepage) ===
+strict-transport-security: (absent)
+content-security-policy: content-security-policy: upgrade-insecure-requests; 
+x-frame-options: x-frame-options: SAMEORIGIN 
+x-content-type-options: x-content-type-options: nosniff 
+referrer-policy: (absent)
+permissions-policy: (absent)
+x-xss-protection: (absent)
+set-cookie: set-cookie: PHPSESSID=o1a47mln3dd01egllvm4eueqa0; path=/; secure; HttpOnly 
+server: server: Sucuri/Cloudproxy 
+x-powered-by: (absent)
+
+=== ORIGIN vs EDGE (cache-busted homepage headers) ===
+HTTP/2 403 
+content-type: text/html
+x-sucuri-id: 14007
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+x-sucuri-block: TMP022
+server: Sucuri/Cloudproxy
+
+done. summary: clients/1st-choice-logistics/reports/audit/.work/crawl/summary.txt

@@ -1,0 +1,417 @@
+{
+ "file": "4-factors-affecting-the-price-of-delivery.html",
+ "bytes": 73010,
+ "title": "4 Factors Affecting the Price of Delivery | 1st Choice Logistics",
+ "meta_description": "",
+ "canonical": [
+  "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery"
+ ],
+ "meta_robots": [],
+ "generator": [],
+ "lang": [
+  "en-US"
+ ],
+ "hreflang": [],
+ "og": {
+  "og:locale": "en_US",
+  "og:type": "article",
+  "og:title": "4 Factors Affecting the Price of Delivery | 1st Choice Logistics",
+  "og:description": "Predicting total delivery service costs might feel like guesswork, but this shouldn\u2019t be the case. It is possible to provide your customers with an overall cost estimate before requesting a quote from a freight broker. Here are some factors to consider when creating a delivery cost estimate: Weight and Dimensions Delivery service providers have specific &hellip; Continue reading &rarr;",
+  "og:url": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery",
+  "og:site_name": "1st Choice Logistics",
+  "og:image": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image"
+ },
+ "h1": [
+  "4 Factors Affecting the Price of Delivery"
+ ],
+ "h2": [
+  "Blog"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Article",
+     "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#article",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery"
+     },
+     "author": {
+      "name": "1st Choice Logistics",
+      "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09"
+     },
+     "headline": "4 Factors Affecting the Price of Delivery",
+     "datePublished": "2021-07-20T14:21:03+00:00",
+     "dateModified": "2023-06-09T03:20:17+00:00",
+     "mainEntityOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery"
+     },
+     "wordCount": 223,
+     "commentCount": 0,
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg",
+     "keywords": [
+      "Business Logistics",
+      "Logistics Provider"
+     ],
+     "articleSection": [
+      "Logistics Insights",
+      "Shipping Cost Insights"
+     ],
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "CommentAction",
+       "name": "Comment",
+       "target": [
+        "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#respond"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery",
+     "url": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery",
+     "name": "4 Factors Affecting the Price of Delivery | 1st Choice Logistics",
+     "isPartOf": {
+      "@id": "https://www.1stchoicelogistics.us/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#primaryimage"
+     },
+     "image": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#primaryimage"
+     },
+     "thumbnailUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg",
+     "datePublished": "2021-07-20T14:21:03+00:00",
+     "dateModified": "2023-06-09T03:20:17+00:00",
+     "author": {
+      "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09"
+     },
+     "breadcrumb": {
+      "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#breadcrumb"
+     },
+     "inLanguage": "en",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en",
+     "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#primaryimage",
+     "url": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg",
+     "contentUrl": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.1stchoicelogistics.us/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blog",
+       "item": "https://www.1stchoicelogistics.us/logistics-blog"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "4 Factors Affecting the Price of Delivery"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.1stchoicelogistics.us/#website",
+     "url": "https://www.1stchoicelogistics.us/",
+     "name": "1st Choice Logistics",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.1stchoicelogistics.us/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.1stchoicelogistics.us/#/schema/person/8cc15610aa8023fc78cfab8d5b01ab09",
+     "name": "1st Choice Logistics",
+     "image": {
+      "@type": "ImageObject",
+      "inLanguage": "en",
+      "@id": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "url": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "contentUrl": "https://secure.gravatar.com/avatar/a4409bc77e985a95649fcd3bab403378db85e274ba502b43956369304281cc31?s=96&d=mm&r=g",
+      "caption": "1st Choice Logistics"
+     },
+     "url": "https://www.1stchoicelogistics.us/author/firstchoicel"
+    }
+   ]
+  },
+  {
+   "@context": "http://schema.org",
+   "@type": "LocalBusiness",
+   "image": [
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo2x2.png",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo1x1.png"
+   ],
+   "@id": "https://www.1stchoicelogistics.us/",
+   "name": " 1st Choice Logistics",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "417 Grand Ave.Ste. 202 ",
+    "addressLoality": "South San Francisco",
+    "addressRegion": "CA ",
+    "postalCode": "94080",
+    "addressCountry": "united states"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.6555606,
+    "longitude": -122.4153475
+   },
+   "telephone": "+1-415-869-3728",
+   "priceRange": "-"
+  }
+ ],
+ "jsonld_types": [
+  "None",
+  "LocalBusiness"
+ ],
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+  "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.8",
+  "https://www.googletagmanager.com/gtag/js?id=UA-170025733-1",
+  "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/responsiveslides.min.js",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/plugins.min.js",
+  "//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5f07fb5d70ce536c",
+  "https://cdn.userway.org/widget.js",
+  "https://www.1stchoicelogistics.us/wp-includes/js/comment-reply.min.js?ver=7.1.4"
+ ],
+ "stylesheets": [
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/style.min.css?2026:11:12:08:23:30",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/media.min.css?2026:11:12:08:23:30",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/rslides.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/font-awesome.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/hamburgers.min.css",
+  "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/css/blog-single.css"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "get",
+   "action": "https://www.1stchoicelogistics.us/",
+   "id": null,
+   "class": "search-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "search",
+     "name": "s",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": "Search &hellip;"
+    },
+    {
+     "tag": "input",
+     "type": "submit",
+     "name": null,
+     "id": null,
+     "value": "Search",
+     "required": false,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Search for:"
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 10,
+  "missing_alt": 2,
+  "lazy": 0,
+  "sample": [
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/thumb_2514238.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP.jpg",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/south_san_francisco.png",
+   "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/fb-icon.png"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+   "/terms-and-conditions"
+  ],
+  "external": [
+   "http://browsehappy.com/",
+   "http://windows.microsoft.com/en-us/internet-explorer/download-ie",
+   "http://www.microsoft.com/en-ph/default.aspx",
+   "https://www.facebook.com/1stchoicelogistics/",
+   "https://www.linkedin.com/company/1st-choice-logistics-llc",
+   "https://www.proweaver.com"
+  ],
+  "tel": [
+   "tel:7029463700"
+  ],
+  "mailto": [
+   "mailto:info@1stchoicelogistics.us"
+  ]
+ },
+ "emails": [
+  "info@1stchoicelogistics.us"
+ ],
+ "external_domains": [
+  [
+   "www.1stchoicelogistics.us",
+   74
+  ],
+  [
+   "www.googletagmanager.com",
+   2
+  ],
+  [
+   "windows.microsoft.com",
+   2
+  ],
+  [
+   "www.google-analytics.com",
+   1
+  ],
+  [
+   "yoast.com",
+   1
+  ],
+  [
+   "fonts.googleapis.com",
+   1
+  ],
+  [
+   "api.w.org",
+   1
+  ],
+  [
+   "ajax.googleapis.com",
+   1
+  ],
+  [
+   "www.facebook.com",
+   1
+  ],
+  [
+   "www.linkedin.com",
+   1
+  ],
+  [
+   "www.proweaver.com",
+   1
+  ],
+  [
+   "browsehappy.com",
+   1
+  ],
+  [
+   "www.microsoft.com",
+   1
+  ],
+  [
+   "schema.org",
+   1
+  ],
+  [
+   "cdn.userway.org",
+   1
+  ]
+ ],
+ "tech": [
+  [
+   "WordPress",
+   "HIGH"
+  ],
+  [
+   "jQuery",
+   "HIGH"
+  ]
+ ],
+ "integrations": [
+  [
+   "Google Analytics 4",
+   "analytics"
+  ],
+  [
+   "Universal Analytics (legacy)",
+   "analytics (deprecated)"
+  ],
+  [
+   "Google Fonts",
+   "fonts"
+  ],
+  [
+   "Font Awesome",
+   "icons"
+  ],
+  [
+   "UserWay",
+   "accessibility overlay"
+  ],
+  [
+   "Facebook",
+   "social"
+  ],
+  [
+   "LinkedIn",
+   "social"
+  ]
+ ],
+ "tracking_ids": {
+  "GA4": [
+   "G-03J1RDMH3H"
+  ],
+  "UA": [
+   "UA-108346307-1",
+   "UA-170025733-1"
+  ]
+ },
+ "placeholders": [],
+ "text_preview": "4 Factors Affecting the Price of Delivery | 1st Choice Logistics Menu Get a Free Quote! For More Information, Email Us: info@1stchoicelogistics.us 702-946-3700 Search for: Menu Home About Us Services Blog Industries Contact Us Documents Blog 4 Factors Affecting the Price of Delivery Posted on July 20, 2021 by 1st Choice Logistics Predicting total delivery service costs might feel like guesswork, but this shouldn\u2019t be the case. It is possible to provide your customers with an overall cost estimate before requesting a quote from a freight broker. Here are some factors to consider when creating a delivery cost estimate: Weight and Dimensions Delivery service providers have specific pricing for different sizes of freight. Options can range from standard size pallets to oversize freight. Different freight sizes may also be charged according to their necessary packaging and transportation methods. Address Freight brokers usually follow either a business or residential delivery route. Accessorial charges might occur if the recipient is in a residential area because the delivery requires the driver to take a detour from the usual business route. Delivery Schedule Expedited delivery costs more than regular processing. Couriers also have an average hourly rate. You might end up paying even more if you schedule the delivery during the rush hour. Mileage The mileage aspect of transportation costs factor into a courier\u2019s average hourly rate. The more miles between pickup and delivery, the",
+ "word_count": 413
+}

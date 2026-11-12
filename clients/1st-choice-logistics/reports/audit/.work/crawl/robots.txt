@@ -1,0 +1,13 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: http://www.1stchoicelogistics.us/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
+
+Disallow: /wp-content/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /?*

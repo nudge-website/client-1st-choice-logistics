@@ -1,0 +1,5139 @@
+{
+  "slug": "1st-choice-logistics",
+  "assets": [
+    {
+      "id": "donotsell-500px-1",
+      "file": "source/assets/site/donotsell-500px-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2026/08/donotsell-500px-1.jpg",
+      "sha256": "8a4a2b8b3e9491b0595deb6514f87a8eb3ca2bd9703a62f7d478747c7c6626f8",
+      "bytes": 167514,
+      "format": "jpg",
+      "w": 1920,
+      "h": 500,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "cybersecurity",
+          "confidence": 0.95
+        },
+        {
+          "tag": "digital graphics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.9
+        },
+        {
+          "tag": "blue shirt",
+          "confidence": 0.85
+        },
+        {
+          "tag": "data protection",
+          "confidence": 0.85
+        },
+        {
+          "tag": "security icon",
+          "confidence": 0.85
+        },
+        {
+          "tag": "globe graphic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "office setting",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A person wearing a blue shirt stands behind floating digital security graphics featuring a central shield and globe surrounded by communication icons.",
+      "alt_hint": "Person in a blue buttoned shirt behind digital cybersecurity and data protection icons.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:42.346Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "A person in a blue shirt interacts with digital security icons and a globe, emphasizing cybersecurity and data protection.",
+      "web": {
+        "file": "assets/web/donotsell-500px-1.jpg",
+        "bytes": 142748,
+        "w": 1920,
+        "h": 500,
+        "format": "jpg",
+        "ssim": 0.9946,
+        "sha256": "bfa622228932003a3e4bb1a7507369ce3edcb357590b2885acef2b116d1ab42c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-1230230251",
+      "file": "source/assets/site/thumb-1230230251.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2023/06/thumb-1230230251.jpg",
+      "sha256": "febd86279992435e6485233528f31769ec2acdbd9bbb7bcfcadc993e27422331",
+      "bytes": 222427,
+      "format": "jpg",
+      "w": 1920,
+      "h": 500,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "trucks",
+          "confidence": 0.98
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.95
+        },
+        {
+          "tag": "semi trucks",
+          "confidence": 0.92
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.88
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A row of colorful semi truck cabs parked side by side outdoors against a backdrop of trees.",
+      "alt_hint": "Row of colorful semi truck cabs parked outdoors in a line.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:41.594Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "colorful trucks parking",
+      "web": {
+        "file": "assets/web/thumb-1230230251.jpg",
+        "bytes": 185659,
+        "w": 1920,
+        "h": 500,
+        "format": "jpg",
+        "ssim": 0.9949,
+        "sha256": "5a2e97111f199fd39be1a7fadc013ce8fc80c553ffc530994732a1e76b6ff508",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "21716112626u23589i",
+      "file": "source/assets/site/21716112626u23589i.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2023/06/21716112626U23589i.jpg",
+      "sha256": "800dc51d41e2d7015f394680f16e5932e9cec30be2e20ad8570386a5a9fbe38c",
+      "bytes": 274270,
+      "format": "jpg",
+      "w": 1920,
+      "h": 500,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.95
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.85
+        },
+        {
+          "tag": "rural road",
+          "confidence": 0.8
+        },
+        {
+          "tag": "daylight",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck drives along a paved road next to grassy hills and pine trees during daylight.",
+      "alt_hint": "White semi truck driving on a rural road beside grassy hills.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:42.162Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "white truck in broad dayloght",
+      "web": {
+        "file": "assets/web/21716112626u23589i.jpg",
+        "bytes": 223584,
+        "w": 1920,
+        "h": 500,
+        "format": "jpg",
+        "ssim": 0.9913,
+        "sha256": "523906755f59d54ac0e1c66750130bd470881937dcdbf345b6ad5de6e00bd4ce",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "2022-break-safety-week",
+      "file": "source/assets/site/2022-break-safety-week.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/2022-break-safety-week.jpg",
+      "sha256": "6287c5997f4f03a04ca961b23bd9c4dad418d7ec8edeba603d9dda9d0b07014e",
+      "bytes": 594393,
+      "format": "jpg",
+      "w": 1500,
+      "h": 784,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "stop sign",
+          "confidence": 0.98
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.9
+        },
+        {
+          "tag": "road sign",
+          "confidence": 0.9
+        },
+        {
+          "tag": "safety notice",
+          "confidence": 0.85
+        },
+        {
+          "tag": "text banner",
+          "confidence": 0.8
+        },
+        {
+          "tag": "promo",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A promotional graphic featuring a red stop sign beside text announcing that The CSVA Break Safety Week starts August 21st.",
+      "alt_hint": "Red stop sign graphic announcing CSVA Break Safety Week starting August 21st.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:42.897Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/2022-break-safety-week.jpg",
+        "bytes": 193529,
+        "w": 1500,
+        "h": 784,
+        "format": "jpg",
+        "ssim": 0.991,
+        "sha256": "f4addb261241eaf85aa5d0b26297bd1c1a28f1f6c5b1357bf82e30a526956ca2",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "truck-sunset-resized",
+      "file": "source/assets/site/truck-sunset-resized.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/truck_sunset_resized.jpg",
+      "sha256": "2181f47ef67f5856c001cad21ec0da1c0a801375250a4e9f8bacf03bb85cc3d0",
+      "bytes": 1474090,
+      "format": "jpg",
+      "w": 2134,
+      "h": 1200,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.92
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "cargo trailer",
+          "confidence": 0.85
+        },
+        {
+          "tag": "sunset",
+          "confidence": 0.85
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.82
+        },
+        {
+          "tag": "background",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "dark"
+      },
+      "description": "A close-up shot of a modern semi truck and trailer resting outdoors during a warm golden sunset.",
+      "alt_hint": "Modern semi truck parked outdoors at dusk with sunset light in the background.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:42.809Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/truck-sunset-resized.jpg",
+        "bytes": 608705,
+        "w": 2134,
+        "h": 1200,
+        "format": "jpg",
+        "ssim": 0.9909,
+        "sha256": "082bec4732c3806dabe6f08ad2441cfea33c45d84525c74c05e3cac532eecea9",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "sprinter-grass-crop1",
+      "file": "source/assets/site/sprinter-grass-crop1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/sprinter_grass_crop1.jpg",
+      "sha256": "10505a830ac11d3453a2eff7c5f0373e38ca72b71ca79fee3203746d7cd9485a",
+      "bytes": 2149795,
+      "format": "jpg",
+      "w": 2142,
+      "h": 1530,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "van",
+          "confidence": 0.98
+        },
+        {
+          "tag": "delivery",
+          "confidence": 0.95
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.92
+        },
+        {
+          "tag": "road",
+          "confidence": 0.92
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.88
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.85
+        },
+        {
+          "tag": "service",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white cargo van drives along an asphalt highway under a clear blue sky on a sunny day.",
+      "alt_hint": "White cargo van driving on an open asphalt highway under sunny skies.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:41.465Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/sprinter-grass-crop1.jpg",
+        "bytes": 908714,
+        "w": 2142,
+        "h": 1530,
+        "format": "jpg",
+        "ssim": 0.9914,
+        "sha256": "06fe7072e13a724bf8de449958c6e96ae6b53f2a3a8d5a009cf519efc3267b63",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "fcl-info-sunset-1",
+      "file": "source/assets/site/fcl-info-sunset-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset-1.jpg",
+      "sha256": "f44c2c2a7f6f3a165d3989c54af9dfda7a8bced1992a9281cccdac9aa15a409e",
+      "bytes": 1560897,
+      "format": "jpg",
+      "w": 1700,
+      "h": 2200,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "flyer",
+          "confidence": 0.98
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "cargo van",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "services list",
+          "confidence": 0.85
+        },
+        {
+          "tag": "marketing",
+          "confidence": 0.82
+        },
+        {
+          "tag": "certifications",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A promotional flyer for 1st Choice Logistics outlining services, company mission, certifications, contact information, and a picture of a white cargo van.",
+      "alt_hint": "1st Choice Logistics promotional flyer listing services, company story, and contact details.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:47.787Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/fcl-info-sunset-1.jpg",
+        "bytes": 450686,
+        "w": 1700,
+        "h": 2200,
+        "format": "jpg",
+        "ssim": 0.9947,
+        "sha256": "49b6bc3b764245d174714d5f76838e87358c4875f1df15827d6671b0a6dd0163",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "fcl-info-sunset",
+      "file": "source/assets/site/fcl-info-sunset.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/08/FCL-INFO-Sunset.jpg",
+      "sha256": "db2936ace7b2b2b773c303664b78fda8840b3ba9e816ad5360ad16ce3901bbd8",
+      "bytes": 615911,
+      "format": "jpg",
+      "w": 2550,
+      "h": 3300,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.99
+        },
+        {
+          "tag": "flyer",
+          "confidence": 0.98
+        },
+        {
+          "tag": "promotional graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "services list",
+          "confidence": 0.9
+        },
+        {
+          "tag": "marketing material",
+          "confidence": 0.88
+        },
+        {
+          "tag": "white van",
+          "confidence": 0.85
+        },
+        {
+          "tag": "contact details",
+          "confidence": 0.85
+        },
+        {
+          "tag": "certifications",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A promotional flyer for 1st Choice Logistics featuring company services, mission statement, background story, certifications, and contact details alongside a van graphic.",
+      "alt_hint": "Promotional flyer detailing 1st Choice Logistics services, story, mission, and contact info.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:49.529Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/fcl-info-sunset.jpg",
+        "bytes": 919180,
+        "w": 1855,
+        "h": 2400,
+        "format": "jpg",
+        "ssim": 0.9894,
+        "sha256": "dd483b2445c77cda90cdabbc4d4843018de3c9760fee96cc1c397c363687aff5",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "osd-week-2022-3",
+      "file": "source/assets/site/osd-week-2022-3.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022-3.2.jpg",
+      "sha256": "dc3d78af59534f5b2c520bd369831731faee94954a4b3313acb307d5447b68bc",
+      "bytes": 189568,
+      "format": "jpg",
+      "w": 1799,
+      "h": 1200,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "speed limit sign",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "road sign",
+          "confidence": 0.9
+        },
+        {
+          "tag": "safe driver week",
+          "confidence": 0.85
+        },
+        {
+          "tag": "promo",
+          "confidence": 0.8
+        },
+        {
+          "tag": "news",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A Speed Limit 25 sign next to a promotional graphic announcing Operation Safe Driver Week starting July 10 for 1st Choice Logistics.",
+      "alt_hint": "Speed limit sign alongside an Operation Safe Driver Week graphic.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:47.939Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/osd-week-2022-3.jpg",
+        "bytes": 128649,
+        "w": 1799,
+        "h": 1200,
+        "format": "jpg",
+        "ssim": 0.9981,
+        "sha256": "db81c16227bb592abe9def4900e5f28c9e92c1b082c700278015d882ccc32b77",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "osd-week-2022",
+      "file": "source/assets/site/osd-week-2022.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/OSD-Week-2022.jpg",
+      "sha256": "c8721240938094ccac8195bcc820ef6bfc74bbfe3c49fb64c24f61fa5bbb26c9",
+      "bytes": 135151,
+      "format": "jpg",
+      "w": 1500,
+      "h": 784,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "speed limit sign",
+          "confidence": 0.95
+        },
+        {
+          "tag": "road sign",
+          "confidence": 0.95
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "social media post",
+          "confidence": 0.85
+        },
+        {
+          "tag": "safety",
+          "confidence": 0.8
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.75
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A promotional graphic showing a speed limit 25 sign next to text announcing Operation Safe Driver Week starting July 10.",
+      "alt_hint": "Speed limit 25 sign next to Operation Safe Driver Week announcement text.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:47.884Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/osd-week-2022.jpg",
+        "bytes": 90815,
+        "w": 1500,
+        "h": 784,
+        "format": "jpg",
+        "ssim": 0.9977,
+        "sha256": "77c95399503d653356c49df28f91b1ea132afdc369bb4e62cad0f60fb79881b6",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "2022-road-check-sized",
+      "file": "source/assets/site/2022-road-check-sized.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/05/2022-road-check-sized.jpg",
+      "sha256": "975f895491b68ab2eff9f4507384d2bfb2edb60efe8129963cdc9bf57bfdb38d",
+      "bytes": 1116333,
+      "format": "jpg",
+      "w": 1500,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "inspector",
+          "confidence": 0.9
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.9
+        },
+        {
+          "tag": "mechanic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "safety check",
+          "confidence": 0.85
+        },
+        {
+          "tag": "promo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "clipboard",
+          "confidence": 0.8
+        },
+        {
+          "tag": "process",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A mechanic in overalls crouching to inspect a blue semi truck tire with a clipboard next to text about CVSA International Roadcheck.",
+      "alt_hint": "Mechanic crouching to inspect a truck tire with a clipboard beside roadcheck text",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:48.347Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/2022-road-check-sized.jpg",
+        "bytes": 588710,
+        "w": 1500,
+        "h": 1000,
+        "format": "jpg",
+        "ssim": 0.9911,
+        "sha256": "0d160aba38ec0db6bcac8afdb579231e5c4713a27b4cac609110031be2868cd7",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "wbec-blog-1500x",
+      "file": "source/assets/site/wbec-blog-1500x.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/wbec-blog-1500x.jpg",
+      "sha256": "2881b2ed0ca8e461981033794f5a33bc3f5c916d208441dd7216cc9ab73d88be",
+      "bytes": 398360,
+      "format": "jpg",
+      "w": 1500,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "office",
+          "confidence": 0.95
+        },
+        {
+          "tag": "businesswoman",
+          "confidence": 0.95
+        },
+        {
+          "tag": "laptop",
+          "confidence": 0.92
+        },
+        {
+          "tag": "team",
+          "confidence": 0.9
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.88
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.85
+        },
+        {
+          "tag": "social media post",
+          "confidence": 0.85
+        },
+        {
+          "tag": "graphic overlay",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A smiling woman works on a laptop in a modern office with graphic text overlay stating that FCL is WBENC certified.",
+      "alt_hint": "Smiling businesswoman working at a laptop beside text about WBENC certification",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:49.430Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/wbec-blog-1500x.jpg",
+        "bytes": 280441,
+        "w": 1500,
+        "h": 1000,
+        "format": "jpg",
+        "ssim": 0.9907,
+        "sha256": "79d1026ead461ccd032d8eff8f483788ac30a6d6a68702ce43e2d3744776f418",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "wbec-blog",
+      "file": "source/assets/site/wbec-blog.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/wbec-blog.jpg",
+      "sha256": "562486d15349175ec2c4ad948f221c1fe14bb521774ebce8fb0ae19c584a9c54",
+      "bytes": 3216318,
+      "format": "jpg",
+      "w": 6250,
+      "h": 4167,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "office",
+          "confidence": 0.95
+        },
+        {
+          "tag": "smiling woman",
+          "confidence": 0.95
+        },
+        {
+          "tag": "team",
+          "confidence": 0.9
+        },
+        {
+          "tag": "laptop",
+          "confidence": 0.9
+        },
+        {
+          "tag": "promo graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "wbenc",
+          "confidence": 0.9
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.85
+        },
+        {
+          "tag": "social post",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A smiling woman works on a laptop in an office setting alongside graphic overlays announcing WBENC certification for 1st Choice Logistics.",
+      "alt_hint": "Office worker typing at laptop with graphic text announcing 1st Choice Logistics WBENC certification.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:55.425Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/wbec-blog.jpg",
+        "bytes": 711343,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9904,
+        "sha256": "1572caf1d03ca683ef0883cc3b531da813900c6f862b6a535df68076d2dedf49",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "4-damage-claim-thumbnail-1200x",
+      "file": "source/assets/site/4-damage-claim-thumbnail-1200x.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/4.-damage-claim-thumbnail-1200x.jpg",
+      "sha256": "edd4d4372bbe85eed153ba5805a04512caaa356b31080f519d7a10ae5b5fd5aa",
+      "bytes": 145432,
+      "format": "jpg",
+      "w": 1200,
+      "h": 1553,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "form",
+          "confidence": 0.98
+        },
+        {
+          "tag": "document",
+          "confidence": 0.98
+        },
+        {
+          "tag": "claim form",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "paperwork",
+          "confidence": 0.88
+        },
+        {
+          "tag": "resource",
+          "confidence": 0.82
+        },
+        {
+          "tag": "download",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A Loss and or Damage Claim form from 1st Choice Logistics with fields for carrier details, claim descriptions, and required supporting documents.",
+      "alt_hint": "1st Choice Logistics Loss and Damage Claim form document.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:53.190Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/4-damage-claim-thumbnail-1200x.jpg",
+        "bytes": 161637,
+        "w": 1200,
+        "h": 1553,
+        "format": "jpg",
+        "ssim": 0.9986,
+        "sha256": "12b3210691e9b5f3ed278003abab88a658e6c787876bbdf9aaa47bc911569912",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "3-bill-of-lading-thumbnail-1200x",
+      "file": "source/assets/site/3-bill-of-lading-thumbnail-1200x.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/3.-bill-of-lading-thumbnail-1200x.jpg",
+      "sha256": "6d4927b6118a06d940bd109eddd584b19940a56b79d103286f0c3a964b3a0d9f",
+      "bytes": 163420,
+      "format": "jpg",
+      "w": 1200,
+      "h": 1553,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "bill of lading",
+          "confidence": 0.98
+        },
+        {
+          "tag": "document",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping form",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.92
+        },
+        {
+          "tag": "form",
+          "confidence": 0.9
+        },
+        {
+          "tag": "template",
+          "confidence": 0.85
+        },
+        {
+          "tag": "paperwork",
+          "confidence": 0.85
+        },
+        {
+          "tag": "resource",
+          "confidence": 0.8
+        },
+        {
+          "tag": "detail",
+          "confidence": 0.75
+        },
+        {
+          "tag": "process",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A standard Bill of Lading document template featuring the 1st Choice Logistics header logo and various shipping information form fields.",
+      "alt_hint": "1st Choice Logistics Bill of Lading shipping form template with company contact details.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:54.510Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/3-bill-of-lading-thumbnail-1200x.jpg",
+        "bytes": 190449,
+        "w": 1200,
+        "h": 1553,
+        "format": "jpg",
+        "ssim": 0.9982,
+        "sha256": "ea04e6664305e8b638dc10040c35f094c2bfb7832a5d5a01d1c69de8b2653dc5",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "2-credit-app-thumbnail-1200x",
+      "file": "source/assets/site/2-credit-app-thumbnail-1200x.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/2.-credit-app-thumbnail-1200x.jpg",
+      "sha256": "9405ad4f86da289026b699c305abec598e825accdc356b5f1f6408b5102587c4",
+      "bytes": 157115,
+      "format": "jpg",
+      "w": 1200,
+      "h": 1553,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "credit application",
+          "confidence": 0.98
+        },
+        {
+          "tag": "form",
+          "confidence": 0.95
+        },
+        {
+          "tag": "document",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "application",
+          "confidence": 0.85
+        },
+        {
+          "tag": "download",
+          "confidence": 0.75
+        },
+        {
+          "tag": "detail",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A 1st Choice Logistics credit application form document featuring company contact details, branding, and structured application sections.",
+      "alt_hint": "1st Choice Logistics credit application form document with company logo and fillable fields",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:55.104Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/2-credit-app-thumbnail-1200x.jpg",
+        "bytes": 179897,
+        "w": 1200,
+        "h": 1553,
+        "format": "jpg",
+        "ssim": 0.9984,
+        "sha256": "f43b561e5022b6241db202bdc3e0197a0ffec976be49f09c076d7590beede07d",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "1-truck-guide-thumbnail-1200x",
+      "file": "source/assets/site/1-truck-guide-thumbnail-1200x.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/1.-truck-guide-thumbnail-1200x.jpg",
+      "sha256": "c066c4e73a5762c593ac6a0150e609025216bbafbdbc1c86765f056f6aa783f1",
+      "bytes": 153314,
+      "format": "jpg",
+      "w": 1200,
+      "h": 1553,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "truck size guide",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "chart",
+          "confidence": 0.9
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo capacity",
+          "confidence": 0.85
+        },
+        {
+          "tag": "diagram",
+          "confidence": 0.8
+        },
+        {
+          "tag": "guide",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An infographic chart displaying various truck dimensions and cargo capacities for 1st Choice Logistics.",
+      "alt_hint": "Truck size guide chart for 1st Choice Logistics displaying vehicle capacities and dimensions.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:56.633Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/1-truck-guide-thumbnail-1200x.jpg",
+        "bytes": 184405,
+        "w": 1200,
+        "h": 1553,
+        "format": "jpg",
+        "ssim": 0.9982,
+        "sha256": "23129750f1973b47948f946fc263b6841baebab20c242b4b571bef5eea10271c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "truck-guide-thumbnail",
+      "file": "source/assets/site/truck-guide-thumbnail.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/truck-guide-thumbnail.jpg",
+      "sha256": "83e4c23549e5de422c65a4cd9aad881ec47aa60d0a0519162ae2175875116f28",
+      "bytes": 4341151,
+      "format": "jpg",
+      "w": 6375,
+      "h": 8250,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "truck size guide",
+          "confidence": 0.95
+        },
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "diagram",
+          "confidence": 0.9
+        },
+        {
+          "tag": "guide",
+          "confidence": 0.9
+        },
+        {
+          "tag": "truck types",
+          "confidence": 0.85
+        },
+        {
+          "tag": "specifications",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo capacity",
+          "confidence": 0.8
+        },
+        {
+          "tag": "detail",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An infographic titled Truck Size Guide by 1st Choice Logistics displaying diagrams, dimensions, and capacities for various delivery trucks and vans.",
+      "alt_hint": "Diagram showing truck sizes, load capacities, and dimensions for 1st Choice Logistics fleet.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:56.296Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/truck-guide-thumbnail.jpg",
+        "bytes": 639684,
+        "w": 1854,
+        "h": 2400,
+        "format": "jpg",
+        "ssim": 0.999,
+        "sha256": "d2d15bcd4e5589ca1ca9cec34423ae29953dc007e1d915ae9708263202e71969",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "about-us",
+      "file": "source/assets/site/about-us.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/About-Us.jpg",
+      "sha256": "3e0381d5a6868008dec84cdd9733e7cb96b7acc58ba7259276b390b8f6ddd703",
+      "bytes": 335646,
+      "format": "jpg",
+      "w": 1700,
+      "h": 2200,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "red semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "company flyer",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "flyer",
+          "confidence": 0.9
+        },
+        {
+          "tag": "promotional sheet",
+          "confidence": 0.85
+        },
+        {
+          "tag": "marketing graphic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "certifications",
+          "confidence": 0.8
+        },
+        {
+          "tag": "services list",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A promotional marketing flyer for 1st Choice Logistics featuring a red semi truck, company information, service offerings, certifications, and contact details.",
+      "alt_hint": "Promotional flyer for 1st Choice Logistics showing company details, services, and certifications.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:19:59.889Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/about-us.jpg",
+        "bytes": 417037,
+        "w": 1700,
+        "h": 2200,
+        "format": "jpg",
+        "ssim": 0.9964,
+        "sha256": "f5ab8646d65a4bdbe6aeae86f8848c018847204f720b06a7c5ee5f1cb76e1a31",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-choose-communication-smaller",
+      "file": "source/assets/site/how-to-choose-communication-smaller.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/02/how-to-choose-communication-SMALLER.jpg",
+      "sha256": "a213770e6a4b4f3dbf064791bc5e5fa1199ec4eb424b6de771831556f3e8cb2d",
+      "bytes": 508013,
+      "format": "jpg",
+      "w": 1500,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "clipboard",
+          "confidence": 0.9
+        },
+        {
+          "tag": "blog post",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight broker",
+          "confidence": 0.9
+        },
+        {
+          "tag": "team",
+          "confidence": 0.85
+        },
+        {
+          "tag": "communication",
+          "confidence": 0.85
+        },
+        {
+          "tag": "article",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A woman and man review paperwork on a clipboard beside a bright blue truck cab with text overlay.",
+      "alt_hint": "Two logistics team members looking at clipboard paperwork next to a blue truck cab",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:01.010Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/how-to-choose-communication-smaller.jpg",
+        "bytes": 377474,
+        "w": 1500,
+        "h": 1000,
+        "format": "jpg",
+        "ssim": 0.9913,
+        "sha256": "ee118b4d86eafaa390fc8d773811c851f4fdbb4c13115cffec132bdb5b85d3c1",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "about-us-jpg",
+      "file": "source/assets/site/about-us-jpg.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/01/about-us-jpg.jpg",
+      "sha256": "e49fe03f522aff8f8f0e6d3ebdbafefaa7fef45ace8f8913622ced4d473d591c",
+      "bytes": 1527374,
+      "format": "jpg",
+      "w": 750,
+      "h": 1125,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "delivery",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "worker",
+          "confidence": 0.9
+        },
+        {
+          "tag": "boxes",
+          "confidence": 0.9
+        },
+        {
+          "tag": "van",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        },
+        {
+          "tag": "team",
+          "confidence": 0.75
+        },
+        {
+          "tag": "inventory",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A delivery worker holding a tablet stands beside the open back of a van filled with stacked cardboard boxes labeled fragile.",
+      "alt_hint": "Delivery worker checking tablet beside a van stacked with fragile cardboard boxes.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:03.923Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/about-us-jpg.jpg",
+        "bytes": 116927,
+        "w": 750,
+        "h": 1125,
+        "format": "jpg",
+        "ssim": 0.9961,
+        "sha256": "f936107e60ce3f61995674bfb93f4181a6ad57c9336cf77b8b1417d8a46f1c2c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "new-edlt-regulations",
+      "file": "source/assets/site/new-edlt-regulations.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/01/New-EDLT-regulations.jpg",
+      "sha256": "569190bac1ef88e35bd8291c7fd677e17ceec5e51d4c52c56497b62434fa599f",
+      "bytes": 64305,
+      "format": "jpg",
+      "w": 1172,
+      "h": 300,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "text graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "cdl training",
+          "confidence": 0.9
+        },
+        {
+          "tag": "entry level driver",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "requirements",
+          "confidence": 0.85
+        },
+        {
+          "tag": "qualifications",
+          "confidence": 0.85
+        },
+        {
+          "tag": "info box",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A blue and white graphic explaining who qualifies as an entry level driver for commercial driver license licenses and endorsements.",
+      "alt_hint": "Text graphic detailing entry level CDL driver qualifications and endorsement rules.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:01.170Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/new-edlt-regulations.jpg",
+        "bytes": 49342,
+        "w": 1172,
+        "h": 300,
+        "format": "jpg",
+        "ssim": 0.9939,
+        "sha256": "a2fc61bf7661a44ea535cd5dc9bbab9eebb157569e07a33b95ad788e35aa1cbe",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "trainer-provider-registry",
+      "file": "source/assets/site/trainer-provider-registry.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/01/Trainer-provider-registry.jpg",
+      "sha256": "fad41c66adf4e7fb8a73919f9d9d0f76d069199fdfbaef223781ea06f0edbed0",
+      "bytes": 192897,
+      "format": "jpg",
+      "w": 1897,
+      "h": 658,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "requirements",
+          "confidence": 0.9
+        },
+        {
+          "tag": "registration",
+          "confidence": 0.9
+        },
+        {
+          "tag": "training provider",
+          "confidence": 0.85
+        },
+        {
+          "tag": "icons",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.85
+        },
+        {
+          "tag": "curricula",
+          "confidence": 0.8
+        },
+        {
+          "tag": "facilities",
+          "confidence": 0.8
+        },
+        {
+          "tag": "instructors",
+          "confidence": 0.8
+        },
+        {
+          "tag": "state licensing",
+          "confidence": 0.8
+        },
+        {
+          "tag": "vehicles",
+          "confidence": 0.8
+        },
+        {
+          "tag": "cdl training",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An infographic displaying registration requirements for training providers, covering curricula, facilities, instructors, state licensing, and vehicles with corresponding icons and text descriptions.",
+      "alt_hint": "Infographic listing five registration requirements for training providers with icons and descriptions.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:01.829Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/trainer-provider-registry.jpg",
+        "bytes": 148877,
+        "w": 1897,
+        "h": 658,
+        "format": "jpg",
+        "ssim": 0.9935,
+        "sha256": "fc594c8e2478a248142bd5194fd5449721053988bfdcdbca9c5bdd87a583a1fb",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-choose-transparency",
+      "file": "source/assets/site/how-to-choose-transparency.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2022/01/how-to-choose-transparency.jpg",
+      "sha256": "a9a98b7981c540beeb70740865e76880da0cf89fe84aeea35624c7b8bafe2c7f",
+      "bytes": 5606495,
+      "format": "jpg",
+      "w": 1500,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "office",
+          "confidence": 0.95
+        },
+        {
+          "tag": "blog post",
+          "confidence": 0.95
+        },
+        {
+          "tag": "colleagues",
+          "confidence": 0.9
+        },
+        {
+          "tag": "article graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight broker",
+          "confidence": 0.85
+        },
+        {
+          "tag": "transparency",
+          "confidence": 0.85
+        },
+        {
+          "tag": "team",
+          "confidence": 0.85
+        },
+        {
+          "tag": "laptop",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Two colleagues work together at an office desk reviewing papers near an open laptop with promotional text overlays.",
+      "alt_hint": "Two business colleagues reviewing paperwork together at an office desk near a laptop",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:03.065Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/how-to-choose-transparency.jpg",
+        "bytes": 214134,
+        "w": 1500,
+        "h": 1000,
+        "format": "jpg",
+        "ssim": 0.9964,
+        "sha256": "873a21e3a08e3c9f3c5fffa77934054f0e61885dd9ba4c75466fcbc0e0cdbf0b",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "new-year-2022-border-ln",
+      "file": "source/assets/site/new-year-2022-border-ln.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/12/new-year-2022-border-LN.jpg",
+      "sha256": "70eaf8dc9d33a499052b0e2f3a632146064fc104d753b22ea2943c906a7bc66a",
+      "bytes": 520919,
+      "format": "jpg",
+      "w": 1200,
+      "h": 627,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "fireworks",
+          "confidence": 0.99
+        },
+        {
+          "tag": "new year",
+          "confidence": 0.98
+        },
+        {
+          "tag": "celebration",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.9
+        },
+        {
+          "tag": "night",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.88
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.85
+        },
+        {
+          "tag": "greeting card",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "dark"
+      },
+      "description": "A New Year 2022 greeting graphic from 1st Choice Logistics featuring bright golden fireworks on a dark background with holiday text.",
+      "alt_hint": "Happy New Year greeting with fireworks from 1st Choice Logistics for 2022",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:07.946Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/new-year-2022-border-ln.jpg",
+        "bytes": 512927,
+        "w": 1200,
+        "h": 627,
+        "format": "jpg",
+        "ssim": 0.9964,
+        "sha256": "06bfa32ff8add63fa2d752751d845a9f1ae5df70dc46990509f926039cbb56eb",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-choose-customer-service",
+      "file": "source/assets/site/how-to-choose-customer-service.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/12/how-to-choose-customer-service.jpg",
+      "sha256": "f52063b17e6ed51f1aa7e90195ad86a2f5009efc611c5b62920d537152bb74d4",
+      "bytes": 231161,
+      "format": "jpg",
+      "w": 1800,
+      "h": 1200,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "customer service",
+          "confidence": 0.95
+        },
+        {
+          "tag": "blog graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "headset",
+          "confidence": 0.9
+        },
+        {
+          "tag": "smiling woman",
+          "confidence": 0.9
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "article cover",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight broker",
+          "confidence": 0.85
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "office",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A smiling woman wearing a headset sits at a desk next to text graphics about choosing a freight broker and customer service.",
+      "alt_hint": "Smiling customer service representative wearing a headset with graphic text about freight brokers.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:08.219Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/how-to-choose-customer-service.jpg",
+        "bytes": 199570,
+        "w": 1800,
+        "h": 1200,
+        "format": "jpg",
+        "ssim": 0.9975,
+        "sha256": "83af3cd24e48be7905decbc4049fffb68eb6a0e90bcfded4003ffa4dbd54a0c4",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-choose-networking-blog",
+      "file": "source/assets/site/how-to-choose-networking-blog.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/11/how-to-choose-networking-blog.jpg",
+      "sha256": "c4149a40f03c61d9d21e0bfa0bdf0d5e97970d40ed26f3abf20e53995a269fd3",
+      "bytes": 5673781,
+      "format": "jpg",
+      "w": 1800,
+      "h": 1200,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "handshake",
+          "confidence": 0.98
+        },
+        {
+          "tag": "office",
+          "confidence": 0.92
+        },
+        {
+          "tag": "blog",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight broker",
+          "confidence": 0.88
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "partnership",
+          "confidence": 0.85
+        },
+        {
+          "tag": "business",
+          "confidence": 0.8
+        },
+        {
+          "tag": "article graphic",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Two people shake hands over a desk in a brightly lit office with graphic text overlay about choosing a freight broker.",
+      "alt_hint": "Two people shaking hands over a desk with freight broker article title overlay.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:09.705Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/how-to-choose-networking-blog.jpg",
+        "bytes": 143542,
+        "w": 1800,
+        "h": 1200,
+        "format": "jpg",
+        "ssim": 0.9979,
+        "sha256": "a011b2193cbc9dd4f00468df74216d082ad9f2f78f996a2080e6661a2b06f478",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "truck-ref-guide-1st-choice-logistics",
+      "file": "source/assets/site/truck-ref-guide-1st-choice-logistics.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/09/truck-ref-guide-1st-Choice-Logistics.jpg",
+      "sha256": "1a3eaef3aae7dbe06b6f1ba0a700f3c4e6b4fe42d869e0428dd34631a102d6fa",
+      "bytes": 359365,
+      "format": "jpg",
+      "w": 1654,
+      "h": 2339,
+      "orientation": "portrait",
+      "tags": [
+        {
+          "tag": "truck size guide",
+          "confidence": 0.95
+        },
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trucks",
+          "confidence": 0.9
+        },
+        {
+          "tag": "guide",
+          "confidence": 0.9
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.85
+        },
+        {
+          "tag": "capacity chart",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo van",
+          "confidence": 0.8
+        },
+        {
+          "tag": "dimensions",
+          "confidence": 0.8
+        },
+        {
+          "tag": "process",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An infographic displaying a truck size guide for 1st Choice Logistics detailing cargo capacities, dimensions, and skid layout diagrams for various fleet vehicles.",
+      "alt_hint": "1st Choice Logistics truck size guide infographic showing vehicle dimensions and skid capacities.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:08.870Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/truck-ref-guide-1st-choice-logistics.jpg",
+        "bytes": 393255,
+        "w": 1654,
+        "h": 2339,
+        "format": "jpg",
+        "ssim": 0.997,
+        "sha256": "6891763c26d83546e4342b4acf2e9179d9356f60ee834def95cfc45a58c47a9c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "streamline-your-logistics-1",
+      "file": "source/assets/site/streamline-your-logistics-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/09/streamline-your-logistics-1.jpg",
+      "sha256": "88960a348991ca07f950688069e88527c759d10b3cbe9efc2f2c6d8b83c4eed7",
+      "bytes": 1086486,
+      "format": "jpg",
+      "w": 5000,
+      "h": 3333,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "warehouse",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics worker",
+          "confidence": 0.95
+        },
+        {
+          "tag": "tablet",
+          "confidence": 0.9
+        },
+        {
+          "tag": "blog graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "man",
+          "confidence": 0.9
+        },
+        {
+          "tag": "shelving",
+          "confidence": 0.85
+        },
+        {
+          "tag": "article header",
+          "confidence": 0.85
+        },
+        {
+          "tag": "beanie",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A warehouse worker wearing a beanie and vest holds a tablet standing in front of high storage racks with text on the left.",
+      "alt_hint": "Warehouse worker holding a tablet computer in front of tall warehouse storage racks.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:09.363Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/streamline-your-logistics-1.jpg",
+        "bytes": 627843,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9903,
+        "sha256": "2c7e9662dae9ead5f501029726e227850a69ef5be06c2eaad413d5735094f03e",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-prevent-cargo-damage-1",
+      "file": "source/assets/site/how-to-prevent-cargo-damage-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/08/how-to-prevent-cargo-damage-1.jpg",
+      "sha256": "caf2355c58b02ae3388ee217d7380e0acdf46ff25ee3d24910d46f90b85dde0d",
+      "bytes": 10341681,
+      "format": "jpg",
+      "w": 10000,
+      "h": 6667,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "blog header",
+          "confidence": 0.95
+        },
+        {
+          "tag": "warehouse worker",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cardboard boxes",
+          "confidence": 0.9
+        },
+        {
+          "tag": "inspection",
+          "confidence": 0.85
+        },
+        {
+          "tag": "clipboard",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A logistics worker wearing a cap writes on a clipboard beside stacked cardboard boxes and a desk with a desktop computer.",
+      "alt_hint": "Logistics worker writing on a clipboard next to stacked cardboard boxes in a warehouse.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:11.204Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/how-to-prevent-cargo-damage-1.jpg",
+        "bytes": 1045134,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9872,
+        "sha256": "a665697aaf5efe0dafcd7cb25f8a35448ad04097fe4896d7d61e9abcc566a27e",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "trucking-fact",
+      "file": "source/assets/site/trucking-fact.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/trucking-FACT.jpg",
+      "sha256": "61f05dfa43316c0eafcd84891d264098d3716642f4fcce97519a7a481f2bd616",
+      "bytes": 232617,
+      "format": "jpg",
+      "w": 1024,
+      "h": 512,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "infographic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "trucking statistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "national logistics day",
+          "confidence": 0.9
+        },
+        {
+          "tag": "truck icon",
+          "confidence": 0.85
+        },
+        {
+          "tag": "tia logo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An infographic displaying a stat about United States trucking companies alongside logos for National Logistics Day and the Transportation Intermediaries Association.",
+      "alt_hint": "Infographic stating US trucking industry facts for National Logistics Day on June 28",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:11.824Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/trucking-fact.jpg",
+        "bytes": 79734,
+        "w": 1024,
+        "h": 512,
+        "format": "jpg",
+        "ssim": 0.995,
+        "sha256": "05cafd6404b4a89d94b21de09ab18f73de3cffe4543c097485db0eada359854b",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "logo-national-logistics-day-jpg-768x191-1",
+      "file": "source/assets/site/logo-national-logistics-day-jpg-768x191-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/Logo-National-Logistics-Day-JPG-768x191-1.jpg",
+      "sha256": "d1065e253c1d65e004c641c16c3dff80f252a6c12fd4491d681dd41dda50bb46",
+      "bytes": 627533,
+      "format": "jpg",
+      "w": 768,
+      "h": 191,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "national logistics day",
+          "confidence": 0.99
+        },
+        {
+          "tag": "text",
+          "confidence": 0.96
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logo",
+          "confidence": 0.92
+        },
+        {
+          "tag": "june 28",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.85
+        },
+        {
+          "tag": "announcement",
+          "confidence": 0.82
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A graphic logo displaying National Logistics Day in bold blue lettering alongside four transportation icons and the date June 28.",
+      "alt_hint": "National Logistics Day banner with transportation icons and the date June 28",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:13.757Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/logo-national-logistics-day-jpg-768x191-1.jpg",
+        "bytes": 34235,
+        "w": 768,
+        "h": 191,
+        "format": "jpg",
+        "ssim": 0.9905,
+        "sha256": "b1445199a3efec45244bd4ad25007e31235416ccb2bed1a0d6bce4746fa946f6",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "nld-sm-graphics-1080x10808-1",
+      "file": "source/assets/site/nld-sm-graphics-1080x10808-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/NLD-SM-Graphics-1080x10808-1.jpg",
+      "sha256": "579ab66052e270a10f8e9b16b3783f647331db93b1310c4f7f580b3cb7eaffdc",
+      "bytes": 390587,
+      "format": "jpg",
+      "w": 1080,
+      "h": 1080,
+      "orientation": "square",
+      "tags": [
+        {
+          "tag": "graphic",
+          "confidence": 0.95
+        },
+        {
+          "tag": "national logistics day",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "infographic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "social media graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trucking",
+          "confidence": 0.9
+        },
+        {
+          "tag": "truck illustration",
+          "confidence": 0.85
+        },
+        {
+          "tag": "fact card",
+          "confidence": 0.85
+        },
+        {
+          "tag": "promotional",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A graphic for National Logistics Day featuring a blue truck illustration and a fact about professional truck drivers in the United States.",
+      "alt_hint": "National Logistics Day graphic with a truck illustration and industry statistics.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:16.795Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/nld-sm-graphics-1080x10808-1.jpg",
+        "bytes": 129221,
+        "w": 1080,
+        "h": 1080,
+        "format": "jpg",
+        "ssim": 0.9963,
+        "sha256": "6d109dc608728a054294266c5a95aeaa44c56c2904d696175f8b87017bec7768",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "damage-claim-button",
+      "file": "source/assets/site/damage-claim-button.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/Damage-claim-button.jpg",
+      "sha256": "520e6cf9af28166919c1fb6c9496ef171bc0fac2108abe548b9456d306d208f2",
+      "bytes": 1214779,
+      "format": "jpg",
+      "w": 3600,
+      "h": 2400,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "cardboard boxes",
+          "confidence": 0.95
+        },
+        {
+          "tag": "damage claim",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping boxes",
+          "confidence": 0.9
+        },
+        {
+          "tag": "fragile label",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hand truck",
+          "confidence": 0.85
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "tape dispenser",
+          "confidence": 0.8
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.8
+        },
+        {
+          "tag": "process",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Cardboard shipping boxes labeled fragile stand outdoors with Damage Claim text overlaid across the bottom of the frame.",
+      "alt_hint": "Stacked cardboard shipping boxes marked fragile with overlaid text reading Damage Claim.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:15.350Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/damage-claim-button.jpg",
+        "bytes": 771636,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9922,
+        "sha256": "4c91941131a1f982f38777d50521f3c5305103503f2cc44c5e0161c8f4afaa3b",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "bill-of-lading-button",
+      "file": "source/assets/site/bill-of-lading-button.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/Bill-of-Lading-button.jpg",
+      "sha256": "90d5138468d89645e588ee2df65e7e5cc3bfa982efcf94ac19f2daf5c09379cc",
+      "bytes": 933619,
+      "format": "jpg",
+      "w": 3600,
+      "h": 2400,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "delivery",
+          "confidence": 0.95
+        },
+        {
+          "tag": "courier",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cardboard boxes",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "delivery van",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A courier wearing a face mask lifts stacked cardboard boxes beside an open delivery van outside a building with text reading Bill of Lading.",
+      "alt_hint": "Delivery worker carrying stacked cardboard boxes beside an open delivery van.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:16.475Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/bill-of-lading-button.jpg",
+        "bytes": 277043,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9914,
+        "sha256": "9f5a3f0bfa4bb736a80964856c538725fe430e9b9393f88ee38364fb0ce8836c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "credit-app-button",
+      "file": "source/assets/site/credit-app-button.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/06/credit-app-button.jpg",
+      "sha256": "e0015c8fb50a50402897ecd1b009986912deef6e1acf63cb8e8ae7e0f68ae96c",
+      "bytes": 856102,
+      "format": "jpg",
+      "w": 3600,
+      "h": 2400,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "credit application",
+          "confidence": 0.98
+        },
+        {
+          "tag": "paperwork",
+          "confidence": 0.92
+        },
+        {
+          "tag": "signing",
+          "confidence": 0.9
+        },
+        {
+          "tag": "pen",
+          "confidence": 0.88
+        },
+        {
+          "tag": "hands",
+          "confidence": 0.85
+        },
+        {
+          "tag": "desk",
+          "confidence": 0.82
+        },
+        {
+          "tag": "form",
+          "confidence": 0.8
+        },
+        {
+          "tag": "office",
+          "confidence": 0.78
+        },
+        {
+          "tag": "process",
+          "confidence": 0.75
+        },
+        {
+          "tag": "finance",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A person fills out a printed credit application form with a pen on a sunny wooden desk.",
+      "alt_hint": "Person writing on a credit application form with a pen on a wooden desk",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:17.768Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/credit-app-button.jpg",
+        "bytes": 242395,
+        "w": 2400,
+        "h": 1600,
+        "format": "jpg",
+        "ssim": 0.9928,
+        "sha256": "a821d4aca49930635d27a1ceff03d40b7d253c9e59a693691a3857b8fe123dca",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "price-of-delivery-wp-1",
+      "file": "source/assets/site/price-of-delivery-wp-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/Price-of-Delivery-WP-1.jpg",
+      "sha256": "f3113365fc760762102874fd0cf7baea6c436ec60294428ab3a473c35b1619b2",
+      "bytes": 3862125,
+      "format": "jpg",
+      "w": 8667,
+      "h": 5767,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "calculator",
+          "confidence": 0.98
+        },
+        {
+          "tag": "pen",
+          "confidence": 0.95
+        },
+        {
+          "tag": "blog",
+          "confidence": 0.95
+        },
+        {
+          "tag": "finance",
+          "confidence": 0.9
+        },
+        {
+          "tag": "pricing",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cost",
+          "confidence": 0.85
+        },
+        {
+          "tag": "article header",
+          "confidence": 0.85
+        },
+        {
+          "tag": "thumbnail",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A black calculator and pen lie on a financial chart with text reading 4 Factors Affecting the Price of Delivery.",
+      "alt_hint": "Calculator and pen on financial graph paper with text about delivery price factors.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:19.881Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "aaa",
+      "web": {
+        "file": "assets/web/price-of-delivery-wp-1.jpg",
+        "bytes": 284304,
+        "w": 2400,
+        "h": 1597,
+        "format": "jpg",
+        "ssim": 0.9931,
+        "sha256": "fcc1923d9c752a3d99c2ffd826778c13bc0251efcf047be171befea5536b9eac",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001",
+      "file": "source/assets/site/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/cropped-237859_fcl_logo_OL-no-address-no-bleed-2-2-page-001-2.jpg",
+      "sha256": "934882caa3ca21e51344110efda3a6f52262dfe7e270b036c4ad3d071c788540",
+      "bytes": 9702,
+      "format": "jpg",
+      "w": 240,
+      "h": 191,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.98
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.95
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.92
+        },
+        {
+          "tag": "compass star",
+          "confidence": 0.88
+        },
+        {
+          "tag": "typography",
+          "confidence": 0.85
+        },
+        {
+          "tag": "header",
+          "confidence": 0.8
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.78
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The logo for 1st Choice Logistics featuring blue FCL text with a yellow compass star on a white background.",
+      "alt_hint": "1st Choice Logistics logo with FCL and a yellow compass star",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:19.625Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001.jpg",
+        "bytes": 8285,
+        "w": 240,
+        "h": 191,
+        "format": "jpg",
+        "ssim": 0.9956,
+        "sha256": "c211a5f1212cbdb8d55c318778b0bdd7c223e4ad38708cdc40fdcf6b04cfd410",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "cropped-cropped-the-best-practices-to-prevent-cargo-damage",
+      "file": "source/assets/site/cropped-cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/11/cropped-cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+      "sha256": "4897fa1fd98cc363a91249361629be8992c0dd97777d3790de220dfc916b470c",
+      "bytes": 38297,
+      "format": "jpg",
+      "w": 1600,
+      "h": 147,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "red semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.95
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight truck",
+          "confidence": 0.9
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "outdoor",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trailer",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A wide banner image showing a red semi truck hauling a white trailer along a highway past greenery.",
+      "alt_hint": "Red semi truck hauling a trailer down an open highway",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:20.268Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/cropped-cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+        "bytes": 34032,
+        "w": 1600,
+        "h": 147,
+        "format": "jpg",
+        "ssim": 0.9977,
+        "sha256": "9af24e3757612201e53b568b45a8e587cd1c665c2177698e06727c313ba51c8a",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-",
+      "file": "source/assets/site/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001--2.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/cropped-237859_fcl_logo_OL-no-address-no-bleed-2-2-page-001-1.jpg",
+      "sha256": "05081dab33fca494ff9c5335892e2304c225ae082b96a536e315f941eafcf5db",
+      "bytes": 69552,
+      "format": "jpg",
+      "w": 1193,
+      "h": 1037,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.98
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.98
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "compass star",
+          "confidence": 0.92
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "white background",
+          "confidence": 0.85
+        },
+        {
+          "tag": "blue and yellow",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The company logo for 1st Choice Logistics features blue letters FCL with a central yellow compass star above gray text reading 1st Choice Logistics.",
+      "alt_hint": "1st Choice Logistics logo with FCL text and a yellow compass star",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:21.141Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-.jpg",
+        "bytes": 73635,
+        "w": 1193,
+        "h": 1037,
+        "format": "jpg",
+        "ssim": 0.9976,
+        "sha256": "34f498fde6125b65bb298a154d8710066e66bdee4a3f007c8ac3c21a1ab86230",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-2",
+      "file": "source/assets/site/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/cropped-237859_fcl_logo_OL-no-address-no-bleed-2-2-page-001.jpg",
+      "sha256": "e0307ee7e8de579e364b708d5ce4afc0593faea4a3d41f903f9aabf13e1e7613",
+      "bytes": 23021,
+      "format": "jpg",
+      "w": 512,
+      "h": 512,
+      "orientation": "square",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "compass rose",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "star",
+          "confidence": 0.85
+        },
+        {
+          "tag": "blue and yellow",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The logo for 1st Choice Logistics featuring blue letters FCL, a yellow compass star in the center, and gray text underneath on a white background.",
+      "alt_hint": "1st Choice Logistics logo with FCL letters and a yellow compass star.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:23.455Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-2.jpg",
+        "bytes": 23409,
+        "w": 512,
+        "h": 512,
+        "format": "jpg",
+        "ssim": 0.9976,
+        "sha256": "f39181dec3b17c05a407700636d9b3f22697eefecb1d5869eacfca025304c302",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001",
+      "file": "source/assets/site/237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/237859_fcl_logo_OL-no-address-no-bleed-2-2-page-001.jpg",
+      "sha256": "8cbb23b57ed4386cc6e8773cfa8173f943e0d165f06ef1d4d39f5779a95fce8f",
+      "bytes": 89159,
+      "format": "jpg",
+      "w": 1680,
+      "h": 1398,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.95
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "compass rose",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.9
+        },
+        {
+          "tag": "symbol",
+          "confidence": 0.85
+        },
+        {
+          "tag": "header",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Company logo for 1st Choice Logistics displaying large blue letters FCL with a yellow compass star inside the letter C above grey company text.",
+      "alt_hint": "1st Choice Logistics logo with FCL text and a yellow compass star.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:23.425Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001.jpg",
+        "bytes": 81677,
+        "w": 1680,
+        "h": 1398,
+        "format": "jpg",
+        "ssim": 0.9988,
+        "sha256": "4b8c89ad30e34bd50744fb5e635b2f70cbd22d9827d251faabb943dcb5673564",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "cropped-the-best-practices-to-prevent-cargo-damage",
+      "file": "source/assets/site/cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/11/cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+      "sha256": "16acb6e37025d2a8731507383321179fdf1700c6ca5a8300a3ad33191472af99",
+      "bytes": 122772,
+      "format": "jpg",
+      "w": 1800,
+      "h": 498,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "red semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "cargo trailer",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.92
+        },
+        {
+          "tag": "freight transportation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.88
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.85
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.82
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A red semi truck hauling a white cargo trailer travels down an open highway beside green trees on a sunny day.",
+      "alt_hint": "Red semi truck pulling a white freight trailer along a highway.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:24.130Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/cropped-the-best-practices-to-prevent-cargo-damage.jpg",
+        "bytes": 109501,
+        "w": 1800,
+        "h": 498,
+        "format": "jpg",
+        "ssim": 0.998,
+        "sha256": "755fcedb1f979b4c53a2157f2ef18e622b376b3c88f9aaa9d8024007e44d614e",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "smartway-partner-wp",
+      "file": "source/assets/site/smartway-partner-wp.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/SmartWay-Partner-WP.jpg",
+      "sha256": "49f7948bc51e2a62b174c897ac3b0b4764917581553063ee58eda72e67debfa5",
+      "bytes": 7123099,
+      "format": "jpg",
+      "w": 8667,
+      "h": 5783,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "mountains",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.92
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "smartway",
+          "confidence": 0.88
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.85
+        },
+        {
+          "tag": "promo graphic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.8
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck drives along a scenic highway through snow capped mountains with superimposed text about 1st Choice Logistics.",
+      "alt_hint": "Semi truck driving on a mountain highway with text promoting SmartWay logistics partnership",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:25.273Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/smartway-partner-wp.jpg",
+        "bytes": 1296778,
+        "w": 2400,
+        "h": 1601,
+        "format": "jpg",
+        "ssim": 0.9918,
+        "sha256": "9b8394baace2638142654d201cae62c501f8afcbaebcf7fa47425fff0bc090e1",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "smartway-partner-wp-small",
+      "file": "source/assets/site/smartway-partner-wp-small.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/05/SmartWay-Partner-WP-small.jpg",
+      "sha256": "e942cb44cdd3aa08ff2d1181cdde6159af8867bea4ac4d67db16e2d447821804",
+      "bytes": 2033198,
+      "format": "jpg",
+      "w": 4333,
+      "h": 2892,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "mountains",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.92
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "snowy mountains",
+          "confidence": 0.88
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.85
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.85
+        },
+        {
+          "tag": "promotional",
+          "confidence": 0.8
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck drives along a scenic mountain highway with embedded text stating FCL is a SmartWay Logistics Company Partner.",
+      "alt_hint": "White semi truck driving on a mountain highway with text about SmartWay Logistics Partner",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:27.948Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/smartway-partner-wp-small.jpg",
+        "bytes": 965190,
+        "w": 2400,
+        "h": 1602,
+        "format": "jpg",
+        "ssim": 0.9907,
+        "sha256": "ced32875c089798a923a02c43a3e61d6192fffff5cac7dcc1c40a9d882a0191e",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-to-pick-a-freight-broker-1",
+      "file": "source/assets/site/how-to-pick-a-freight-broker-1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/04/how-to-pick-a-freight-broker-1.jpg",
+      "sha256": "71e19d7bcb776efec61afa72361524ccdd7189b94ef7404e0b365878d441ad27",
+      "bytes": 200069,
+      "format": "jpg",
+      "w": 520,
+      "h": 347,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "headshot",
+          "confidence": 0.98
+        },
+        {
+          "tag": "team",
+          "confidence": 0.95
+        },
+        {
+          "tag": "portrait",
+          "confidence": 0.95
+        },
+        {
+          "tag": "woman",
+          "confidence": 0.95
+        },
+        {
+          "tag": "employee",
+          "confidence": 0.9
+        },
+        {
+          "tag": "staff",
+          "confidence": 0.9
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "colorful background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A portrait of a woman smiling in a black 1st Choice Logistics shirt standing in front of a colorful mural.",
+      "alt_hint": "Woman wearing a branded 1st Choice Logistics shirt smiling in front of a mural",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:28.305Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "How to Pick a Freight Broker",
+      "web": {
+        "file": "assets/web/how-to-pick-a-freight-broker-1.jpg",
+        "bytes": 38234,
+        "w": 520,
+        "h": 347,
+        "format": "jpg",
+        "ssim": 0.9909,
+        "sha256": "52cabf1c02dd770862e8c2c89513a6461de4404f04db4198d481c03fb2ddba5f",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "5-strategies-to-recover-time-and-costs-caused-by-global-ship",
+      "file": "source/assets/site/5-strategies-to-recover-time-and-costs-caused-by-global-ship.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2021/03/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions.jpg",
+      "sha256": "7f9531bd714f07927475fad9499e9916a93e4bcd45c25e03d5d0a1c0f81974c7",
+      "bytes": 140921,
+      "format": "jpg",
+      "w": 520,
+      "h": 347,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "red semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight shipping",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo trailer",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.8
+        },
+        {
+          "tag": "dusk",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A red semi truck hauling a white cargo trailer drives along an open highway during early evening light.",
+      "alt_hint": "Red semi truck with white cargo trailer driving along an open highway at dusk.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:30.845Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "5 Strategies to Recover Time and Costs Caused by Global Shipping Disruptions",
+      "web": {
+        "file": "assets/web/5-strategies-to-recover-time-and-costs-caused-by-global-ship.jpg",
+        "bytes": 30275,
+        "w": 520,
+        "h": 347,
+        "format": "jpg",
+        "ssim": 0.9907,
+        "sha256": "3a1fd29eaad97a6efbff2f7032321bc83593f713ce362da6a704d934b38f2672",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "the-best-practices-to-prevent-cargo-damage",
+      "file": "source/assets/site/the-best-practices-to-prevent-cargo-damage.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/11/the-best-practices-to-prevent-cargo-damage.jpg",
+      "sha256": "def8e7112505c12ca93b3a8b60c05b1c45d98b96439c2ec04dbf231769e5ba63",
+      "bytes": 196123,
+      "format": "jpg",
+      "w": 520,
+      "h": 346,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "red truck",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.85
+        },
+        {
+          "tag": "trailer",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A red semi truck with a white trailer drives down a paved highway alongside lush green trees under a partly cloudy sky.",
+      "alt_hint": "Red semi truck hauling a white trailer on an open highway during the daytime.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:30.016Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "The Best Practices to Prevent Cargo Damage",
+      "web": {
+        "file": "assets/web/the-best-practices-to-prevent-cargo-damage.jpg",
+        "bytes": 62753,
+        "w": 520,
+        "h": 346,
+        "format": "jpg",
+        "ssim": 0.9906,
+        "sha256": "f7874c8689d92f53945df16df849da408122ed5dca7c8614b02c46ea638b700a",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "how-logistics-can-benefit-supply-chains",
+      "file": "source/assets/site/how-logistics-can-benefit-supply-chains.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/10/how-logistics-can-benefit-supply-chains.jpg",
+      "sha256": "9c3447b00c027dda6eb0660efa821e100c720bef8f6dd0f3d54b7eaea1c663b4",
+      "bytes": 49660,
+      "format": "jpg",
+      "w": 520,
+      "h": 347,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping container",
+          "confidence": 0.95
+        },
+        {
+          "tag": "clipboard",
+          "confidence": 0.9
+        },
+        {
+          "tag": "worker",
+          "confidence": 0.9
+        },
+        {
+          "tag": "warehouse",
+          "confidence": 0.85
+        },
+        {
+          "tag": "supply chain",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        },
+        {
+          "tag": "services",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A logistics worker holding a clipboard stands in front of a white semi truck with a red container outside a warehouse.",
+      "alt_hint": "Logistics inspector holding a clipboard next to a semi truck at a warehouse.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:29.978Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "How Logistics Can Benefit Supply Chains",
+      "web": {
+        "file": "assets/web/how-logistics-can-benefit-supply-chains.jpg",
+        "bytes": 41194,
+        "w": 520,
+        "h": 347,
+        "format": "jpg",
+        "ssim": 0.9926,
+        "sha256": "b7551dee2f3856f31909e3d3c6a8d67daf93bcca303fcf9258c3a1895e4dac12",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "marketing-your-logistics-business-online",
+      "file": "source/assets/site/marketing-your-logistics-business-online.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/09/marketing-your-logistics-business-online.jpg",
+      "sha256": "5c18ee6967882a8b83451e403e3a39dbedf62e2c3a6ed5d2c16036cf1a5eec5d",
+      "bytes": 229286,
+      "format": "jpg",
+      "w": 520,
+      "h": 347,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping containers",
+          "confidence": 0.95
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trucks",
+          "confidence": 0.9
+        },
+        {
+          "tag": "airplane",
+          "confidence": 0.9
+        },
+        {
+          "tag": "sunset",
+          "confidence": 0.85
+        },
+        {
+          "tag": "services",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A composite image showing white cargo trucks parked near stacked shipping containers while an airplane flies overhead under a bright sunset sky.",
+      "alt_hint": "Cargo trucks, stacked shipping containers, and a freight airplane under a bright sunset sky",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:31.293Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "Marketing Your Logistics Business Online",
+      "web": {
+        "file": "assets/web/marketing-your-logistics-business-online.jpg",
+        "bytes": 68038,
+        "w": 520,
+        "h": 347,
+        "format": "jpg",
+        "ssim": 0.9901,
+        "sha256": "2e243a8c433cf97bc91a68927d05ea2260d6b132947a20e03100af25116079ef",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "logistics-insights-ways-to-streamline-your-delivery-service",
+      "file": "source/assets/site/logistics-insights-ways-to-streamline-your-delivery-service.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/uploads/2020/07/logistics-insights-ways-to-streamline-your-delivery-service.jpg",
+      "sha256": "472cc9def8621b6b69e71a23445906c8980c7177aa48b78c47a591c407330f32",
+      "bytes": 42801,
+      "format": "jpg",
+      "w": 520,
+      "h": 347,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.92
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "delivery",
+          "confidence": 0.85
+        },
+        {
+          "tag": "underpass",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.78
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A dark grey semi truck hauling a white trailer drives along a multi lane highway under a concrete bridge.",
+      "alt_hint": "Grey semi truck driving on a multi lane highway under a bridge",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:33.700Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "Logistics Insights: Ways to Streamline Your Delivery Service",
+      "web": {
+        "file": "assets/web/logistics-insights-ways-to-streamline-your-delivery-service.jpg",
+        "bytes": 34292,
+        "w": 520,
+        "h": 347,
+        "format": "jpg",
+        "ssim": 0.9926,
+        "sha256": "12e00c7b2c2da0afa5ee7f49064e3ce567b2de2e28d36583e634b39a6a09056c",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "main-logo",
+      "file": "source/assets/site/main-logo.png",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main-logo.png",
+      "sha256": "bb17dd27f676713dcd80ce4d643920dba131b3f570bc6b920d410a5eb112d1ff",
+      "bytes": 8949,
+      "format": "png",
+      "w": 420,
+      "h": 262,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "1st choice logistics",
+          "confidence": 0.98
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "fcl",
+          "confidence": 0.95
+        },
+        {
+          "tag": "text",
+          "confidence": 0.9
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.88
+        },
+        {
+          "tag": "compass",
+          "confidence": 0.85
+        },
+        {
+          "tag": "header",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The logo for 1st Choice Logistics features blue letters FCL with a gold compass star above grey text on a white background.",
+      "alt_hint": "1st Choice Logistics logo with FCL text and gold compass star emblem",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:36.716Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/main-logo.png",
+        "bytes": 7204,
+        "w": 420,
+        "h": 262,
+        "format": "png",
+        "ssim": 0.9997,
+        "sha256": "a91711a27531ee882e5fb01806ec84cd7773911404fa17d7e80796775bd44f85",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "1",
+      "file": "source/assets/site/1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/1.jpg",
+      "sha256": "f00e44a13a2b97f6f190ebff36d94702ef547e98275dd705fc00a2baf5cb84c7",
+      "bytes": 194818,
+      "format": "jpg",
+      "w": 1921,
+      "h": 749,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "box truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "delivery",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.92
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "outdoor",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "header",
+          "confidence": 0.8
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white medium duty box truck parked on a gravel lot under a clear blue sky.",
+      "alt_hint": "Plain white box truck parked on a gravel area under a bright blue sky.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:37.625Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/1.jpg",
+        "bytes": 194418,
+        "w": 1921,
+        "h": 749,
+        "format": "jpg",
+        "ssim": 0.9971,
+        "sha256": "047f57f5851318025ee2787e3bdf8ee03b7994d2eb03202a340fd409205b0543",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "2",
+      "file": "source/assets/site/2.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/2.jpg",
+      "sha256": "592a10623b4888b3215ee3d5cce0de9c050cd6222845be7be5747e7a52194e6d",
+      "bytes": 108696,
+      "format": "jpg",
+      "w": 1920,
+      "h": 749,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semitruck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.95
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.92
+        },
+        {
+          "tag": "trucking",
+          "confidence": 0.92
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.88
+        },
+        {
+          "tag": "mountains",
+          "confidence": 0.85
+        },
+        {
+          "tag": "sunset",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck drives along a highway through a desert landscape with mountains under a soft twilight sky.",
+      "alt_hint": "White semi truck driving on an open highway past desert mountains at twilight.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:37.360Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/2.jpg",
+        "bytes": 138264,
+        "w": 1920,
+        "h": 749,
+        "format": "jpg",
+        "ssim": 0.9959,
+        "sha256": "77a5355eed23506c7467a04cf9c78e887f1f56391c88b954f16b330058859bb7",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "3",
+      "file": "source/assets/site/3.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/3.jpg",
+      "sha256": "33ba0bcf17af354ba8c0de40692895c960f10a2bf10d4704e025689a574bc633",
+      "bytes": 90053,
+      "format": "jpg",
+      "w": 1920,
+      "h": 749,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "white van",
+          "confidence": 0.98
+        },
+        {
+          "tag": "delivery van",
+          "confidence": 0.95
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.95
+        },
+        {
+          "tag": "cargo van",
+          "confidence": 0.92
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.92
+        },
+        {
+          "tag": "clear sky",
+          "confidence": 0.92
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.9
+        },
+        {
+          "tag": "road",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.88
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white cargo van travels down a paved road beside dry grass and a body of water under a clear blue sky.",
+      "alt_hint": "White cargo van driving on a road under a clear blue sky",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:37.097Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/3.jpg",
+        "bytes": 127667,
+        "w": 1920,
+        "h": 749,
+        "format": "jpg",
+        "ssim": 0.9966,
+        "sha256": "2d9b32fad50a838f1e4c7cf69f3dc66800d0274c2404b896b426cb4b72dd1e16",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "mid-img1",
+      "file": "source/assets/site/mid-img1.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img1.jpg",
+      "sha256": "7b599887b2ae89a64941d7410de4ea311e8008ad2428c45043ce0b64622f3aca",
+      "bytes": 26200,
+      "format": "jpg",
+      "w": 342,
+      "h": 260,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "white van",
+          "confidence": 0.95
+        },
+        {
+          "tag": "box truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.9
+        },
+        {
+          "tag": "delivery vehicles",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "bridge",
+          "confidence": 0.85
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white cargo van and a white box truck parked side by side outdoors in front of a large green steel bridge structure.",
+      "alt_hint": "White cargo van and box truck parked outdoors near a green steel bridge",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:38.349Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/mid-img1.jpg",
+        "bytes": 23329,
+        "w": 342,
+        "h": 260,
+        "format": "jpg",
+        "ssim": 0.9953,
+        "sha256": "d0e3853f791e633d892c74a5c4a484d968913619e62d1f64f7c2917a0096c741",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "mid-img2",
+      "file": "source/assets/site/mid-img2.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img2.jpg",
+      "sha256": "fd5f6690079be4b4603b895c1cc70635cf032f0e41c07a312731d2eb7eaf660f",
+      "bytes": 17752,
+      "format": "jpg",
+      "w": 342,
+      "h": 260,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semitruck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "tractortrailer",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.92
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.88
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "services",
+          "confidence": 0.8
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A silver semi truck pulling a white cargo trailer travels along a wet highway under overcast skies.",
+      "alt_hint": "Silver semi truck towing a white trailer on a wet highway",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:40.117Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/mid-img2.jpg",
+        "bytes": 14925,
+        "w": 342,
+        "h": 260,
+        "format": "jpg",
+        "ssim": 0.9933,
+        "sha256": "c8f46771ff2695788917058b654c5f5faaf1ff3a0f6e8beb9b074735ef8e7de0",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "mid-img3",
+      "file": "source/assets/site/mid-img3.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/mid_img3.jpg",
+      "sha256": "d68a652957e3a711c0c49209e879112ee6485370501fafb61f708cba247cf119",
+      "bytes": 19331,
+      "format": "jpg",
+      "w": 342,
+      "h": 260,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "flatbed trailer",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trucking",
+          "confidence": 0.9
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.85
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "service",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck hauls a tarped load on a flatbed trailer along a highway.",
+      "alt_hint": "White semi truck pulling a flatbed trailer with tarped cargo on a highway.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:43.752Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/mid-img3.jpg",
+        "bytes": 16798,
+        "w": 342,
+        "h": 260,
+        "format": "jpg",
+        "ssim": 0.9911,
+        "sha256": "46e05207967e7b84f752aca786f72173840afa3c90b6a736274722953ff00cd5",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "main-img",
+      "file": "source/assets/site/main-img.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/main_img.jpg",
+      "sha256": "242382b845d321ad32b6cf8a5bb1c869cc75893d1e1d9515bd0aae89ae843975",
+      "bytes": 27607,
+      "format": "jpg",
+      "w": 706,
+      "h": 308,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi trucks",
+          "confidence": 0.98
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.95
+        },
+        {
+          "tag": "warehouse",
+          "confidence": 0.92
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "location",
+          "confidence": 0.8
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.78
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A fleet of colorful semi trucks parked side by side in front of a large logistics facility under a clear sky.",
+      "alt_hint": "A row of semi trucks parked outside a logistics warehouse building.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:43.767Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/main-img.jpg",
+        "bytes": 34718,
+        "w": 706,
+        "h": 308,
+        "format": "jpg",
+        "ssim": 0.9955,
+        "sha256": "bac21dc97f2655b054b13bb51382d5ca65ee84e378faba4080baf1658a6f7d09",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "btm1-img",
+      "file": "source/assets/site/btm1-img.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/btm1_img.jpg",
+      "sha256": "2776891b294a12f41cf0ed6c4ef5e076d1bce3c78e61be74b11f7204e426748e",
+      "bytes": 28801,
+      "format": "jpg",
+      "w": 931,
+      "h": 402,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "red truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "tractor trailer",
+          "confidence": 0.92
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.88
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.82
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A red semi truck pulling a white trailer drives along a highway beneath a concrete overpass.",
+      "alt_hint": "Red semi truck pulling a white trailer on a highway under an overpass",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:43.633Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/btm1-img.jpg",
+        "bytes": 38942,
+        "w": 931,
+        "h": 402,
+        "format": "jpg",
+        "ssim": 0.9969,
+        "sha256": "91300719824426677997ab97b89202516fcc4a37d64b9b56b03b193f634ad4c1",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "logo1",
+      "file": "source/assets/site/logo1.png",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/logos/logo1.png",
+      "sha256": "b959908e05e9ec420ada32b461fe6d8a90f404f29a81e5a1bb42bafc2a1ab993",
+      "bytes": 6449,
+      "format": "png",
+      "w": 200,
+      "h": 120,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "nmsdc",
+          "confidence": 0.95
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.95
+        },
+        {
+          "tag": "badge",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logo",
+          "confidence": 0.9
+        },
+        {
+          "tag": "certified",
+          "confidence": 0.85
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.85
+        },
+        {
+          "tag": "accreditation",
+          "confidence": 0.8
+        },
+        {
+          "tag": "footer",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "An NMSDC certification logo featuring colorful swooshes in orange, blue, and green alongside the text Certified by 2016 NMSDC on a white background.",
+      "alt_hint": "NMSDC certification logo reading Certified by 2016 NMSDC",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:43.398Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/logo1.png",
+        "bytes": 4705,
+        "w": 200,
+        "h": 120,
+        "format": "png",
+        "ssim": 0.9996,
+        "sha256": "698c9a234d508e4cb2715caefbe3ddf5c5677ddd2c08b787bb5be8076bd82a8f",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "wbe-seal-cmyk",
+      "file": "source/assets/site/wbe-seal-cmyk.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/WBE_Seal_CMYK.jpg",
+      "sha256": "f2ef72f8272ec9e16d3b3d45ef4624e28ead1a4d842aaa72388939c1155b9c88",
+      "bytes": 747066,
+      "format": "jpg",
+      "w": 1426,
+      "h": 808,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "certified",
+          "confidence": 0.99
+        },
+        {
+          "tag": "wbenc",
+          "confidence": 0.99
+        },
+        {
+          "tag": "womens business enterprise",
+          "confidence": 0.98
+        },
+        {
+          "tag": "logo",
+          "confidence": 0.95
+        },
+        {
+          "tag": "badge",
+          "confidence": 0.95
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.95
+        },
+        {
+          "tag": "credential",
+          "confidence": 0.9
+        },
+        {
+          "tag": "trust badge",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A black and white certification badge reading certified WBENC Women's Business Enterprise with a colorful logo element inside the letter C.",
+      "alt_hint": "Certified WBENC Women's Business Enterprise badge logo",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:42.772Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/wbe-seal-cmyk.jpg",
+        "bytes": 65314,
+        "w": 1426,
+        "h": 808,
+        "format": "jpg",
+        "ssim": 0.9981,
+        "sha256": "4e1dbdb8a40ffff5f8f18fe21c9ab66635a601db34f9c35f041a1894caf7a4ed",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "logo3",
+      "file": "source/assets/site/logo3.png",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/logos/logo3.png",
+      "sha256": "be12ce314b710981ab4bb047f64790a9c0285207ed14abadd453799fc7132bd6",
+      "bytes": 11274,
+      "format": "png",
+      "w": 200,
+      "h": 120,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "smartway",
+          "confidence": 0.98
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.95
+        },
+        {
+          "tag": "badge",
+          "confidence": 0.92
+        },
+        {
+          "tag": "transport partnership",
+          "confidence": 0.9
+        },
+        {
+          "tag": "epa",
+          "confidence": 0.88
+        },
+        {
+          "tag": "environmental",
+          "confidence": 0.85
+        },
+        {
+          "tag": "footer",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The SmartWay Transport Partnership logo featuring a green leaf and road graphic alongside blue and green lettering for the U.S. Environmental Protection Agency.",
+      "alt_hint": "SmartWay Transport Partnership logo from the U.S. Environmental Protection Agency.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:45.262Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/logo3.png",
+        "bytes": 10423,
+        "w": 200,
+        "h": 120,
+        "format": "png",
+        "ssim": 0.9988,
+        "sha256": "011201dd97860e1cf4e805a90e1d7f64baa982543c8f52854dd8d082f55d1c11",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "logo4",
+      "file": "source/assets/site/logo4.png",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/logos/logo4.png",
+      "sha256": "cd8c98c4961da400a41989d54afce0804ece6841a3de16c5e1e5dc43c7fcd689",
+      "bytes": 7225,
+      "format": "png",
+      "w": 200,
+      "h": 120,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.95
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.9
+        },
+        {
+          "tag": "tia member",
+          "confidence": 0.9
+        },
+        {
+          "tag": "badge",
+          "confidence": 0.85
+        },
+        {
+          "tag": "performance certified",
+          "confidence": 0.85
+        },
+        {
+          "tag": "accreditation",
+          "confidence": 0.8
+        },
+        {
+          "tag": "footer",
+          "confidence": 0.75
+        },
+        {
+          "tag": "graphic",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A logo for Transportation Intermediaries Association stating TIA Member Performance Certified against a plain white background.",
+      "alt_hint": "TIA Member Performance Certified logo for Transportation Intermediaries Association",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:47.695Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/logo4.png",
+        "bytes": 5203,
+        "w": 200,
+        "h": 120,
+        "format": "png",
+        "ssim": 0.9994,
+        "sha256": "33f108996924e09e43cf116e97a5c281bcb0b4dc094e299b3e5be13b288fec1a",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "south-san-francisco",
+      "file": "source/assets/site/south-san-francisco.png",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/south_san_francisco.png",
+      "sha256": "b9862eaf4252af8d5e069219e081e2fb3faa2f7c8f9261cf277fa596894120a0",
+      "bytes": 38229,
+      "format": "png",
+      "w": 632,
+      "h": 328,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "map",
+          "confidence": 0.98
+        },
+        {
+          "tag": "location",
+          "confidence": 0.95
+        },
+        {
+          "tag": "south san francisco",
+          "confidence": 0.95
+        },
+        {
+          "tag": "service area",
+          "confidence": 0.9
+        },
+        {
+          "tag": "bay area",
+          "confidence": 0.85
+        },
+        {
+          "tag": "california",
+          "confidence": 0.8
+        },
+        {
+          "tag": "highways",
+          "confidence": 0.75
+        },
+        {
+          "tag": "contact",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A digital map highlighting the boundary around South San Francisco along with surrounding San Francisco Bay Area cities and highways.",
+      "alt_hint": "Map highlighting the service area boundary around South San Francisco.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:47.534Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/south-san-francisco.jpg",
+        "bytes": 48925,
+        "w": 632,
+        "h": 328,
+        "format": "jpg",
+        "ssim": 0.9911,
+        "sha256": "d99d65b5598489de0e82926bf3835cf07f7804c84cdcf766d4f74ad8ae1271f0",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-2514238",
+      "file": "source/assets/site/thumb-2514238.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/slider/thumb_2514238.jpg",
+      "sha256": "37ec3a0bc2de732be9113d2c2965273b204b79e9f02404860d2d4e32a7615c7d",
+      "bytes": 580325,
+      "format": "jpg",
+      "w": 1920,
+      "h": 500,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "white trucks",
+          "confidence": 0.98
+        },
+        {
+          "tag": "fleet",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "delivery trucks",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "banner",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "parking lot",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A row of white box trucks parked in a neat line outdoors under a clear daytime sky.",
+      "alt_hint": "A row of white logistics box trucks parked outdoors in a line.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:50.814Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-2514238.jpg",
+        "bytes": 104390,
+        "w": 1920,
+        "h": 500,
+        "format": "jpg",
+        "ssim": 0.993,
+        "sha256": "4f022f5e784c8dcb52bb104ba27a772d521c8cf56fc9e1af6a52125f548aedf5",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-447486787",
+      "file": "source/assets/site/thumb-447486787.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/thumbnails/thumb_447486787.jpg",
+      "sha256": "9e5556762a351851bb24da1a36e1c5fc9d48221edc9ea0af7f628fa92be0b067",
+      "bytes": 32708,
+      "format": "jpg",
+      "w": 350,
+      "h": 234,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "shipping container",
+          "confidence": 0.98
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.95
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "crane",
+          "confidence": 0.92
+        },
+        {
+          "tag": "truck",
+          "confidence": 0.9
+        },
+        {
+          "tag": "sunset",
+          "confidence": 0.9
+        },
+        {
+          "tag": "background",
+          "confidence": 0.88
+        },
+        {
+          "tag": "port",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "Stacked shipping containers and a semi truck in a busy freight yard with a crane lifting cargo at sunset.",
+      "alt_hint": "Stacked shipping containers and crane lifting cargo at sunset in freight port terminal.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:51.623Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-447486787.jpg",
+        "bytes": 29679,
+        "w": 350,
+        "h": 234,
+        "format": "jpg",
+        "ssim": 0.9938,
+        "sha256": "f2ef025879439c8944ff19e2c721a03153f512527adb2e259f2cf09f2c804e6b",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-611993270",
+      "file": "source/assets/site/thumb-611993270.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/thumbnails/thumb_611993270.jpg",
+      "sha256": "437840e88d36eb1b7eeaa9fa7b21a33b39e67b2d61e3d9ea9224072e368bfe8e",
+      "bytes": 20920,
+      "format": "jpg",
+      "w": 350,
+      "h": 197,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping container",
+          "confidence": 0.95
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight yard",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cargo transport",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck towing a red freight container sits in a shipping yard surrounded by stacks of colorful cargo containers under a bright blue sky.",
+      "alt_hint": "White semi truck carrying a red shipping container in a stacked container yard",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:50.207Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-611993270.jpg",
+        "bytes": 17531,
+        "w": 350,
+        "h": 197,
+        "format": "jpg",
+        "ssim": 0.9918,
+        "sha256": "37b1912760316865d2cc423ed2962e4d90072c807cb8eafacd3703fe62c42707",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-272482886",
+      "file": "source/assets/site/thumb-272482886.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/thumbnails/thumb_272482886.jpg",
+      "sha256": "45c5d1b709448500a9db258ce7801bdcd1f3dab999a9f21a913eba4f3a1f85b2",
+      "bytes": 30363,
+      "format": "jpg",
+      "w": 350,
+      "h": 234,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "cargo ship",
+          "confidence": 0.98
+        },
+        {
+          "tag": "container ship",
+          "confidence": 0.97
+        },
+        {
+          "tag": "ocean freight",
+          "confidence": 0.95
+        },
+        {
+          "tag": "sea",
+          "confidence": 0.94
+        },
+        {
+          "tag": "shipping containers",
+          "confidence": 0.92
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.9
+        },
+        {
+          "tag": "transportation",
+          "confidence": 0.88
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A large container ship loaded with colorful freight containers navigates calm blue waters near a hilly coastline under a cloudy sky.",
+      "alt_hint": "Large container ship loaded with colorful freight containers traveling on calm water near coast.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:50.080Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-272482886.jpg",
+        "bytes": 25474,
+        "w": 350,
+        "h": 234,
+        "format": "jpg",
+        "ssim": 0.9918,
+        "sha256": "72278249eb4e6973287260e239b4ae0d39dba0f0bb670db6044a23276d793b19",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-363634991",
+      "file": "source/assets/site/thumb-363634991.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/thumbnails/thumb_363634991.jpg",
+      "sha256": "086d56facedb85f672a83d586f5e227ea0a437cd7cfbc5b8423bc104b2797e11",
+      "bytes": 26876,
+      "format": "jpg",
+      "w": 350,
+      "h": 234,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "cardboard boxes",
+          "confidence": 0.95
+        },
+        {
+          "tag": "wooden pallet",
+          "confidence": 0.9
+        },
+        {
+          "tag": "shipping",
+          "confidence": 0.9
+        },
+        {
+          "tag": "warehouse",
+          "confidence": 0.85
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "packaging",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        },
+        {
+          "tag": "process",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Cardboard shipping boxes labeled with recycling symbols sit stacked on a wooden pallet in front of a wall of packed boxes.",
+      "alt_hint": "Stacked cardboard shipping boxes on a wooden pallet inside a warehouse",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:53.103Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-363634991.jpg",
+        "bytes": 22971,
+        "w": 350,
+        "h": 234,
+        "format": "jpg",
+        "ssim": 0.9939,
+        "sha256": "2fbcc815ea1bb29a7243f0e3f213a99a7d007449911436b47c669e381d0a3f7a",
+        "made": "2026-11-12"
+      }
+    },
+    {
+      "id": "thumb-141941614",
+      "file": "source/assets/site/thumb-141941614.jpg",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/images/thumbnails/thumb_141941614.jpg",
+      "sha256": "4406f1f931fa781d27eb56016a1d49694b02e458451b3e9b4b799f6de4eb7f96",
+      "bytes": 20135,
+      "format": "jpg",
+      "w": 350,
+      "h": 234,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "delivery worker",
+          "confidence": 0.95
+        },
+        {
+          "tag": "clipboard",
+          "confidence": 0.95
+        },
+        {
+          "tag": "customer",
+          "confidence": 0.9
+        },
+        {
+          "tag": "white van",
+          "confidence": 0.9
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.85
+        },
+        {
+          "tag": "service",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A delivery worker in a blue uniform holds a clipboard while a customer signs paperwork beside a white delivery van.",
+      "alt_hint": "Delivery worker holding a clipboard for a customer signing paperwork next to a van.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-12T08:20:53.598Z",
+      "placeholder": false,
+      "added": "2026-11-12",
+      "notes": "",
+      "web": {
+        "file": "assets/web/thumb-141941614.jpg",
+        "bytes": 16507,
+        "w": 350,
+        "h": 234,
+        "format": "jpg",
+        "ssim": 0.9936,
+        "sha256": "7c4d730d75668e54dd97f6994b373bc22dd260b6c8a9de3dddf14c80f62412b0",
+        "made": "2026-11-12"
+      }
+    }
+  ]
+}

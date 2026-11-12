@@ -1,0 +1,13 @@
+HTTP/2 301 
+date: Thu, 12 Nov 2026 08:23:38 GMT
+content-type: text/html; charset=iso-8859-1
+content-length: 293
+location: https://www.1stchoicelogistics.us/industries/
+x-sucuri-id: 14007
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+content-security-policy: upgrade-insecure-requests;
+server: Sucuri/Cloudproxy
+x-sucuri-cache: HIT
+alt-svc: h3=":443"; ma=86400
+
