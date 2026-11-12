@@ -25,8 +25,53 @@
       "from": "system",
       "text": "Created by kushal. Repository nudge-website/client-1st-choice-logistics. Inputs saved: intake/client.md.",
       "kind": "note"
+    },
+    {
+      "id": "5d30e936a445",
+      "at": "2026-11-06T10:08:50Z",
+      "from": "system",
+      "text": "Saved 2 file(s) to the client repository (edfe6c7).",
+      "run": null,
+      "kind": "commit"
+    },
+    {
+      "id": "134c9916838b",
+      "at": "2026-11-12T08:16:19Z",
+      "from": "operator",
+      "text": "start inputs",
+      "by": "kushal",
+      "ask": "8d60231074ee"
+    },
+    {
+      "id": "72081a4d1876",
+      "at": "2026-11-12T08:16:19Z",
+      "from": "system",
+      "text": "Saved: the meet and greet, the reference websites.",
+      "kind": "intake"
     }
   ],
-  "asks": [],
+  "asks": [
+    {
+      "id": "8d60231074ee",
+      "at": "2026-11-06T10:08:50Z",
+      "type": "start_inputs",
+      "stage": "start",
+      "title": "Before the audit runs",
+      "body": "Still needed: the meet and greet. The call is what the report quotes them on. The website check of their current site is run by the audit itself; paste a link only if a rep already ran one. The reference websites are optional here; if they are not in, you are asked for them after the audit, before the onboarding form is built. Fill in what you have; anything already on file is kept.",
+      "expects": "start_inputs",
+      "options": [],
+      "runId": null,
+      "detail": null,
+      "status": "answered",
+      "answer": {
+        "call": "100% of business is word of mouth/referrals; no outbound marketing, only a LinkedIn page and website.\nCustomers are mostly 3PL resellers/forwarders; about 25% are direct shippers, including millwork companies doing high-end project deliveries (higher margins) in Seattle, Colorado and Portland.\nIdeal customers are small-to-mid-size companies ($1M-$100M revenue), not enterprise.\nDestiny wants to grow the higher-margin millwork segment and has ideas for adding millwork-focused website content.\nDestiny is the main point of contact and also handles accounting and compliance; team of three others.\nCustomers prefer email updates; the TMS sends automated tracking links.\nDestiny said 'I like that' to the SEO/AEO recommendation and already uses ChatGPT heavily, so AI search visibility resonated.",
+        "check": "",
+        "references": "https://www.flexport.com/\nhttps://firstpointlogistics.co.uk/\nhttps://www.maersk.com/\nhttps://schneider.com/\nhttps://arcb.com/",
+        "text": "start inputs"
+      },
+      "answeredAt": "2026-11-12T08:16:19Z",
+      "by": "kushal"
+    }
+  ],
   "runs": []
 }
