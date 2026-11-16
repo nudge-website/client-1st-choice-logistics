@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "name": "1st Choice Logistics",
+    "tagline": "",
+    "logo": "cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001",
+    "colors": [],
+    "fonts": {
+      "heading": "",
+      "body": ""
+    }
+  },
+  "facts": {
+    "phone": "",
+    "email": "",
+    "address": "",
+    "hours": [],
+    "website": "https://www.1stchoicelogistics.us/",
+    "booking_url": ""
+  },
+  "rules": [],
+  "sources": {
+    "identity.name": "brief.md",
+    "identity.logo": "assets",
+    "facts.website": "brief.md"
+  },
+  "updated": "2026-11-16T10:31:12Z",
+  "updated_by": "studio"
+}
