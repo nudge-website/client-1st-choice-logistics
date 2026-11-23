@@ -5,9 +5,159 @@
   "playbook": "references/integrations/tracking.md",
   "added": "2026-11-23T07:47:27Z",
   "added_by": "studio server",
-  "summary": "",
-  "flows": [],
-  "tasks": [],
-  "status": "planning",
-  "updated": "2026-11-23T07:47:27Z"
+  "summary": "Their website reports every quote request, phone tap and visit to the one Google Analytics property their current site already uses (G-03J1RDMH3H) and to Nudge's counter. Their old site ran no Meta pixel, no Google Ads tag and no Tag Manager, so nothing else is carried over.",
+  "flows": [
+    {
+      "from": "Quote form (Get a Free Quote)",
+      "page": "/quote/",
+      "fields": [
+        "the quote form's fields"
+      ],
+      "today": "saved to the site's lead store and emailed through src/lib/forms.ts, posted by forms-client.ts",
+      "to": "a Lead event (form: form) in Google Analytics G-03J1RDMH3H, and the lead counted from the site's lead store",
+      "unsure": "whether G-03J1RDMH3H is in the client's own Google account: ga4-access",
+      "seen": false
+    },
+    {
+      "from": "Call 702-946-3700",
+      "page": "every page",
+      "today": "tel: link",
+      "to": "a Contact event (method: tel) in Google Analytics and Nudge's counter",
+      "seen": false
+    },
+    {
+      "from": "Every page view and the first field typed in the quote form",
+      "page": "every page",
+      "today": "Tracking.astro in Base.astro",
+      "to": "PageView and FormStart in Google Analytics, PageView to Nudge's counter once it is set up",
+      "unsure": "Nudge's counter is not set up for the studio yet (collector.mjs status: set_up false)",
+      "seen": false
+    },
+    {
+      "from": "Ads conversions (Meta, Google Ads)",
+      "page": "every page",
+      "today": "none: their old site loaded no pixel and no Ads tag",
+      "to": "nothing until they advertise",
+      "unsure": "whether they run or plan Google or Meta ads: ads-and-meta",
+      "seen": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "decide",
+      "title": "Decide per tool: keep, make or leave off",
+      "owner": "agent",
+      "needs": [],
+      "why": "Google Analytics G-03J1RDMH3H kept (in the page source of all 80 crawled pages, the property the discovery report ties their history to). G-GZ43MMG9EL left off: it is not in their page source, it is injected at runtime and loaded right after the UserWay accessibility widget, so it is most likely the widget's or a plugin's, not theirs. Universal Analytics UA-108346307-1 and UA-170025733-1 left off: retired by Google. No Meta pixel, Google Ads tag or Tag Manager on their site, so Tag Manager is off and nothing else is carried.",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "tracking.json: ga4 G-03J1RDMH3H (source their-site), gtm_keep false (keep-gtm off), meta_pixel and google_ads empty. Evidence: reports/check/before-evidence/evidence.json network.tags (G-03J1RDMH3H, G-GZ43MMG9EL loaded after cdn.userway.org, UA-108346307-1), discovery report tracking table lines 118-120; grep for AW- and fbq found nothing",
+      "note": null
+    },
+    {
+      "id": "website",
+      "title": "Wire the website: Tracking in the layout, Lead from the quote form, the id on every page",
+      "owner": "agent",
+      "needs": [
+        "decide"
+      ],
+      "after": "build",
+      "why": null,
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "No site edit needed: Base.astro already imports and prints <Tracking /> in <head> (line 58); quote form posts through forms-client.ts (data-status=form), which fires Lead; tel links report Contact from Tracking.astro; no booking action in brief.actions so no data-track=booking. sync-site: synced, included true, site/src/tracking.json unchanged. npm run build: G-03J1RDMH3H in 36 of 36 dist/client html pages, G-GZ43MMG9EL and UA- in 0. @vercel/blob in package.json, LEADS_KEY in .env.example. Staged build 7069515 (2026-11-23T07:44) already carries it",
+      "note": null
+    },
+    {
+      "id": "landing",
+      "title": "Landing pages pick the ids up when they are rendered",
+      "owner": "agent",
+      "needs": [
+        "decide"
+      ],
+      "why": null,
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "landing.mjs list: no landing pages yet; the first one reads tracking.json at render",
+      "note": null
+    },
+    {
+      "id": "ga4-access",
+      "title": "The client says which Google account their Analytics is in and adds Nudge to it",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [
+        "decide"
+      ],
+      "why": "The same ask as R-06 and \"Access to Google Analytics and Search Console\" in their recommendations report (week 3). The site already fires G-03J1RDMH3H; we need to know it is theirs, and to see its events.",
+      "steps": [
+        "Tell the client this is the Analytics access their report already asked for (R-06), not a new ask",
+        "Ask them to open analytics.google.com signed in with the Google account the business uses",
+        "Ask whether they see a property with the Measurement ID G-03J1RDMH3H (Admin, Data streams, the web stream; menu path unverified)",
+        "Ask whether they also see G-GZ43MMG9EL anywhere in their account",
+        "If they see G-03J1RDMH3H: ask them to open Admin, Property access management, the plus sign, Add users, type connect@nudge.new, choose Editor, and Add (menu path unverified)",
+        "Paste their answer in the box: which ids are theirs, and whether connect@nudge.new was added"
+      ],
+      "ticked": [],
+      "expects": "text",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "ads-and-meta",
+      "title": "The client says whether they advertise on Google or Meta",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [
+        "decide"
+      ],
+      "why": "Their old site loaded no Meta pixel and no Google Ads tag. Only a yes earns a pixel or an Ads conversion card.",
+      "steps": [
+        "Ask the client whether they run, or plan to run, Google Ads or Facebook and Instagram ads",
+        "If they say yes, ask whether someone else (an agency) runs those ads for them",
+        "Paste the answer in the box: none, google, meta or both, and who runs them"
+      ],
+      "ticked": [],
+      "expects": "text",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "verify",
+      "title": "Check the staging link in a real browser: test mode, every event once",
+      "owner": "agent",
+      "needs": [
+        "website"
+      ],
+      "why": null,
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "Playwright (Chromium) on the built site/dist/client of 7069515, the commit at the staging link, served on localhost (test mode): /quote/ at 1440x900 and 390x664, window.__nudgeTest set, __nudgeTracking.ga4 G-03J1RDMH3H, 0 requests to facebook.com, google-analytics.com or googletagmanager.com; tel tap fired Contact {method: tel} once and first keystroke FormStart once, each would reach Google Analytics G-03J1RDMH3H; a sent quote form (api mocked) fired Lead {via: nudge, form: form} once. The staging link itself answers a headless browser with Vercel Security Checkpoint (403), so it was not read there; after launch open the live site once with ?nudge_test=0 to confirm the GA4 PageView reaches google-analytics.com",
+      "note": null
+    }
+  ],
+  "status": "needs-you",
+  "updated": "2026-11-23T07:51:17Z"
 }

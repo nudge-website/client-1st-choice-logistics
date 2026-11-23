@@ -7,12 +7,12 @@
   "google_ads_call_label": "",
   "google_ads_booking_label": "",
   "tiktok_pixel": "",
-  "gtm_keep": null,
+  "gtm_keep": false,
   "keep_extra": [],
   "via_gtm": [],
   "sources": {
     "ga4": "their-site"
   },
-  "updated": "2026-11-23T04:42:30Z",
-  "updated_by": "their current site"
+  "updated": "2026-11-23T07:48:42Z",
+  "updated_by": "cli"
 }
