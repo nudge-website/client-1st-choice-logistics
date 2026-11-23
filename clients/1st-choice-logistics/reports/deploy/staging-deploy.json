@@ -1,5 +1,5 @@
 {
-  "commit": "5cd45ab4efb95f5ca0a3d294cf643f17be9a0664",
+  "commit": "acabd82f3b8a2ab512ad4f868ce6d1583546a106",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "1st-choice-logistics-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1795424708072,
-    "buildingAt": 1795424709157,
+    "bootedAt": 1795425009060,
+    "buildingAt": 1795425010203,
     "buildSkipped": false,
-    "createdAt": 1795424708072,
+    "createdAt": 1795425009060,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1795424709157,
-      "timeToReady": 23456
+      "startTime": 1795425010203,
+      "timeToReady": 17410
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "ba4f8db79004c8807729cba36608e023dd2a53f4",
+      "sha": "acabd82f3b8a2ab512ad4f868ce6d1583546a106",
       "repoId": 1448106579
     },
-    "id": "dpl_CPhZ3xBwoFmtXe77iEBSAVQU1c3g",
-    "initReadyAt": 1795424732613,
+    "id": "dpl_AhpL1xhQHhNHbN5fhr83wZMqy4Ho",
+    "initReadyAt": 1795425027613,
     "name": "1st-choice-logistics",
     "meta": {
-      "githubCommitAuthorName": "kushal",
+      "githubCommitAuthorName": "Nudge studio server",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: Home's statement is now three steps with symbols on a route line that dr (studio server, kushal)",
+      "githubCommitMessage": "Lockfile: drop stray path entries, zod at the patched release\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-1st-choice-logistics",
-      "githubCommitSha": "ba4f8db79004c8807729cba36608e023dd2a53f4",
+      "githubCommitSha": "acabd82f3b8a2ab512ad4f868ce6d1583546a106",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-1st-choice-logistics",
@@ -60,7 +60,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1795424732613,
+    "ready": 1795425027613,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -74,7 +74,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "1st-choice-logistics-dn2m3ogcg-kushalriqs-projects.vercel.app",
+    "url": "1st-choice-logistics-37j97vai1-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -86,27 +86,27 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "1st-choice-logistics",
       "project_id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
-      "deployment_id": "dpl_CPhZ3xBwoFmtXe77iEBSAVQU1c3g",
+      "deployment_id": "dpl_AhpL1xhQHhNHbN5fhr83wZMqy4Ho",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_9nwxprboj",
-        "createdAt": 1795424705484,
+        "id": "bld_eeawvsrs5",
+        "createdAt": 1795425006837,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1795424705484,
+        "readyStateAt": 1795425006837,
         "output": [
           {
-            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-dd42f0b3f99c512b58fe74d3106c7f3884__",
-            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-dd42f0b3f99c512b58fe74d3106c7f3884"
+            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-b6379b40b669250294492d275967bfa508__",
+            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-b6379b40b669250294492d275967bfa508"
           }
         ]
       }
     ],
-    "aliasAssignedAt": 1795424732829,
+    "aliasAssignedAt": 1795425027893,
     "build": {
       "env": [
         "CI",
@@ -303,7 +303,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/CPhZ3xBwoFmtXe77iEBSAVQU1c3g",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/AhpL1xhQHhNHbN5fhr83wZMqy4Ho",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",

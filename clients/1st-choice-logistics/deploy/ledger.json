@@ -228,9 +228,9 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "alias": "1st-choice-logistics-staging.vercel.app",
-        "deployment": "dpl_CPhZ3xBwoFmtXe77iEBSAVQU1c3g",
-        "hashed": "https://1st-choice-logistics-dn2m3ogcg-kushalriqs-projects.vercel.app",
-        "commit": "5cd45ab4efb95f5ca0a3d294cf643f17be9a0664",
+        "deployment": "dpl_AhpL1xhQHhNHbN5fhr83wZMqy4Ho",
+        "hashed": "https://1st-choice-logistics-37j97vai1-kushalriqs-projects.vercel.app",
+        "commit": "acabd82f3b8a2ab512ad4f868ce6d1583546a106",
         "state": "READY",
         "target": "staging"
       },
@@ -287,7 +287,7 @@
       "id": "security",
       "title": "Check nothing leaks and the site is safe to publish",
       "owner": "agent",
-      "state": "failed",
+      "state": "done",
       "needs": [
         "staging-deploy"
       ],
@@ -299,17 +299,17 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "mode": "staging",
-        "failing": 1,
+        "failing": 0,
         "advisories": 0
       },
       "evidence": "reports/deploy/security-staging.json",
-      "note": "1 problem(s), first: 4 production dependencies have a known high or critical vulnerability: @vercel/blob (high), @vercel/cli-config (high), @vercel/oidc (high), zod (high), and this site has server routes that run them. The rest are defects in the site, which go back to build. The whole list is in reports/deploy/security-staging.md"
+      "note": null
     },
     {
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "staging-smoke",
         "security"
@@ -326,10 +326,7 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "security"
-      ]
+      "note": null
     },
     {
       "id": "production-deploy",
@@ -352,7 +349,6 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "security",
         "client-approval"
       ]
     },
@@ -479,5 +475,5 @@
       ]
     }
   ],
-  "updated": "2026-11-23T09:05:36Z"
+  "updated": "2026-11-23T09:10:35Z"
 }

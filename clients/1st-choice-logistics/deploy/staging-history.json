@@ -22,6 +22,25 @@
       "changes": [
         "modifications: Home's statement is now three steps with symbols on a route line that dr"
       ]
+    },
+    {
+      "at": "2026-11-23T09:08:40Z",
+      "deployment": "dpl_29SuBNFWj5Bmw5pp7Pp3dsoypiKc",
+      "url": "https://1st-choice-logistics-jp6bfuc97-kushalriqs-projects.vercel.app",
+      "commit": "8da580deb108ec48cff53943f5988451ebefc5d8",
+      "changes": [
+        "Lockfile after dedupe",
+        "Pin zod to the patched release (GHSA-mrhx-c7xc-m3w5)"
+      ]
+    },
+    {
+      "at": "2026-11-23T09:10:30Z",
+      "deployment": "dpl_AhpL1xhQHhNHbN5fhr83wZMqy4Ho",
+      "url": "https://1st-choice-logistics-37j97vai1-kushalriqs-projects.vercel.app",
+      "commit": "acabd82f3b8a2ab512ad4f868ce6d1583546a106",
+      "changes": [
+        "Lockfile: drop stray path entries, zod at the patched release"
+      ]
     }
   ]
 }
