@@ -1,0 +1,40 @@
+{
+  "target": "http://127.0.0.1:4637/trade-shows/",
+  "consoleErrors": [],
+  "findings": [
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "12/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "mobile-360"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "11/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "mobile-390",
+        "tablet-768"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "6/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "laptop-1024"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "5/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "desktop-1440",
+        "wide-1920"
+      ]
+    }
+  ]
+}
