@@ -1,6 +1,6 @@
 # About: Destiny, a women-owned company, why customers stay. WBENC only (no
 # SmartWay, TIA or minority owned, at the client's request). The 98.5% and the
-# 50 years stay off (rule 4). No portrait until the client sends one; never a
+# 50 years appear only in the values section, as the business's own words. No portrait until the client sends one; never a
 # stock face. Her story beyond the facts on record is a bracketed slot.
 # The quotes section prints all three reviews (reviews/*.yaml), permission
 # pending (brief.proof).
@@ -45,6 +45,57 @@ sections:
           title: "Selective, on purpose",
           body: "We take on the customers we can look after properly, and we keep them by
             answering when they call."
+        }
+
+  # Their own Our Values, from the old About page, put back at the operator's
+  # request on 2026-11-23. The 98.5% and the 50 years are the business's own
+  # statements (brief.proof). An item's label is its figure, shown large.
+  - id: values
+    kind: values
+    eyebrow: "Our values"
+    headline: "What you can count on, every load"
+    lede: "Five commitments we hold ourselves to, from the first call to the
+      delivery."
+    image:
+      src: ../../assets/21716112626u23589i.jpg
+      alt: "A white semi truck on a paved road beside green hills and pine trees."
+    items:
+      - {
+          title: "Reliability",
+          icon: "ph:lightning",
+          label: "98.5%",
+          body: "The #1 reason our customers choose us is for reliability. We have a 98.5%
+            on-time delivery performance, well above the industry average."
+        }
+      - {
+          title: "Integrity",
+          icon: "ph:seal-check",
+          body: "We say what we mean and do what we say. We honor our commitment to our
+            customers."
+        }
+      - {
+          title: "Peace of mind",
+          icon: "ph:user-circle-check",
+          body: "From the first moment working with us to the moment you deliver a
+            shipment to us, you will have peace of mind that everything is taken
+            care of by a quintessential professional. Our reputation speaks for
+            itself in an industry where finding a partner you can trust poses a
+            challenge. With so much at stake, you can rest assured that you're
+            working with the best in the business when you choose 1st Choice
+            Logistics."
+        }
+      - {
+          title: "Service",
+          icon: "ph:phone-call",
+          body: "Delivering the best service and communication is an integral part of our
+            customer service commitment to you."
+        }
+      - {
+          title: "Experience",
+          icon: "ph:truck-trailer",
+          label: "50+",
+          body: "We have more than 50 years of combined experience in the logistics
+            management industry."
         }
 
   - id: quotes

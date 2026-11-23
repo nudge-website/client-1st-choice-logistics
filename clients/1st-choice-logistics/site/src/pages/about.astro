@@ -5,6 +5,7 @@ import { byId } from "../lib/content";
 import Head from "../components/sections/about-head.astro";
 import Story from "../components/sections/about-story.astro";
 import Wbenc from "../components/sections/about-wbenc.astro";
+import Values from "../components/sections/about-values.astro";
 import Quotes from "../components/sections/about-quotes.astro";
 import Close from "../components/sections/about-close.astro";
 
@@ -15,6 +16,7 @@ const s = byId((await getEntry("pages", "about"))!.data);
   <Head site={site} s={s["head"]} />
   <Story site={site} s={s["story"]} />
   <Wbenc site={site} s={s["wbenc"]} />
+  <Values site={site} s={s["values"]} />
   <Quotes site={site} s={s["quotes"]} />
   <Close site={site} s={s["close"]} />
 </Base>

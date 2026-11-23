@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "c216fb0465d6"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "941983164daa"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -110,10 +110,22 @@ item: Women-owned, WBENC certified :: Certified by the Women's Business Enterpri
 item: A broker, by design :: We do not run trucks. We choose the carrier for each load from our network, so the equipment fits the freight.
 item: Selective, on purpose :: We take on the customers we can look after properly, and we keep them by answering when they call.
 
-### Section 4: quotes (quotes)
+### Section 4: values (values)
+eyebrow: Our values
+headline: What you can count on, every load
+lede: Five commitments we hold ourselves to, from the first call to the delivery.
+item: Reliability :: The #1 reason our customers choose us is for reliability. We have a 98.5% on-time delivery performance, well above the industry average. :: 98.5%
+item: Integrity :: We say what we mean and do what we say. We honor our commitment to our customers.
+item: Peace of mind :: From the first moment working with us to the moment you deliver a shipment to us, you will have peace of mind that everything is taken care of by a quintessential professional. Our reputation speaks for itself in an industry where finding a partner you can trust poses a challenge. With so much at stake, you can rest assured that you're working with the best in the business when you choose 1st Choice Logistics.
+item: Service :: Delivering the best service and communication is an integral part of our customer service commitment to you.
+item: Experience :: We have more than 50 years of combined experience in the logistics management industry. :: 50+
+image: 21716112626u23589i.jpg
+alt: A white semi truck on a paved road beside green hills and pine trees.
+
+### Section 5: quotes (quotes)
 headline: Customer reviews
 
-### Section 5: close (band)
+### Section 6: close (band)
 headline: Get a freight quote
 lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a price.
 cta: Get a Free Quote

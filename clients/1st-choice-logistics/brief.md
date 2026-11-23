@@ -22,8 +22,8 @@ proof:
   - "Quote, Justin Bain, Distribution Manager, Butter London. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Leon Roswess, Station Manager, Service by Air. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Rob Mccord, Shipping Manager, Keep Rockin'. Source: old About page. unverified: permission to keep it not yet given"
-  - "98.5% on-time delivery. unverified: no source; omitted until one is supplied (rule 4)"
-  - "More than 50 years of combined experience. unverified: no source; omitted until one is supplied (rule 4)"
+  - "98.5% on-time delivery performance, well above the industry average. Source: the business's own statement, Our Values on their old About page (https://www.1stchoicelogistics.us/, harvested 2026-11-12, source/content.md), and sent again verbatim by the operator for the About page on 2026-11-23. Shown in its own words in the About values section only"
+  - "More than 50 years of combined experience in the logistics management industry. Source: the business's own statement, Our Values on their old About page (harvested 2026-11-12, source/content.md), and sent again verbatim by the operator on 2026-11-23. Shown in its own words in the About values section only"
 vibe: [premium, big photographs, big type, little text, trustworthy]
 references: []
 client_reference:
@@ -63,7 +63,7 @@ constraints:
   - "Client, must avoid: Remove the line 75% of customers are 3pls"
   - "Client, must have: Truck size guide, Terms and conditions"
   - "Freight broker wording throughout: we arrange, we match, our carrier network; never our trucks, our drivers or our fleet"
-  - "No number that does not trace to proof: the 98.5% and the 50 years stay off until sourced"
+  - "No number that does not trace to proof: the 98.5% and the 50 years are the business's own statements (proof), shown as their words in the About values section, never as counters elsewhere"
   - "No names of the 3PLs or forwarders they work behind, and no share of customers who are 3PLs"
 experience_level: 3
 range: premium-minimal
@@ -198,8 +198,8 @@ high end job sites; the right equipment arranged for any size of load.
 | Justin Bain, Butter London | old About page | unverified: permission pending |
 | Leon Roswess, Service by Air | old About page | unverified: permission pending |
 | Rob Mccord, Keep Rockin' | old About page | unverified: permission pending |
-| 98.5% on-time | old About page | unverified, no source: omitted |
-| 50 years combined experience | old About page | unverified, no source: omitted |
+| 98.5% on-time | old About page; operator, 2026-11-23 | the business's own statement: on the About page, Our values |
+| 50 years combined experience | old About page; operator, 2026-11-23 | the business's own statement: on the About page, Our values |
 | SmartWay, TIA | old site | removed at the client's request |
 | Minority owned | old site | removed at the client's request |
 
