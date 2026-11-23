@@ -84,6 +84,17 @@
         "modifications: The About page reviews are now three stacked white cards. Each has a lar",
         "modifications: The home page's main headline now reads \"Your trusted freight broker in"
       ]
+    },
+    {
+      "at": "2026-11-23T12:55:30Z",
+      "deployment": "dpl_GFFJUc3D64kfyLaQYn5wdv7i4WdK",
+      "url": "https://1st-choice-logistics-ivkiun1yt-kushalriqs-projects.vercel.app",
+      "commit": "25ac59cd3b384541a100118e12be060933a3e2ca",
+      "changes": [
+        "modifications: On the About page, the Experience card's large figure now reads \"50+ yea",
+        "modifications: The About page has a new dark Our values section after Who we are: five",
+        "modifications: Removed every 'to be confirmed' placeholder. Ask the client about each:"
+      ]
     }
   ]
 }
