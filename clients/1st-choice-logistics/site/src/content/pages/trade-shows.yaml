@@ -54,12 +54,6 @@ sections:
       - { title: "Ready date", body: "And your delivery slot at the show." }
       - { title: "Freight type", body: "Crates, cases, displays or loose." }
       - { title: "Weight", body: "Approximate is fine, in pounds." }
-      - {
-          title: "The show",
-          body: "Its name and your booth. [To be confirmed whether this is asked on the
-            form]",
-          placeholder: true
-        }
       - { title: "Phone", body: "We call or text back on it." }
 
   - id: close

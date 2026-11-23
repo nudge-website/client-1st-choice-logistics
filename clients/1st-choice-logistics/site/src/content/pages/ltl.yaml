@@ -48,12 +48,6 @@ sections:
       - { title: "Ready date", body: "The first day it can be picked up." }
       - { title: "Freight type", body: "What it is, and its class if you know it." }
       - { title: "Weight", body: "Total, in pounds." }
-      - {
-          title: "Pallets",
-          body: "How many, and their size. [To be confirmed whether this is asked on the
-            form]",
-          placeholder: true
-        }
       - { title: "Phone", body: "We call or text back on it." }
 
   - id: close

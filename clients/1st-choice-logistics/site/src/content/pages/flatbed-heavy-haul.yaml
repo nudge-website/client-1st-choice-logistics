@@ -34,17 +34,6 @@ sections:
             to secure it."
         }
       - {
-          title: "Permits and escorts",
-          body: "[How permits and escorts are arranged for oversize loads, to be
-            confirmed]",
-          placeholder: true
-        }
-      - {
-          title: "Lead time",
-          body: "[Typical time from your call to pickup, to be confirmed]",
-          placeholder: true
-        }
-      - {
           title: "Tracked to delivery",
           body: "Tracking links by email, and the person who planned it on the phone if
             anything changes."

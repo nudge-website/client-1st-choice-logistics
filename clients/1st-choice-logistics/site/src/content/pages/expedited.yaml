@@ -34,11 +34,6 @@ sections:
             network who can make the time."
         }
       - {
-          title: "Lead time",
-          body: "[Typical time from your call to pickup, to be confirmed]",
-          placeholder: true
-        }
-      - {
           title: "You know where it is",
           body: "Tracking links arrive by email as it moves, and the person who booked it
             answers if the plan changes."

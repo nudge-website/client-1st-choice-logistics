@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "fd77b5524f33"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "c216fb0465d6"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -103,7 +103,6 @@ cta: Get a Free Quote
 headline: What we do
 body: Our customers are people who know freight. They keep one or two transport vendors, and they stay with the ones who pick up the phone.
 body: So that is the job. We arrange the carrier, watch the load and answer when you call or text. When the plan changes at the last minute, the change is made on that call.
-body: [Destiny's own account of how the business started and why, to be confirmed with her]
 
 ### Section 3: wbenc (facts)
 headline: Who we are
@@ -233,7 +232,6 @@ headline: How it works
 lede: Urgent freight goes wrong in the gaps between people. There is one person on yours.
 item: You call or text :: Tell us where it is, where it has to be and by when. If it is urgent, call 702-946-3700 and talk it through.
 item: We match the vehicle and the carrier :: The smallest vehicle that carries it safely, from a carrier in our network who can make the time.
-item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: You know where it is :: Tracking links arrive by email as it moves, and the person who booked it answers if the plan changes.
 
 ### Section 3: equipment (strip)
@@ -272,8 +270,6 @@ cta: Get a Free Quote
 headline: How oversize loads work
 item: Dimensions first :: Length, width, height and weight decide the deck, the route and whether the load needs permits.
 item: The deck matched to the load :: A carrier from our network who runs the equipment it needs, and knows how to secure it.
-item: Permits and escorts :: [How permits and escorts are arranged for oversize loads, to be confirmed]
-item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: Tracked to delivery :: Tracking links by email, and the person who planned it on the phone if anything changes.
 
 ### Section 3: equipment (strip)
@@ -314,7 +310,6 @@ cta: Get a Free Quote
 headline: How it works
 item: You tell us the load :: Origin, destination, the ready date, what it is and roughly what it weighs.
 item: We match a carrier :: From our network, chosen for the lane, the date and the trailer the load needs.
-item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: Tracked to delivery :: Tracking links by email as it moves. If the date changes, one call or text to the person who booked it.
 
 ### Section 3: equipment (strip)
@@ -353,7 +348,6 @@ item: Millwork, cabinetry and fixtures :: Finished pieces to high end job sites,
 item: Trade show exhibits :: Crates and displays to the venue in your slot, and home after the show.
 item: Distribution and retail goods :: Truckload and LTL for shipping and distribution managers who keep one or two vendors and stay with them.
 item: 3PLs and freight forwarders :: Loads handed to us behind your brand, with tracking links you can pass on.
-item: [Further trades, from the projects the client names]
 
 ### Section 3: lanes (board)
 headline: Routes we have shipped
@@ -428,7 +422,6 @@ item: Delivering to :: City and state, or a ZIP code.
 item: Ready date :: The first day it can be picked up.
 item: Freight type :: What it is, and its class if you know it.
 item: Weight :: Total, in pounds.
-item: Pallets :: How many, and their size. [To be confirmed whether this is asked on the form]
 item: Phone :: We call or text back on it.
 
 ### Section 4: close (band)
@@ -447,15 +440,7 @@ image: millwork-load.jpg (placeholder)
 alt: Blanket wrapped walnut cabinetry strapped upright inside an open trailer.
 cta: Get a Free Quote
 
-### Section 2: protect (list-columns)
-headline: How we protect your millwork
-lede: Finished work cannot be fixed on site. Every load is arranged so it arrives as it left the shop.
-item: Finished faces :: Pieces blanket wrapped and strapped upright, never stacked face to face. [to be confirmed]
-item: Corners and edges :: Edge guards on every corner that touches a strap. [to be confirmed]
-item: Dry and enclosed :: Enclosed trailers for anything finished, so weather never reaches it. [to be confirmed]
-item: One handling :: Loaded at the shop and unloaded at the site, with no stop at a dock in between. [to be confirmed]
-
-### Section 3: schedule (timeline)
+### Section 2: schedule (timeline)
 headline: How we schedule delivery
 lede: Job sites change their minds. We plan around that.
 item: The site date comes first :: We start from the day the site can take delivery and work back to the pickup.
@@ -465,7 +450,7 @@ item: Tracking by email :: Links arrive as the load moves, so you can tell the c
 image: jobsite-arrival.jpg (placeholder)
 alt: An unbranded box truck backed up to a timber and stone house under construction, mountains behind.
 
-### Section 4: lanes (board)
+### Section 3: lanes (board)
 headline: Routes we have shipped
 item: Seattle to New York
 item: Seattle to Aspen
@@ -478,7 +463,7 @@ item: Seattle to Austin
 item: Seattle to Palm Beach
 note: Not on the list? Ask for your lane the same way.
 
-### Section 5: equipment (strip)
+### Section 4: equipment (strip)
 headline: Trailer types
 item: Dry van :: 48 or 53 foot
 item: Flatbed :: Full or partial
@@ -486,11 +471,10 @@ item: Step deck :: For taller pieces
 item: Conestoga :: Flatbed loading, covered
 item: Oversize :: Permitted loads
 
-### Section 6: project (feature)
-headline: Past project
-lede: [A named millwork project, its lane and what it carried, to be confirmed with the client]
+### Section 5: project (feature)
+headline: From a customer
 
-### Section 7: close (band)
+### Section 6: close (band)
 headline: Get a millwork delivery quote
 lede: Origin, destination, the ready date and what is going. A person comes back to you with a price.
 cta: Get a Free Quote
@@ -537,7 +521,6 @@ meta_description: How 1st Choice Logistics collects, uses and protects the infor
 
 ### Section 1: head (header)
 headline: Privacy Notice
-subtext: [Interim notice. The client's own privacy text is to be restored from their records, or this version approved.]
 
 ### Section 2: body (prose)
 body: This notice explains what information FCL LLC dba 1st Choice Logistics ("1st Choice Logistics", "we") collects through this website, what we do with it, and the choices you have.
@@ -704,7 +687,6 @@ item: Delivering to :: The venue, or its advance warehouse.
 item: Ready date :: And your delivery slot at the show.
 item: Freight type :: Crates, cases, displays or loose.
 item: Weight :: Approximate is fine, in pounds.
-item: The show :: Its name and your booth. [To be confirmed whether this is asked on the form]
 item: Phone :: We call or text back on it.
 
 ### Section 5: close (band)

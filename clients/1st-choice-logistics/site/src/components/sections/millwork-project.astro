@@ -34,7 +34,9 @@ const review = reviews[2]?.data;
 <style>
   .pj { padding-block: var(--section-y); background: var(--color-background); }
   .pj__grid { display: grid; gap: var(--space-2xl); }
-  .pj__slot { padding: clamp(1.5rem, 4vw, 3rem); border: 1px dashed var(--color-muted-foreground); border-radius: var(--radius-lg); }
+  /* The dashed frame marks an unfilled slot only. Since 2026-11-23 the
+     bracketed project is off the page and this is a customer's quote. */
+  .pj[data-placeholder] .pj__slot { padding: clamp(1.5rem, 4vw, 3rem); border: 1px dashed var(--color-muted-foreground); border-radius: var(--radius-lg); }
   .pj__h { font-size: var(--text-display); color: var(--color-primary); }
   .pj__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-muted-foreground); max-width: 40ch; }
   .pj__quote { margin: 0; align-self: center; }

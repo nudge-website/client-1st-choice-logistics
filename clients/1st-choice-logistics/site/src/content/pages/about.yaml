@@ -26,9 +26,6 @@ sections:
       - "So that is the job. We arrange the carrier, watch the load and answer
         when you call or text. When the plan changes at the last minute, the
         change is made on that call."
-      - "[Destiny's own account of how the business started and why, to be
-        confirmed with her]"
-    placeholder: true
 
   - id: wbenc
     kind: facts

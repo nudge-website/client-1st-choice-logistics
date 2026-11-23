@@ -30,11 +30,6 @@ sections:
             needs."
         }
       - {
-          title: "Lead time",
-          body: "[Typical time from your call to pickup, to be confirmed]",
-          placeholder: true
-        }
-      - {
           title: "Tracked to delivery",
           body: "Tracking links by email as it moves. If the date changes, one call or
             text to the person who booked it."

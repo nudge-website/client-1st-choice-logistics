@@ -11,12 +11,9 @@ sections:
   - id: head
     kind: header
     headline: "Privacy Notice"
-    lede: "[Interim notice. The client's own privacy text is to be restored from their records, or this version approved.]"
-    placeholder: true
 
   - id: body
     kind: prose
-    placeholder: true
     body:
       - "This notice explains what information FCL LLC dba 1st Choice Logistics (\"1st Choice Logistics\", \"we\") collects through this website, what we do with it, and the choices you have."
 

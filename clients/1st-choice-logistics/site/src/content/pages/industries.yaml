@@ -42,10 +42,6 @@ sections:
             on.",
           href: "/partners/"
         }
-      - {
-          title: "[Further trades, from the projects the client names]",
-          placeholder: true
-        }
 
   - id: lanes
     kind: board

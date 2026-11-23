@@ -2,7 +2,9 @@
 /**
  * millwork.protect. What they protect on finished work, as a gapless bento:
  * four cells on hairlines, two by two, the heading beside them. Every row
- * fills. The claims are bracketed until the client confirms them.
+ * fills. Off the page since 2026-11-23: its four claims were never confirmed
+ * and the operator asked for every placeholder to go. Restore the section in
+ * millwork.yaml once the client confirms how loads are protected.
  */
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
@@ -13,6 +15,7 @@ interface Props {
 }
 const { site, s } = Astro.props;
 ---
+{s && (
 <section class="pr" aria-labelledby="pr-h" data-placeholder={s.placeholder ? "true" : undefined}>
   <div class="wrap pr__grid">
     <div class="pr__head" data-reveal>
@@ -29,6 +32,7 @@ const { site, s } = Astro.props;
     </ul>
   </div>
 </section>
+)}
 
 <style>
   .pr { padding-block: var(--section-y); background: var(--color-card); }

@@ -19,33 +19,6 @@ sections:
       placeholder: true
       generated: gemini
 
-  - id: protect
-    kind: list-columns
-    headline: "How we protect your millwork"
-    lede: "Finished work cannot be fixed on site. Every load is arranged so it
-      arrives as it left the shop."
-    placeholder: true
-    items:
-      - {
-          title: "Finished faces",
-          body: "Pieces blanket wrapped and strapped upright, never stacked face to face.
-            [to be confirmed]"
-        }
-      - {
-          title: "Corners and edges",
-          body: "Edge guards on every corner that touches a strap. [to be confirmed]"
-        }
-      - {
-          title: "Dry and enclosed",
-          body: "Enclosed trailers for anything finished, so weather never reaches it. [to
-            be confirmed]"
-        }
-      - {
-          title: "One handling",
-          body: "Loaded at the shop and unloaded at the site, with no stop at a dock in
-            between. [to be confirmed]"
-        }
-
   - id: schedule
     kind: timeline
     headline: "How we schedule delivery"
@@ -126,10 +99,7 @@ sections:
 
   - id: project
     kind: feature
-    headline: "Past project"
-    lede: "[A named millwork project, its lane and what it carried, to be confirmed
-      with the client]"
-    placeholder: true
+    headline: "From a customer"
 
   - id: close
     kind: band
