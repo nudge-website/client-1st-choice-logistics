@@ -1,0 +1,37 @@
+# Intermodal. Service page shape, no head image. From the old Intermodal
+# page: rail, when cost matters more than time.
+title: "Intermodal Rail Freight | 1st Choice Logistics"
+description: "Intermodal freight arranged door to door, with rail for the long leg when cost matters more than time. A freight broker in Henderson, Nevada."
+nav_key: intermodal
+sections:
+  - id: head
+    kind: header
+    headline: "Intermodal: rail for the long leg, when cost matters more."
+    lede: "Door to door: a truck at each end, the train in the middle, one person arranging all of it."
+    cta: quote
+
+  - id: detail
+    kind: timeline
+    headline: "Door to door, with rail in the middle"
+    items:
+      - { title: "Picked up by truck", body: "From your dock to the rail ramp, by a carrier from our network." }
+      - { title: "The long leg by rail", body: "Slower than a truck over the same distance, and usually cheaper. Worth it when the date has room." }
+      - { title: "Delivered by truck", body: "From the destination ramp to the receiver's door." }
+      - { title: "One person throughout", body: "You do not deal with the railroad or the drayage carriers. You deal with us, and tracking links come by email." }
+
+  - id: needs
+    kind: list-columns
+    headline: "What we need to price it"
+    items:
+      - { title: "Picking up from", body: "City and state, or a ZIP code." }
+      - { title: "Delivering to", body: "City and state, or a ZIP code." }
+      - { title: "Ready date", body: "And the latest it can arrive." }
+      - { title: "Freight type", body: "What it is, and how it is packed." }
+      - { title: "Weight", body: "Approximate is fine, in pounds." }
+      - { title: "Phone", body: "We call or text back on it." }
+
+  - id: close
+    kind: band
+    headline: "Not sure if rail makes sense for your lane?"
+    lede: "Ask. We will tell you which way is cheaper and which is faster, or call {site.phone}."
+    cta: quote

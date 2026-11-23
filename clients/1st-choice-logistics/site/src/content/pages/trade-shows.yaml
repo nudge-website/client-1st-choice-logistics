@@ -1,0 +1,45 @@
+# Trade shows. Service page shape. The direction plans a generated image of
+# exhibit crates at a loading dock for the head; it has not been made yet, so
+# the head runs without one until build generates it (rule 8). The quote
+# section names its review by file: reviews/leon-roswess.yaml (permission
+# pending, brief.proof).
+title: "Trade Show and Exhibit Freight | 1st Choice Logistics"
+description: "Exhibit freight to the show floor in your delivery slot and home again after, arranged by a freight broker in Henderson, Nevada. Get a free quote."
+nav_key: trade-shows
+sections:
+  - id: head
+    kind: header
+    headline: "Trade show freight, on the floor in your slot."
+    lede: "Exhibits, crates and displays to the venue on its schedule, and back when the show closes."
+    cta: quote
+
+  - id: detail
+    kind: timeline
+    headline: "Planned around the venue"
+    items:
+      - { title: "The venue's schedule first", body: "Shows give each exhibitor a time to deliver. We plan the pickup back from that slot." }
+      - { title: "Carriers who know how a venue runs", body: "Matched from our network for experience with marshalling yards, check in and show floor deliveries." }
+      - { title: "Return freight booked early", body: "Arranged before the show closes, so your exhibit is not the last thing left on the floor." }
+      - { title: "Changes on one call", body: "When the booth moves or the date shifts, you tell the person who booked it." }
+
+  - id: quote
+    kind: quote
+    label: "leon-roswess"
+
+  - id: needs
+    kind: list-columns
+    headline: "What we need to price it"
+    items:
+      - { title: "Picking up from", body: "Your warehouse or the exhibit house." }
+      - { title: "Delivering to", body: "The venue, or its advance warehouse." }
+      - { title: "Ready date", body: "And your delivery slot at the show." }
+      - { title: "Freight type", body: "Crates, cases, displays or loose." }
+      - { title: "Weight", body: "Approximate is fine, in pounds." }
+      - { title: "The show", body: "Its name and your booth. [To be confirmed whether this is asked on the form]", placeholder: true }
+      - { title: "Phone", body: "We call or text back on it." }
+
+  - id: close
+    kind: band
+    headline: "Tell us the show and your slot."
+    lede: "A person comes back to you with a price, or call {site.phone}."
+    cta: quote

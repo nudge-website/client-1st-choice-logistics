@@ -1,5 +1,5 @@
-# Home. Draft words from brief.md (positioning, promise, actions, proof) and
-# the old site's About page. studio-copy settles them.
+# Home. Settled by studio-copy from brief.md (positioning, promise, actions,
+# proof) and the old site's About page, rewritten as a broker.
 title: "Freight Broker in Henderson, NV | 1st Choice Logistics"
 description: "Women-owned freight broker in Henderson, Nevada for expedited, hot shot, truckload, flatbed and millwork project loads. One call or text to a person."
 nav_key: home
@@ -16,9 +16,10 @@ sections:
 
   - id: how
     kind: statement
-    headline: "We are a freight broker. We match your load with the right carrier from our network, and one person stays on it from pickup to delivery."
+    headline: "We are a freight broker, and one person stays on your load."
     body:
-      - "You call or text, you get a person who already knows how you ship. Last minute changes are handled on the same call."
+      - "We match each load with the right carrier from our network, then stay on it from pickup to delivery."
+      - "Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call."
       - "Tracking links arrive by email as the load moves, so nobody has to chase anybody."
 
   - id: services
@@ -29,16 +30,17 @@ sections:
       src: ../../assets/sprinter-grass-crop1.jpg
       alt: "A white cargo van on an open highway on a clear day."
     items:
-      - { title: "Expedited and hot shot", body: "Time sensitive loads, with the whereabouts of your shipment kept current the whole way." }
-      - { title: "Full truckload", body: "A carrier matched from our network, on a 48 or 53 foot trailer." }
-      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga." }
-      - { title: "LTL", body: "No shipment too small. We issue the bill of lading and arrange pickup and delivery." }
-      - { title: "Intermodal", body: "Rail for the long leg, when cost matters more than time." }
-      - { title: "Trade shows", body: "Exhibits to the show floor with carriers who know how a venue runs." }
+      - { title: "Expedited and hot shot", body: "Time sensitive loads, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/" }
+      - { title: "Full truckload", body: "A carrier matched from our network, on a 48 or 53 foot trailer.", href: "/full-truckload/" }
+      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga.", href: "/flatbed-heavy-haul/" }
+      - { title: "LTL", body: "No shipment too small. We issue the bill of lading and arrange pickup and delivery.", href: "/ltl/" }
+      - { title: "Intermodal", body: "Rail for the long leg, when cost matters more than time.", href: "/intermodal/" }
+      - { title: "Trade shows", body: "Exhibits to the show floor with carriers who know how a venue runs.", href: "/trade-shows/" }
+    link: { href: "/services/", label: "Every service" }
 
   - id: millwork
     kind: split
-    headline: "Finished millwork, to the job site, on the day the site is ready for it."
+    headline: "Finished millwork, to the job site on the day it is ready."
     lede: "Cabinetry, panels and fixtures, blanket wrapped and strapped, arranged around the contractor's schedule rather than the truck's."
     link: { href: "/millwork/", label: "Millwork and project deliveries" }
     image:

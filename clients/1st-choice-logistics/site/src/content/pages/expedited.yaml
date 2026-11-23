@@ -1,0 +1,52 @@
+# Expedited and hot shot. Service page shape: head, detail, equipment, needs,
+# close. "Available 24/7", "same day" and "guaranteed" from the old page are
+# unconfirmed (facts.md, unticked), so none of them is used; the lead time is
+# a bracketed slot until the client gives one.
+title: "Expedited and Hot Shot Freight | 1st Choice Logistics"
+description: "Time sensitive and hot shot loads arranged from Henderson, Nevada, with one person keeping you told where your freight is. Get a free quote."
+nav_key: expedited
+sections:
+  - id: head
+    kind: image-first
+    headline: "Expedited and hot shot freight, when the load cannot wait."
+    lede: "We match a time sensitive load with a carrier from our network and keep you told where it is."
+    cta: quote
+    image:
+      src: ../../assets/sprinter-grass-crop1.jpg
+      alt: "A white cargo van on an open highway on a clear day."
+
+  - id: detail
+    kind: timeline
+    headline: "How a hot load is handled"
+    lede: "Urgent freight goes wrong in the gaps between people. There is one person on yours."
+    items:
+      - { title: "You call or text", body: "Tell us where it is, where it has to be and by when. If it is urgent, call {site.phone} and talk it through." }
+      - { title: "We match the vehicle and the carrier", body: "The smallest vehicle that carries it safely, from a carrier in our network who can make the time." }
+      - { title: "Lead time", body: "[Typical time from your call to pickup, to be confirmed]", placeholder: true }
+      - { title: "You know where it is", body: "Tracking links arrive by email as it moves, and the person who booked it answers if the plan changes." }
+
+  - id: equipment
+    kind: strip
+    headline: "Equipment we arrange"
+    items:
+      - { title: "Cargo van", body: "Small, urgent loads" }
+      - { title: "Straight truck", body: "Pallets that fill a van" }
+      - { title: "Hot shot flatbed", body: "Open deck, fast" }
+      - { title: "Dry van", body: "48 or 53 foot" }
+
+  - id: needs
+    kind: list-columns
+    headline: "What we need to price it"
+    items:
+      - { title: "Picking up from", body: "City and state, or a ZIP code." }
+      - { title: "Delivering to", body: "City and state, or the full address." }
+      - { title: "Ready date", body: "And the time it has to arrive by." }
+      - { title: "Freight type", body: "What it is, and how it is packed." }
+      - { title: "Weight", body: "Approximate is fine, in pounds." }
+      - { title: "Phone", body: "We call or text back on it." }
+
+  - id: close
+    kind: band
+    headline: "Tell us what has to move, and by when."
+    lede: "Send the details for a price, or call {site.phone} and a person picks up."
+    cta: quote

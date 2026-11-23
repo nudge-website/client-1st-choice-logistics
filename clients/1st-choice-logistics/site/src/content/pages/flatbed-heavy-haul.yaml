@@ -1,0 +1,55 @@
+# Flatbed and heavy haul. Service page shape. Equipment from the old Heavy
+# Haul page (brief.proof). How permits and escorts are handled, and the lead
+# time, are bracketed until the client confirms them.
+title: "Flatbed and Heavy Haul Freight | 1st Choice Logistics"
+description: "Flatbed, step deck, oversize, partial flatbed and Conestoga loads, arranged by a women-owned freight broker in Henderson, Nevada. Get a free quote."
+nav_key: flatbed-heavy-haul
+sections:
+  - id: head
+    kind: image-first
+    headline: "Flatbed and heavy haul, on the right deck for the load."
+    lede: "Flatbed, step deck, oversize, partial flatbed and Conestoga, arranged through our carrier network."
+    cta: quote
+    image:
+      src: ../../assets/flatbed-desert.jpg
+      alt: "A flatbed carrying a tarped load on a desert highway at dusk."
+      placeholder: true
+      generated: gemini
+
+  - id: detail
+    kind: timeline
+    headline: "Oversize is planned before it moves"
+    items:
+      - { title: "Dimensions first", body: "Length, width, height and weight decide the deck, the route and whether the load needs permits." }
+      - { title: "The deck matched to the load", body: "A carrier from our network who runs the equipment it needs, and knows how to secure it." }
+      - { title: "Permits and escorts", body: "[How permits and escorts are arranged for oversize loads, to be confirmed]", placeholder: true }
+      - { title: "Lead time", body: "[Typical time from your call to pickup, to be confirmed]", placeholder: true }
+      - { title: "Tracked to delivery", body: "Tracking links by email, and the person who planned it on the phone if anything changes." }
+
+  - id: equipment
+    kind: strip
+    headline: "Equipment we arrange"
+    items:
+      - { title: "Flatbed", body: "Open deck, full load" }
+      - { title: "Step deck", body: "For taller pieces" }
+      - { title: "Oversize", body: "Permitted loads" }
+      - { title: "Partial flatbed", body: "Part of a deck, for a smaller load" }
+      - { title: "Conestoga", body: "Flatbed loading, covered" }
+
+  - id: needs
+    kind: list-columns
+    headline: "What we need to price it"
+    items:
+      - { title: "Picking up from", body: "City and state, or a ZIP code." }
+      - { title: "Delivering to", body: "City and state, or the site address." }
+      - { title: "Ready date", body: "The first day it can be picked up." }
+      - { title: "Freight type", body: "What it is, and how it is loaded." }
+      - { title: "Weight", body: "Approximate is fine, in pounds." }
+      - { title: "Dimensions", body: "Length, width and height of the largest piece." }
+      - { title: "Phone", body: "We call or text back on it." }
+
+  - id: close
+    kind: band
+    headline: "Send the dimensions. We will find the deck."
+    lede: "A person comes back to you with a price, or call {site.phone} and talk it through."
+    cta: quote

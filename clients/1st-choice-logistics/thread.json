@@ -271,6 +271,54 @@
       "text": "ADVANCED   1st-choice-logistics / sample -> current: copy",
       "run": "3df6ce20db36",
       "kind": "advance"
+    },
+    {
+      "id": "15759f2d1afb",
+      "at": "2026-11-23T05:00:04Z",
+      "from": "system",
+      "text": "Saved 87 file(s) to the client repository (c81ed4a).",
+      "run": "3df6ce20db36",
+      "kind": "commit"
+    },
+    {
+      "id": "388e26598d4f",
+      "at": "2026-11-23T05:00:06Z",
+      "from": "system",
+      "text": "Pulled the client repository (fast-forward).",
+      "run": "2dcfd606800f",
+      "kind": "git"
+    },
+    {
+      "id": "05d7abb7cf87",
+      "at": "2026-11-23T05:00:06Z",
+      "from": "system",
+      "text": "Running copy.",
+      "run": "2dcfd606800f"
+    },
+    {
+      "id": "a0887548988d",
+      "at": "2026-11-23T05:06:58Z",
+      "from": "agent",
+      "text": "Wrote the words for all 18 brief pages as data, with broker wording throughout and no number outside the brief's proof list; the old site's 24/7, same day, one hour, 98.5% and 50 years claims are left out. Terms and Do Not Sell carry the client's own text with the dashes removed; privacy is a marked interim notice because the original is hijacked. Content check, copy lint (0 errors, 0 warnings) and the copy gate all pass.",
+      "run": "2dcfd606800f",
+      "stage": "copy",
+      "status": "READY"
+    },
+    {
+      "id": "3064430a256b",
+      "at": "2026-11-23T05:06:58Z",
+      "from": "system",
+      "text": "Gate passed for copy.",
+      "run": "2dcfd606800f",
+      "kind": "gate-pass"
+    },
+    {
+      "id": "bd643eb2efe4",
+      "at": "2026-11-23T05:06:59Z",
+      "from": "system",
+      "text": "ADVANCED   1st-choice-logistics / copy -> current: build",
+      "run": "2dcfd606800f",
+      "kind": "advance"
     }
   ],
   "asks": [
@@ -461,6 +509,50 @@
       "cost": 6.638143299999998,
       "turns": 145,
       "durationMs": 1069992,
+      "error": null,
+      "model": "claude-opus-5-5"
+    },
+    {
+      "id": "2dcfd606800f",
+      "stage": "copy",
+      "sessionId": "3aac6a6a-d3f8-46cd-a944-4794ce831732",
+      "resumedFrom": null,
+      "trigger": "scheduler",
+      "by": "scheduler",
+      "started": "2026-11-23T05:00:06Z",
+      "finished": "2026-11-23T05:06:58Z",
+      "status": "done",
+      "result": {
+        "status": "READY",
+        "question": "",
+        "summary": "Wrote the words for all 18 brief pages as data, with broker wording throughout and no number outside the brief's proof list; the old site's 24/7, same day, one hour, 98.5% and 50 years claims are left out. Terms and Do Not Sell carry the client's own text with the dashes removed; privacy is a marked interim notice because the original is hijacked. Content check, copy lint (0 errors, 0 warnings) and the copy gate all pass.",
+        "artifacts": [
+          "clients/1st-choice-logistics/site/src/content/site/site.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/home.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/millwork.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/quote.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/services.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/expedited.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/full-truckload.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/flatbed-heavy-haul.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/ltl.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/intermodal.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/trade-shows.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/partners.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/industries.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/about.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/documents.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/blog.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/terms.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/privacy.yaml",
+          "clients/1st-choice-logistics/site/src/content/pages/do-not-sell.yaml",
+          "clients/1st-choice-logistics/copy.md"
+        ],
+        "parsedBy": "json"
+      },
+      "cost": 2.9029307,
+      "turns": 81,
+      "durationMs": 409973,
       "error": null,
       "model": "claude-opus-5-5"
     }

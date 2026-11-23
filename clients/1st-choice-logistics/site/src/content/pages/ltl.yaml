@@ -1,0 +1,40 @@
+# LTL. Service page shape, no head image. From the old LTL page (bill of
+# lading, partner carrier) and the terms (dock to dock, business to business).
+# The close band has no photograph: the harvested option is too small to run
+# full bleed.
+title: "LTL Freight, Less Than Truckload | 1st Choice Logistics"
+description: "LTL freight from a broker in Henderson, Nevada. We issue the bill of lading and arrange pickup and delivery with a partner carrier. Get a free quote."
+nav_key: ltl
+sections:
+  - id: head
+    kind: header
+    headline: "LTL freight. No shipment too small."
+    lede: "Pay for the space your pallets use, not a whole trailer. We handle the paperwork and the carrier."
+    cta: quote
+
+  - id: detail
+    kind: timeline
+    headline: "How an LTL load is arranged"
+    items:
+      - { title: "The bill of lading", body: "We prepare it from the details you give us, and you check it before the freight is handed over." }
+      - { title: "Pickup arranged", body: "With one of our partner carriers, at your dock, on the day it is ready." }
+      - { title: "Delivered dock to dock", body: "LTL is quoted business to business, dock to dock. Tell us when you ask for a price if either end needs a liftgate, an appointment or inside delivery, so the quote includes it." }
+      - { title: "Tracked", body: "Tracking links by email, and a person to call if it is held up." }
+
+  - id: needs
+    kind: list-columns
+    headline: "What we need to price it"
+    items:
+      - { title: "Picking up from", body: "City and state, or a ZIP code." }
+      - { title: "Delivering to", body: "City and state, or a ZIP code." }
+      - { title: "Ready date", body: "The first day it can be picked up." }
+      - { title: "Freight type", body: "What it is, and its class if you know it." }
+      - { title: "Weight", body: "Total, in pounds." }
+      - { title: "Pallets", body: "How many, and their size. [To be confirmed whether this is asked on the form]", placeholder: true }
+      - { title: "Phone", body: "We call or text back on it." }
+
+  - id: close
+    kind: band
+    headline: "A few pallets, handled like a full load."
+    lede: "Send the details for a price, or call {site.phone}."
+    cta: quote

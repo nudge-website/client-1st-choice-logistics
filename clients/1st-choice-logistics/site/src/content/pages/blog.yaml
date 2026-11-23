@@ -1,0 +1,38 @@
+# Blog: the old posts kept as a dated archive (brief, R-05). The TIA post
+# (2021-06-05) and the SmartWay post (2021-05-26) are dropped at the client's
+# request and redirect here. Titles and dates from the crawl of 2026-11-12
+# (each post's published_time). Each item: title, the date it was published
+# (label), and the post's new address under /blog/, keeping its old slug so
+# the redirect is one line. Post bodies are archived as published, minus any
+# minority owned wording and any dash, by build from the crawl.
+title: "Blog Archive | 1st Choice Logistics"
+description: "Articles from 1st Choice Logistics, 2020 to 2022: choosing a freight broker, preventing cargo damage, delivery costs and road safety."
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "From the blog, 2020 to 2022"
+    lede: "Our earlier articles, kept as they were published and dated, for anyone who still finds them useful."
+
+  - id: list
+    kind: archive
+    items:
+      - { title: "Break Safety Week to start August 21st", label: "August 16, 2022", href: "/blog/break-safety-week-to-start-august-21st/" }
+      - { title: "The 2022 Operation Safe Driver Week", label: "July 4, 2022", href: "/blog/2022-operation-safe-driver-week/" }
+      - { title: "Starting next week: The CVSA 2022 International Roadcheck", label: "May 9, 2022", href: "/blog/cvsa-2022-roadcheck/" }
+      - { title: "FCL is Women's Business Enterprise National Council Certified", label: "March 1, 2022", href: "/blog/wbenc-certified/" }
+      - { title: "How to Choose a Freight Broker, Part IV: Communication", label: "February 22, 2022", href: "/blog/how-to-choose-communication/" }
+      - { title: "Resources on the New Entry Level Driver Training Provider Regulations", label: "January 31, 2022", href: "/blog/new-eldt-regulations/" }
+      - { title: "How to Choose a Freight Broker, Part III: Transparency", label: "January 25, 2022", href: "/blog/how-to-choose-a-freight-broker-transparency/" }
+      - { title: "Happy New Year!", label: "January 1, 2022", href: "/blog/happy-new-year/" }
+      - { title: "How to Choose a Freight Broker, Part II: Customer Service", label: "December 15, 2021", href: "/blog/how-to-choose-a-freight-broker-part-ii-customer-service/" }
+      - { title: "How to Choose a Freight Broker, Part I: Partner Networks", label: "November 17, 2021", href: "/blog/logistics-partner-networks/" }
+      - { title: "3 Ways to Streamline Your Logistic Services", label: "September 21, 2021", href: "/blog/3-ways-to-streamline-your-logistic-services/" }
+      - { title: "4 Ways to Prevent Cargo Damage", label: "August 17, 2021", href: "/blog/4-ways-to-prevent-cargo-damage/" }
+      - { title: "4 Factors Affecting the Price of Delivery", label: "July 20, 2021", href: "/blog/4-factors-affecting-the-price-of-delivery/" }
+      - { title: "5 Strategies to Recover Time and Costs Caused by Global Shipping Disruptions", label: "March 31, 2021", href: "/blog/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/" }
+      - { title: "The Best Practices to Prevent Cargo Damage", label: "November 17, 2020", href: "/blog/the-best-practices-to-prevent-cargo-damage/" }
+      - { title: "How Logistics Can Benefit Supply Chains", label: "October 27, 2020", href: "/blog/how-logistics-can-benefit-supply-chains/" }
+      - { title: "Marketing Your Logistics Business Online", label: "September 30, 2020", href: "/blog/marketing-your-logistics-business-online/" }
+      - { title: "Logistics Insights: Ways to Streamline Your Delivery Service", label: "July 21, 2020", href: "/blog/logistics-insights-ways-to-streamline-your-delivery-service/" }
+    note: "These articles are kept as an archive and are not updated. For anything current, call {site.phone}."

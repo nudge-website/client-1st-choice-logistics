@@ -1,0 +1,68 @@
+# Privacy notice. The brief asks for their privacy text restored from the
+# archive. The live /privacy-notice/ is hijacked and no archived copy of the
+# original text was captured in the crawl, so this is an interim notice that
+# describes what the new site actually does (the quote form, Google Analytics,
+# the hosting) in the same terms as their Do Not Sell page. It is marked
+# placeholder until the client's own text is recovered or this one approved.
+title: "Privacy Notice | 1st Choice Logistics"
+description: "How 1st Choice Logistics collects, uses and protects the information you send through this website, and how to reach us about it."
+nav_key: privacy
+sections:
+  - id: head
+    kind: header
+    headline: "Privacy Notice"
+    lede: "[Interim notice. The client's own privacy text is to be restored from their records, or this version approved.]"
+    placeholder: true
+
+  - id: body
+    kind: prose
+    placeholder: true
+    body:
+      - "This notice explains what information FCL LLC dba 1st Choice Logistics (\"1st Choice Logistics\", \"we\") collects through this website, what we do with it, and the choices you have."
+
+  - id: collect
+    kind: prose
+    headline: "What we collect"
+    list:
+      - "What you type into the quote form: where the freight is picked up and delivered, the ready date, the freight type and weight, your phone number, and, if you choose to give them, your name, company, email address and any notes."
+      - "What you tell us when you call, text or email us."
+      - "How the site is used: pages visited, the device and browser, and roughly where the visit came from, counted by Google Analytics and by our hosting provider."
+
+  - id: use
+    kind: prose
+    headline: "How we use it"
+    list:
+      - "To price and arrange the shipment you asked about, and to contact you about it by phone, text or email."
+      - "To share the shipment details a carrier needs to move your freight, and nothing more."
+      - "To understand which pages help people get a quote, so we can improve the site."
+      - "To meet legal, tax and accounting requirements."
+    note: "We do not sell your personal information."
+
+  - id: share
+    kind: prose
+    headline: "Who we share it with"
+    list:
+      - "Carriers in our network, for the shipments you book with us."
+      - "Service providers who run this website, its form and its analytics for us, under confidentiality and security obligations."
+      - "Authorities, when the law requires it."
+      - "A buyer or successor, if the business is sold or merged."
+    link: { href: "/do-not-sell/", label: "Do not sell or share my personal information", key: do-not-sell }
+
+  - id: keep
+    kind: prose
+    headline: "How long we keep it and how we protect it"
+    body:
+      - "We keep quote requests and shipment records for as long as we need them to serve you and to meet our legal obligations. Files are stored only in approved systems, and access is limited to the people who need it."
+
+  - id: rights
+    kind: prose
+    headline: "Your choices"
+    body:
+      - "You can ask what information we hold about you, ask us to correct it, or ask us to delete it where the law allows. California residents have further rights, explained on our Do Not Sell or Share page."
+      - "To make a request, email {site.email} or call {site.phone}. Include your full name and the contact details you used with us."
+
+  - id: updates
+    kind: prose
+    headline: "Changes to this notice"
+    body:
+      - "If we change how we handle personal information, we will update this page."

@@ -1,0 +1,42 @@
+# About: Destiny, a women-owned company, why customers stay. WBENC only (no
+# SmartWay, TIA or minority owned, at the client's request). The 98.5% and the
+# 50 years stay off (rule 4). No portrait until the client sends one; never a
+# stock face. Her story beyond the facts on record is a bracketed slot.
+# The quotes section prints all three reviews (reviews/*.yaml), permission
+# pending (brief.proof).
+title: "About 1st Choice Logistics, a Women-Owned Freight Broker"
+description: "Owned and run by Destiny Jimenez, WBENC certified, in Henderson, Nevada. A freight broker that acts as your shipping department. Get a free quote."
+nav_key: about
+sections:
+  - id: head
+    kind: header
+    headline: "A women-owned freight broker, run by the person who answers."
+    lede: "1st Choice Logistics is owned and run by {facts.owner}, from {site.place}."
+    cta: quote
+
+  - id: story
+    kind: statement
+    headline: "We act as your shipping department."
+    body:
+      - "Our customers are people who know freight. They keep one or two transport vendors, and they stay with the ones who pick up the phone."
+      - "So that is the job. We arrange the carrier, watch the load and answer when you call or text. When the plan changes at the last minute, the change is made on that call."
+      - "[Destiny's own account of how the business started and why, to be confirmed with her]"
+    placeholder: true
+
+  - id: wbenc
+    kind: facts
+    headline: "Who we are"
+    items:
+      - { title: "Women-owned, WBENC certified", body: "Certified by the Women's Business Enterprise National Council. Owned and run by {facts.owner}, CEO and COO." }
+      - { title: "A broker, by design", body: "We do not run trucks. We choose the carrier for each load from our network, so the equipment fits the freight." }
+      - { title: "Selective, on purpose", body: "We take on the customers we can look after properly, and we keep them by answering when they call." }
+
+  - id: quotes
+    kind: quotes
+    headline: "In our customers' words"
+
+  - id: close
+    kind: band
+    headline: "Tell us what you need moved."
+    lede: "Origin, destination, the day it is ready and what it is. A person comes back to you with a price."
+    cta: quote

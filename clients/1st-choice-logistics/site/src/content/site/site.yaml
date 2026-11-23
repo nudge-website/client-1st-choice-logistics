@@ -13,15 +13,31 @@ actions:
   - { key: quote, label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: call, label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now" }
 nav:
-  - { href: "/", label: "Home", key: home }
+  - { href: "/services/", label: "Services", key: services }
   - { href: "/millwork/", label: "Millwork and projects", key: millwork }
+  - { href: "/partners/", label: "For 3PLs", key: partners }
+  - { href: "/about/", label: "About", key: about }
+  - { href: "/documents/", label: "Documents", key: documents }
 footer:
   line: "Freight brokerage for expedited, truckload and flatbed loads, from Henderson, Nevada. We arrange every load through our carrier network and stay on it until it is delivered."
   pages:
-    - { href: "/", label: "Home", key: home }
+    - { href: "/services/", label: "Services", key: services }
+    - { href: "/expedited/", label: "Expedited and hot shot", key: expedited }
+    - { href: "/full-truckload/", label: "Full truckload", key: full-truckload }
+    - { href: "/flatbed-heavy-haul/", label: "Flatbed and heavy haul", key: flatbed-heavy-haul }
+    - { href: "/ltl/", label: "LTL", key: ltl }
+    - { href: "/intermodal/", label: "Intermodal", key: intermodal }
+    - { href: "/trade-shows/", label: "Trade shows", key: trade-shows }
     - { href: "/millwork/", label: "Millwork and projects", key: millwork }
-    - { href: "/quote/", label: "Get a Free Quote", key: quote }
-  fine: "Women-owned business, WBENC certified."
+    - { href: "/partners/", label: "For 3PLs and forwarders", key: partners }
+    - { href: "/industries/", label: "Industries", key: industries }
+    - { href: "/about/", label: "About", key: about }
+    - { href: "/documents/", label: "Documents", key: documents }
+    - { href: "/blog/", label: "Blog archive", key: blog }
+    - { href: "/terms/", label: "Terms and conditions", key: terms }
+    - { href: "/privacy/", label: "Privacy notice", key: privacy }
+    - { href: "/do-not-sell/", label: "Do not sell or share my personal information", key: do-not-sell }
+  fine: "Women-owned business, WBENC certified. FCL LLC dba 1st Choice Logistics."
 forms:
   sent: "Thank you. Your request is with us, and a person will come back to you with a price."
   failed: "That did not send. Please call 702-946-3700 and we will take the details by phone."

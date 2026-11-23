@@ -1,0 +1,54 @@
+# Do not sell or share my personal information: the client's current text,
+# from their live page as crawled on 2026-11-12, unchanged except that the
+# heading's en dash is gone (rule 2) and the lists are items.
+title: "Do Not Sell or Share My Personal Information | 1st Choice"
+description: "How California residents can opt out of the sale or sharing of their personal information with 1st Choice Logistics, by email or by phone."
+nav_key: do-not-sell
+sections:
+  - id: head
+    kind: header
+    headline: "Do Not Sell or Share My Personal Information"
+
+  - id: body
+    kind: prose
+    body:
+      - "1st Choice Logistics respects your privacy. We do not sell your personal information for money. Some limited information may be shared with service providers (such as analytics tools or advertising platforms), which may use it for analytics or cross-context behavioral advertising (for example, showing ads across different websites). California residents have the right to opt out of this sharing at any time."
+      - "California law (the California Consumer Privacy Act and California Privacy Rights Act) gives California residents the right to opt out of the sale or sharing of their personal information. This page explains those rights and how you can exercise them."
+
+  - id: rights
+    kind: prose
+    headline: "Your Rights"
+    lede: "If you are a California resident, you have the right to:"
+    list:
+      - "Know whether your personal information is being sold or shared."
+      - "Opt out of the sale or sharing of your personal information at any time."
+      - "Request confirmation regarding how your data is collected, used, and whether it is sold or shared."
+    note: "We will not discriminate against you for exercising these rights."
+
+  - id: use
+    kind: prose
+    headline: "How We Use and Protect Information"
+    lede: "We may share your information only in these limited circumstances:"
+    list:
+      - "Service providers who support our business operations under confidentiality and security obligations."
+      - "Legal or regulatory requirements when required by law."
+      - "Business transfers if we are involved in a merger, acquisition, or sale of assets."
+      - "With your consent for any other specific purpose."
+    body:
+      - "We apply strict safeguards: credentials and files are stored only in approved systems, access is limited to authorized personnel, and access rights are removed when roles change."
+      - "Some analytics and advertising platforms may use activity data to deliver targeted advertising across websites. California residents can opt out of this sharing."
+
+  - id: opt-out
+    kind: prose
+    headline: "How to Opt Out"
+    lede: "While we do not sell personal information for money, you may submit a request to opt out of the sharing of your information for analytics or advertising purposes, or to ensure your preferences are recorded. Contact us:"
+    list:
+      - "By email: {site.email}"
+      - "By phone: {site.phone}"
+    note: "Include your full name and the contact information you used with us (such as your email address)."
+
+  - id: updates
+    kind: prose
+    headline: "Updates"
+    body:
+      - "If our practices change, we will update this page and provide notice before selling or sharing any personal information."

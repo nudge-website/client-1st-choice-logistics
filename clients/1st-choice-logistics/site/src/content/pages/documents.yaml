@@ -1,0 +1,38 @@
+# Documents: the four PDFs customers already download (brief must_not_change).
+# Only the truck guide's address was found on the live page
+# (/wp-content/themes/firstchoicel/pdf/FCL-Truck-Guide.pdf); build copies the
+# four files into public/documents/ and keeps these names. The other three
+# file names are to be confirmed when the files are collected.
+title: "Shipping Documents and Forms | 1st Choice Logistics"
+description: "Download the truck size guide, credit application, bill of lading and loss and damage claim form from 1st Choice Logistics, Henderson, Nevada."
+nav_key: documents
+sections:
+  - id: head
+    kind: header
+    headline: "The forms you need, in one place."
+    lede: "Download, fill in and email them to {site.email}, or call {site.phone} if you would rather we walk you through one."
+
+  - id: files
+    kind: documents
+    items:
+      - { title: "Truck size guide", body: "Which truck or trailer your freight fits, with door openings and how many pallets each one holds.", href: "/documents/FCL-Truck-Guide.pdf", label: "Download the truck size guide (PDF)" }
+      - { title: "Credit application", body: "Fill it in once to open an account. Loads after that are invoiced on the terms it sets.", href: "/documents/FCL-Credit-Application.pdf", label: "Download the credit application (PDF)" }
+      - { title: "Bill of lading", body: "For shippers who prepare their own. Check every line before the freight is handed over.", href: "/documents/FCL-Bill-of-Lading.pdf", label: "Download the bill of lading (PDF)" }
+      - { title: "Loss and damage claim form", body: "Note any damage on the delivery receipt when the load arrives, then send this form. Damage found after unpacking has a short reporting window, set out in our terms.", href: "/documents/FCL-Damage-Claim.pdf", label: "Download the claim form (PDF)" }
+    images:
+      - src: ../../assets/1-truck-guide-thumbnail-1200x.jpg
+        alt: "The first page of the 1st Choice Logistics truck size guide, showing trucks from a sprinter van to a 53 foot tractor trailer."
+      - src: ../../assets/2-credit-app-thumbnail-1200x.jpg
+        alt: "The first page of the 1st Choice Logistics credit application."
+      - src: ../../assets/3-bill-of-lading-thumbnail-1200x.jpg
+        alt: "The first page of the 1st Choice Logistics bill of lading."
+      - src: ../../assets/4-damage-claim-thumbnail-1200x.jpg
+        alt: "The first page of the 1st Choice Logistics loss and damage claim form."
+    note: "Rates, claims and payment are governed by our terms and conditions."
+    link: { href: "/terms/", label: "Terms and conditions", key: terms }
+
+  - id: close
+    kind: band
+    headline: "Ready to book a load?"
+    lede: "Send the details for a price, or call {site.phone}."
+    cta: quote

@@ -2,13 +2,13 @@
 # origin, destination, ready date, freight type, weight, phone (check
 # criterion "one quote form ... asking for origin, destination, ready date,
 # freight type and a phone number").
-title: "Get a Free Freight Quote, Henderson NV | 1st Choice Logistics"
+title: "Get a Free Freight Quote | 1st Choice Logistics"
 description: "Request a freight quote for expedited, truckload, flatbed, LTL or millwork project loads. Or call 702-946-3700 and talk to a person."
 nav_key: quote
 sections:
   - id: head
     kind: header
-    headline: "A price for your load, from a person who will answer when you call."
+    headline: "A price for your load, from a person who answers."
     lede: "Tell us what you need moved and we will come back with a price."
 
   - id: form
