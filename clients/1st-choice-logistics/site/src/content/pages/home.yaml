@@ -8,7 +8,7 @@ nav_key: home
 sections:
   - id: hero
     kind: image-first
-    headline: "Freight broker in Henderson, Nevada"
+    headline: "Your trusted freight broker in Henderson, Nevada"
     lede: "One call or text to a person who knows your freight, and your load
       handled to the job site."
     cta: quote

@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "b5a7470d397d"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "fd77b5524f33"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -31,7 +31,7 @@ meta_title: Freight Broker in Henderson, NV | 1st Choice Logistics
 meta_description: Women-owned freight broker in Henderson, Nevada for expedited, hot shot, truckload, flatbed and millwork project loads. One call or text to a person.
 
 ### Section 1: hero (image-first)
-headline: Freight broker in Henderson, Nevada
+headline: Your trusted freight broker in Henderson, Nevada
 subtext: One call or text to a person who knows your freight, and your load handled to the job site.
 image: truck-sunset-resized.jpg
 alt: A tractor trailer at rest in low evening light, its headlamps on.
