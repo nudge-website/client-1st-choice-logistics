@@ -16,7 +16,7 @@ sections:
 
   - id: story
     kind: statement
-    headline: "We act as your shipping department."
+    headline: "What we do"
     body:
       - "Our customers are people who know freight. They keep one or two transport vendors, and they stay with the ones who pick up the phone."
       - "So that is the job. We arrange the carrier, watch the load and answer when you call or text. When the plan changes at the last minute, the change is made on that call."
@@ -33,10 +33,10 @@ sections:
 
   - id: quotes
     kind: quotes
-    headline: "In our customers' words"
+    headline: "Customer reviews"
 
   - id: close
     kind: band
-    headline: "Tell us what you need moved."
+    headline: "Get a freight quote"
     lede: "Origin, destination, the day it is ready and what it is. A person comes back to you with a price."
     cta: quote

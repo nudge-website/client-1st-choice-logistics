@@ -18,7 +18,7 @@ sections:
 
   - id: protect
     kind: list-columns
-    headline: "What we protect"
+    headline: "How your millwork is protected"
     lede: "Finished work cannot be fixed on site. Every load is arranged so it arrives as it left the shop."
     placeholder: true
     items:
@@ -29,7 +29,7 @@ sections:
 
   - id: schedule
     kind: timeline
-    headline: "Scheduled to the site, not to the truck."
+    headline: "How delivery is scheduled"
     lede: "Job sites change their minds. We plan around that."
     items:
       - { title: "The site date comes first", body: "We start from the day the site can take delivery and work back to the pickup." }
@@ -44,7 +44,7 @@ sections:
 
   - id: lanes
     kind: board
-    headline: "Lanes we have run for projects"
+    headline: "Routes we have shipped"
     lede: "Pick a lane to start a quote with it filled in."
     items:
       - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
@@ -60,7 +60,7 @@ sections:
 
   - id: equipment
     kind: strip
-    headline: "Equipment we arrange"
+    headline: "Trailer types"
     items:
       - { title: "Dry van", body: "48 or 53 foot" }
       - { title: "Flatbed", body: "Full or partial" }
@@ -76,6 +76,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "Tell us the job site and the day it is ready."
+    headline: "Get a millwork delivery quote"
     lede: "Origin, destination, the ready date and what is going. A person comes back to you with a price."
     cta: quote

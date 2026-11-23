@@ -16,7 +16,7 @@ sections:
 
   - id: how
     kind: statement
-    headline: "We are a freight broker, and one person stays on your load."
+    headline: "How we work"
     items:
       - { title: "The right carrier", icon: "ph:truck-trailer", body: "We match each load with the right carrier from our network, then stay on it from pickup to delivery." }
       - { title: "One person, call or text", icon: "ph:phone-call", body: "Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call." }
@@ -24,7 +24,7 @@ sections:
 
   - id: services
     kind: index
-    headline: "What we arrange"
+    headline: "Our freight services"
     lede: "Tell us what you need moved and we will come back with a price."
     image:
       src: ../../assets/sprinter-grass-crop1.jpg
@@ -40,7 +40,7 @@ sections:
 
   - id: millwork
     kind: split
-    headline: "Finished millwork, to the job site on the day it is ready."
+    headline: "Millwork and project delivery"
     lede: "Cabinetry, panels and fixtures, blanket wrapped and strapped, arranged around the contractor's schedule rather than the truck's."
     link: { href: "/millwork/", label: "Millwork and project deliveries" }
     image:
@@ -51,7 +51,7 @@ sections:
 
   - id: lanes
     kind: board
-    headline: "Project lanes we have run"
+    headline: "Routes we have shipped"
     lede: "Pick a lane to start a quote with it filled in."
     items:
       - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
@@ -67,7 +67,7 @@ sections:
 
   - id: trust
     kind: facts
-    headline: "Why customers keep us"
+    headline: "Why choose us"
     items:
       - { title: "Women-owned, WBENC certified", icon: "ph:seal-check", body: "Owned and run by {facts.owner}, and certified by the Women's Business Enterprise National Council." }
       - { title: "Your shipping department", icon: "ph:package", body: "We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery." }
@@ -75,7 +75,7 @@ sections:
 
   - id: close
     kind: band
-    headline: "Tell us what you need moved."
+    headline: "Get a freight quote"
     lede: "Origin, destination, the day it is ready and what it is. We come back with a price."
     cta: quote
     image:

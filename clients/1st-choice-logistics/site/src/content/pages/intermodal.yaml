@@ -12,7 +12,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "Door to door, with rail in the middle"
+    headline: "How intermodal works"
     items:
       - { title: "Picked up by truck", body: "From your dock to the rail ramp, by a carrier from our network." }
       - { title: "The long leg by rail", body: "Slower than a truck over the same distance, and usually cheaper. Worth it when the date has room." }
@@ -21,7 +21,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or a ZIP code." }

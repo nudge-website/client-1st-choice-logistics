@@ -14,7 +14,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "How an LTL load is arranged"
+    headline: "How it works"
     items:
       - { title: "The bill of lading", body: "We prepare it from the details you give us, and you check it before the freight is handed over." }
       - { title: "Pickup arranged", body: "With one of our partner carriers, at your dock, on the day it is ready." }
@@ -23,7 +23,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or a ZIP code." }
@@ -35,6 +35,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "A few pallets, handled like a full load."
+    headline: "Get an LTL quote"
     lede: "Send the details for a price, or call {site.phone}."
     cta: quote

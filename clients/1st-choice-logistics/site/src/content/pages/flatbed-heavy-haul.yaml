@@ -18,7 +18,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "Oversize is planned before it moves"
+    headline: "How oversize loads are planned"
     items:
       - { title: "Dimensions first", body: "Length, width, height and weight decide the deck, the route and whether the load needs permits." }
       - { title: "The deck matched to the load", body: "A carrier from our network who runs the equipment it needs, and knows how to secure it." }
@@ -28,7 +28,7 @@ sections:
 
   - id: equipment
     kind: strip
-    headline: "Equipment we arrange"
+    headline: "Trailer types"
     items:
       - { title: "Flatbed", body: "Open deck, full load" }
       - { title: "Step deck", body: "For taller pieces" }
@@ -38,7 +38,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or the site address." }
@@ -50,6 +50,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "Send the dimensions. We will find the deck."
+    headline: "Get a flatbed or heavy haul quote"
     lede: "A person comes back to you with a price, or call {site.phone} and talk it through."
     cta: quote

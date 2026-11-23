@@ -13,7 +13,7 @@ sections:
 
   - id: list
     kind: index
-    headline: "What we arrange"
+    headline: "Our freight services"
     lede: "If your load does not fit one of these, call and describe it. Most things can be moved."
     items:
       - { title: "Expedited and hot shot", body: "Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/" }
@@ -26,7 +26,7 @@ sections:
 
   - id: millwork
     kind: split
-    headline: "Moving finished millwork to a job site?"
+    headline: "Millwork and project delivery"
     lede: "Cabinetry, panels and fixtures to high end builds, scheduled to the day the site can take them."
     link: { href: "/millwork/", label: "Millwork and project deliveries" }
     image:
@@ -38,7 +38,7 @@ sections:
 
   - id: close
     kind: band
-    headline: "Tell us what you need moved."
+    headline: "Get a freight quote"
     lede: "Origin, destination, the day it is ready and what it is. A person comes back to you with a price."
     cta: quote
     image:

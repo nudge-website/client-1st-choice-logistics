@@ -15,7 +15,7 @@ sections:
 
   - id: list
     kind: index
-    headline: "Who we work with"
+    headline: "Industries we serve"
     items:
       - { title: "Millwork, cabinetry and fixtures", body: "Finished pieces to high end job sites, scheduled to the day the site is ready.", href: "/millwork/" }
       - { title: "Trade show exhibits", body: "Crates and displays to the venue in your slot, and home after the show.", href: "/trade-shows/" }
@@ -25,7 +25,7 @@ sections:
 
   - id: lanes
     kind: board
-    headline: "Project lanes we have run"
+    headline: "Routes we have shipped"
     lede: "Pick a lane to start a quote with it filled in."
     items:
       - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
@@ -41,7 +41,7 @@ sections:
 
   - id: close
     kind: band
-    headline: "Whatever the trade, tell us what you need moved."
+    headline: "Get a freight quote"
     lede: "Origin, destination, the day it is ready and what it is. A person comes back to you with a price."
     cta: quote
     image:

@@ -17,7 +17,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "How a hot load is handled"
+    headline: "How it works"
     lede: "Urgent freight goes wrong in the gaps between people. There is one person on yours."
     items:
       - { title: "You call or text", body: "Tell us where it is, where it has to be and by when. If it is urgent, call {site.phone} and talk it through." }
@@ -27,7 +27,7 @@ sections:
 
   - id: equipment
     kind: strip
-    headline: "Equipment we arrange"
+    headline: "Vehicle types"
     items:
       - { title: "Cargo van", body: "Small, urgent loads" }
       - { title: "Straight truck", body: "Pallets that fill a van" }
@@ -36,7 +36,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or the full address." }
@@ -47,6 +47,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "Tell us what has to move, and by when."
+    headline: "Get an expedited freight quote"
     lede: "Send the details for a price, or call {site.phone} and a person picks up."
     cta: quote

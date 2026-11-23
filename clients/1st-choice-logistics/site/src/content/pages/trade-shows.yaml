@@ -15,7 +15,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "Planned around the venue"
+    headline: "How it works"
     items:
       - { title: "The venue's schedule first", body: "Shows give each exhibitor a time to deliver. We plan the pickup back from that slot." }
       - { title: "Carriers who know how a venue runs", body: "Matched from our network for experience with marshalling yards, check in and show floor deliveries." }
@@ -28,7 +28,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "Your warehouse or the exhibit house." }
       - { title: "Delivering to", body: "The venue, or its advance warehouse." }
@@ -40,6 +40,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "Tell us the show and your slot."
+    headline: "Get a trade show freight quote"
     lede: "A person comes back to you with a price, or call {site.phone}."
     cta: quote

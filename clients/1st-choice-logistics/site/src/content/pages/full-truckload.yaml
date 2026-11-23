@@ -15,7 +15,7 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "From one call to a signed delivery"
+    headline: "How it works"
     items:
       - { title: "You tell us the load", body: "Origin, destination, the ready date, what it is and roughly what it weighs." }
       - { title: "We match a carrier", body: "From our network, chosen for the lane, the date and the trailer the load needs." }
@@ -24,7 +24,7 @@ sections:
 
   - id: equipment
     kind: strip
-    headline: "Trailers we arrange"
+    headline: "Trailer types"
     items:
       - { title: "Dry van", body: "48 foot" }
       - { title: "Dry van", body: "53 foot" }
@@ -33,7 +33,7 @@ sections:
 
   - id: needs
     kind: list-columns
-    headline: "What we need to price it"
+    headline: "What we need for a quote"
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or the full address." }
@@ -44,6 +44,6 @@ sections:
 
   - id: close
     kind: band
-    headline: "A full trailer, a person on the phone."
+    headline: "Get a full truckload quote"
     lede: "Send the lane and the date for a price, or call {site.phone}."
     cta: quote

@@ -38,7 +38,7 @@ sections:
 
   - id: reach
     kind: contact
-    headline: "Rather talk it through?"
+    headline: "Prefer to call?"
     body:
       - "Call and you get a person. Last minute changes are handled the same way."
     cta: call
