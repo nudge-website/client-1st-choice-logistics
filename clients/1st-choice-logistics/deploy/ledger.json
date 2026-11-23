@@ -228,9 +228,9 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "alias": "1st-choice-logistics-staging.vercel.app",
-        "deployment": "dpl_GFFJUc3D64kfyLaQYn5wdv7i4WdK",
-        "hashed": "https://1st-choice-logistics-ivkiun1yt-kushalriqs-projects.vercel.app",
-        "commit": "25ac59cd3b384541a100118e12be060933a3e2ca",
+        "deployment": "dpl_Ap8pPjAmdLYBBUXznHkneAA4mtkc",
+        "hashed": "https://1st-choice-logistics-d43l58vo1-kushalriqs-projects.vercel.app",
+        "commit": "f31b370584e4a2b4df3c474f8e89d5c59dd7092a",
         "state": "READY",
         "target": "staging"
       },
@@ -475,5 +475,5 @@
       ]
     }
   ],
-  "updated": "2026-11-23T12:55:34Z"
+  "updated": "2026-11-23T12:58:09Z"
 }

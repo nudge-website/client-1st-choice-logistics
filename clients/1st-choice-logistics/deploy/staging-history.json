@@ -95,6 +95,15 @@
         "modifications: The About page has a new dark Our values section after Who we are: five",
         "modifications: Removed every 'to be confirmed' placeholder. Ask the client about each:"
       ]
+    },
+    {
+      "at": "2026-11-23T12:58:04Z",
+      "deployment": "dpl_Ap8pPjAmdLYBBUXznHkneAA4mtkc",
+      "url": "https://1st-choice-logistics-d43l58vo1-kushalriqs-projects.vercel.app",
+      "commit": "f31b370584e4a2b4df3c474f8e89d5c59dd7092a",
+      "changes": [
+        "modifications: Every page now has a favicon: their FCL compass-star mark from their own"
+      ]
     }
   ]
 }
