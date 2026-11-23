@@ -261,6 +261,29 @@ const lanes = s.items.map((it) => {
   @media (min-width: 1024px) {
     .lanes__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
   }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     animations, transitions are not visible"): the route and the truck moved
+     only on hover, which a phone never has. On a touch screen each card plays
+     it once as it scrolls in: the route draws, the truck drives it, the two
+     drawings light up. A press sinks the card. */
+  @media (hover: none) {
+    .lane:active { transform: scale(0.98); background: var(--card-hover); }
+  }
+  @media (hover: none) and (prefers-reduced-motion: no-preference) {
+    .lane__draw { transition: clip-path 1300ms var(--ease-out); transition-delay: calc(var(--i, 0) * 120ms + 450ms); }
+    .lane__truck { transition: transform 1300ms var(--ease-out); transition-delay: calc(var(--i, 0) * 120ms + 450ms); }
+    .lane__mark { transition: color 500ms var(--ease-out), transform 500ms var(--ease-out); transition-delay: calc(var(--i, 0) * 120ms + 350ms); }
+    .lane__mark--to { transition-delay: calc(var(--i, 0) * 120ms + 1500ms); }
+    .lanes__list li:global(.is-in) .lane__draw { clip-path: inset(0 0 0 0); }
+    .lanes__list li:global(.is-in) .lane__truck { transform: translateX(calc(100% - 1.25rem)); }
+    .lanes__list li:global(.is-in) .lane__mark { color: var(--hi); }
+    .lanes__list li:global(.is-in) .lane__go { opacity: 1; color: var(--hi); }
+  }
+  @media (max-width: 639px) {
+    .lanes__head { margin-bottom: var(--space-lg); }
+    .lanes__list { gap: 0.75rem; }
+    .lane { padding: 1.25rem 1.25rem 1.125rem; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .lane, .lane__mark, .lane__draw, .lane__truck, .lane__go { transition: none; }
     .lane:hover, .lane:focus-visible { transform: none; }

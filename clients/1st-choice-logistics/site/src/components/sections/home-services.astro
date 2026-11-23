@@ -92,6 +92,26 @@ const { site, s } = Astro.props;
   .svc__b { color: var(--color-muted-foreground); max-width: 52ch; }
   .svc__fig { margin: 0; }
   .svc__img { width: 100%; height: auto; display: block; border-radius: var(--radius-lg); aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 50%; }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak ... the
+     layout and alignments also need fixing"). On a phone the line under each
+     service starts on the title's edge, not under the symbol; the photograph
+     is a landscape crop instead of a tall portrait that filled two screens;
+     and each row slides in from the left with its symbol popping in. */
+  @media (max-width: 899px) {
+    .svc__grid { gap: var(--space-xl); }
+    .svc__row { padding-block: 1.125rem; }
+    .svc__row:has(.svc__ic) .svc__b { padding-left: calc(2.5rem + 0.75rem); }
+    .svc__img { aspect-ratio: 4 / 3; }
+    .svc__t--link:active { color: var(--color-accent); }
+  }
+  @media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+    :global(.js) .svc__row[data-reveal] { transform: translateX(-28px); }
+    :global(.js) .svc__row[data-reveal]:global(.is-in) { transform: none; }
+    :global(.js) .svc__ic { transform: scale(0.5); opacity: 0; transition: transform 550ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 350ms var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms + 250ms); }
+    :global(.js) .svc__row:global(.is-in) .svc__ic { transform: none; opacity: 1; }
+    :global(.js) .svc__arw { transform: translateX(-10px); opacity: 0; transition: transform 500ms var(--ease-out), opacity 400ms var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms + 450ms); }
+    :global(.js) .svc__row:global(.is-in) .svc__arw { transform: none; opacity: 1; }
+  }
   @media (min-width: 900px) {
     .svc__grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; gap: clamp(3rem, 6vw, 6rem); }
     .svc__row { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2rem; align-items: baseline; }

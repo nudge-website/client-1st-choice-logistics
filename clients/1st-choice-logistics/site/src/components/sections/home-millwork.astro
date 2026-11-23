@@ -65,6 +65,22 @@ const { site, s } = Astro.props;
   }
   .mw__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
   .mw__link:hover svg { transform: translateX(4px); }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak ... the
+     layout and alignments also need fixing"). On a phone the offset frame ran
+     past the right margin and was cut by the screen edge; it now sits inside
+     the margins. The photograph opens like a door as it arrives and the frame
+     slides in behind it, on every width. */
+  @media (max-width: 899px) {
+    .mw__frame { margin-right: 0.875rem; margin-bottom: 0.875rem; }
+    .mw__frame::before { inset: 0.875rem -0.875rem -0.875rem 0.875rem; }
+    .mw__img { aspect-ratio: 4 / 3; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js) .mw__img { clip-path: inset(0 100% 0 0 round var(--radius-lg)); transition: clip-path 1100ms var(--ease-out) 150ms; }
+    :global(.js) .mw__frame:global(.is-in) .mw__img { clip-path: inset(0 0 0 0 round var(--radius-lg)); }
+    :global(.js) .mw__frame::before { transform: translate(-1rem, -1rem); opacity: 0; transition: transform 900ms var(--ease-out) 700ms, opacity 600ms var(--ease-out) 700ms; }
+    :global(.js) .mw__frame:global(.is-in)::before { transform: none; opacity: 1; }
+  }
   @media (min-width: 900px) {
     .mw__grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); }
   }

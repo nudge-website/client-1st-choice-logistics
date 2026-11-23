@@ -68,6 +68,13 @@ const { site, s, id } = Astro.props;
   .close__h { font-size: var(--text-display); max-width: 16ch; }
   .close__lede { margin-top: 1.25rem; font-size: 1.125rem; color: #f5f5f4; max-width: 40ch; }
   .close__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+  /* Since 2026-11-23 (operator: "the alignments also need fixing"): on a
+     phone the two buttons wrapped to uneven widths; they stack full width on
+     the headline's edge, as the hero's do. */
+  @media (max-width: 559px) {
+    .close__acts { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .close__acts :global(.act) { width: 100%; justify-content: center; }
+  }
 
   /* Since 2026-11-23 (operator: "no visual elements, cool transitions"): on the
      dark close, a road along the foot of the band and a truck that pulls in

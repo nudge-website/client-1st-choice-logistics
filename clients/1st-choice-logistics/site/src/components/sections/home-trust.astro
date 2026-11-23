@@ -131,6 +131,33 @@ const review = reviews[1]?.data;
     }
     .tr__mark { grid-row: 1 / span 2; }
   }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     animations are not visible"): the accent rule drew only on hover, which a
+     phone never has. On a phone each block is its symbol beside its title, the
+     line beneath on the title's edge, and the rule draws across as the block
+     arrives. */
+  @media (max-width: 799px) {
+    .tr__item {
+      grid-template-columns: 3rem minmax(0, 1fr);
+      column-gap: 1rem;
+      row-gap: 0.375rem;
+      padding: var(--space-md);
+      padding-top: calc(var(--space-md) + 4px);
+    }
+    .tr__icon { grid-row: 1 / span 2; margin-bottom: 0; }
+    .tr__t { grid-column: 2; display: flex; align-items: center; min-height: 3rem; }
+    .tr__b { grid-column: 2; }
+    .tr__quote { padding: var(--space-lg) var(--space-md); }
+    .tr__mark { width: 2.25rem; height: 2.25rem; }
+  }
+  @media (hover: none) and (prefers-reduced-motion: no-preference) {
+    .tr__item::before { transition: clip-path 900ms var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms + 450ms); }
+    .tr__item:global(.is-in)::before { clip-path: inset(0 0 0 0); }
+    :global(.js) .tr__icon { transform: scale(0.6) rotate(-8deg); opacity: 0; transition: transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 400ms var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms + 300ms); }
+    :global(.js) .tr__item:global(.is-in) .tr__icon { transform: none; opacity: 1; }
+    :global(.js) .tr__mark { transform: scale(0.6); opacity: 0; transition: transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1) 350ms, opacity 400ms var(--ease-out) 350ms; }
+    :global(.js) .tr__quote:global(.is-in) .tr__mark { transform: none; opacity: 1; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .tr__item, .tr__item::before { transition: none; }
   }

@@ -151,6 +151,25 @@ const call = site.actions.find((a) => a.key === "call");
     .bar__acts { gap: 0.625rem; }
     .bar__acts :global(.act) { min-height: 2.75rem; padding: 0 1rem; font-size: 0.9375rem; }
   }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     transitions are not visible"): the menu snapped open. It now drops in and
+     its pages follow one after another; the cross turns in as it appears. */
+  @media (prefers-reduced-motion: no-preference) {
+    .bar__menu[open] .bar__panel { animation: bar-drop 340ms var(--ease-out) both; }
+    .bar__menu[open] .bar__panel a { animation: bar-link 460ms var(--ease-out) both; }
+    .bar__menu[open] .bar__panel a:nth-child(2) { animation-delay: 50ms; }
+    .bar__menu[open] .bar__panel a:nth-child(3) { animation-delay: 100ms; }
+    .bar__menu[open] .bar__panel a:nth-child(4) { animation-delay: 150ms; }
+    .bar__menu[open] .bar__panel a:nth-child(5) { animation-delay: 200ms; }
+    .bar__menu[open] .bar__panel a:nth-child(6) { animation-delay: 250ms; }
+    .bar__menu[open] .bar__panel a:nth-child(7) { animation-delay: 300ms; }
+    .bar__menu[open] .bar__ico--close { animation: bar-turn 320ms var(--ease-out) both; }
+    .bar__toggle { transition: transform 160ms var(--ease-out); }
+    .bar__toggle:active { transform: scale(0.92); }
+    @keyframes bar-drop { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
+    @keyframes bar-link { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+    @keyframes bar-turn { from { transform: rotate(-90deg); opacity: 0; } to { transform: none; opacity: 1; } }
+  }
   @media (max-width: 379px) {
     .bar__acts :global(.act) { display: none; }
   }

@@ -134,8 +134,28 @@ a { color: inherit; }
     transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
     transition-delay: calc(var(--i, 0) * 70ms);
   }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     animations, transitions are not visible"): 18px over 700ms is lost on a
+     small screen, so a phone gets a longer travel and a slight scale, with a
+     shorter stagger because its items arrive one at a time in one column. */
+  @media (max-width: 899px) {
+    .js [data-reveal] {
+      transform: translateY(36px) scale(0.97);
+      transition-duration: 850ms;
+      transition-delay: calc(var(--i, 0) * 90ms);
+    }
+  }
   .js [data-reveal].is-in {
     opacity: 1;
     transform: none;
   }
+  /* A touch screen has no hover, so a press answers instead. */
+  @media (hover: none) {
+    .act { transition: transform 160ms var(--ease-out); }
+    .act:active { transform: scale(0.97); }
+  }
+}
+
+@media (hover: none) {
+  a, button, summary { -webkit-tap-highlight-color: transparent; }
 }

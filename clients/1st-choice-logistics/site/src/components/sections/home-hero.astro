@@ -146,5 +146,32 @@ const review = reviews[0]?.data;
     .hero__quote { animation-delay: 420ms; }
     @keyframes settle { from { transform: scale(1.06); opacity: 0.6; } to { transform: none; opacity: 1; } }
     @keyframes rise { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+    @keyframes drift { from { transform: none; } to { transform: scale(1.08) translateX(-2%); } }
+  }
+
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     animations are not visible, the layout and alignments need fixing"). On a
+     phone the copy arrives line by line rather than as one block, the photo
+     keeps a slow drift once it has settled, and the two buttons stack to the
+     full width so their edges line up with the headline's. */
+  @media (max-width: 899px) {
+    .hero__in { gap: var(--space-lg); padding-block: var(--space-lg) var(--space-xl); }
+    .hero__lede { margin-top: 1rem; }
+    .hero__acts { margin-top: var(--space-md); }
+    .hero__quote { padding-block: 0.25rem; }
+  }
+  @media (max-width: 559px) {
+    .hero__acts { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .hero__acts :global(.act) { width: 100%; justify-content: center; }
+  }
+  @media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+    .hero__img { animation: settle 1600ms var(--ease-out) both, drift 18s ease-in-out 1600ms infinite alternate; }
+    .hero__copy { animation: none; }
+    .hero__copy > * { animation: rise 800ms var(--ease-out) both; }
+    .hero__h { animation-delay: 150ms; }
+    .hero__lede { animation-delay: 300ms; }
+    .hero__acts { animation-delay: 450ms; }
+    .hero__note { animation-delay: 600ms; }
+    .hero__quote { animation-delay: 750ms; }
   }
 </style>

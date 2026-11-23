@@ -134,8 +134,52 @@ const { site, s } = Astro.props;
     .how__step:hover .how__node { background: var(--color-accent); color: var(--color-on-accent); }
     .how__node { transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
   }
+  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
+     animations are not visible"): the route drew only on a desktop. On a phone
+     it runs down the left, node to node, and draws as the section arrives;
+     each title sits level with its symbol and the line under it shares the
+     title's left edge, rather than three loose cards. */
+  @media (max-width: 899px) {
+    .how__route { gap: var(--space-lg); }
+    .how__step {
+      grid-template-columns: 3.25rem minmax(0, 1fr);
+      column-gap: 1.125rem;
+      row-gap: 0.25rem;
+      padding: 0;
+      background: transparent;
+      border: 0;
+    }
+    .how__step:hover { transform: none; box-shadow: none; }
+    .how__node { grid-row: 1 / span 2; position: relative; z-index: 2; align-self: start; }
+    .how__t { grid-column: 2; display: flex; align-items: center; min-height: 3.25rem; }
+    .how__b { grid-column: 2; }
+    .how__step:not(:last-child)::before,
+    .how__step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: calc(1.625rem - 1px);
+      top: 3.25rem;
+      bottom: calc(-1 * var(--space-lg));
+      width: 2px;
+      background: repeating-linear-gradient(180deg, var(--color-border) 0 6px, transparent 6px 11px);
+      pointer-events: none;
+    }
+    .how__step:not(:last-child)::after {
+      background: repeating-linear-gradient(180deg, var(--color-accent) 0 6px, transparent 6px 11px);
+      clip-path: inset(0 0 100% 0);
+      transition: clip-path 700ms var(--ease-out);
+      transition-delay: calc(var(--n, 0) * 450ms + 500ms);
+    }
+    .how__route:global(.is-in) .how__step::after { clip-path: inset(0 0 0 0); }
+  }
+  /* The symbols pop in one after the other, on every width. */
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js) .how__node { transform: scale(0.5); opacity: 0; transition: transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 400ms var(--ease-out), background-color 220ms var(--ease-out), color 220ms var(--ease-out); transition-delay: calc(var(--n, 0) * 450ms + 250ms), calc(var(--n, 0) * 450ms + 250ms), 0s, 0s; }
+    :global(.js) .how__route:global(.is-in) .how__node { transform: none; opacity: 1; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .how__route::after { transition: none; clip-path: none; }
+    .how__step::after { transition: none; clip-path: none; }
     .how__step, .how__node { transition: none; }
   }
 </style>

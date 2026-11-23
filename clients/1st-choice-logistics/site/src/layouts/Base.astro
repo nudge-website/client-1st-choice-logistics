@@ -80,7 +80,9 @@ const ld = {
               }
             }
           },
-          { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+          // -14% so a block starts moving once it is properly on screen, not
+          // while its first pixels are still under the phone bar (2026-11-23).
+          { rootMargin: "0px 0px -14% 0px", threshold: 0.06 },
         );
         els.forEach((el) => io.observe(el));
       } else {
