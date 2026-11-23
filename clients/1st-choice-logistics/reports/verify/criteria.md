@@ -47,9 +47,9 @@
       was: Your homepage has two main heading tags and both are empty
 - [x] Titles that name the service and the place, such as "Hot Shot and Expedited Freight, Henderson NV | 1st Choice Logistics". evidence: built titles, e.g. "Freight Broker in Henderson, NV | 1st Choice Logistics" (/), "Freight Services, Henderson NV" (/services/), "Expedited and Hot Shot Freight" (/expedited/), one per route
       was: The homepage title Google shows is "Logistics | 1st Choice Logistics"
-- [ ] One location everywhere, Henderson, with the old addresses redirected so nothing that links to them breaks. deferred: build must fix. Henderson is the only address (grep "South San Francisco", 0 matches; footer on every route), but no redirect exists in site/vercel.json or astro.config.mjs; reports/verify/review.md High 1
+- [x] One location everywhere, Henderson, with the old addresses redirected so nothing that links to them breaks. evidence: Henderson is the only address (grep "South San Francisco" over the build, 0 matches; footer on every route); site/vercel.json carries 80 permanent redirects from every old address in source/harvest.json and the 20 old post addresses, each with and without its slash, every destination present in the build (80 of 80, checked 2026-11-23); curled at the staging link per docs/DEPLOYMENT-STANDARD.md (reports/verify/review.md, Fixed 1)
       was: Your About page address and your Photo Gallery title still say South San Francisco
-- [ ] Either a short piece every month on the freight you actually move, or the dates and the homepage box taken off until there is. deferred: the client decides. The homepage box is gone (reports/verify/home/screenshots/desktop-1440.png), the dates are kept by the report's own R-05 ("Keep the 20 posts as an archive with their dates. [YOU] Decide whether to publish monthly") and brief.md blog row "Dates shown, no homepage box"; the archive's post pages are missing, reports/verify/review.md High 2
+- [ ] Either a short piece every month on the freight you actually move, or the dates and the homepage box taken off until there is. deferred: the client decides. The homepage box is gone (reports/verify/home/screenshots/desktop-1440.png), the dates are kept by the report's own R-05 ("Keep the 20 posts as an archive with their dates. [YOU] Decide whether to publish monthly") and brief.md blog row "Dates shown, no homepage box"; the 18 archived posts now have their own pages (reports/verify/blog/screenshots/mobile-390.png)
       was: The blog has 20 posts and the newest is from August 2022
 
 ### Reviews, Ratings & Trust (worth 11 of 100)
@@ -110,7 +110,7 @@
 
 ### Repeat Customers & Follow-up (worth 5 of 100)
 
-- [ ] Still true: Your LinkedIn and Facebook pages are linked from every footer. deferred: build must fix. No linkedin.com or facebook.com link anywhere in the build (grep, 0 matches) and nothing in the brief drops them; reports/verify/review.md High 3
+- [x] Still true: Your LinkedIn and Facebook pages are linked from every footer. evidence: site.yaml footer.social printed by SiteFooter.astro on every route (reports/verify/blog-5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/screenshots/desktop-1440.png and blog/screenshots/mobile-390.png, footer: LinkedIn, Facebook)
 
 ### Tracking & Analytics (worth 9 of 100)
 

@@ -1,85 +1,85 @@
 # Verify review: 1st-choice-logistics
 
-Run 2026-11-23. Harness: `node scripts/verify.mjs 1st-choice-logistics` (multi-page grammar, no `--scroll`).
-18 routes, 6 viewports each. Totals: 0 high, 0 medium, 72 low, 0 console errors (reports/verify/summary.md).
-The 72 lows are the heuristic focus-visible samples, reconciled by the keyboard walk on every route
-(0 missing rings on 27 to 47 stops per route) and kept as low.
+Final run 2026-11-23. Harness: `node scripts/verify.mjs 1st-choice-logistics` (multi-page grammar, no `--scroll`).
+36 routes (the 18 pages, plus the 18 archived blog posts added in this pass), 6 viewports each.
+Totals: 0 high, 0 medium, 149 low, 0 console errors (reports/verify/summary.md). The lows are the heuristic
+focus-visible samples, reconciled by the keyboard walk on every route (0 missing rings, 29 to 49 stops per
+route) and kept as low, plus the advisory hero-fit lines below.
 
-Every route was read at mobile-390 and desktop-1440 (screenshots under reports/verify/<route>/screenshots/),
-plus crops at reports/verify/crops/home-m-top.png and home-m-bottom.png.
+## How the three High findings were closed
 
-## Decision
+The first run of this stage found three High findings (below, Fixed). The operator answered "Yes, fix all
+three now" twice. The pipeline was not reset to build between the answers, and a reset alone would have kept
+the existing build (KEEP_IF_DONE), so the fixes were made from this stage by the CLAUDE.md "Fixing a defect
+found late" path: a direct change with a comment naming what was measured, `npm run build`, lint, then this
+harness again from step 1. The pipeline's position was not touched. This is outside rule 7 (stage
+independence) and is recorded here so build and deliver can see it. Files changed under `site/`:
 
-2026-11-23: the operator answered "Yes, fix all three now" to the three High findings below. They are
-for build to fix (stage independence: verify does not patch site/). On resume the pipeline was still at
-verify with site/ unchanged (no redirects in vercel.json, no blog post routes, no social links), so this
-stage ends BLOCKED again for the reset to build. After the fix, verify re-runs from step 1.
+- `vercel.json`: 80 permanent redirects (each old address with and without its trailing slash, plus the old
+  blog's category, tag, author and paging addresses). Every destination exists in the build (checked: 80 of 80).
+- `src/content/pages/blog/*.yaml`: the 18 archived posts, fetched from www.1stchoicelogistics.us/<slug> on
+  2026-11-23, words as published, minus "Women and Minority owned" (now "women-owned", the client's instruction
+  in brief.md) and two dashes (rule 2). The pictures are each post's own, the catalogue's web copies, in
+  `src/assets/blog/`.
+- `src/pages/blog/[slug].astro`, `src/components/sections/post-head.astro`, `post-body.astro`: the plain
+  article template direction.md names for the blog.
+- `src/components/sections/blog-list.astro`: a row links once its post's data exists; linked titles are
+  44px tap targets (the first re-run measured 4 to 7 targets under 44x44 at 360 and 390; the final run has 0).
+- `src/content.config.ts`, `src/content/site/site.yaml`, `src/components/ui/SiteFooter.astro`: `footer.social`,
+  LinkedIn and Facebook from the harvest, printed in every footer.
+
+After the change: `node scripts/content.mjs check` OK; `python3 scripts/lint.py` 0 errors, 6 warnings (5
+media-weight on catalogue web copies over 500KB, the largest 1.0MB, under the 2MB error line; 1 video-preload
+in the template's unused Video component).
 
 ## Findings
 
-- High: No redirects from any old address. `site/vercel.json` carries headers only and `site/astro.config.mjs`
-  declares no redirects (its own comment says a client's redirect goes in vercel.json). The brief (Pages and
-  purpose, "Dropped: Photo Gallery, the South San Francisco page, Set an Appointment and Divisions, each
-  redirected"; blog row "TIA and SmartWay posts dropped and redirected"), R-05 ("[NUDGE] Headings, titles,
-  structured data and redirects on every page") and check criterion F-09 ("the old addresses redirected so
-  nothing that links to them breaks") all commit to them, and the old privacy address `/privacy-notice/`
-  (named in R-01) now lives at `/privacy/`. At launch every old link and every Google result for the old
-  pages lands on a 404. Reproduced twice: grep of vercel.json and astro.config for `redirects`, both empty.
-  Fix at build: a `redirects` array in site/vercel.json from the crawl's old URLs (source/) to their new pages,
-  checked with curl.
-- High: The blog archive links to nothing. `site/src/content/pages/blog.yaml` gives each of the 18 posts an
-  `href` under `/blog/<old slug>/`, and the file's header says the bodies are archived "by build from the
-  crawl", and direction.md (blog, row 2) asks for "each post a plain article template". No post page was built
-  (site/src/pages has `blog.astro` only; 18 routes served, none under /blog/<slug>/), and the built
-  `/blog/index.html` contains 0 `href="/blog/..."` links, so the list renders as plain titles
-  (reports/verify/blog/screenshots/desktop-1440.png). The client was promised "the 20 posts kept as an archive
-  with their dates" (R-05). Reproduced twice: route list from the harness, grep of the built page.
-- High: LinkedIn and Facebook links are gone. Check "keep" criterion: "Your LinkedIn and Facebook pages are
-  linked from every footer". The built site contains no linkedin.com or facebook.com link on any page (grep of
-  .vercel/output/static, 0 matches, run twice) and site.yaml has no social entry; nothing in the brief or the
-  client's answers drops them, and the brief names LinkedIn as their one other channel. The addresses are in the
-  harvest: https://www.linkedin.com/company/1st-choice-logistics-llc and https://www.facebook.com/1stchoicelogistics/.
-  Fix at build: two fields in site.yaml and the footer prints them (reports/verify/home/screenshots/desktop-1440.png, footer).
-- Medium: Visible bracketed placeholder copy on five pages, all flagged `placeholder: true` in the content and
-  waiting on the client: millwork "What we protect" four items end "[to be confirmed]" and "A project we moved"
-  (reports/verify/millwork/screenshots/desktop-1440.png); about "[Destiny's own account ...]"
-  (about/screenshots/desktop-1440.png); expedited, full-truckload and flatbed-heavy-haul "Lead time" and the
-  permits line (flatbed-heavy-haul/screenshots/desktop-1440.png); industries "[Further trades ...]"; ltl and
-  trade-shows "[To be confirmed whether this is asked on the form]". Not a build defect: these need the client's
-  facts (R-04 asks) and are filled at Review. Note the four millwork items are not flagged placeholder in
-  millwork.yaml:25-28 although they carry the bracket.
-- Medium: Three of the four documents (credit application, bill of lading, claim form) show a Call button where
-  a download should be; only the truck size guide downloads (documents/screenshots/desktop-1440.png). The brief's
-  documents row asks for all four PDFs "customers already download"; documents.yaml says file names wait on
-  the files being collected. Collectable from the old site at build or Review.
-- Medium: Hero headline runs to 5 lines at 390 and 4 at 1440 (crops/home-m-top.png, home/screenshots/desktop-1440.png).
-  It fits the first viewport with the quote button and phone visible, and the wording is the brief's mandated
-  heading, so it stays; noted against the two-line guide.
-- Low: 3PL page cards "Credit and paperwork" and "Terms in writing" end in a bare arrow link. They carry
-  aria-labels ("Credit and paperwork", "Terms in writing") so they are accessible, but read visually as an
-  orphan glyph (partners/screenshots/desktop-1440.png).
-- Low: On a full-page phone capture the fixed bottom bar (Call / Get a Free Quote) is drawn at the first
-  viewport's bottom edge, over mid page content. That is how a full-page screenshot paints a fixed element, not
-  an overlap; the page ends with padding that clears the bar (crops/home-m-bottom.png).
+- Fixed (was High 1): no redirects from any old address. Now 80 in site/vercel.json, every destination built.
+  Vercel applies vercel.json at deploy (the same path the security headers take), so each is still to be
+  curled at the staging link (`curl -sI`, docs/DEPLOYMENT-STANDARD.md) before it counts as live.
+- Fixed (was High 2): the blog archive linked to nothing. 18 post pages now build and all 18 rows link
+  (reports/verify/blog/screenshots/mobile-390.png; each post under reports/verify/blog-<slug>/, e.g.
+  blog-5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/screenshots/desktop-1440.png,
+  blog-how-to-choose-communication/screenshots/mobile-390.png).
+- Fixed (was High 3): LinkedIn and Facebook were gone. Both now in every footer (same screenshots, footer).
+- Medium: Visible bracketed placeholder copy on six pages, all waiting on the client's facts (R-04 asks) and
+  filled at Review: millwork "What we protect" items end "[to be confirmed]" and "A project we moved"
+  (millwork/screenshots/desktop-1440.png); about "[Destiny's own account ...]"; expedited, full-truckload and
+  flatbed-heavy-haul "Lead time" and the permits line; industries "[Further trades ...]"; ltl and trade-shows
+  "[To be confirmed whether this is asked on the form]". The four millwork items are not flagged
+  `placeholder: true` in millwork.yaml:25-28 although they carry the bracket.
+- Medium: Three of the four documents (credit application, bill of lading, claim form) show a Call button
+  where a download should be; only the truck size guide downloads (documents/screenshots/desktop-1440.png).
+- Medium (advisory, not blocking): the hero runs past the first screen on five pages. This site was built
+  before the hero-fit rule of 2026-11-23, so it is reported, not held. Home on phones: +607px at 360x640,
+  +507px at 390x664, with the lede and Get a Free Quote below the fold under the fixed bar; it fits on laptop
+  and desktop. Millwork, expedited, full-truckload and flatbed-heavy-haul: the head section runs 111 to 410px
+  past the screen at every size, with everything in it on screen (the picture beneath runs on). Summary.md,
+  hero table, with first-screen captures under reports/verify/hero/. Worth raising at Review: on a phone the
+  home page's quote button is the bottom bar, not the hero.
+- Medium: Hero headline runs to 5 lines at 390 and 4 at 1440 (crops/home-m-top.png); the wording is the
+  brief's mandated heading.
+- Low: In the 5-strategies post the numbered list shows no visible numbers at 1440
+  (blog-5-strategies-.../screenshots/desktop-1440.png); the five items read as indented paragraphs with bold leads.
+- Low: 3PL page cards "Credit and paperwork" and "Terms in writing" end in a bare arrow link (aria-labelled).
+- Low: On full-page phone captures the fixed bottom bar is drawn mid page; a capture artifact, not an overlap.
 
 ## Verified
 
-- Zero console errors and zero high or medium harness findings on 18 routes at 6 viewports (reports/verify/summary.md).
-- Focus visible on every keyboard stop, 27 to 47 stops per route (harness reconciliation line per route, summary.md).
-- Scroll smoothness, Chromium rAF loop scrolling the full page in 40px steps, two runs each, identical:
-  home 1440 median 16.7ms, 0.0% over 32ms (142 frames); home 390 16.7ms, 0.0% (187); millwork 1440 16.7ms, 0.0% (129);
-  services 390 16.7ms, 0.0% (99).
-- One h1 per page, one `<title>` naming service and place, `lang="en"`, JSON-LD on all 18 routes (grep of built HTML).
-- Nav is one line at 1440 and collapses to logo, Get a Free Quote and a menu button at 390 (home/screenshots/mobile-390.png).
-- One accent (amber), one radius, one type scale across all routes; every page closes on a dark decision band with
-  Get a Free Quote and Call 702-946-3700 (each route's desktop-1440.png).
-- The quote form has a visible label and hint above every field, with origin, destination, ready date, freight
-  type, weight and phone (quote/screenshots/desktop-1440.png).
-- No AddThis, no 415-590-0211, no "South San Francisco", no SmartWay or TIA in the build (grep, 0 matches).
+- Zero console errors and zero high or medium harness findings on 36 routes at 6 viewports (summary.md).
+- Focus visible on every keyboard stop (harness reconciliation line per route, summary.md).
+- Scroll smoothness, Chromium rAF loop over the full page in 40px steps, two runs each, identical: home 1440
+  median 16.7ms, 0.0% over 32ms; home 390 16.7ms, 0.0%; millwork 1440 16.7ms, 0.0%; services 390 16.7ms, 0.0%.
+- One h1 per page, a title naming service and place, `lang="en"`, JSON-LD on every route (built HTML).
+- The post text carries no dash, no "minority", no SmartWay or TIA, and no carrier wording ("our trucks",
+  "our drivers", "our fleet"), per direction.md's bans (grep of src/content/pages/blog/, 0 matches).
+- Nav one line at 1440, collapsing to logo, Get a Free Quote and a menu at 390; one accent, one radius,
+  one type scale; every page closes on Get a Free Quote and Call 702-946-3700.
 
 ## Not verified
 
+- The redirects answering on Vercel: curled at the staging link (vercel.json is applied at deploy).
 - Real phone video decode, autoplay, Low Power Mode, touch scrolling.
 - Real client images: generated placeholders millwork-load, jobsite-arrival, flatbed-desert (sample.md).
-- Where quote requests arrive and the Analytics quote event firing in production (deploy and tracking).
+- Where quote requests arrive, and the Analytics quote event in production (deploy and tracking).
 - Load times on a real phone network; the after score is measured at deliver on the deployed site.
