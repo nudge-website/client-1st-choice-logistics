@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "355040135e75"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "4e79395e02a0"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }

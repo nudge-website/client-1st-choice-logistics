@@ -39,6 +39,6 @@ export default defineConfig({
   integrations: [
     sitemap(),
     // Phosphor, one family, only the glyphs this site uses.
-    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down", "truck-fill", "map-pin-plus", "quotes-fill", "truck-trailer", "phone-call", "map-pin-line", "seal-check", "package", "user-circle-check"] } }),
+    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down", "truck-fill", "map-pin-plus", "quotes-fill", "truck-trailer", "phone-call", "map-pin-line", "seal-check", "package", "user-circle-check", "lightning", "crane", "train", "presentation-chart", "door"] } }),
   ],
 });

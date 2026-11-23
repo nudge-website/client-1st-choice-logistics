@@ -31,13 +31,13 @@ sections:
     kind: index
     headline: "Loads we can take"
     items:
-      - { title: "Expedited and hot shot", href: "/expedited/" }
-      - { title: "Full truckload", href: "/full-truckload/" }
-      - { title: "Flatbed and heavy haul", href: "/flatbed-heavy-haul/" }
-      - { title: "LTL", href: "/ltl/" }
-      - { title: "Intermodal", href: "/intermodal/" }
-      - { title: "Trade shows", href: "/trade-shows/" }
-      - { title: "Millwork and project deliveries", href: "/millwork/" }
+      - { title: "Expedited and hot shot", href: "/expedited/", icon: "ph:lightning" }
+      - { title: "Full truckload", href: "/full-truckload/", icon: "ph:truck-trailer" }
+      - { title: "Flatbed and heavy haul", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - { title: "LTL", href: "/ltl/", icon: "ph:package" }
+      - { title: "Intermodal", href: "/intermodal/", icon: "ph:train" }
+      - { title: "Trade shows", href: "/trade-shows/", icon: "ph:presentation-chart" }
+      - { title: "Millwork and project deliveries", href: "/millwork/", icon: "ph:door" }
 
   - id: close
     kind: band

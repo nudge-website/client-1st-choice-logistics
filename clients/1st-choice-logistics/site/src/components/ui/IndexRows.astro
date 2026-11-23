@@ -28,7 +28,8 @@ const { site, s, id, tone = "card" } = Astro.props;
         <li class:list={["ix__row", { "ix__row--open": it.placeholder, "ix__row--solo": !it.body }]} data-reveal style={`--i: ${i % 4}`} data-placeholder={it.placeholder ? "true" : undefined}>
           {it.href ? (
             <a href={it.href} class="ix__t ix__t--link">
-              <span>{fact(site, it.title)}</span>
+              {it.icon && <span class="ix__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+              <span class="ix__lbl">{fact(site, it.title)}</span>
               <Icon name="ph:arrow-right" aria-hidden="true" />
             </a>
           ) : (
@@ -82,9 +83,23 @@ const { site, s, id, tone = "card" } = Astro.props;
   }
   .ix__row:has(.ix__t--link:hover)::after,
   .ix__row:has(.ix__t--link:focus-visible)::after { transform: scaleX(1); }
-  .ix__t--link span { transition: transform 300ms var(--ease-out); }
-  .ix__t--link:hover span { transform: translateX(6px); }
-  .ix__t--link:hover svg { transform: translateX(10px); }
+  .ix__t--link .ix__lbl { transition: transform 300ms var(--ease-out); }
+  .ix__t--link:hover .ix__lbl { transform: translateX(6px); }
+  .ix__t--link:hover > svg { transform: translateX(10px); }
+  /* Since 2026-11-23 (operator: "an icon on the left for these services"): an
+     item with `icon` gets a Phosphor glyph in a soft accent tile before its title. */
+  .ix__ic {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: clamp(2.5rem, 3.6vw, 3rem);
+    height: clamp(2.5rem, 3.6vw, 3rem);
+    margin-right: 0.5rem;
+    border-radius: var(--radius-md, 0.5rem);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+  }
+  .ix__t--link .ix__ic svg { width: 60%; height: 60%; transform: none; }
   .ix__note { margin-top: var(--space-lg); color: var(--color-secondary); max-width: 60ch; }
   @media (min-width: 900px) {
     .ix__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
