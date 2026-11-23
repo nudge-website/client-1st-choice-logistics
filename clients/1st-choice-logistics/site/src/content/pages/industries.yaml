@@ -26,7 +26,6 @@ sections:
   - id: lanes
     kind: board
     headline: "Routes we have shipped"
-    lede: "Pick a lane to start a quote with it filled in."
     items:
       - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
       - { title: "Seattle to Aspen", href: "/quote/?origin=Seattle&destination=Aspen" }

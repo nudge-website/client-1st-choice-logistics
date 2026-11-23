@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "612c26f42686"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "355040135e75"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -39,13 +39,13 @@ cta: Get a Free Quote
 note: Women-owned. WBENC certified.
 
 ### Section 2: how (statement)
-headline: We are a freight broker, and one person stays on your load.
+headline: How we work
 item: The right carrier :: We match each load with the right carrier from our network, then stay on it from pickup to delivery.
 item: One person, call or text :: Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call.
 item: Tracking by email :: Tracking links arrive by email as the load moves, so nobody has to chase anybody.
 
 ### Section 3: services (index)
-headline: What we arrange
+headline: Our freight services
 lede: Tell us what you need moved and we will come back with a price.
 item: Expedited and hot shot :: Time sensitive loads, with the whereabouts of your shipment kept current the whole way.
 item: Full truckload :: A carrier matched from our network, on a 48 or 53 foot trailer.
@@ -58,15 +58,14 @@ alt: A white cargo van on an open highway on a clear day.
 link: Every service -> /services/
 
 ### Section 4: millwork (split)
-headline: Finished millwork, to the job site on the day it is ready.
+headline: Millwork and project delivery
 lede: Cabinetry, panels and fixtures, blanket wrapped and strapped, arranged around the contractor's schedule rather than the truck's.
 image: millwork-load.jpg (placeholder)
 alt: Blanket wrapped walnut cabinetry strapped upright inside an open trailer.
 link: Millwork and project deliveries -> /millwork/
 
 ### Section 5: lanes (board)
-headline: Project lanes we have run
-lede: Pick a lane to start a quote with it filled in.
+headline: Routes we have shipped
 item: Seattle to New York
 item: Seattle to Aspen
 item: Aspen to Seattle
@@ -79,13 +78,13 @@ item: Seattle to Palm Beach
 note: Not on the list? Ask for your lane the same way.
 
 ### Section 6: trust (facts)
-headline: Why customers keep us
+headline: Why choose us
 item: Women-owned, WBENC certified :: Owned and run by Destiny Jimenez, and certified by the Women's Business Enterprise National Council.
 item: Your shipping department :: We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery.
 item: A person, not a portal :: The person who quotes your load is the person who answers when you call about it.
 
 ### Section 7: close (band)
-headline: Tell us what you need moved.
+headline: Get a freight quote
 lede: Origin, destination, the day it is ready and what it is. We come back with a price.
 image: flatbed-desert.jpg (placeholder)
 alt: A flatbed carrying a tarped load on a desert highway at dusk.
@@ -101,7 +100,7 @@ subtext: 1st Choice Logistics is owned and run by Destiny Jimenez, from Henderso
 cta: Get a Free Quote
 
 ### Section 2: story (statement)
-headline: We act as your shipping department.
+headline: What we do
 body: Our customers are people who know freight. They keep one or two transport vendors, and they stay with the ones who pick up the phone.
 body: So that is the job. We arrange the carrier, watch the load and answer when you call or text. When the plan changes at the last minute, the change is made on that call.
 body: [Destiny's own account of how the business started and why, to be confirmed with her]
@@ -113,10 +112,10 @@ item: A broker, by design :: We do not run trucks. We choose the carrier for eac
 item: Selective, on purpose :: We take on the customers we can look after properly, and we keep them by answering when they call.
 
 ### Section 4: quotes (quotes)
-headline: In our customers' words
+headline: Customer reviews
 
 ### Section 5: close (band)
-headline: Tell us what you need moved.
+headline: Get a freight quote
 lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a price.
 cta: Get a Free Quote
 
@@ -230,7 +229,7 @@ alt: A white cargo van on an open highway on a clear day.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: How a hot load is handled
+headline: How it works
 lede: Urgent freight goes wrong in the gaps between people. There is one person on yours.
 item: You call or text :: Tell us where it is, where it has to be and by when. If it is urgent, call 702-946-3700 and talk it through.
 item: We match the vehicle and the carrier :: The smallest vehicle that carries it safely, from a carrier in our network who can make the time.
@@ -238,14 +237,14 @@ item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: You know where it is :: Tracking links arrive by email as it moves, and the person who booked it answers if the plan changes.
 
 ### Section 3: equipment (strip)
-headline: Equipment we arrange
+headline: Vehicle types
 item: Cargo van :: Small, urgent loads
 item: Straight truck :: Pallets that fill a van
 item: Hot shot flatbed :: Open deck, fast
 item: Dry van :: 48 or 53 foot
 
 ### Section 4: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: City and state, or a ZIP code.
 item: Delivering to :: City and state, or the full address.
 item: Ready date :: And the time it has to arrive by.
@@ -254,7 +253,7 @@ item: Weight :: Approximate is fine, in pounds.
 item: Phone :: We call or text back on it.
 
 ### Section 5: close (band)
-headline: Tell us what has to move, and by when.
+headline: Get an expedited freight quote
 lede: Send the details for a price, or call 702-946-3700 and a person picks up.
 cta: Get a Free Quote
 
@@ -270,7 +269,7 @@ alt: A flatbed carrying a tarped load on a desert highway at dusk.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: Oversize is planned before it moves
+headline: How oversize loads are planned
 item: Dimensions first :: Length, width, height and weight decide the deck, the route and whether the load needs permits.
 item: The deck matched to the load :: A carrier from our network who runs the equipment it needs, and knows how to secure it.
 item: Permits and escorts :: [How permits and escorts are arranged for oversize loads, to be confirmed]
@@ -278,7 +277,7 @@ item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: Tracked to delivery :: Tracking links by email, and the person who planned it on the phone if anything changes.
 
 ### Section 3: equipment (strip)
-headline: Equipment we arrange
+headline: Trailer types
 item: Flatbed :: Open deck, full load
 item: Step deck :: For taller pieces
 item: Oversize :: Permitted loads
@@ -286,7 +285,7 @@ item: Partial flatbed :: Part of a deck, for a smaller load
 item: Conestoga :: Flatbed loading, covered
 
 ### Section 4: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: City and state, or a ZIP code.
 item: Delivering to :: City and state, or the site address.
 item: Ready date :: The first day it can be picked up.
@@ -296,7 +295,7 @@ item: Dimensions :: Length, width and height of the largest piece.
 item: Phone :: We call or text back on it.
 
 ### Section 5: close (band)
-headline: Send the dimensions. We will find the deck.
+headline: Get a flatbed or heavy haul quote
 lede: A person comes back to you with a price, or call 702-946-3700 and talk it through.
 cta: Get a Free Quote
 
@@ -312,21 +311,21 @@ alt: A tractor trailer at rest in low evening light, its headlamps on.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: From one call to a signed delivery
+headline: How it works
 item: You tell us the load :: Origin, destination, the ready date, what it is and roughly what it weighs.
 item: We match a carrier :: From our network, chosen for the lane, the date and the trailer the load needs.
 item: Lead time :: [Typical time from your call to pickup, to be confirmed]
 item: Tracked to delivery :: Tracking links by email as it moves. If the date changes, one call or text to the person who booked it.
 
 ### Section 3: equipment (strip)
-headline: Trailers we arrange
+headline: Trailer types
 item: Dry van :: 48 foot
 item: Dry van :: 53 foot
 item: Flatbed :: For loads that do not go in a box
 item: Conestoga :: Flatbed loading, covered
 
 ### Section 4: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: City and state, or a ZIP code.
 item: Delivering to :: City and state, or the full address.
 item: Ready date :: The first day it can be picked up.
@@ -335,7 +334,7 @@ item: Weight :: Approximate is fine, in pounds.
 item: Phone :: We call or text back on it.
 
 ### Section 5: close (band)
-headline: A full trailer, a person on the phone.
+headline: Get a full truckload quote
 lede: Send the lane and the date for a price, or call 702-946-3700.
 cta: Get a Free Quote
 
@@ -349,7 +348,7 @@ subtext: People who know their freight and want a broker who knows it too.
 cta: Get a Free Quote
 
 ### Section 2: list (index)
-headline: Who we work with
+headline: Industries we serve
 item: Millwork, cabinetry and fixtures :: Finished pieces to high end job sites, scheduled to the day the site is ready.
 item: Trade show exhibits :: Crates and displays to the venue in your slot, and home after the show.
 item: Distribution and retail goods :: Truckload and LTL for shipping and distribution managers who keep one or two vendors and stay with them.
@@ -357,8 +356,7 @@ item: 3PLs and freight forwarders :: Loads handed to us behind your brand, with 
 item: [Further trades, from the projects the client names]
 
 ### Section 3: lanes (board)
-headline: Project lanes we have run
-lede: Pick a lane to start a quote with it filled in.
+headline: Routes we have shipped
 item: Seattle to New York
 item: Seattle to Aspen
 item: Aspen to Seattle
@@ -371,7 +369,7 @@ item: Seattle to Palm Beach
 note: Not on the list? Ask for your lane the same way.
 
 ### Section 4: close (band)
-headline: Whatever the trade, tell us what you need moved.
+headline: Get a freight quote
 lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a price.
 image: flatbed-desert.jpg (placeholder)
 alt: A flatbed carrying a tarped load on a desert highway at dusk.
@@ -387,14 +385,14 @@ subtext: Door to door: a truck at each end, the train in the middle, one person 
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: Door to door, with rail in the middle
+headline: How intermodal works
 item: Picked up by truck :: From your dock to the rail ramp, by a carrier from our network.
 item: The long leg by rail :: Slower than a truck over the same distance, and usually cheaper. Worth it when the date has room.
 item: Delivered by truck :: From the destination ramp to the receiver's door.
 item: One person throughout :: You do not deal with the railroad or the drayage carriers. You deal with us, and tracking links come by email.
 
 ### Section 3: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: City and state, or a ZIP code.
 item: Delivering to :: City and state, or a ZIP code.
 item: Ready date :: And the latest it can arrive.
@@ -417,14 +415,14 @@ subtext: Pay for the space your pallets use, not a whole trailer. We handle the 
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: How an LTL load is arranged
+headline: How it works
 item: The bill of lading :: We prepare it from the details you give us, and you check it before the freight is handed over.
 item: Pickup arranged :: With one of our partner carriers, at your dock, on the day it is ready.
 item: Delivered dock to dock :: LTL is quoted business to business, dock to dock. Tell us when you ask for a price if either end needs a liftgate, an appointment or inside delivery, so the quote includes it.
 item: Tracked :: Tracking links by email, and a person to call if it is held up.
 
 ### Section 3: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: City and state, or a ZIP code.
 item: Delivering to :: City and state, or a ZIP code.
 item: Ready date :: The first day it can be picked up.
@@ -434,7 +432,7 @@ item: Pallets :: How many, and their size. [To be confirmed whether this is aske
 item: Phone :: We call or text back on it.
 
 ### Section 4: close (band)
-headline: A few pallets, handled like a full load.
+headline: Get an LTL quote
 lede: Send the details for a price, or call 702-946-3700.
 cta: Get a Free Quote
 
@@ -450,7 +448,7 @@ alt: Blanket wrapped walnut cabinetry strapped upright inside an open trailer.
 cta: Get a Free Quote
 
 ### Section 2: protect (list-columns)
-headline: What we protect
+headline: How your millwork is protected
 lede: Finished work cannot be fixed on site. Every load is arranged so it arrives as it left the shop.
 item: Finished faces :: Pieces blanket wrapped and strapped upright, never stacked face to face. [to be confirmed]
 item: Corners and edges :: Edge guards on every corner that touches a strap. [to be confirmed]
@@ -458,7 +456,7 @@ item: Dry and enclosed :: Enclosed trailers for anything finished, so weather ne
 item: One handling :: Loaded at the shop and unloaded at the site, with no stop at a dock in between. [to be confirmed]
 
 ### Section 3: schedule (timeline)
-headline: Scheduled to the site, not to the truck.
+headline: How delivery is scheduled
 lede: Job sites change their minds. We plan around that.
 item: The site date comes first :: We start from the day the site can take delivery and work back to the pickup.
 item: A delivery window the site agrees to :: The superintendent knows when the load arrives, and the carrier knows who will meet it.
@@ -468,8 +466,7 @@ image: jobsite-arrival.jpg (placeholder)
 alt: An unbranded box truck backed up to a timber and stone house under construction, mountains behind.
 
 ### Section 4: lanes (board)
-headline: Lanes we have run for projects
-lede: Pick a lane to start a quote with it filled in.
+headline: Routes we have shipped
 item: Seattle to New York
 item: Seattle to Aspen
 item: Aspen to Seattle
@@ -482,7 +479,7 @@ item: Seattle to Palm Beach
 note: Not on the list? Ask for your lane the same way.
 
 ### Section 5: equipment (strip)
-headline: Equipment we arrange
+headline: Trailer types
 item: Dry van :: 48 or 53 foot
 item: Flatbed :: Full or partial
 item: Step deck :: For taller pieces
@@ -494,7 +491,7 @@ headline: A project we moved
 lede: [A named millwork project, its lane and what it carried, to be confirmed with the client]
 
 ### Section 7: close (band)
-headline: Tell us the job site and the day it is ready.
+headline: Get a millwork delivery quote
 lede: Origin, destination, the ready date and what is going. A person comes back to you with a price.
 cta: Get a Free Quote
 
@@ -508,19 +505,19 @@ subtext: Your customer stays yours. We move the freight, keep you told and keep 
 cta: Get a Free Quote
 
 ### Section 2: how (statement)
-headline: We work behind your brand, not in front of it.
+headline: Your customers stay yours
 body: You hand us the load and the deadline. We match a carrier from our network and stay on it to delivery.
 body: We talk to you, not to your customer, unless you ask us to. Your relationship is not ours to take.
 
 ### Section 3: detail (list-columns)
-headline: What working with us looks like
+headline: How it works
 item: One person per load :: The person who quotes it is the person who answers when you call or text about it. Last minute changes are handled on the same call.
 item: Tracking links :: Sent by email as the load moves, so you can pass the status to your customer without chasing us for it.
 item: Credit and paperwork :: Fill in the credit application once, and every load after is invoiced on the terms it sets. Bills of lading and claim forms are on the documents page.
 item: Terms in writing :: Our terms and conditions are published, so you know how rates, cancellations and claims are handled before the first load.
 
 ### Section 4: services (index)
-headline: What you can hand us
+headline: Loads we can take
 item: Expedited and hot shot
 item: Full truckload
 item: Flatbed and heavy haul
@@ -530,7 +527,7 @@ item: Trade shows
 item: Millwork and project deliveries
 
 ### Section 5: close (band)
-headline: Send us your next load.
+headline: Get a freight quote
 lede: Lane, date and freight for a price, or call 702-946-3700 and talk to a person.
 cta: Get a Free Quote
 
@@ -611,7 +608,7 @@ item: Anything else :: Dimensions, delivery window, site contact :: message
 note: Fields marked required are the ones we need to price it.
 
 ### Section 3: reach (contact)
-headline: Rather talk it through?
+headline: Prefer to call?
 body: Call and you get a person. Last minute changes are handled the same way.
 cta: Call 702-946-3700
 
@@ -631,7 +628,7 @@ subtext: A freight broker: we match your load with a carrier from our network, a
 cta: Get a Free Quote
 
 ### Section 2: list (index)
-headline: What we arrange
+headline: Our freight services
 lede: If your load does not fit one of these, call and describe it. Most things can be moved.
 item: Expedited and hot shot :: Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.
 item: Full truckload :: A whole trailer for your freight, 48 or 53 foot, matched from our carrier network to your lane and your date.
@@ -642,7 +639,7 @@ item: Trade shows :: Exhibits to the show floor in your delivery slot, and home 
 note: We do not run trucks of our own. We plan the move, choose the carrier, watch the load and answer your calls about it.
 
 ### Section 3: millwork (split)
-headline: Moving finished millwork to a job site?
+headline: Millwork and project delivery
 lede: Cabinetry, panels and fixtures to high end builds, scheduled to the day the site can take them.
 image: millwork-load.jpg (placeholder)
 alt: Blanket wrapped walnut cabinetry strapped upright inside an open trailer.
@@ -650,7 +647,7 @@ caption: Finished pieces travel wrapped and upright, so they arrive as they left
 link: Millwork and project deliveries -> /millwork/
 
 ### Section 4: close (band)
-headline: Tell us what you need moved.
+headline: Get a freight quote
 lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a price.
 image: 21716112626u23589i.jpg
 alt: A white tractor trailer on a two lane road beside a grassy hill and pine trees.
@@ -691,7 +688,7 @@ subtext: Exhibits, crates and displays to the venue on its schedule, and back wh
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: Planned around the venue
+headline: How it works
 item: The venue's schedule first :: Shows give each exhibitor a time to deliver. We plan the pickup back from that slot.
 item: Carriers who know how a venue runs :: Matched from our network for experience with marshalling yards, check in and show floor deliveries.
 item: Return freight booked early :: Arranged before the show closes, so your exhibit is not the last thing left on the floor.
@@ -701,7 +698,7 @@ item: Changes on one call :: When the booth moves or the date shifts, you tell t
 label: leon-roswess
 
 ### Section 4: needs (list-columns)
-headline: What we need to price it
+headline: What we need for a quote
 item: Picking up from :: Your warehouse or the exhibit house.
 item: Delivering to :: The venue, or its advance warehouse.
 item: Ready date :: And your delivery slot at the show.
@@ -711,7 +708,7 @@ item: The show :: Its name and your booth. [To be confirmed whether this is aske
 item: Phone :: We call or text back on it.
 
 ### Section 5: close (band)
-headline: Tell us the show and your slot.
+headline: Get a trade show freight quote
 lede: A person comes back to you with a price, or call 702-946-3700.
 cta: Get a Free Quote
 
