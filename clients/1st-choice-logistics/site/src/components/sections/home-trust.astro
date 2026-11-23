@@ -1,11 +1,14 @@
 ---
 /**
- * home.trust. Three facts, set as a typographic strip with a large accent
- * rule over each, not three cards. WBENC only, at the client's request; no
- * number that does not trace to brief.proof. The second customer quote sits
- * beneath the strip.
+ * home.trust. Three facts and the second customer quote. WBENC only, at the
+ * client's request; no number that does not trace to brief.proof.
+ * Reworked 2026-11-23 at the operator's request ("the alignment is off",
+ * "display the information visually"): three equal blocks on one grid, each
+ * with its symbol in an accent tile, and the quote as a full width dark band
+ * on the same left edge as the headline, rather than floated to the right.
  */
 import { getCollection } from "astro:content";
+import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
@@ -23,6 +26,9 @@ const review = reviews[1]?.data;
     <ul class="tr__list">
       {s.items.map((it, i) => (
         <li class="tr__item" data-reveal style={`--i: ${i}`}>
+          {it.icon && (
+            <span class="tr__icon" aria-hidden="true"><Icon name={it.icon} /></span>
+          )}
           <h3 class="tr__t">{fact(site, it.title)}</h3>
           {it.body && <p class="tr__b">{fact(site, it.body)}</p>}
         </li>
@@ -30,6 +36,7 @@ const review = reviews[1]?.data;
     </ul>
     {review && (
       <figure class="tr__quote" data-reveal>
+        <Icon name="ph:quotes-fill" aria-hidden="true" class="tr__mark" />
         <blockquote><p>{review.quote}</p></blockquote>
         <figcaption>{review.name}</figcaption>
       </figure>
@@ -40,11 +47,62 @@ const review = reviews[1]?.data;
 <style>
   .tr { padding-block: var(--section-y); background: var(--color-background); }
   .tr__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
-  .tr__list { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; gap: var(--space-xl); }
-  .tr__item { padding-top: 1.5rem; border-top: 3px solid var(--color-accent); }
+  .tr__list {
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+  .tr__item {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding: var(--space-lg) var(--space-md) var(--space-md);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out);
+  }
+  /* The accent rule across the top of each block, drawing in on hover. */
+  .tr__item::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 4px;
+    background: var(--color-accent);
+    clip-path: inset(0 65% 0 0);
+    transition: clip-path 420ms var(--ease-out);
+  }
+  .tr__item:hover { transform: translateY(-4px); box-shadow: 0 16px 32px -20px rgba(28, 25, 23, 0.4); }
+  .tr__item:hover::before { clip-path: inset(0 0 0 0); }
+  .tr__icon {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.25rem;
+    border-radius: var(--radius-lg);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+  }
+  .tr__icon svg { width: 1.6rem; height: 1.6rem; }
   .tr__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
-  .tr__b { margin-top: 0.75rem; color: var(--color-secondary); max-width: 34ch; }
-  .tr__quote { margin: var(--space-3xl) 0 0; max-width: 46rem; }
+  .tr__b { color: var(--color-secondary); }
+
+  .tr__quote {
+    position: relative;
+    margin: var(--space-xl) 0 0;
+    padding: var(--space-xl) var(--space-md);
+    background: var(--color-primary);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    display: grid;
+    gap: 1.25rem;
+  }
+  .tr__mark { width: 2.75rem; height: 2.75rem; color: var(--color-accent-on-dark); }
   .tr__quote blockquote { margin: 0; }
   .tr__quote p {
     font-family: var(--font-display);
@@ -52,11 +110,28 @@ const review = reviews[1]?.data;
     font-weight: 500;
     line-height: 1.2;
     letter-spacing: -0.02em;
-    color: var(--color-primary);
+    max-width: 32ch;
   }
-  .tr__quote figcaption { margin-top: 1rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+  .tr__quote figcaption { color: #d6d3d1; font-size: var(--text-small); }
+  .tr__quote figcaption::before {
+    content: "";
+    display: inline-block;
+    width: 2rem;
+    height: 2px;
+    margin-right: 0.75rem;
+    vertical-align: middle;
+    background: var(--color-accent-on-dark);
+  }
   @media (min-width: 800px) {
-    .tr__list { grid-template-columns: 1.15fr 1fr 0.85fr; gap: clamp(2rem, 4vw, 4rem); }
-    .tr__quote { margin-left: auto; }
+    .tr__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+    .tr__quote {
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: var(--space-lg);
+      padding: var(--space-2xl) var(--space-xl);
+    }
+    .tr__mark { grid-row: 1 / span 2; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tr__item, .tr__item::before { transition: none; }
   }
 </style>

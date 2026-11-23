@@ -1,8 +1,11 @@
 ---
 /**
  * home.how. One plain sentence near the top saying how they move freight
- * (website check, Copy), set as a statement: off-grid editorial, the sentence
- * large across two thirds, the two supporting lines lower right.
+ * (website check, Copy). Reworked 2026-11-23 at the operator's request ("the
+ * alignment is off", "display the information visually"): the statement and
+ * its lede now share one left edge, and the three supporting lines are three
+ * blocks on a route, each with its symbol, joined by a line that draws across
+ * as the section comes into view (clip-path only, never filter).
  */
 import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
@@ -15,38 +18,85 @@ interface Props {
 const { site, s } = Astro.props;
 ---
 <section class="how" aria-labelledby="how-h">
-  <div class="wrap how__grid">
+  <div class="wrap">
     <h2 id="how-h" class="how__h" data-reveal>{fact(site, s.headline)}</h2>
-    <div class="how__side" data-reveal style="--i: 2">
-      {s.body.map((p) => <p>{fact(site, p)}</p>)}
-      {s.link && (
-        <a href={s.link.href} class="how__link">
-          <span>{s.link.label}</span>
-          <Icon name="ph:arrow-right" aria-hidden="true" />
-        </a>
-      )}
-    </div>
+    <ol class="how__route" data-reveal style="--i: 1">
+      {s.items.map((it, i) => (
+        <li class="how__step" style={`--n: ${i}`}>
+          <span class="how__node" aria-hidden="true">
+            {it.icon && <Icon name={it.icon} />}
+          </span>
+          {it.title && <h3 class="how__t">{fact(site, it.title)}</h3>}
+          {it.body && <p class="how__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ol>
+    {s.body.length > 0 && (
+      <div class="how__side">{s.body.map((p) => <p>{fact(site, p)}</p>)}</div>
+    )}
+    {s.link && (
+      <a href={s.link.href} class="how__link">
+        <span>{s.link.label}</span>
+        <Icon name="ph:arrow-right" aria-hidden="true" />
+      </a>
+    )}
   </div>
 </section>
 
 <style>
   .how { padding-block: var(--section-y); background: var(--color-background); }
-  .how__grid { display: grid; gap: var(--space-xl); }
   .how__h {
     font-size: var(--text-statement);
     font-weight: 550;
     line-height: 1.15;
     letter-spacing: -0.025em;
-    max-width: 30ch;
+    max-width: 28ch;
     color: var(--color-primary);
   }
-  .how__side { display: grid; gap: 1rem; align-content: start; max-width: 36ch; color: var(--color-secondary); }
+  .how__route {
+    position: relative;
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+  .how__step {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding: var(--space-md);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: transform 260ms var(--ease-out), border-color 260ms var(--ease-out), box-shadow 260ms var(--ease-out);
+  }
+  .how__step:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-accent);
+    box-shadow: 0 14px 30px -18px rgba(28, 25, 23, 0.35);
+  }
+  .how__node {
+    display: grid;
+    place-items: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-accent-on-dark);
+    outline: 6px solid var(--color-background); /* masks the route behind the node */
+  }
+  .how__node svg { width: 1.6rem; height: 1.6rem; }
+  .how__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .how__b { color: var(--color-secondary); }
+  .how__side { display: grid; gap: 1rem; margin-top: var(--space-lg); max-width: 60ch; color: var(--color-secondary); }
   .how__link {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     min-height: 44px;
-    margin-top: 0.5rem;
+    margin-top: var(--space-md);
     font-weight: 600;
     color: var(--color-accent);
     text-decoration: none;
@@ -54,9 +104,38 @@ const { site, s } = Astro.props;
   .how__link span { background: linear-gradient(currentColor, currentColor) no-repeat left bottom / 100% 1px; padding-bottom: 2px; }
   .how__link svg { width: 1.125rem; height: 1.125rem; transition: transform 200ms var(--ease-out); }
   .how__link:hover svg { transform: translateX(3px); }
+
   @media (min-width: 900px) {
-    .how__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-    .how__h { grid-column: 1 / span 8; }
-    .how__side { grid-column: 9 / span 4; margin-top: 6rem; }
+    .how__route { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+    /* The route: a dashed line from the first node's centre to the last's,
+       drawn in the accent as the section arrives. Pseudo elements, so the
+       list holds only its steps. */
+    .how__route::before,
+    .how__route::after {
+      content: "";
+      position: absolute;
+      top: calc(var(--space-md) + 1.625rem - 1px);
+      left: 1.625rem;
+      right: calc((100% - 2 * var(--space-lg)) / 3 - 1.625rem);
+      height: 2px;
+      background: repeating-linear-gradient(90deg, var(--color-border) 0 8px, transparent 8px 14px);
+      z-index: 1;
+      pointer-events: none;
+    }
+    .how__route::after {
+      background: repeating-linear-gradient(90deg, var(--color-accent) 0 8px, transparent 8px 14px);
+      clip-path: inset(0 100% 0 0);
+      transition: clip-path 1400ms var(--ease-out) 300ms;
+    }
+    .how__route:global(.is-in)::after { clip-path: inset(0 0 0 0); }
+    .how__step { background: transparent; border-color: transparent; padding-inline: 0; }
+    .how__step:hover { transform: none; box-shadow: none; border-color: transparent; }
+    .how__node { position: relative; z-index: 2; }
+    .how__step:hover .how__node { background: var(--color-accent); color: var(--color-on-accent); }
+    .how__node { transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .how__route::after { transition: none; clip-path: none; }
+    .how__step, .how__node { transition: none; }
   }
 </style>

@@ -1,11 +1,24 @@
 ---
 /**
  * The signature move: the lane board. The project lanes the client listed,
- * set like a departures board on vertical rhythm lines. Each lane is a link
- * to the quote form with its origin and destination already filled in
- * (src/components/sections/quote-form.astro reads them), so a project
- * manager who sees their lane is one tap from a priced request. On hover or
- * focus the line between the two cities draws across (clip-path only).
+ * each a link to the quote form with its origin and destination already
+ * filled in (src/components/sections/quote-form.astro reads them), so a
+ * project manager who sees their lane is one tap from a priced request.
+ *
+ * Reorganised 2026-11-23 at the operator's request ("reorganise this section,
+ * it looks really bad", "symbols for cities, a small illustration of a
+ * landmark beside the city name"): the lanes are cards now, not rows of three
+ * thin lines whose city names wandered. Each card is origin and destination,
+ * each with a line drawing of a landmark of that place, joined by a route with
+ * a truck on it. On hover or focus the route draws across in the accent and
+ * the truck drives it (clip-path and transform only, never filter). The
+ * headline and its lede share one left edge.
+ *
+ * The drawings are ours (single stroke, currentColor, 48 grid), one per place
+ * the lanes name: the Space Needle, the Empire State Building, the Aspen peaks,
+ * palms on the Los Angeles hills, the Golden Gate, Old Faithful, the Texas
+ * Capitol, a palm and the sun on the water at Palm Beach. A place with no
+ * drawing gets a map pin, so a lane added in content never breaks the board.
  */
 import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
@@ -18,9 +31,54 @@ interface Props {
   tone?: "light" | "dark";
 }
 const { site, s, id, tone = "dark" } = Astro.props;
+
+const LANDMARKS: Record<string, string[]> = {
+  // Space Needle
+  seattle: [
+    "M24 1v3", "M20 9l4-5 4 5", "M12 12c0 1.7 5.4 3 12 3s12-1.3 12-3-5.4-3-12-3-12 1.3-12 3z",
+    "M21 15l-3 15 2 16", "M27 15l3 15-2 16", "M18 30h12", "M14 46h20",
+  ],
+  // Empire State Building
+  "new york": [
+    "M24 8V2", "M14 46V30h4v-8h3v-8h2V8h2v6h2v8h3v8h4v16", "M10 46h28", "M24 18v26", "M20 30v14", "M28 30v14",
+  ],
+  // The peaks above Aspen
+  aspen: [
+    "M4 42l14-24 8 12 6-8 12 20z", "M14.5 24l2.5 2 2-2.5 2.5 2", "M29.5 26l2.5-4 3 5", "M2 42h44",
+  ],
+  // Palms on the hills
+  "los angeles": [
+    "M20 44c0-10 2-20 4-28", "M24 16c-5-4-10-3-13 1", "M24 16c-3-6-2-10 2-12", "M24 16c4-5 9-5 13-1",
+    "M24 16c5 0 9 4 9 8", "M24 16c-6 1-9 5-9 9", "M2 44c10-6 16-4 24 0 6-4 12-5 20-2", "M2 44h44",
+  ],
+  // The Golden Gate
+  "san francisco": [
+    "M12 42V8", "M16 42V8", "M12 14h4", "M12 22h4", "M32 42V8", "M36 42V8", "M32 14h4", "M32 22h4",
+    "M2 26q8-2 12-18q10 22 20 0q4 16 12 18", "M2 30h44", "M20 30V17", "M24 30v-9", "M28 30V17",
+    "M2 44q4-2 8 0t8 0 8 0 8 0 8 0",
+  ],
+  // Old Faithful
+  yellowstone: [
+    "M4 42h40", "M14 42q10-8 20 0",
+    "M24 36c-4-8-6-14-2-22-4-2-2-8 3-8 3-3 9 0 7 4 4 2 3 8-2 8 0 6-3 12-6 18z",
+    "M15 22v.01", "M33 24v.01", "M12 30v.01", "M36 32v.01",
+  ],
+  // The Texas Capitol
+  austin: [
+    "M8 44h32", "M10 44V34h28v10", "M14 44v-8", "M18 44v-8", "M30 44v-8", "M34 44v-8",
+    "M18 34v-8h12v8", "M18 26c0-8 12-8 12 0", "M23 19v-5h2v5", "M24 14v-3", "M24 9v.01",
+  ],
+  // A palm and the sun on the water
+  "palm beach": [
+    "M24 30a6 6 0 0 1 12 0", "M4 30h40", "M6 36q4-2 8 0t8 0", "M20 41q4-2 8 0t8 0",
+    "M12 30c0-8 1-14 3-20", "M15 10c-4-3-8-2-10 1", "M15 10c-1-5 2-7 5-7", "M15 10c4-3 8-2 10 1", "M15 10c-3 2-5 5-5 8",
+  ],
+};
+const mark = (city = "") => LANDMARKS[city.trim().toLowerCase()];
+
 const lanes = s.items.map((it) => {
-  const [from, to] = (it.title ?? "").split(" to ");
-  return { ...it, from, to };
+  const [from = "", to = ""] = (it.title ?? "").split(" to ");
+  return { ...it, from, to, fromMark: mark(from), toMark: mark(to) };
 });
 ---
 <section class:list={["lanes", `lanes--${tone}`]} aria-labelledby={`${id}-h`}>
@@ -33,71 +91,178 @@ const lanes = s.items.map((it) => {
       {lanes.map((l, i) => (
         <li data-reveal style={`--i: ${i % 3}`}>
           <a href={l.href} class="lane" aria-label={l.title}>
-            <span class="lane__from">{l.from}</span>
-            <span class="lane__line" aria-hidden="true"><span class="lane__draw"></span></span>
-            <span class="lane__to">{l.to}</span>
-            <Icon name="ph:arrow-up-right" aria-hidden="true" class="lane__go" />
+            <span class="lane__mark lane__mark--from" aria-hidden="true">
+              {l.fromMark ? (
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  {l.fromMark.map((d) => <path d={d} />)}
+                </svg>
+              ) : <Icon name="ph:map-pin" />}
+            </span>
+            <span class="lane__route" aria-hidden="true">
+              <span class="lane__draw"></span>
+              <span class="lane__truck"><Icon name="ph:truck-fill" /></span>
+            </span>
+            <span class="lane__mark lane__mark--to" aria-hidden="true">
+              {l.toMark ? (
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  {l.toMark.map((d) => <path d={d} />)}
+                </svg>
+              ) : <Icon name="ph:map-pin" />}
+            </span>
+            <span class="lane__city lane__city--from">{l.from}</span>
+            <Icon name="ph:arrow-right" aria-hidden="true" class="lane__go" />
+            <span class="lane__city lane__city--to">{l.to}</span>
           </a>
         </li>
       ))}
     </ul>
-    {s.note && <p class="lanes__note">{fact(site, s.note)}</p>}
+    {s.note && (
+      <p class="lanes__note">
+        <Icon name="ph:map-pin-plus" aria-hidden="true" />
+        <span>{fact(site, s.note)}</span>
+      </p>
+    )}
   </div>
 </section>
 
 <style>
   .lanes { padding-block: var(--section-y); }
-  .lanes--dark { background: var(--color-primary); color: #fff; --line: rgba(255, 255, 255, 0.18); --soft: #d6d3d1; --hi: var(--color-accent-on-dark); }
-  .lanes--light { background: var(--color-card); color: var(--color-primary); --line: var(--color-border); --soft: var(--color-muted-foreground); --hi: var(--color-accent); }
+  .lanes--dark {
+    background: var(--color-primary);
+    color: #fff;
+    --line: rgba(255, 255, 255, 0.16);
+    --card: rgba(255, 255, 255, 0.04);
+    --card-hover: rgba(255, 255, 255, 0.08);
+    --soft: #d6d3d1;
+    --mark: #e7e5e4;
+    --hi: var(--color-accent-on-dark);
+  }
+  .lanes--light {
+    background: var(--color-card);
+    color: var(--color-primary);
+    --line: var(--color-border);
+    --card: var(--color-background);
+    --card-hover: #fff;
+    --soft: var(--color-muted-foreground);
+    --mark: var(--color-secondary);
+    --hi: var(--color-accent);
+  }
   .lanes__head { display: grid; gap: 1rem; margin-bottom: var(--space-xl); }
   .lanes__h { font-size: var(--text-display); max-width: 18ch; }
-  .lanes__lede { color: var(--soft); max-width: 40ch; }
+  .lanes__lede { color: var(--soft); max-width: 44ch; font-size: 1.125rem; }
+
   .lanes__list {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    border-top: 1px solid var(--line);
+    gap: 1rem;
   }
-  .lanes__list li { border-bottom: 1px solid var(--line); }
+  .lanes__list li { display: grid; }
   .lane {
     display: grid;
-    grid-template-columns: minmax(0, auto) minmax(2rem, 1fr) minmax(0, auto) auto;
+    grid-template-columns: 3.5rem minmax(2.5rem, 1fr) 3.5rem;
+    grid-template-areas:
+      "from-mark route to-mark"
+      "from-city go    to-city";
     align-items: center;
-    gap: 1rem;
-    min-height: 4.25rem;
-    padding-block: 0.75rem;
+    row-gap: 0.875rem;
+    column-gap: 0.75rem;
+    padding: 1.5rem 1.5rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--card);
     color: inherit;
     text-decoration: none;
-    font-family: var(--font-display);
-    font-size: clamp(1.125rem, 2vw, 1.625rem);
-    font-weight: 550;
-    letter-spacing: -0.015em;
+    transition: background-color 240ms var(--ease-out), border-color 240ms var(--ease-out), transform 240ms var(--ease-out);
   }
-  .lane__line { position: relative; height: 1px; background: var(--line); }
+  .lane:hover,
+  .lane:focus-visible { background: var(--card-hover); border-color: var(--hi); transform: translateY(-3px); }
+
+  .lane__mark { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; color: var(--mark); transition: color 240ms var(--ease-out), transform 300ms var(--ease-out); }
+  .lane__mark svg { width: 100%; height: 100%; }
+  .lane__mark--from { grid-area: from-mark; }
+  .lane__mark--to { grid-area: to-mark; }
+  .lane:hover .lane__mark,
+  .lane:focus-visible .lane__mark { color: var(--hi); }
+  .lane:hover .lane__mark--from,
+  .lane:focus-visible .lane__mark--from { transform: translateY(-2px) rotate(-3deg); }
+  .lane:hover .lane__mark--to,
+  .lane:focus-visible .lane__mark--to { transform: translateY(-2px) rotate(3deg); }
+
+  .lane__route {
+    grid-area: route;
+    position: relative;
+    height: 2px;
+    background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 11px);
+  }
   .lane__draw {
     position: absolute;
-    inset: -0.5px 0;
+    inset: 0;
     background: var(--hi);
     clip-path: inset(0 100% 0 0);
-    transition: clip-path 450ms var(--ease-out);
+    transition: clip-path 600ms var(--ease-out);
   }
-  .lane__go { width: 1.375rem; height: 1.375rem; color: var(--hi); transition: transform 200ms var(--ease-out); }
+  .lane__truck {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1.25rem;
+    margin-top: -0.75rem;
+    color: var(--hi);
+    pointer-events: none;
+    transform: translateX(0);
+    transition: transform 600ms var(--ease-out);
+  }
+  .lane__truck svg { width: 1.25rem; height: 1.25rem; display: block; }
   .lane:hover .lane__draw,
   .lane:focus-visible .lane__draw { clip-path: inset(0 0 0 0); }
-  .lane:hover .lane__go,
-  .lane:focus-visible .lane__go { transform: translate(3px, -3px); }
-  .lanes__note { margin-top: var(--space-lg); color: var(--soft); }
-  @media (min-width: 900px) {
-    .lanes__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
-    .lanes__list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; }
-    .lane { font-size: 1.125rem; gap: 0.75rem; }
-    .lane__from, .lane__to { white-space: nowrap; }
+  .lane:hover .lane__truck,
+  .lane:focus-visible .lane__truck { transform: translateX(calc(100% - 1.25rem)); }
+
+  .lane__city {
+    font-family: var(--font-display);
+    font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+    font-weight: 550;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    white-space: nowrap;
   }
-  @media (min-width: 1200px) {
-    .lane { font-size: 1.375rem; gap: 1rem; }
+  .lane__city--from { grid-area: from-city; justify-self: start; }
+  .lane__city--to { grid-area: to-city; justify-self: end; text-align: right; }
+  /* The city names sit under their drawings but may run wider than them. */
+  .lane__city--from { grid-column: 1 / 3; }
+  .lane__city--to { grid-column: 2 / 4; }
+  .lane__go {
+    grid-area: go;
+    justify-self: center;
+    width: 1.125rem;
+    height: 1.125rem;
+    color: var(--soft);
+    opacity: 0.6;
+    transition: opacity 240ms var(--ease-out), color 240ms var(--ease-out);
+  }
+  .lane:hover .lane__go,
+  .lane:focus-visible .lane__go { opacity: 1; color: var(--hi); }
+
+  .lanes__note {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin-top: var(--space-lg);
+    color: var(--soft);
+  }
+  .lanes__note svg { width: 1.375rem; height: 1.375rem; color: var(--hi); flex: none; }
+
+  @media (min-width: 640px) {
+    .lanes__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .lanes__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .lane__draw { transition: none; }
+    .lane, .lane__mark, .lane__draw, .lane__truck, .lane__go { transition: none; }
+    .lane:hover, .lane:focus-visible { transform: none; }
   }
 </style>

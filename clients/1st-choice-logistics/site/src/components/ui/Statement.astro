@@ -1,8 +1,13 @@
 ---
 /**
- * The off-grid statement (home's "how we move freight", signed at sample): one
- * sentence large across two thirds, the supporting paragraphs lower right.
- * A paragraph still bracketed for the client is set muted.
+ * The statement: one sentence large, its supporting paragraphs beside it.
+ * Reworked 2026-11-23 at the operator's request ("the alignment is off",
+ * "display the information visually"): the paragraphs no longer float lower
+ * right under an empty gap. They start level with the headline, as blocks on
+ * a vertical route (a node per paragraph, the line drawing down as the
+ * section arrives, clip-path only), and the headline holds its place beside
+ * them while they scroll. A paragraph still bracketed for the client is set
+ * muted, with a dashed outline so it reads as a slot rather than copy.
  */
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
@@ -16,29 +21,90 @@ const { site, s, id } = Astro.props;
 ---
 <section class="sm" aria-labelledby={`${id}-h`} data-placeholder={s.placeholder ? "true" : undefined}>
   <div class="wrap sm__grid">
-    <h2 id={`${id}-h`} class="sm__h" data-reveal>{fact(site, s.headline)}</h2>
-    <div class="sm__side" data-reveal style="--i: 2">
-      {s.body.map((p) => <p class:list={{ "sm__open": p.startsWith("[") }}>{fact(site, p)}</p>)}
+    <div class="sm__lead">
+      <span class="sm__rule" aria-hidden="true"></span>
+      <h2 id={`${id}-h`} class="sm__h" data-reveal>{fact(site, s.headline)}</h2>
     </div>
+    <ol class="sm__side" data-reveal style="--i: 1">
+      {s.body.map((p, i) => (
+        <li class:list={["sm__p", { "sm__open": p.startsWith("[") }]} style={`--n: ${i}`}>
+          <span class="sm__node" aria-hidden="true"></span>
+          <p>{fact(site, p)}</p>
+        </li>
+      ))}
+    </ol>
   </div>
 </section>
 
 <style>
   .sm { padding-block: var(--section-y); background: var(--color-background); }
-  .sm__grid { display: grid; gap: var(--space-xl); }
+  .sm__grid { display: grid; gap: var(--space-xl); align-items: start; }
+  .sm__lead { display: grid; gap: 1.25rem; align-content: start; }
+  .sm__rule { display: block; width: 3.5rem; height: 4px; border-radius: 2px; background: var(--color-accent); }
   .sm__h {
     font-size: var(--text-statement);
     font-weight: 550;
     line-height: 1.15;
     letter-spacing: -0.025em;
-    max-width: 24ch;
+    max-width: 20ch;
     color: var(--color-primary);
   }
-  .sm__side { display: grid; gap: 1rem; align-content: start; max-width: 40ch; color: var(--color-secondary); }
-  .sm__open { color: var(--color-muted-foreground); font-style: italic; }
+  .sm__side {
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 2.25rem;
+    display: grid;
+    gap: var(--space-md);
+  }
+  /* The route down the left of the paragraphs, and its accent drawing in. */
+  .sm__side::before,
+  .sm__side::after {
+    content: "";
+    position: absolute;
+    top: 0.75rem;
+    bottom: 0.75rem;
+    left: 0.5rem;
+    width: 2px;
+    background: var(--color-border);
+  }
+  .sm__side::after {
+    background: var(--color-accent);
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 1200ms var(--ease-out) 250ms;
+  }
+  .sm__side:global(.is-in)::after { clip-path: inset(0 0 0 0); }
+  .sm__p {
+    position: relative;
+    padding: var(--space-md);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    color: var(--color-secondary);
+    transition: transform 240ms var(--ease-out), border-color 240ms var(--ease-out);
+  }
+  .sm__p:hover { transform: translateX(4px); border-color: var(--color-accent); }
+  .sm__node {
+    position: absolute;
+    top: 1.75rem;
+    left: calc(-2.25rem + 0.5rem + 1px);
+    width: 1rem;
+    height: 1rem;
+    border-radius: 999px;
+    background: var(--color-background);
+    border: 3px solid var(--color-accent);
+    transform: translate(-50%, -50%);
+    z-index: 1;
+  }
+  .sm__open { color: var(--color-muted-foreground); font-style: italic; background: transparent; border-style: dashed; }
+  .sm__open .sm__node { border-color: var(--color-border); }
   @media (min-width: 900px) {
-    .sm__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-    .sm__h { grid-column: 1 / span 7; }
-    .sm__side { grid-column: 8 / span 5; margin-top: 5rem; }
+    .sm__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-lg); }
+    .sm__lead { grid-column: 1 / span 5; position: sticky; top: 7rem; }
+    .sm__side { grid-column: 7 / span 6; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sm__side::after { transition: none; clip-path: none; }
+    .sm__p { transition: none; }
   }
 </style>

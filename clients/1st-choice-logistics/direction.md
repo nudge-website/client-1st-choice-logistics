@@ -41,7 +41,7 @@ fingerprint:
   hero: "their own sunset truck photograph full bleed, a large grotesk headline bottom left on a scrim anchored to the copy, both actions, the WBENC line, one customer quote beside the button"
   sections: "alternating stone, white and near black fields; index rows and timelines on hairlines; one gapless bento per depth page at most; never three cards in a row"
   close: "a full bleed photograph band (or the near black field) with one line, Get a Free Quote and the phone, ahead of a near black footer with the practical block"
-  signature: "the lane board: the project lanes set like a departures board, each one link that opens the quote form with origin and destination already filled in, the line between the cities drawing across on hover and focus"
+  signature: "the lane board: the project lanes as route cards with a landmark drawing beside each city, each one link that opens the quote form with origin and destination already filled in, the line between the cities drawing across on hover and focus"
 ---
 
 # Direction: 1st Choice Logistics
@@ -128,8 +128,14 @@ so the serif discipline check does not arise. Both self hosted via
 ## Signature move
 
 **The lane board.** The project lanes the client listed (form, question 2) are
-set like a departures board on hairlines: origin left, destination right, a
-line between them and an arrow. Three columns on desktop, one on a phone. Each
+set as route cards (changed 2026-11-23 at the operator's request, from rows on
+hairlines): each city with a single stroke line drawing of one of its
+landmarks above its name (Space Needle, Empire State Building, the Aspen peaks,
+palms on the LA hills, the Golden Gate, Old Faithful, the Texas Capitol, a palm
+on the water at Palm Beach; a map pin for any other place), origin left,
+destination right, a dashed route with a truck between them, and on hover the
+route draws in the accent and the truck drives it (transform only). Three
+columns on desktop, two on a tablet, one on a phone. Each
 lane is one link to `/quote/?origin=<city>&destination=<city>`, and the quote
 form's script fills Picking up from and Delivering to from those parameters, so
 a project manager who sees their lane is one tap from a request with half the

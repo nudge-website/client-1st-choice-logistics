@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "5dba35038c09"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "612c26f42686"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -40,9 +40,9 @@ note: Women-owned. WBENC certified.
 
 ### Section 2: how (statement)
 headline: We are a freight broker, and one person stays on your load.
-body: We match each load with the right carrier from our network, then stay on it from pickup to delivery.
-body: Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call.
-body: Tracking links arrive by email as the load moves, so nobody has to chase anybody.
+item: The right carrier :: We match each load with the right carrier from our network, then stay on it from pickup to delivery.
+item: One person, call or text :: Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call.
+item: Tracking by email :: Tracking links arrive by email as the load moves, so nobody has to chase anybody.
 
 ### Section 3: services (index)
 headline: What we arrange

@@ -17,10 +17,10 @@ sections:
   - id: how
     kind: statement
     headline: "We are a freight broker, and one person stays on your load."
-    body:
-      - "We match each load with the right carrier from our network, then stay on it from pickup to delivery."
-      - "Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call."
-      - "Tracking links arrive by email as the load moves, so nobody has to chase anybody."
+    items:
+      - { title: "The right carrier", icon: "ph:truck-trailer", body: "We match each load with the right carrier from our network, then stay on it from pickup to delivery." }
+      - { title: "One person, call or text", icon: "ph:phone-call", body: "Call or text and you get a person who already knows how you ship. Last minute changes are handled on the same call." }
+      - { title: "Tracking by email", icon: "ph:map-pin-line", body: "Tracking links arrive by email as the load moves, so nobody has to chase anybody." }
 
   - id: services
     kind: index
@@ -69,9 +69,9 @@ sections:
     kind: facts
     headline: "Why customers keep us"
     items:
-      - { title: "Women-owned, WBENC certified", body: "Owned and run by {facts.owner}, and certified by the Women's Business Enterprise National Council." }
-      - { title: "Your shipping department", body: "We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery." }
-      - { title: "A person, not a portal", body: "The person who quotes your load is the person who answers when you call about it." }
+      - { title: "Women-owned, WBENC certified", icon: "ph:seal-check", body: "Owned and run by {facts.owner}, and certified by the Women's Business Enterprise National Council." }
+      - { title: "Your shipping department", icon: "ph:package", body: "We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery." }
+      - { title: "A person, not a portal", icon: "ph:user-circle-check", body: "The person who quotes your load is the person who answers when you call about it." }
 
   - id: close
     kind: band
