@@ -1,0 +1,105 @@
+{
+  "accountId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
+  "creator": {
+    "type": "user",
+    "user": {
+      "id": "jwm5nw7PfEq6ryplqodeBItp"
+    },
+    "via": null
+  },
+  "alias": [],
+  "autoExposeSystemEnvs": true,
+  "autoAssignCustomDomains": true,
+  "autoAssignCustomDomainsUpdatedBy": "system",
+  "buildCommand": null,
+  "perimeters": [],
+  "createdAt": 1795419772995,
+  "deploymentExpiration": {
+    "expirationDays": 30,
+    "expirationDaysProduction": 30,
+    "expirationDaysCanceled": 30,
+    "expirationDaysErrored": 30
+  },
+  "devCommand": null,
+  "directoryListing": false,
+  "framework": "astro",
+  "gitForkProtection": true,
+  "gitLFS": false,
+  "id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
+  "installCommand": null,
+  "lastRollbackTarget": null,
+  "lastAliasRequest": null,
+  "name": "1st-choice-logistics",
+  "nodeVersion": "26.x",
+  "outputDirectory": null,
+  "sandbox": {
+    "failoverRegions": [],
+    "region": "iad1"
+  },
+  "productionDeploymentsFastLane": true,
+  "defaultResourceConfig": {
+    "fluid": true,
+    "functionDefaultRegions": [
+      "iad1"
+    ],
+    "functionDefaultTimeout": 300,
+    "functionDefaultMemoryType": "standard",
+    "functionZeroConfigFailover": false,
+    "elasticConcurrencyEnabled": true
+  },
+  "resourceConfig": {
+    "fluid": true,
+    "functionDefaultRegions": [
+      "iad1"
+    ],
+    "elasticConcurrencyEnabled": true,
+    "buildMachineType": "standard",
+    "buildMachineSelection": "elastic",
+    "elasticBuildMachine": {
+      "cores": 4,
+      "memory": 8192,
+      "label": "standard"
+    }
+  },
+  "rootDirectory": "clients/1st-choice-logistics/site",
+  "serverlessFunctionRegion": "iad1",
+  "skewProtectionMaxAge": 43200,
+  "sourceFilesOutsideRootDirectory": true,
+  "enableAffectedProjectsDeployments": true,
+  "ssoProtection": {
+    "deploymentType": "all_except_custom_domains"
+  },
+  "updatedAt": 1795419772995,
+  "live": false,
+  "enableExternalRewriteCaching": true,
+  "gitComments": {
+    "onCommit": false,
+    "onPullRequest": true
+  },
+  "gitProviderOptions": {
+    "createDeployments": "disabled",
+    "disableRepositoryDispatchEvents": true
+  },
+  "oidcTokenConfig": {
+    "enabled": true,
+    "issuerMode": "team"
+  },
+  "link": {
+    "type": "github",
+    "repo": "client-1st-choice-logistics",
+    "repoId": 1448106579,
+    "org": "nudge-website",
+    "repoOwnerId": 338038352,
+    "gitCredentialId": "cred_5cb91a28cfd5b3f0c0a2f539fbaba58adc6175fc",
+    "productionBranch": "main",
+    "createdAt": 1795419772851,
+    "updatedAt": 1795419772851,
+    "deployHooks": []
+  },
+  "latestDeployments": [],
+  "targets": {},
+  "features": {
+    "webAnalytics": false
+  },
+  "protectedSourcemaps": true
+}

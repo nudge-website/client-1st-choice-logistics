@@ -1,0 +1,483 @@
+{
+  "slug": "1st-choice-logistics",
+  "created": "2026-11-23T07:42:22Z",
+  "credentials": {
+    "vercel": true,
+    "cloudflare": true
+  },
+  "tasks": [
+    {
+      "id": "site-committed",
+      "title": "Commit site/ so there is something to deploy",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "Vercel builds from git. An untracked site/ exists only on this machine",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "tracked": 211
+      },
+      "evidence": null,
+      "note": "already tracked"
+    },
+    {
+      "id": "adapter",
+      "title": "Install the Vercel adapter at the major that matches Astro",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "Every client carries it, at the major its astro takes (astro 7 takes ^11). A mismatched pair fails the install on the peer dependency",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "adapter": "^11"
+      },
+      "evidence": null,
+      "note": "already right"
+    },
+    {
+      "id": "vercel-json",
+      "title": "Write site/vercel.json",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "site-committed"
+      ],
+      "why": "Three keys allowed and four forbidden, one of which is a proven infinite redirect loop",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "path": "clients/1st-choice-logistics/site/vercel.json",
+        "headers": [
+          "X-Content-Type-Options",
+          "X-Frame-Options",
+          "Referrer-Policy",
+          "Permissions-Policy",
+          "Content-Security-Policy"
+        ],
+        "noindex": "1st-choice-logistics-staging.vercel.app"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "site-url",
+      "title": "Set site: and install the sitemap",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "adapter"
+      ],
+      "why": "The sitemap cannot run without it and every canonical URL derives from it",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "site": "https://www.1stchoicelogistics.us",
+        "sitemap": true,
+        "robots": "public/robots.txt"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "build",
+      "title": "Install dependencies and build",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-json",
+        "site-url"
+      ],
+      "why": "A lockfile that disagrees with package.json passes every local gate and fails on Vercel",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "output": ".vercel/output/static"
+      },
+      "evidence": "reports/deploy/build.log",
+      "note": null
+    },
+    {
+      "id": "deploy-check",
+      "title": "Check the build is deployable",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "build"
+      ],
+      "why": "Catches a stale domain, a forbidden key and an undeclared server route before Vercel does",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": "reports/deploy/deploy-check.json",
+      "note": null
+    },
+    {
+      "id": "vercel-project",
+      "title": "Create the Vercel project",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "One project per client, rooted at this client's site folder, so one client never rebuilds another",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "project": "1st-choice-logistics",
+        "id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
+        "root": "clients/1st-choice-logistics/site",
+        "repo": "nudge-website/client-1st-choice-logistics",
+        "url": "https://1st-choice-logistics.vercel.app"
+      },
+      "evidence": "reports/deploy/vercel-project.json",
+      "note": null
+    },
+    {
+      "id": "lead-store",
+      "title": "Connect the store the website saves its leads to",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project"
+      ],
+      "why": "A lead that lives only in an email is lost with the email, and the board has nothing to count",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "store": "store_dGiratJ2URgO3LGi",
+        "name": "1st-choice-logistics-leads"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "env-vars",
+      "title": "Set 3 environment variable(s)",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project"
+      ],
+      "why": "A PUBLIC_ variable is inlined at build time, so it has to exist before the first build",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "set": [
+          "RESEND_API_KEY",
+          "FORMS_FROM",
+          "LEADS_KEY"
+        ]
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "protection",
+      "title": "Decide deployment protection, and record it",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project"
+      ],
+      "why": "It is on by default and blocks every deployment URL, so a preview link cannot be sent to a client and no external tool can read one",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "sso_protection": "off",
+        "why": "so a preview URL can be sent to the client and an external scorer can read it"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "staging-deploy",
+      "title": "Put the site up for the client to see",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project",
+        "deploy-check",
+        "env-vars",
+        "protection"
+      ],
+      "why": "The client has to see the finished site at a real address before any of it is public",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "url": "https://1st-choice-logistics-staging.vercel.app",
+        "alias": "1st-choice-logistics-staging.vercel.app",
+        "deployment": "dpl_DKPXGsHLPp92iubDiLJcHcG5eXfc",
+        "hashed": "https://1st-choice-logistics-gl4v4rikb-kushalriqs-projects.vercel.app",
+        "commit": "706951503adbab4086fcdb09460062071c27d1c8",
+        "state": "READY",
+        "target": "staging"
+      },
+      "evidence": "reports/deploy/staging-deploy.json",
+      "note": null
+    },
+    {
+      "id": "staging-smoke",
+      "title": "Check the staged routes answer",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "staging-deploy"
+      ],
+      "why": "A client opening a 404 is a worse way to find that out than we are",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "url": "https://1st-choice-logistics-staging.vercel.app",
+        "routes": [
+          "/",
+          "/ltl/",
+          "/blog/",
+          "/about/",
+          "/quote/",
+          "/terms/",
+          "/privacy/",
+          "/millwork/",
+          "/partners/",
+          "/services/",
+          "/documents/",
+          "/expedited/",
+          "/industries/",
+          "/intermodal/",
+          "/do-not-sell/",
+          "/trade-shows/",
+          "/full-truckload/",
+          "/flatbed-heavy-haul/",
+          "/blog/happy-new-year/",
+          "/blog/wbenc-certified/",
+          "/blog/cvsa-2022-roadcheck/",
+          "/blog/new-eldt-regulations/",
+          "/blog/logistics-partner-networks/",
+          "/blog/how-to-choose-communication/",
+          "/blog/4-ways-to-prevent-cargo-damage/"
+        ]
+      },
+      "evidence": "reports/deploy/staging-smoke.json",
+      "note": null
+    },
+    {
+      "id": "security",
+      "title": "Check nothing leaks and the site is safe to publish",
+      "owner": "agent",
+      "state": "failed",
+      "needs": [
+        "staging-deploy"
+      ],
+      "why": "Secrets, private files, location data in photographs and missing security headers are found by us before anybody else can",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "url": "https://1st-choice-logistics-staging.vercel.app",
+        "mode": "staging",
+        "failing": 1,
+        "advisories": 0
+      },
+      "evidence": "reports/deploy/security-staging.json",
+      "note": "1 problem(s), first: 4 production dependencies have a known high or critical vulnerability: @vercel/blob (high), @vercel/cli-config (high), @vercel/oidc (high), zod (high), and this site has server routes that run them. The rest are defects in the site, which go back to build. The whole list is in reports/deploy/security-staging.md"
+    },
+    {
+      "id": "client-approval",
+      "title": "The client has seen the staged site and is happy",
+      "owner": "client",
+      "state": "blocked",
+      "needs": [
+        "staging-smoke",
+        "security"
+      ],
+      "why": "Nothing goes public on our say so. No credential covers a client's opinion, so this is theirs",
+      "then": null,
+      "steps": [
+        "Send them the staging address from the task above.",
+        "If they ask for changes, say so and the build re-opens: the changes are made, the site is",
+        "checked again and staged again at the same address. Nothing is promoted in between.",
+        "When they are happy, record that here and the site goes live."
+      ],
+      "expects": "approval",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "security"
+      ]
+    },
+    {
+      "id": "production-deploy",
+      "title": "Deploy to production",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "vercel-project",
+        "deploy-check",
+        "env-vars",
+        "security",
+        "client-approval"
+      ],
+      "why": "The first thing that proves the whole chain, and the first thing the public can reach",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "security",
+        "client-approval"
+      ]
+    },
+    {
+      "id": "smoke",
+      "title": "Check the live routes answer",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "production-deploy"
+      ],
+      "why": "A 200 on every route, and one 308 where a trailing slash is added, is what a correct deploy looks like",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "production-deploy"
+      ]
+    },
+    {
+      "id": "security-live",
+      "title": "Check the live site is safe",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "smoke"
+      ],
+      "why": "Production is a different host from staging. It has to send the same protection, and must not inherit the staging link's noindex",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "smoke"
+      ]
+    },
+    {
+      "id": "custom-domain",
+      "title": "Attach the custom domain",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "production-deploy"
+      ],
+      "why": "The client's real address, rather than ours",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "production-deploy"
+      ]
+    },
+    {
+      "id": "dns",
+      "title": "Point www.1stchoicelogistics.us at the new site",
+      "owner": "operator",
+      "state": "blocked",
+      "needs": [
+        "custom-domain"
+      ],
+      "why": "Points www.1stchoicelogistics.us at the new site. The exact records appear here once the site is live and the domain is attached to it.",
+      "then": "The agent checks the domain answers with the new site over https, which usually takes minutes and can take a few hours (it checks again every ten minutes), then runs the security check on the domain.",
+      "steps": [],
+      "expects": "confirm",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "custom-domain"
+      ]
+    },
+    {
+      "id": "domain-live",
+      "title": "Check www.1stchoicelogistics.us serves the new site",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "dns"
+      ],
+      "why": "Saving records is not the same as the domain answering. It is checked, over https, and then checked for leaks like the staging link was",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "dns"
+      ]
+    },
+    {
+      "id": "deployed-mark",
+      "title": "Record the deployment on the board",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "smoke",
+        "security-live"
+      ],
+      "why": "The deployed checkpoint is what the board reads as the live link, and it must not disagree with delivery.md",
+      "then": null,
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "smoke",
+        "security-live"
+      ]
+    }
+  ],
+  "updated": "2026-11-23T07:44:33Z"
+}

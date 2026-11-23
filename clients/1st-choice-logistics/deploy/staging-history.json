@@ -1,0 +1,18 @@
+{
+  "slug": "1st-choice-logistics",
+  "versions": [
+    {
+      "at": "2026-11-23T07:44:13Z",
+      "deployment": "dpl_DKPXGsHLPp92iubDiLJcHcG5eXfc",
+      "url": "https://1st-choice-logistics-gl4v4rikb-kushalriqs-projects.vercel.app",
+      "commit": "706951503adbab4086fcdb09460062071c27d1c8",
+      "changes": [
+        "deploy: site url, sitemap, robots, staging noindex",
+        "verify: The three approved fixes are made and the content check and lint pass. W",
+        "lint: Lint found 0 errors before and after. I fixed one warning by compressing",
+        "build: I built the 15 remaining pages in the sample's own layout, with shared p",
+        "copy: Wrote the words for all 18 brief pages as data, with broker wording thro"
+      ]
+    }
+  ]
+}
