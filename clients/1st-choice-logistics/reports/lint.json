@@ -21,7 +21,7 @@
       "severity": "warn",
       "file": "site/src/assets/sprinter-grass-crop1.jpg",
       "line": 0,
-      "message": "image is 746KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
+      "message": "image is 618KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
       "source": "media budget (scripts/media.mjs)",
       "excerpt": ""
     }
