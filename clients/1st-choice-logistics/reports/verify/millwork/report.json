@@ -35,6 +35,19 @@
         "desktop-1440",
         "wide-1920"
       ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~27/120 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "mobile-360",
+        "mobile-390",
+        "tablet-768",
+        "laptop-1024",
+        "desktop-1440",
+        "wide-1920"
+      ]
     }
   ]
 }

@@ -35,6 +35,40 @@
         "desktop-1440",
         "wide-1920"
       ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~27/110 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "mobile-360"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~27/112 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "mobile-390",
+        "tablet-768"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~27/108 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "laptop-1024"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~27/109 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "desktop-1440",
+        "wide-1920"
+      ]
     }
   ]
 }

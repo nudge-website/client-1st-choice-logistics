@@ -5,7 +5,7 @@
 #
 # Mark every line. A tick needs "evidence: <what proves it>".
 # Anything unmet needs "deferred: <reason>". Both are gated.
-# Answered at verify, 2026-11-23, against the local build. Paths are under clients/1st-choice-logistics/.
+# Answered at verify, 2026-11-23, against the local build; re-checked the same day after the Review edits of 09:00. Paths are under clients/1st-choice-logistics/.
 
 ## Fix: what they were told the new site would do
 
@@ -63,7 +63,7 @@
 
 - [x] A visible label above every field. evidence: every field on /quote/ has a visible label and hint above it (reports/verify/quote/screenshots/desktop-1440.png, mobile-390.png); the homepage no longer carries a form
       was: 4 of the 5 form fields on the homepage have no label a screen reader can announce
-- [x] Tap targets at least a fingertip wide and text that passes the contrast minimum. evidence: harness tap-target and contrast audits at 360 to 1920 report 0 high and 0 medium on all 18 routes (reports/verify/summary.md)
+- [x] Tap targets at least a fingertip wide and text that passes the contrast minimum. evidence: harness tap-target audit at 360 to 1920 reports 0 high and 0 medium on all 36 routes (reports/verify/summary.md); its only contrast readings, on the lane board of /, /millwork/ and /industries/, score white text against white because the heuristic ignores the card's 4 percent tint, and the real pair is white on about #262321, roughly 15:1 (reports/verify/review.md, "This run")
       was: 38 of 47 things you can tap on the homepage are smaller than a fingertip, and 9 text samples are hard to read
 
 ### Repeat Customers & Follow-up (worth 5 of 100)

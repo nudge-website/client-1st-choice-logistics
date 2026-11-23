@@ -1,7 +1,7 @@
 {
   "slug": "1st-choice-logistics",
   "sample": null,
-  "generated": "2026-11-23T07:37:19.501Z",
+  "generated": "2026-11-23T09:35:53.328Z",
   "served": "clients/1st-choice-logistics/site/.vercel/output/static",
   "viewports": [
     360,
@@ -16,7 +16,7 @@
       "route": "/",
       "dir": "reports/verify/home",
       "high": 0,
-      "medium": 0,
+      "medium": 1,
       "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
@@ -59,6 +59,19 @@
             "wide-1920"
           ],
           "reconciled": "dropped to low: real Tab walk over 49 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/120 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "mobile-360",
+            "mobile-390",
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ]
         },
         {
           "check": "hero-fit",
@@ -380,7 +393,7 @@
       "route": "/millwork/",
       "dir": "reports/verify/millwork",
       "high": 0,
-      "medium": 0,
+      "medium": 1,
       "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
@@ -423,6 +436,19 @@
             "wide-1920"
           ],
           "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/120 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "mobile-360",
+            "mobile-390",
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ]
         },
         {
           "check": "hero-fit",
@@ -670,7 +696,7 @@
       "route": "/industries/",
       "dir": "reports/verify/industries",
       "high": 0,
-      "medium": 0,
+      "medium": 4,
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
@@ -713,6 +739,40 @@
             "wide-1920"
           ],
           "reconciled": "dropped to low: real Tab walk over 46 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/110 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "mobile-360"
+          ]
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/112 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ]
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/108 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "laptop-1024"
+          ]
+        },
+        {
+          "severity": "medium",
+          "check": "contrast",
+          "message": "~27/109 sampled text nodes below WCAG AA contrast (approximate).",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ]
         }
       ]
     },
@@ -4975,7 +5035,7 @@
   "scroll": null,
   "totals": {
     "high": 0,
-    "medium": 0,
+    "medium": 6,
     "low": 149,
     "consoleErrors": 0
   }

@@ -1,10 +1,25 @@
 # Verify review: 1st-choice-logistics
 
-Final run 2026-11-23. Harness: `node scripts/verify.mjs 1st-choice-logistics` (multi-page grammar, no `--scroll`).
-36 routes (the 18 pages, plus the 18 archived blog posts added in this pass), 6 viewports each.
-Totals: 0 high, 0 medium, 149 low, 0 console errors (reports/verify/summary.md). The lows are the heuristic
+Re-run 2026-11-23 (after the Review edits of 09:00, the zod pin and lint's image compression). Harness:
+`node scripts/verify.mjs 1st-choice-logistics` (multi-page grammar, no `--scroll`), a fresh build, then the
+same harness twice more with `--no-build` (once on /, /millwork/, /industries/, /services/ to reproduce the new
+mediums, once on all routes so summary.md is whole). 36 routes, 6 viewports each.
+Totals: 0 high, 6 medium, 149 low, 0 console errors (reports/verify/summary.md). The lows are the heuristic
 focus-visible samples, reconciled by the keyboard walk on every route (0 missing rings, 29 to 49 stops per
 route) and kept as low, plus the advisory hero-fit lines below.
+
+## This run: the six harness mediums are a measuring error, not a contrast failure
+
+The 6 mediums are all `contrast ~27/N sampled text nodes` on /, /millwork/ and /industries/, the three pages
+that carry the lane board, and they reproduce in both runs. They are new since 05:29 because the lane board
+was redesigned in Review at 09:00 (commit ba4f8db, city marks and a route line). 27 is exactly 9 lane cards
+times 3 text nodes (the link, its from city, its to city). The card's fill is `rgba(255,255,255,0.04)`
+(site/src/components/ui/LaneBoard.astro:134). The vendor audit's `bgOf` stops at the first background with
+any alpha and then ignores the alpha (vendor/ui-ux-pro-max-skill/stack/scripts/design-audit.mjs:117), so it
+scores white text against white. What is actually painted is a 4 percent white tint over #1c1917, about
+#262321, and white on that is roughly 15:1. The from and to cities read clearly in
+reports/verify/industries/screenshots/desktop-1440.png, home/screenshots/desktop-1440.png and
+millwork/screenshots/desktop-1440.png. Kept as Low below, not fixed: nothing on the page is wrong.
 
 ## How the three High findings were closed
 
@@ -59,6 +74,9 @@ in the template's unused Video component).
   home page's quote button is the bottom bar, not the hero.
 - Medium: Hero headline runs to 5 lines at 390 and 4 at 1440 (crops/home-m-top.png); the wording is the
   brief's mandated heading.
+- Low: Harness contrast medium on the lane board of /, /millwork/ and /industries/ (27 nodes per viewport),
+  a false reading: it treats the card's 4 percent white tint as solid white. White on the real fill is about
+  15:1 (industries/screenshots/desktop-1440.png). See "This run" above.
 - Low: In the 5-strategies post the numbered list shows no visible numbers at 1440
   (blog-5-strategies-.../screenshots/desktop-1440.png); the five items read as indented paragraphs with bold leads.
 - Low: 3PL page cards "Credit and paperwork" and "Terms in writing" end in a bare arrow link (aria-labelled).
@@ -66,9 +84,15 @@ in the template's unused Video component).
 
 ## Verified
 
-- Zero console errors and zero high or medium harness findings on 36 routes at 6 viewports (summary.md).
+- Zero console errors and zero high harness findings on 36 routes at 6 viewports, in two runs of the
+  harness (summary.md); the six mediums are the lane board reading above.
+- Home after the 09:00 Review edits: the three step statement with its route line, and the lane board with city
+  marks, sit on the grid with one accent and no overlap (home/screenshots/desktop-1440.png).
 - Focus visible on every keyboard stop (harness reconciliation line per route, summary.md).
-- Scroll smoothness, Chromium rAF loop over the full page in 40px steps, two runs each, identical: home 1440
+- Scroll smoothness, measured at 05:29 on the build before the 09:00 Review edits (this server would not run
+  a frame probe in this pass, so it was not re-measured; the new route line and lane marks animate
+  clip-path and transform only, no filter, and switch off for reduced motion: home-how.astro:128,138,
+  LaneBoard.astro:204,216,265), Chromium rAF loop over the full page in 40px steps, two runs each, identical: home 1440
   median 16.7ms, 0.0% over 32ms; home 390 16.7ms, 0.0%; millwork 1440 16.7ms, 0.0%; services 390 16.7ms, 0.0%.
 - One h1 per page, a title naming service and place, `lang="en"`, JSON-LD on every route (built HTML).
 - The post text carries no dash, no "minority", no SmartWay or TIA, and no carrier wording ("our trucks",
