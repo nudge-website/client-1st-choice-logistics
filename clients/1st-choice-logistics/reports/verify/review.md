@@ -8,6 +8,13 @@ The 72 lows are the heuristic focus-visible samples, reconciled by the keyboard 
 Every route was read at mobile-390 and desktop-1440 (screenshots under reports/verify/<route>/screenshots/),
 plus crops at reports/verify/crops/home-m-top.png and home-m-bottom.png.
 
+## Decision
+
+2026-11-23: the operator answered "Yes, fix all three now" to the three High findings below. They are
+for build to fix (stage independence: verify does not patch site/). On resume the pipeline was still at
+verify with site/ unchanged (no redirects in vercel.json, no blog post routes, no social links), so this
+stage ends BLOCKED again for the reset to build. After the fix, verify re-runs from step 1.
+
 ## Findings
 
 - High: No redirects from any old address. `site/vercel.json` carries headers only and `site/astro.config.mjs`
