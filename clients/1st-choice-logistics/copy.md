@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "941983164daa"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "fa97c1d3e05c"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -118,7 +118,7 @@ item: Reliability :: The #1 reason our customers choose us is for reliability. W
 item: Integrity :: We say what we mean and do what we say. We honor our commitment to our customers.
 item: Peace of mind :: From the first moment working with us to the moment you deliver a shipment to us, you will have peace of mind that everything is taken care of by a quintessential professional. Our reputation speaks for itself in an industry where finding a partner you can trust poses a challenge. With so much at stake, you can rest assured that you're working with the best in the business when you choose 1st Choice Logistics.
 item: Service :: Delivering the best service and communication is an integral part of our customer service commitment to you.
-item: Experience :: We have more than 50 years of combined experience in the logistics management industry. :: 50+
+item: Experience :: We have more than 50 years of combined experience in the logistics management industry. :: 50+ years
 image: 21716112626u23589i.jpg
 alt: A white semi truck on a paved road beside green hills and pine trees.
 
