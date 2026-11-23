@@ -1,0 +1,18 @@
+{
+  "addresses": [
+    {
+      "host": "offers.1stchoicelogistics.us",
+      "current": true,
+      "added": "2026-11-23T07:07:42Z",
+      "dns": {
+        "provider": "GoDaddy",
+        "ours": false,
+        "nameservers": [
+          "ns33.domaincontrol.com",
+          "ns34.domaincontrol.com"
+        ]
+      },
+      "checked": "2026-11-23T07:07:42Z"
+    }
+  ]
+}
