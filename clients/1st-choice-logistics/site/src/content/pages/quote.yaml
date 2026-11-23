@@ -3,28 +3,45 @@
 # criterion "one quote form ... asking for origin, destination, ready date,
 # freight type and a phone number").
 title: "Get a Free Freight Quote | 1st Choice Logistics"
-description: "Request a freight quote for expedited, truckload, flatbed, LTL or millwork project loads. Or call 702-946-3700 and talk to a person."
+description: "Request a freight quote for expedited, truckload, flatbed, LTL or
+  millwork project loads. Or call 702-946-3700 and talk to a person."
 nav_key: quote
 sections:
   - id: head
     kind: header
-    headline: "A price for your load, from a person who answers."
+    headline: "Get a freight quote"
     lede: "Tell us what you need moved and we will come back with a price."
 
   - id: form
     kind: form
     label: "Your load"
     items:
-      - { label: origin, title: "Picking up from", body: "City and state, or a ZIP code" }
-      - { label: destination, title: "Delivering to", body: "City and state, or the job site address" }
-      - { label: ready, title: "Ready date", body: "The first day it can be picked up" }
+      - {
+          label: origin,
+          title: "Picking up from",
+          body: "City and state, or a ZIP code"
+        }
+      - {
+          label: destination,
+          title: "Delivering to",
+          body: "City and state, or the job site address"
+        }
+      - {
+          label: ready,
+          title: "Ready date",
+          body: "The first day it can be picked up"
+        }
       - { label: freight, title: "Freight type", body: "Pick the closest" }
       - { label: weight, title: "Weight", body: "Approximate is fine, in pounds" }
       - { label: phone, title: "Phone", body: "We call or text back on this number" }
       - { label: name, title: "Name", body: "Optional" }
       - { label: company, title: "Company", body: "Optional" }
       - { label: email, title: "Email", body: "Optional, for the written quote" }
-      - { label: message, title: "Anything else", body: "Dimensions, delivery window, site contact" }
+      - {
+          label: message,
+          title: "Anything else",
+          body: "Dimensions, delivery window, site contact"
+        }
     list:
       - "Expedited or hot shot"
       - "Full truckload"
@@ -38,15 +55,25 @@ sections:
 
   - id: reach
     kind: contact
-    headline: "Prefer to call?"
+    headline: "Call us instead"
     body:
-      - "Call and you get a person. Last minute changes are handled the same way."
+      - "Call and you get a person. Last minute changes are handled the same
+        way."
     cta: call
 
   - id: next
     kind: steps
     headline: "What happens next"
     items:
-      - { title: "We read it", body: "A person looks at the lane, the date and the freight." }
-      - { title: "We match a carrier", body: "From our network, with the right equipment for the load." }
-      - { title: "You get a price", body: "By phone or text on the number you gave, and by email if you left one." }
+      - {
+          title: "We read it",
+          body: "A person looks at the lane, the date and the freight."
+        }
+      - {
+          title: "We match a carrier",
+          body: "From our network, with the right equipment for the load."
+        }
+      - {
+          title: "You get a price",
+          body: "By phone or text on the number you gave, and by email if you left one."
+        }

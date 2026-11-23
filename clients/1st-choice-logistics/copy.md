@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "bb0e894a1184"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "b5a7470d397d"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -31,7 +31,7 @@ meta_title: Freight Broker in Henderson, NV | 1st Choice Logistics
 meta_description: Women-owned freight broker in Henderson, Nevada for expedited, hot shot, truckload, flatbed and millwork project loads. One call or text to a person.
 
 ### Section 1: hero (image-first)
-headline: Expedited, truckload and flatbed freight, brokered from Henderson, Nevada.
+headline: Freight broker in Henderson, Nevada
 subtext: One call or text to a person who knows your freight, and your load handled to the job site.
 image: truck-sunset-resized.jpg
 alt: A tractor trailer at rest in low evening light, its headlamps on.
@@ -95,7 +95,7 @@ meta_title: About 1st Choice Logistics, a Women-Owned Freight Broker
 meta_description: Owned and run by Destiny Jimenez, WBENC certified, in Henderson, Nevada. A freight broker that acts as your shipping department. Get a free quote.
 
 ### Section 1: head (header)
-headline: A women-owned freight broker, run by the person who answers.
+headline: A women-owned freight broker
 subtext: 1st Choice Logistics is owned and run by Destiny Jimenez, from Henderson, Nevada.
 cta: Get a Free Quote
 
@@ -124,7 +124,7 @@ meta_title: Blog Archive | 1st Choice Logistics
 meta_description: Articles from 1st Choice Logistics, 2020 to 2022: choosing a freight broker, preventing cargo damage, delivery costs and road safety.
 
 ### Section 1: head (header)
-headline: From the blog, 2020 to 2022
+headline: Blog
 subtext: Our earlier articles, kept as they were published and dated, for anyone who still finds them useful.
 
 ### Section 2: list (archive)
@@ -193,7 +193,7 @@ meta_title: Shipping Documents and Forms | 1st Choice Logistics
 meta_description: Download the truck size guide, credit application, bill of lading and loss and damage claim form from 1st Choice Logistics, Henderson, Nevada.
 
 ### Section 1: head (header)
-headline: The forms you need, in one place.
+headline: Documents and forms
 subtext: Download, fill in and email them to info@1stchoicelogistics.us, or call 702-946-3700 if you would rather we walk you through one.
 
 ### Section 2: files (documents)
@@ -213,7 +213,7 @@ link: Terms and conditions -> /terms/
 note: Rates, claims and payment are governed by our terms and conditions.
 
 ### Section 3: close (band)
-headline: Ready to book a load?
+headline: Book a load
 lede: Send the details for a price, or call 702-946-3700.
 cta: Get a Free Quote
 
@@ -222,7 +222,7 @@ meta_title: Expedited and Hot Shot Freight | 1st Choice Logistics
 meta_description: Time sensitive and hot shot loads arranged from Henderson, Nevada, with one person keeping you told where your freight is. Get a free quote.
 
 ### Section 1: head (image-first)
-headline: Expedited and hot shot freight, when the load cannot wait.
+headline: Expedited and hot shot freight
 subtext: We match a time sensitive load with a carrier from our network and keep you told where it is.
 image: sprinter-grass-crop1.jpg
 alt: A white cargo van on an open highway on a clear day.
@@ -262,14 +262,14 @@ meta_title: Flatbed and Heavy Haul Freight | 1st Choice Logistics
 meta_description: Flatbed, step deck, oversize, partial flatbed and Conestoga loads, arranged by a women-owned freight broker in Henderson, Nevada. Get a free quote.
 
 ### Section 1: head (image-first)
-headline: Flatbed and heavy haul, on the right deck for the load.
+headline: Flatbed and heavy haul freight
 subtext: Flatbed, step deck, oversize, partial flatbed and Conestoga, arranged through our carrier network.
 image: flatbed-desert.jpg (placeholder)
 alt: A flatbed carrying a tarped load on a desert highway at dusk.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: How oversize loads are planned
+headline: How oversize loads work
 item: Dimensions first :: Length, width, height and weight decide the deck, the route and whether the load needs permits.
 item: The deck matched to the load :: A carrier from our network who runs the equipment it needs, and knows how to secure it.
 item: Permits and escorts :: [How permits and escorts are arranged for oversize loads, to be confirmed]
@@ -304,7 +304,7 @@ meta_title: Full Truckload Freight, 48 or 53 Foot | 1st Choice Logistics
 meta_description: Full truckload freight on 48 or 53 foot trailers, matched from our carrier network by a freight broker in Henderson, Nevada. Get a free quote.
 
 ### Section 1: head (image-first)
-headline: Full truckload, on a 48 or 53 foot trailer.
+headline: Full truckload freight
 subtext: One call puts your load in front of our carrier network, matched to your lane and your date.
 image: truck-sunset-resized.jpg
 alt: A tractor trailer at rest in low evening light, its headlamps on.
@@ -343,12 +343,12 @@ meta_title: Industries We Move Freight For | 1st Choice Logistics
 meta_description: Freight brokerage for millwork and fixtures, trade show exhibits, distribution and 3PL desks. Lanes from Seattle to Aspen, New York, Austin and more.
 
 ### Section 1: head (header)
-headline: The trades we move freight for.
+headline: Industries we serve
 subtext: People who know their freight and want a broker who knows it too.
 cta: Get a Free Quote
 
 ### Section 2: list (index)
-headline: Industries we serve
+headline: Who we ship for
 item: Millwork, cabinetry and fixtures :: Finished pieces to high end job sites, scheduled to the day the site is ready.
 item: Trade show exhibits :: Crates and displays to the venue in your slot, and home after the show.
 item: Distribution and retail goods :: Truckload and LTL for shipping and distribution managers who keep one or two vendors and stay with them.
@@ -380,12 +380,12 @@ meta_title: Intermodal Rail Freight | 1st Choice Logistics
 meta_description: Intermodal freight arranged door to door, with rail for the long leg when cost matters more than time. A freight broker in Henderson, Nevada.
 
 ### Section 1: head (header)
-headline: Intermodal: rail for the long leg, when cost matters more.
+headline: Intermodal rail freight
 subtext: Door to door: a truck at each end, the train in the middle, one person arranging all of it.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: How intermodal works
+headline: How it works
 item: Picked up by truck :: From your dock to the rail ramp, by a carrier from our network.
 item: The long leg by rail :: Slower than a truck over the same distance, and usually cheaper. Worth it when the date has room.
 item: Delivered by truck :: From the destination ramp to the receiver's door.
@@ -401,7 +401,7 @@ item: Weight :: Approximate is fine, in pounds.
 item: Phone :: We call or text back on it.
 
 ### Section 4: close (band)
-headline: Not sure if rail makes sense for your lane?
+headline: Get an intermodal quote
 lede: Ask. We will tell you which way is cheaper and which is faster, or call 702-946-3700.
 cta: Get a Free Quote
 
@@ -410,7 +410,7 @@ meta_title: LTL Freight, Less Than Truckload | 1st Choice Logistics
 meta_description: LTL freight from a broker in Henderson, Nevada. We issue the bill of lading and arrange pickup and delivery with a partner carrier. Get a free quote.
 
 ### Section 1: head (header)
-headline: LTL freight. No shipment too small.
+headline: LTL freight
 subtext: Pay for the space your pallets use, not a whole trailer. We handle the paperwork and the carrier.
 cta: Get a Free Quote
 
@@ -441,14 +441,14 @@ meta_title: Millwork and Project Delivery Freight | 1st Choice Logistics
 meta_description: Finished millwork and fixtures delivered to high end job sites on the contractor's schedule. Lanes from Seattle to Aspen, New York, Austin and more.
 
 ### Section 1: head (image-first)
-headline: Millwork and project deliveries, on the day the site is ready.
+headline: Millwork and project delivery
 subtext: For project managers moving finished cabinetry, panels and fixtures to high end builds.
 image: millwork-load.jpg (placeholder)
 alt: Blanket wrapped walnut cabinetry strapped upright inside an open trailer.
 cta: Get a Free Quote
 
 ### Section 2: protect (list-columns)
-headline: How your millwork is protected
+headline: How we protect your millwork
 lede: Finished work cannot be fixed on site. Every load is arranged so it arrives as it left the shop.
 item: Finished faces :: Pieces blanket wrapped and strapped upright, never stacked face to face. [to be confirmed]
 item: Corners and edges :: Edge guards on every corner that touches a strap. [to be confirmed]
@@ -456,7 +456,7 @@ item: Dry and enclosed :: Enclosed trailers for anything finished, so weather ne
 item: One handling :: Loaded at the shop and unloaded at the site, with no stop at a dock in between. [to be confirmed]
 
 ### Section 3: schedule (timeline)
-headline: How delivery is scheduled
+headline: How we schedule delivery
 lede: Job sites change their minds. We plan around that.
 item: The site date comes first :: We start from the day the site can take delivery and work back to the pickup.
 item: A delivery window the site agrees to :: The superintendent knows when the load arrives, and the carrier knows who will meet it.
@@ -487,7 +487,7 @@ item: Conestoga :: Flatbed loading, covered
 item: Oversize :: Permitted loads
 
 ### Section 6: project (feature)
-headline: A project we moved
+headline: Past project
 lede: [A named millwork project, its lane and what it carried, to be confirmed with the client]
 
 ### Section 7: close (band)
@@ -500,7 +500,7 @@ meta_title: Freight Broker for 3PLs and Forwarders | 1st Choice
 meta_description: A freight broker that works quietly behind your brand: one person on each load, tracking links, clean paperwork. For 3PLs and forwarders.
 
 ### Section 1: head (header)
-headline: For 3PLs and forwarders who need a broker to hand loads to.
+headline: Freight brokerage for 3PLs and forwarders
 subtext: Your customer stays yours. We move the freight, keep you told and keep out of the way.
 cta: Get a Free Quote
 
@@ -582,7 +582,7 @@ meta_title: Get a Free Freight Quote | 1st Choice Logistics
 meta_description: Request a freight quote for expedited, truckload, flatbed, LTL or millwork project loads. Or call 702-946-3700 and talk to a person.
 
 ### Section 1: head (header)
-headline: A price for your load, from a person who answers.
+headline: Get a freight quote
 subtext: Tell us what you need moved and we will come back with a price.
 
 ### Section 2: form (form)
@@ -608,7 +608,7 @@ item: Anything else :: Dimensions, delivery window, site contact :: message
 note: Fields marked required are the ones we need to price it.
 
 ### Section 3: reach (contact)
-headline: Prefer to call?
+headline: Call us instead
 body: Call and you get a person. Last minute changes are handled the same way.
 cta: Call 702-946-3700
 
@@ -623,12 +623,12 @@ meta_title: Freight Services, Henderson NV | 1st Choice Logistics
 meta_description: Expedited, hot shot, full truckload, flatbed, heavy haul, LTL, intermodal and trade show freight, arranged by a freight broker in Henderson, Nevada.
 
 ### Section 1: head (header)
-headline: Can you move this? Probably. Here is how.
+headline: Freight services
 subtext: A freight broker: we match your load with a carrier from our network, and stay on it.
 cta: Get a Free Quote
 
 ### Section 2: list (index)
-headline: Our freight services
+headline: What we ship
 lede: If your load does not fit one of these, call and describe it. Most things can be moved.
 item: Expedited and hot shot :: Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.
 item: Full truckload :: A whole trailer for your freight, 48 or 53 foot, matched from our carrier network to your lane and your date.
@@ -683,7 +683,7 @@ meta_title: Trade Show and Exhibit Freight | 1st Choice Logistics
 meta_description: Exhibit freight to the show floor in your delivery slot and home again after, arranged by a freight broker in Henderson, Nevada. Get a free quote.
 
 ### Section 1: head (header)
-headline: Trade show freight, on the floor in your slot.
+headline: Trade show freight
 subtext: Exhibits, crates and displays to the venue on its schedule, and back when the show closes.
 cta: Get a Free Quote
 

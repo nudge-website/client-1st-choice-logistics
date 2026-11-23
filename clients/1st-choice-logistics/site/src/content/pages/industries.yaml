@@ -4,44 +4,90 @@
 # rest on the Butter London and Keep Rockin' quotes. Anything further waits
 # for the projects the client sends, as a bracketed row.
 title: "Industries We Move Freight For | 1st Choice Logistics"
-description: "Freight brokerage for millwork and fixtures, trade show exhibits, distribution and 3PL desks. Lanes from Seattle to Aspen, New York, Austin and more."
+description: "Freight brokerage for millwork and fixtures, trade show exhibits,
+  distribution and 3PL desks. Lanes from Seattle to Aspen, New York, Austin and
+  more."
 nav_key: industries
 sections:
   - id: head
     kind: header
-    headline: "The trades we move freight for."
+    headline: "Industries we serve"
     lede: "People who know their freight and want a broker who knows it too."
     cta: quote
 
   - id: list
     kind: index
-    headline: "Industries we serve"
+    headline: "Who we ship for"
     items:
-      - { title: "Millwork, cabinetry and fixtures", body: "Finished pieces to high end job sites, scheduled to the day the site is ready.", href: "/millwork/" }
-      - { title: "Trade show exhibits", body: "Crates and displays to the venue in your slot, and home after the show.", href: "/trade-shows/" }
-      - { title: "Distribution and retail goods", body: "Truckload and LTL for shipping and distribution managers who keep one or two vendors and stay with them.", href: "/services/" }
-      - { title: "3PLs and freight forwarders", body: "Loads handed to us behind your brand, with tracking links you can pass on.", href: "/partners/" }
-      - { title: "[Further trades, from the projects the client names]", placeholder: true }
+      - {
+          title: "Millwork, cabinetry and fixtures",
+          body: "Finished pieces to high end job sites, scheduled to the day the site is
+            ready.",
+          href: "/millwork/"
+        }
+      - {
+          title: "Trade show exhibits",
+          body: "Crates and displays to the venue in your slot, and home after the show.",
+          href: "/trade-shows/"
+        }
+      - {
+          title: "Distribution and retail goods",
+          body: "Truckload and LTL for shipping and distribution managers who keep one or
+            two vendors and stay with them.",
+          href: "/services/"
+        }
+      - {
+          title: "3PLs and freight forwarders",
+          body: "Loads handed to us behind your brand, with tracking links you can pass
+            on.",
+          href: "/partners/"
+        }
+      - {
+          title: "[Further trades, from the projects the client names]",
+          placeholder: true
+        }
 
   - id: lanes
     kind: board
     headline: "Routes we have shipped"
     items:
-      - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
+      - {
+          title: "Seattle to New York",
+          href: "/quote/?origin=Seattle&destination=New%20York"
+        }
       - { title: "Seattle to Aspen", href: "/quote/?origin=Seattle&destination=Aspen" }
       - { title: "Aspen to Seattle", href: "/quote/?origin=Aspen&destination=Seattle" }
-      - { title: "New York to Aspen", href: "/quote/?origin=New%20York&destination=Aspen" }
-      - { title: "Seattle to Los Angeles", href: "/quote/?origin=Seattle&destination=Los%20Angeles" }
-      - { title: "Seattle to San Francisco", href: "/quote/?origin=Seattle&destination=San%20Francisco" }
-      - { title: "Seattle to Yellowstone", href: "/quote/?origin=Seattle&destination=Yellowstone" }
-      - { title: "Seattle to Austin", href: "/quote/?origin=Seattle&destination=Austin" }
-      - { title: "Seattle to Palm Beach", href: "/quote/?origin=Seattle&destination=Palm%20Beach" }
+      - {
+          title: "New York to Aspen",
+          href: "/quote/?origin=New%20York&destination=Aspen"
+        }
+      - {
+          title: "Seattle to Los Angeles",
+          href: "/quote/?origin=Seattle&destination=Los%20Angeles"
+        }
+      - {
+          title: "Seattle to San Francisco",
+          href: "/quote/?origin=Seattle&destination=San%20Francisco"
+        }
+      - {
+          title: "Seattle to Yellowstone",
+          href: "/quote/?origin=Seattle&destination=Yellowstone"
+        }
+      - {
+          title: "Seattle to Austin",
+          href: "/quote/?origin=Seattle&destination=Austin"
+        }
+      - {
+          title: "Seattle to Palm Beach",
+          href: "/quote/?origin=Seattle&destination=Palm%20Beach"
+        }
     note: "Not on the list? Ask for your lane the same way."
 
   - id: close
     kind: band
     headline: "Get a freight quote"
-    lede: "Origin, destination, the day it is ready and what it is. A person comes back to you with a price."
+    lede: "Origin, destination, the day it is ready and what it is. A person comes
+      back to you with a price."
     cta: quote
     image:
       src: ../../assets/flatbed-desert.jpg

@@ -2,45 +2,81 @@
 # partner names (client: "Remove the line 75% of customers are 3pls"). Credit
 # terms come from their own Terms and Conditions page.
 title: "Freight Broker for 3PLs and Forwarders | 1st Choice"
-description: "A freight broker that works quietly behind your brand: one person on each load, tracking links, clean paperwork. For 3PLs and forwarders."
+description: "A freight broker that works quietly behind your brand: one person
+  on each load, tracking links, clean paperwork. For 3PLs and forwarders."
 nav_key: partners
 sections:
   - id: head
     kind: header
-    headline: "For 3PLs and forwarders who need a broker to hand loads to."
-    lede: "Your customer stays yours. We move the freight, keep you told and keep out of the way."
+    headline: "Freight brokerage for 3PLs and forwarders"
+    lede: "Your customer stays yours. We move the freight, keep you told and keep
+      out of the way."
     cta: quote
 
   - id: how
     kind: statement
     headline: "Your customers stay yours"
     body:
-      - "You hand us the load and the deadline. We match a carrier from our network and stay on it to delivery."
-      - "We talk to you, not to your customer, unless you ask us to. Your relationship is not ours to take."
+      - "You hand us the load and the deadline. We match a carrier from our
+        network and stay on it to delivery."
+      - "We talk to you, not to your customer, unless you ask us to. Your
+        relationship is not ours to take."
 
   - id: detail
     kind: list-columns
     headline: "How it works"
     items:
-      - { title: "One person per load", body: "The person who quotes it is the person who answers when you call or text about it. Last minute changes are handled on the same call." }
-      - { title: "Tracking links", body: "Sent by email as the load moves, so you can pass the status to your customer without chasing us for it." }
-      - { title: "Credit and paperwork", body: "Fill in the credit application once, and every load after is invoiced on the terms it sets. Bills of lading and claim forms are on the documents page.", href: "/documents/" }
-      - { title: "Terms in writing", body: "Our terms and conditions are published, so you know how rates, cancellations and claims are handled before the first load.", href: "/terms/" }
+      - {
+          title: "One person per load",
+          body: "The person who quotes it is the person who answers when you call or text
+            about it. Last minute changes are handled on the same call."
+        }
+      - {
+          title: "Tracking links",
+          body: "Sent by email as the load moves, so you can pass the status to your
+            customer without chasing us for it."
+        }
+      - {
+          title: "Credit and paperwork",
+          body: "Fill in the credit application once, and every load after is invoiced on
+            the terms it sets. Bills of lading and claim forms are on the
+            documents page.",
+          href: "/documents/"
+        }
+      - {
+          title: "Terms in writing",
+          body: "Our terms and conditions are published, so you know how rates,
+            cancellations and claims are handled before the first load.",
+          href: "/terms/"
+        }
 
   - id: services
     kind: index
     headline: "Loads we can take"
     items:
       - { title: "Expedited and hot shot", href: "/expedited/", icon: "ph:lightning" }
-      - { title: "Full truckload", href: "/full-truckload/", icon: "ph:truck-trailer" }
-      - { title: "Flatbed and heavy haul", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - {
+          title: "Full truckload",
+          href: "/full-truckload/",
+          icon: "ph:truck-trailer"
+        }
+      - {
+          title: "Flatbed and heavy haul",
+          href: "/flatbed-heavy-haul/",
+          icon: "ph:crane"
+        }
       - { title: "LTL", href: "/ltl/", icon: "ph:package" }
       - { title: "Intermodal", href: "/intermodal/", icon: "ph:train" }
       - { title: "Trade shows", href: "/trade-shows/", icon: "ph:presentation-chart" }
-      - { title: "Millwork and project deliveries", href: "/millwork/", icon: "ph:door" }
+      - {
+          title: "Millwork and project deliveries",
+          href: "/millwork/",
+          icon: "ph:door"
+        }
 
   - id: close
     kind: band
     headline: "Get a freight quote"
-    lede: "Lane, date and freight for a price, or call {site.phone} and talk to a person."
+    lede: "Lane, date and freight for a price, or call {site.phone} and talk to a
+      person."
     cta: quote

@@ -1,13 +1,15 @@
 # Full truckload. Service page shape. "Within one hour of request" from the
 # old page is unconfirmed (facts.md, unticked) and is not used.
 title: "Full Truckload Freight, 48 or 53 Foot | 1st Choice Logistics"
-description: "Full truckload freight on 48 or 53 foot trailers, matched from our carrier network by a freight broker in Henderson, Nevada. Get a free quote."
+description: "Full truckload freight on 48 or 53 foot trailers, matched from our
+  carrier network by a freight broker in Henderson, Nevada. Get a free quote."
 nav_key: full-truckload
 sections:
   - id: head
     kind: image-first
-    headline: "Full truckload, on a 48 or 53 foot trailer."
-    lede: "One call puts your load in front of our carrier network, matched to your lane and your date."
+    headline: "Full truckload freight"
+    lede: "One call puts your load in front of our carrier network, matched to your
+      lane and your date."
     cta: quote
     image:
       src: ../../assets/truck-sunset-resized.jpg
@@ -17,10 +19,26 @@ sections:
     kind: timeline
     headline: "How it works"
     items:
-      - { title: "You tell us the load", body: "Origin, destination, the ready date, what it is and roughly what it weighs." }
-      - { title: "We match a carrier", body: "From our network, chosen for the lane, the date and the trailer the load needs." }
-      - { title: "Lead time", body: "[Typical time from your call to pickup, to be confirmed]", placeholder: true }
-      - { title: "Tracked to delivery", body: "Tracking links by email as it moves. If the date changes, one call or text to the person who booked it." }
+      - {
+          title: "You tell us the load",
+          body: "Origin, destination, the ready date, what it is and roughly what it
+            weighs."
+        }
+      - {
+          title: "We match a carrier",
+          body: "From our network, chosen for the lane, the date and the trailer the load
+            needs."
+        }
+      - {
+          title: "Lead time",
+          body: "[Typical time from your call to pickup, to be confirmed]",
+          placeholder: true
+        }
+      - {
+          title: "Tracked to delivery",
+          body: "Tracking links by email as it moves. If the date changes, one call or
+            text to the person who booked it."
+        }
 
   - id: equipment
     kind: strip

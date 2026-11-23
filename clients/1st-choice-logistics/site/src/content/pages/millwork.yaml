@@ -2,13 +2,16 @@
 # 4.1 and 4.2, check criterion "a page about millwork and project
 # deliveries"). Draft words; studio-copy settles them.
 title: "Millwork and Project Delivery Freight | 1st Choice Logistics"
-description: "Finished millwork and fixtures delivered to high end job sites on the contractor's schedule. Lanes from Seattle to Aspen, New York, Austin and more."
+description: "Finished millwork and fixtures delivered to high end job sites on
+  the contractor's schedule. Lanes from Seattle to Aspen, New York, Austin and
+  more."
 nav_key: millwork
 sections:
   - id: head
     kind: image-first
-    headline: "Millwork and project deliveries, on the day the site is ready."
-    lede: "For project managers moving finished cabinetry, panels and fixtures to high end builds."
+    headline: "Millwork and project delivery"
+    lede: "For project managers moving finished cabinetry, panels and fixtures to
+      high end builds."
     cta: quote
     image:
       src: ../../assets/millwork-load.jpg
@@ -18,27 +21,60 @@ sections:
 
   - id: protect
     kind: list-columns
-    headline: "How your millwork is protected"
-    lede: "Finished work cannot be fixed on site. Every load is arranged so it arrives as it left the shop."
+    headline: "How we protect your millwork"
+    lede: "Finished work cannot be fixed on site. Every load is arranged so it
+      arrives as it left the shop."
     placeholder: true
     items:
-      - { title: "Finished faces", body: "Pieces blanket wrapped and strapped upright, never stacked face to face. [to be confirmed]" }
-      - { title: "Corners and edges", body: "Edge guards on every corner that touches a strap. [to be confirmed]" }
-      - { title: "Dry and enclosed", body: "Enclosed trailers for anything finished, so weather never reaches it. [to be confirmed]" }
-      - { title: "One handling", body: "Loaded at the shop and unloaded at the site, with no stop at a dock in between. [to be confirmed]" }
+      - {
+          title: "Finished faces",
+          body: "Pieces blanket wrapped and strapped upright, never stacked face to face.
+            [to be confirmed]"
+        }
+      - {
+          title: "Corners and edges",
+          body: "Edge guards on every corner that touches a strap. [to be confirmed]"
+        }
+      - {
+          title: "Dry and enclosed",
+          body: "Enclosed trailers for anything finished, so weather never reaches it. [to
+            be confirmed]"
+        }
+      - {
+          title: "One handling",
+          body: "Loaded at the shop and unloaded at the site, with no stop at a dock in
+            between. [to be confirmed]"
+        }
 
   - id: schedule
     kind: timeline
-    headline: "How delivery is scheduled"
+    headline: "How we schedule delivery"
     lede: "Job sites change their minds. We plan around that."
     items:
-      - { title: "The site date comes first", body: "We start from the day the site can take delivery and work back to the pickup." }
-      - { title: "A delivery window the site agrees to", body: "The superintendent knows when the load arrives, and the carrier knows who will meet it." }
-      - { title: "Changes on one call or text", body: "When the date moves, you tell the person who booked it, and the load moves with it." }
-      - { title: "Tracking by email", body: "Links arrive as the load moves, so you can tell the client where their millwork is." }
+      - {
+          title: "The site date comes first",
+          body: "We start from the day the site can take delivery and work back to the
+            pickup."
+        }
+      - {
+          title: "A delivery window the site agrees to",
+          body: "The superintendent knows when the load arrives, and the carrier knows who
+            will meet it."
+        }
+      - {
+          title: "Changes on one call or text",
+          body: "When the date moves, you tell the person who booked it, and the load
+            moves with it."
+        }
+      - {
+          title: "Tracking by email",
+          body: "Links arrive as the load moves, so you can tell the client where their
+            millwork is."
+        }
     image:
       src: ../../assets/jobsite-arrival.jpg
-      alt: "An unbranded box truck backed up to a timber and stone house under construction, mountains behind."
+      alt: "An unbranded box truck backed up to a timber and stone house under
+        construction, mountains behind."
       placeholder: true
       generated: gemini
 
@@ -46,15 +82,36 @@ sections:
     kind: board
     headline: "Routes we have shipped"
     items:
-      - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
+      - {
+          title: "Seattle to New York",
+          href: "/quote/?origin=Seattle&destination=New%20York"
+        }
       - { title: "Seattle to Aspen", href: "/quote/?origin=Seattle&destination=Aspen" }
       - { title: "Aspen to Seattle", href: "/quote/?origin=Aspen&destination=Seattle" }
-      - { title: "New York to Aspen", href: "/quote/?origin=New%20York&destination=Aspen" }
-      - { title: "Seattle to Los Angeles", href: "/quote/?origin=Seattle&destination=Los%20Angeles" }
-      - { title: "Seattle to San Francisco", href: "/quote/?origin=Seattle&destination=San%20Francisco" }
-      - { title: "Seattle to Yellowstone", href: "/quote/?origin=Seattle&destination=Yellowstone" }
-      - { title: "Seattle to Austin", href: "/quote/?origin=Seattle&destination=Austin" }
-      - { title: "Seattle to Palm Beach", href: "/quote/?origin=Seattle&destination=Palm%20Beach" }
+      - {
+          title: "New York to Aspen",
+          href: "/quote/?origin=New%20York&destination=Aspen"
+        }
+      - {
+          title: "Seattle to Los Angeles",
+          href: "/quote/?origin=Seattle&destination=Los%20Angeles"
+        }
+      - {
+          title: "Seattle to San Francisco",
+          href: "/quote/?origin=Seattle&destination=San%20Francisco"
+        }
+      - {
+          title: "Seattle to Yellowstone",
+          href: "/quote/?origin=Seattle&destination=Yellowstone"
+        }
+      - {
+          title: "Seattle to Austin",
+          href: "/quote/?origin=Seattle&destination=Austin"
+        }
+      - {
+          title: "Seattle to Palm Beach",
+          href: "/quote/?origin=Seattle&destination=Palm%20Beach"
+        }
     note: "Not on the list? Ask for your lane the same way."
 
   - id: equipment
@@ -69,12 +126,14 @@ sections:
 
   - id: project
     kind: feature
-    headline: "A project we moved"
-    lede: "[A named millwork project, its lane and what it carried, to be confirmed with the client]"
+    headline: "Past project"
+    lede: "[A named millwork project, its lane and what it carried, to be confirmed
+      with the client]"
     placeholder: true
 
   - id: close
     kind: band
     headline: "Get a millwork delivery quote"
-    lede: "Origin, destination, the ready date and what is going. A person comes back to you with a price."
+    lede: "Origin, destination, the ready date and what is going. A person comes
+      back to you with a price."
     cta: quote

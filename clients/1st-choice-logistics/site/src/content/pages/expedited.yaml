@@ -3,13 +3,15 @@
 # unconfirmed (facts.md, unticked), so none of them is used; the lead time is
 # a bracketed slot until the client gives one.
 title: "Expedited and Hot Shot Freight | 1st Choice Logistics"
-description: "Time sensitive and hot shot loads arranged from Henderson, Nevada, with one person keeping you told where your freight is. Get a free quote."
+description: "Time sensitive and hot shot loads arranged from Henderson, Nevada,
+  with one person keeping you told where your freight is. Get a free quote."
 nav_key: expedited
 sections:
   - id: head
     kind: image-first
-    headline: "Expedited and hot shot freight, when the load cannot wait."
-    lede: "We match a time sensitive load with a carrier from our network and keep you told where it is."
+    headline: "Expedited and hot shot freight"
+    lede: "We match a time sensitive load with a carrier from our network and keep
+      you told where it is."
     cta: quote
     image:
       src: ../../assets/sprinter-grass-crop1.jpg
@@ -18,12 +20,29 @@ sections:
   - id: detail
     kind: timeline
     headline: "How it works"
-    lede: "Urgent freight goes wrong in the gaps between people. There is one person on yours."
+    lede: "Urgent freight goes wrong in the gaps between people. There is one person
+      on yours."
     items:
-      - { title: "You call or text", body: "Tell us where it is, where it has to be and by when. If it is urgent, call {site.phone} and talk it through." }
-      - { title: "We match the vehicle and the carrier", body: "The smallest vehicle that carries it safely, from a carrier in our network who can make the time." }
-      - { title: "Lead time", body: "[Typical time from your call to pickup, to be confirmed]", placeholder: true }
-      - { title: "You know where it is", body: "Tracking links arrive by email as it moves, and the person who booked it answers if the plan changes." }
+      - {
+          title: "You call or text",
+          body: "Tell us where it is, where it has to be and by when. If it is urgent,
+            call {site.phone} and talk it through."
+        }
+      - {
+          title: "We match the vehicle and the carrier",
+          body: "The smallest vehicle that carries it safely, from a carrier in our
+            network who can make the time."
+        }
+      - {
+          title: "Lead time",
+          body: "[Typical time from your call to pickup, to be confirmed]",
+          placeholder: true
+        }
+      - {
+          title: "You know where it is",
+          body: "Tracking links arrive by email as it moves, and the person who booked it
+            answers if the plan changes."
+        }
 
   - id: equipment
     kind: strip
