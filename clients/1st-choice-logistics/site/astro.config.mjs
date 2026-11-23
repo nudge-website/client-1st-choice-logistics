@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import vercel from "@astrojs/vercel";
 import icon from "astro-icon";
@@ -29,12 +30,14 @@ export default defineConfig({
   // every site was built and approved under; measured on all five clients
   // when the studio moved to Astro 7 (docs/DEPLOYMENT-STANDARD.md).
   compressHTML: true,
+  site: "https://www.1stchoicelogistics.us",
   output: "static",
   trailingSlash: "always",
   build: { format: "directory" },
   adapter: vercel(),
   vite: { plugins: [tailwindcss()] },
   integrations: [
+    sitemap(),
     // Phosphor, one family, only the glyphs this site uses.
     icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down"] } }),
   ],
