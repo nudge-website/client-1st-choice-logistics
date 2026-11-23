@@ -1,0 +1,12 @@
+---
+/** about.close. Shared shape: src/components/ui/CloseBand.astro. */
+import CloseBand from "../ui/CloseBand.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<CloseBand site={site} s={s} id="about-close" />

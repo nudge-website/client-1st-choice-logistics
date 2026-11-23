@@ -1,0 +1,14 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/blog-head.astro";
+import List from "../components/sections/blog-list.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "blog"))!.data);
+---
+<Base page="blog">
+  <Head site={site} s={s["head"]} />
+  <List site={site} s={s["list"]} />
+</Base>

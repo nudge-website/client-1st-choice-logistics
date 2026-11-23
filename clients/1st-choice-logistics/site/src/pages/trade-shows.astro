@@ -1,0 +1,20 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/trade-shows-head.astro";
+import Detail from "../components/sections/trade-shows-detail.astro";
+import Quote from "../components/sections/trade-shows-quote.astro";
+import Needs from "../components/sections/trade-shows-needs.astro";
+import Close from "../components/sections/trade-shows-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "trade-shows"))!.data);
+---
+<Base page="trade-shows">
+  <Head site={site} s={s["head"]} />
+  <Detail site={site} s={s["detail"]} />
+  <Quote site={site} s={s["quote"]} />
+  <Needs site={site} s={s["needs"]} />
+  <Close site={site} s={s["close"]} />
+</Base>

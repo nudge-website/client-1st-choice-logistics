@@ -1,0 +1,16 @@
+---
+/**
+ * services.millwork. The millwork pointer, the same layered crop frame split as
+ * home's (signed at sample), so the two read as one piece. It prints this
+ * page's own section fields.
+ */
+import HomeMillwork from "./home-millwork.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<HomeMillwork site={site} s={s} />

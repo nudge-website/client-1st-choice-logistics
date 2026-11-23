@@ -1,0 +1,18 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/industries-head.astro";
+import List from "../components/sections/industries-list.astro";
+import Lanes from "../components/sections/industries-lanes.astro";
+import Close from "../components/sections/industries-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "industries"))!.data);
+---
+<Base page="industries">
+  <Head site={site} s={s["head"]} />
+  <List site={site} s={s["list"]} />
+  <Lanes site={site} s={s["lanes"]} />
+  <Close site={site} s={s["close"]} />
+</Base>

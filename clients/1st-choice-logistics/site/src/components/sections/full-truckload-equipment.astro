@@ -1,0 +1,12 @@
+---
+/** full-truckload.equipment. Shared shape: src/components/ui/Strip.astro. */
+import Strip from "../ui/Strip.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Strip site={site} s={s} id="full-truckload-equipment" />

@@ -1,0 +1,22 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/do-not-sell-head.astro";
+import Body from "../components/sections/do-not-sell-body.astro";
+import Rights from "../components/sections/do-not-sell-rights.astro";
+import Use from "../components/sections/do-not-sell-use.astro";
+import OptOut from "../components/sections/do-not-sell-opt-out.astro";
+import Updates from "../components/sections/do-not-sell-updates.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "do-not-sell"))!.data);
+---
+<Base page="do-not-sell">
+  <Head site={site} s={s["head"]} />
+  <Body site={site} s={s["body"]} />
+  <Rights site={site} s={s["rights"]} />
+  <Use site={site} s={s["use"]} />
+  <OptOut site={site} s={s["opt-out"]} />
+  <Updates site={site} s={s["updates"]} />
+</Base>

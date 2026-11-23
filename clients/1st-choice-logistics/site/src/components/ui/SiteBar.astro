@@ -6,6 +6,7 @@
  * why the bar is white rather than the page's stone.
  */
 import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
 import Action from "./Action.astro";
 import logo from "../../assets/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-.jpg";
 import type { CollectionEntry } from "astro:content";
@@ -30,6 +31,17 @@ const call = site.actions.find((a) => a.key === "call");
     <div class="bar__acts">
       {call && <a href={call.target} class="bar__call">{call.label}</a>}
       <Action site={site} name="quote" />
+      <details class="bar__menu">
+        <summary class="bar__toggle" aria-label="Menu">
+          <Icon name="ph:list" aria-hidden="true" class="bar__ico bar__ico--open" />
+          <Icon name="ph:x" aria-hidden="true" class="bar__ico bar__ico--close" />
+        </summary>
+        <nav class="bar__panel" aria-label="Main">
+          {site.nav.map((l) => (
+            <a href={l.href} aria-current={l.key === current ? "page" : undefined}>{l.label}</a>
+          ))}
+        </nav>
+      </details>
     </div>
   </div>
 </header>
@@ -92,12 +104,60 @@ const call = site.actions.find((a) => a.key === "call");
   }
   .bar__call:hover { color: var(--color-accent); }
 
+  /* Below 900px the five pages sit behind one menu button (direction.md:
+     "one line at desktop; a menu below 900px"). A details element, so it
+     opens with no script and closes on a second press. */
+  .bar__menu { position: static; }
+  .bar__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    list-style: none;
+    cursor: pointer;
+    color: var(--color-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+  .bar__toggle::-webkit-details-marker { display: none; }
+  .bar__ico { width: 1.375rem; height: 1.375rem; }
+  .bar__ico--close { display: none; }
+  .bar__menu[open] .bar__ico--open { display: none; }
+  .bar__menu[open] .bar__ico--close { display: block; }
+  .bar__panel {
+    position: absolute;
+    inset: var(--rail-h) 0 auto 0;
+    display: grid;
+    padding: 0.5rem clamp(1.25rem, 4vw, 3rem) 1.25rem;
+    background: var(--color-card);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 24px 32px -24px rgba(12, 10, 9, 0.25);
+  }
+  .bar__panel a {
+    display: flex;
+    align-items: center;
+    min-height: 3.25rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 550;
+    letter-spacing: -0.015em;
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .bar__panel a[aria-current="page"] { color: var(--color-accent); }
   @media (max-width: 899px) {
+    .bar__acts { gap: 0.625rem; }
     .bar__acts :global(.act) { min-height: 2.75rem; padding: 0 1rem; font-size: 0.9375rem; }
+  }
+  @media (max-width: 379px) {
+    .bar__acts :global(.act) { display: none; }
   }
   @media (min-width: 900px) {
     .bar__nav { display: flex; }
     .bar__acts { margin-left: 0; }
+    .bar__menu { display: none; }
   }
   @media (min-width: 1100px) {
     .bar__call { display: inline-block; }

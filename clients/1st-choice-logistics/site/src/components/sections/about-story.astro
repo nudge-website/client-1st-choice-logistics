@@ -1,0 +1,12 @@
+---
+/** about.story. Shared shape: src/components/ui/Statement.astro. */
+import Statement from "../ui/Statement.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Statement site={site} s={s} id="about-story" />

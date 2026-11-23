@@ -1,0 +1,12 @@
+---
+/** do-not-sell.opt-out. Shared shape: src/components/ui/Prose.astro. */
+import Prose from "../ui/Prose.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Prose site={site} s={s} id="do-not-sell-opt-out" />

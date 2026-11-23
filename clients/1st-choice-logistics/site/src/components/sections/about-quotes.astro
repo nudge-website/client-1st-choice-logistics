@@ -1,0 +1,55 @@
+---
+/**
+ * about.quotes. The three customer quotes in one column on hairlines, large,
+ * the heading held to the left. Real reviewers only (src/content/reviews/),
+ * permission pending (brief.proof).
+ */
+import { getCollection } from "astro:content";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
+---
+<section class="aq" aria-labelledby="aq-h">
+  <div class="wrap aq__grid">
+    <h2 id="aq-h" class="aq__h" data-reveal>{fact(site, s.headline)}</h2>
+    <ul class="aq__list">
+      {reviews.map((r, i) => (
+        <li data-reveal style={`--i: ${i}`}>
+          <figure class="aq__fig">
+            <blockquote><p>{r.data.quote}</p></blockquote>
+            <figcaption>{r.data.name}</figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .aq { padding-block: var(--section-y); background: var(--color-background); }
+  .aq__grid { display: grid; gap: var(--space-xl); }
+  .aq__h { font-size: var(--text-display); color: var(--color-primary); max-width: 12ch; }
+  .aq__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-foreground); }
+  .aq__list li { padding-block: clamp(1.75rem, 3.5vw, 2.75rem); border-bottom: 1px solid var(--color-border); }
+  .aq__fig { margin: 0; }
+  .aq__fig blockquote { margin: 0; }
+  .aq__fig p {
+    font-family: var(--font-display);
+    font-size: clamp(1.375rem, 2.4vw, 2rem);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: var(--color-primary);
+    max-width: 38ch;
+  }
+  .aq__fig figcaption { margin-top: 0.875rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+  @media (min-width: 900px) {
+    .aq__grid { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.6fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+  }
+</style>

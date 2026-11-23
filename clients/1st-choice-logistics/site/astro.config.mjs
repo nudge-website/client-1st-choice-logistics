@@ -36,6 +36,6 @@ export default defineConfig({
   vite: { plugins: [tailwindcss()] },
   integrations: [
     // Phosphor, one family, only the glyphs this site uses.
-    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone"] } }),
+    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down"] } }),
   ],
 });

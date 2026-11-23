@@ -1,0 +1,26 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/privacy-head.astro";
+import Body from "../components/sections/privacy-body.astro";
+import Collect from "../components/sections/privacy-collect.astro";
+import Use from "../components/sections/privacy-use.astro";
+import Share from "../components/sections/privacy-share.astro";
+import Keep from "../components/sections/privacy-keep.astro";
+import Rights from "../components/sections/privacy-rights.astro";
+import Updates from "../components/sections/privacy-updates.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "privacy"))!.data);
+---
+<Base page="privacy">
+  <Head site={site} s={s["head"]} />
+  <Body site={site} s={s["body"]} />
+  <Collect site={site} s={s["collect"]} />
+  <Use site={site} s={s["use"]} />
+  <Share site={site} s={s["share"]} />
+  <Keep site={site} s={s["keep"]} />
+  <Rights site={site} s={s["rights"]} />
+  <Updates site={site} s={s["updates"]} />
+</Base>

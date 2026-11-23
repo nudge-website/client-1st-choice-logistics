@@ -1,0 +1,54 @@
+---
+/**
+ * One block of a reading page (terms, privacy, do not sell): a single column
+ * held to 68ch on the white field, an optional heading, lede, paragraphs, a
+ * list and a closing note or link. The words are the client's; this decides
+ * only how they read. Consecutive blocks share the column so the page reads as
+ * one document.
+ */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+}
+const { site, s, id } = Astro.props;
+---
+<section class="ps" aria-labelledby={s.headline ? `${id}-h` : undefined} data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap">
+    <div class="ps__col">
+      {s.headline && <h2 id={`${id}-h`} class="ps__h">{fact(site, s.headline)}</h2>}
+      {s.lede && <p class="ps__lede">{fact(site, s.lede)}</p>}
+      {s.list.length > 0 && (
+        <ul class="ps__list">
+          {s.list.map((li) => <li>{fact(site, li)}</li>)}
+        </ul>
+      )}
+      {s.body.map((p) => <p>{fact(site, p)}</p>)}
+      {s.note && <p class="ps__note">{fact(site, s.note)}</p>}
+      {s.link && <p><a href={s.link.href} class="ps__link">{s.link.label}</a></p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ps { background: var(--color-card); padding-block: clamp(1.25rem, 2.5vw, 2rem); }
+  .ps:last-of-type { padding-bottom: var(--section-y); }
+  .ps__col { max-width: 68ch; display: grid; gap: 1rem; color: var(--color-secondary); }
+  .ps__h { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; margin-top: 1rem; }
+  .ps__lede { color: var(--color-foreground); }
+  .ps__list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.5rem; }
+  .ps__list li::marker { color: var(--color-accent); }
+  .ps__note { color: var(--color-foreground); font-weight: 500; }
+  .ps__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>

@@ -1,0 +1,12 @@
+---
+/** privacy.head. Shared shape: src/components/ui/PageHead.astro. */
+import PageHead from "../ui/PageHead.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<PageHead site={site} s={s} id="privacy-head" narrow />

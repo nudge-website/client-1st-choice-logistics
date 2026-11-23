@@ -1,0 +1,44 @@
+---
+/**
+ * The off-grid statement (home's "how we move freight", signed at sample): one
+ * sentence large across two thirds, the supporting paragraphs lower right.
+ * A paragraph still bracketed for the client is set muted.
+ */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+}
+const { site, s, id } = Astro.props;
+---
+<section class="sm" aria-labelledby={`${id}-h`} data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap sm__grid">
+    <h2 id={`${id}-h`} class="sm__h" data-reveal>{fact(site, s.headline)}</h2>
+    <div class="sm__side" data-reveal style="--i: 2">
+      {s.body.map((p) => <p class:list={{ "sm__open": p.startsWith("[") }}>{fact(site, p)}</p>)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .sm { padding-block: var(--section-y); background: var(--color-background); }
+  .sm__grid { display: grid; gap: var(--space-xl); }
+  .sm__h {
+    font-size: var(--text-statement);
+    font-weight: 550;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    max-width: 24ch;
+    color: var(--color-primary);
+  }
+  .sm__side { display: grid; gap: 1rem; align-content: start; max-width: 40ch; color: var(--color-secondary); }
+  .sm__open { color: var(--color-muted-foreground); font-style: italic; }
+  @media (min-width: 900px) {
+    .sm__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .sm__h { grid-column: 1 / span 7; }
+    .sm__side { grid-column: 8 / span 5; margin-top: 5rem; }
+  }
+</style>

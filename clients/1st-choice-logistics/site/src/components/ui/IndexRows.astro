@@ -1,0 +1,73 @@
+---
+/**
+ * An index on vertical rhythm lines (home's services rows, signed at sample),
+ * without the photograph: one row per entry, a large title that links to its
+ * page, the line beside it on desktop. A row with no link is a row, never a
+ * dead link; a row still bracketed for the client is set muted.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+  tone?: "card" | "stone";
+}
+const { site, s, id, tone = "card" } = Astro.props;
+---
+<section class:list={["ix", `ix--${tone}`]} aria-labelledby={`${id}-h`}>
+  <div class="wrap">
+    <div class="ix__head">
+      <h2 id={`${id}-h`} class="ix__h" data-reveal>{fact(site, s.headline)}</h2>
+      {s.lede && <p class="ix__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="ix__list">
+      {s.items.map((it, i) => (
+        <li class:list={["ix__row", { "ix__row--open": it.placeholder, "ix__row--solo": !it.body }]} data-reveal style={`--i: ${i % 4}`} data-placeholder={it.placeholder ? "true" : undefined}>
+          {it.href ? (
+            <a href={it.href} class="ix__t ix__t--link">
+              <span>{fact(site, it.title)}</span>
+              <Icon name="ph:arrow-right" aria-hidden="true" />
+            </a>
+          ) : (
+            <h3 class="ix__t">{fact(site, it.title)}</h3>
+          )}
+          {it.body && <p class="ix__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ul>
+    {s.note && <p class="ix__note" data-reveal>{fact(site, s.note)}</p>}
+  </div>
+</section>
+
+<style>
+  .ix { padding-block: var(--section-y); }
+  .ix--card { background: var(--color-card); }
+  .ix--stone { background: var(--color-background); }
+  .ix__head { display: grid; gap: 1rem; }
+  .ix__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .ix__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .ix__list { list-style: none; margin: var(--space-xl) 0 0; padding: 0; border-top: 1px solid var(--color-foreground); }
+  .ix__row { display: grid; gap: 0.375rem; padding-block: 1.375rem; border-bottom: 1px solid var(--color-border); }
+  .ix__t {
+    font-family: var(--font-display);
+    font-size: clamp(1.375rem, 2.4vw, 2rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: var(--color-primary);
+    margin: 0;
+  }
+  .ix__row--open .ix__t { color: var(--color-muted-foreground); font-weight: 500; font-size: var(--text-title); }
+  .ix__t--link { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; min-height: 44px; }
+  .ix__t--link svg { width: 1.375rem; height: 1.375rem; flex: none; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .ix__t--link:hover svg { transform: translateX(4px); }
+  .ix__b { color: var(--color-muted-foreground); max-width: 52ch; }
+  .ix__note { margin-top: var(--space-lg); color: var(--color-secondary); max-width: 60ch; }
+  @media (min-width: 900px) {
+    .ix__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+    .ix__row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: baseline; }
+  }
+</style>

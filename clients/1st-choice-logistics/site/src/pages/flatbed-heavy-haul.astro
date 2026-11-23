@@ -1,0 +1,20 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/flatbed-heavy-haul-head.astro";
+import Detail from "../components/sections/flatbed-heavy-haul-detail.astro";
+import Equipment from "../components/sections/flatbed-heavy-haul-equipment.astro";
+import Needs from "../components/sections/flatbed-heavy-haul-needs.astro";
+import Close from "../components/sections/flatbed-heavy-haul-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "flatbed-heavy-haul"))!.data);
+---
+<Base page="flatbed-heavy-haul">
+  <Head site={site} s={s["head"]} />
+  <Detail site={site} s={s["detail"]} />
+  <Equipment site={site} s={s["equipment"]} />
+  <Needs site={site} s={s["needs"]} />
+  <Close site={site} s={s["close"]} />
+</Base>

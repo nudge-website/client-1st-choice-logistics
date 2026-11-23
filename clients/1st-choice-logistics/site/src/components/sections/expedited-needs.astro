@@ -1,0 +1,12 @@
+---
+/** expedited.needs. Shared shape: src/components/ui/Bento.astro. */
+import Bento from "../ui/Bento.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Bento site={site} s={s} id="expedited-needs" tone="card" />

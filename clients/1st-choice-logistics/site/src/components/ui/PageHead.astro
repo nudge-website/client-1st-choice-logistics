@@ -1,0 +1,63 @@
+---
+/**
+ * The opening of every depth page, in the millwork head's shape (signed at
+ * sample): the heading large and left on the stone field, the lede and both
+ * actions beside it, and, when the section carries one, the picture full width
+ * beneath, settling once on load. Without a picture it is the "heading split"
+ * the direction names for services, LTL, intermodal and the rest; without a
+ * cta (documents, the blog, the legal pages) the actions are left off.
+ */
+import { Image } from "astro:assets";
+import Action from "./Action.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+  narrow?: boolean;
+}
+const { site, s, id, narrow = false } = Astro.props;
+---
+<section class:list={["ph", { "ph--img": !!s.image, "ph--narrow": narrow }]} aria-labelledby={`${id}-h`} data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap ph__top">
+    <h1 id={`${id}-h`} class="ph__h">{fact(site, s.headline)}</h1>
+    {(s.lede || s.cta) && (
+      <div class="ph__side">
+        {s.lede && <p class="ph__lede">{fact(site, s.lede)}</p>}
+        {s.cta && (
+          <div class="ph__acts">
+            <Action site={site} name={s.cta} size="lg" />
+            <Action site={site} name="call" variant="ghost" size="lg" />
+          </div>
+        )}
+      </div>
+    )}
+  </div>
+  {s.image && (
+    <div class="ph__media" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+      <Image src={s.image.src} alt={s.image.alt} widths={[640, 1024, 1376]} sizes="100vw" loading="eager" fetchpriority="high" class="ph__img" />
+    </div>
+  )}
+</section>
+
+<style>
+  .ph { background: var(--color-background); padding-top: clamp(2.5rem, 6vw, 5rem); }
+  .ph__top { display: grid; gap: var(--space-lg); padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+  .ph:not(.ph--img) { border-bottom: 1px solid var(--color-border); }
+  .ph__h { font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: var(--color-primary); max-width: 17ch; }
+  .ph--narrow .ph__h { font-size: var(--text-display); max-width: 22ch; }
+  .ph__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 40ch; }
+  .ph__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+  .ph__media { overflow: hidden; }
+  .ph__img { width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 44rem; object-fit: cover; display: block; }
+  @media (min-width: 900px) {
+    .ph__top { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: end; gap: clamp(2rem, 5vw, 5rem); }
+    .ph--narrow .ph__top { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ph__img { animation: ph-settle 1600ms var(--ease-out) both; }
+    @keyframes ph-settle { from { transform: scale(1.05); opacity: 0.7; } to { transform: none; opacity: 1; } }
+  }
+</style>

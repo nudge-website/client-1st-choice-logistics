@@ -1,0 +1,59 @@
+---
+/**
+ * A process as a timeline on one vertical rule (the millwork schedule's
+ * shape, signed at sample), the heading held to the left on desktop. No
+ * numbers on the steps: the order is carried by the rule and the marks on it.
+ * A step still bracketed for the client is set in the muted colour.
+ */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+}
+const { site, s, id } = Astro.props;
+---
+<section class="tl" aria-labelledby={`${id}-h`}>
+  <div class="wrap tl__grid">
+    <div class="tl__head">
+      <h2 id={`${id}-h`} class="tl__h" data-reveal>{fact(site, s.headline)}</h2>
+      {s.lede && <p class="tl__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ol class="tl__steps">
+      {s.items.map((it, i) => (
+        <li class:list={["tl__step", { "tl__step--open": it.placeholder }]} data-reveal style={`--i: ${i}`} data-placeholder={it.placeholder ? "true" : undefined}>
+          <h3 class="tl__t">{fact(site, it.title)}</h3>
+          {it.body && <p class="tl__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .tl { padding-block: var(--section-y); background: var(--color-card); }
+  .tl__grid { display: grid; gap: var(--space-xl); }
+  .tl__h { font-size: var(--text-display); color: var(--color-primary); max-width: 15ch; }
+  .tl__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 36ch; }
+  .tl__steps { list-style: none; margin: 0; padding: 0 0 0 1.75rem; border-left: 1px solid var(--color-foreground); display: grid; gap: var(--space-lg); }
+  .tl__step { position: relative; }
+  .tl__step::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.75rem - 5px);
+    top: 0.45rem;
+    width: 9px;
+    height: 9px;
+    background: var(--color-accent);
+    transform: rotate(45deg);
+  }
+  .tl__step--open::before { background: var(--color-card); border: 1px solid var(--color-muted-foreground); }
+  .tl__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .tl__b { margin-top: 0.5rem; color: var(--color-muted-foreground); max-width: 48ch; }
+  @media (min-width: 900px) {
+    .tl__grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+    .tl__head { position: sticky; top: calc(var(--rail-h) + 2rem); }
+  }
+</style>

@@ -1,0 +1,12 @@
+---
+/** trade-shows.detail. Shared shape: src/components/ui/Timeline.astro. */
+import Timeline from "../ui/Timeline.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Timeline site={site} s={s} id="trade-shows-detail" />

@@ -1,0 +1,42 @@
+---
+/**
+ * trade-shows.quote. One large customer quote on the stone field, the one
+ * whose author ships exhibits (reviews/leon-roswess.yaml, named by the
+ * section's label). Permission to keep it is pending (brief.proof), as for
+ * every quote on the site.
+ */
+import { getEntry } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { s } = Astro.props;
+const review = s.label ? (await getEntry("reviews", s.label))?.data : undefined;
+---
+{review && (
+  <section class="tq" aria-label={review.name}>
+    <div class="wrap">
+      <figure class="tq__fig" data-reveal>
+        <blockquote><p>{review.quote}</p></blockquote>
+        <figcaption>{review.name}</figcaption>
+      </figure>
+    </div>
+  </section>
+)}
+
+<style>
+  .tq { padding-block: var(--section-y); background: var(--color-background); border-top: 1px solid var(--color-border); }
+  .tq__fig { margin: 0 0 0 auto; max-width: 52rem; padding-left: 1.75rem; border-left: 3px solid var(--color-accent); }
+  .tq__fig blockquote { margin: 0; }
+  .tq__fig p {
+    font-family: var(--font-display);
+    font-size: var(--text-statement);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--color-primary);
+  }
+  .tq__fig figcaption { margin-top: 1rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+</style>
