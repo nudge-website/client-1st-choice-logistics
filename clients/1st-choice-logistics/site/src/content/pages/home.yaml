@@ -30,12 +30,12 @@ sections:
       src: ../../assets/sprinter-grass-crop1.jpg
       alt: "A white cargo van on an open highway on a clear day."
     items:
-      - { title: "Expedited and hot shot", body: "Time sensitive loads, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/" }
-      - { title: "Full truckload", body: "A carrier matched from our network, on a 48 or 53 foot trailer.", href: "/full-truckload/" }
-      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga.", href: "/flatbed-heavy-haul/" }
-      - { title: "LTL", body: "No shipment too small. We issue the bill of lading and arrange pickup and delivery.", href: "/ltl/" }
-      - { title: "Intermodal", body: "Rail for the long leg, when cost matters more than time.", href: "/intermodal/" }
-      - { title: "Trade shows", body: "Exhibits to the show floor with carriers who know how a venue runs.", href: "/trade-shows/" }
+      - { title: "Expedited and hot shot", body: "Time sensitive loads, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/", icon: "ph:lightning" }
+      - { title: "Full truckload", body: "A carrier matched from our network, on a 48 or 53 foot trailer.", href: "/full-truckload/", icon: "ph:truck-trailer" }
+      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga.", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - { title: "LTL", body: "No shipment too small. We issue the bill of lading and arrange pickup and delivery.", href: "/ltl/", icon: "ph:package" }
+      - { title: "Intermodal", body: "Rail for the long leg, when cost matters more than time.", href: "/intermodal/", icon: "ph:train" }
+      - { title: "Trade shows", body: "Exhibits to the show floor with carriers who know how a venue runs.", href: "/trade-shows/", icon: "ph:presentation-chart" }
     link: { href: "/services/", label: "Every service" }
 
   - id: millwork

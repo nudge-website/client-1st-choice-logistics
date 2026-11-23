@@ -26,8 +26,9 @@ const { site, s } = Astro.props;
           <li class="svc__row" data-reveal style={`--i: ${i}`}>
             {it.href ? (
               <a href={it.href} class="svc__t svc__t--link">
-                <span>{it.title}</span>
-                <Icon name="ph:arrow-right" aria-hidden="true" />
+                {it.icon && <span class="svc__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+                <span class="svc__lbl">{it.title}</span>
+                <Icon name="ph:arrow-right" aria-hidden="true" class="svc__arw" />
               </a>
             ) : (
               <h3 class="svc__t">{it.title}</h3>
@@ -66,8 +67,23 @@ const { site, s } = Astro.props;
     margin: 0;
   }
   .svc__t--link { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; min-height: 44px; }
-  .svc__t--link svg { width: 1.25rem; height: 1.25rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
-  .svc__t--link:hover svg { transform: translateX(4px); }
+  .svc__t--link .svc__arw { width: 1.25rem; height: 1.25rem; flex: none; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .svc__t--link:hover .svc__arw { transform: translateX(4px); }
+  /* Since 2026-11-23 (operator: "services page and homepage should also get the
+     same"): the Partners page's service icon, a Phosphor glyph in a soft accent
+     tile before the title, matched to IndexRows' .ix__ic. */
+  .svc__ic {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: clamp(2.5rem, 3.6vw, 3rem);
+    height: clamp(2.5rem, 3.6vw, 3rem);
+    margin-right: 0.25rem;
+    border-radius: var(--radius-md, 0.5rem);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+  }
+  .svc__ic svg { width: 60%; height: 60%; }
   .svc__b { color: var(--color-muted-foreground); max-width: 52ch; }
   .svc__fig { margin: 0; }
   .svc__img { width: 100%; height: auto; display: block; border-radius: var(--radius-lg); aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 50%; }

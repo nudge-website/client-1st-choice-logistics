@@ -16,12 +16,12 @@ sections:
     headline: "Our freight services"
     lede: "If your load does not fit one of these, call and describe it. Most things can be moved."
     items:
-      - { title: "Expedited and hot shot", body: "Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/" }
-      - { title: "Full truckload", body: "A whole trailer for your freight, 48 or 53 foot, matched from our carrier network to your lane and your date.", href: "/full-truckload/" }
-      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga, for loads that do not go in a box.", href: "/flatbed-heavy-haul/" }
-      - { title: "LTL", body: "Less than a truckload. We issue the bill of lading and arrange pickup and delivery with a partner carrier.", href: "/ltl/" }
-      - { title: "Intermodal", body: "Truck to rail to truck, for long distances when cost matters more than time.", href: "/intermodal/" }
-      - { title: "Trade shows", body: "Exhibits to the show floor in your delivery slot, and home again when the show closes.", href: "/trade-shows/" }
+      - { title: "Expedited and hot shot", body: "Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.", href: "/expedited/", icon: "ph:lightning" }
+      - { title: "Full truckload", body: "A whole trailer for your freight, 48 or 53 foot, matched from our carrier network to your lane and your date.", href: "/full-truckload/", icon: "ph:truck-trailer" }
+      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga, for loads that do not go in a box.", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - { title: "LTL", body: "Less than a truckload. We issue the bill of lading and arrange pickup and delivery with a partner carrier.", href: "/ltl/", icon: "ph:package" }
+      - { title: "Intermodal", body: "Truck to rail to truck, for long distances when cost matters more than time.", href: "/intermodal/", icon: "ph:train" }
+      - { title: "Trade shows", body: "Exhibits to the show floor in your delivery slot, and home again when the show closes.", href: "/trade-shows/", icon: "ph:presentation-chart" }
     note: "We do not run trucks of our own. We plan the move, choose the carrier, watch the load and answer your calls about it."
 
   - id: millwork
