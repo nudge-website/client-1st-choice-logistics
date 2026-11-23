@@ -2,15 +2,432 @@
   "framework": "astro",
   "installCommand": "npm ci",
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/logistics-in-south-san-francisco-california",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-in-south-san-francisco-california/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-services",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-services/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-divisions",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-divisions/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-expedited",
+      "destination": "/expedited/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-expedited/",
+      "destination": "/expedited/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-full-truckload",
+      "destination": "/full-truckload/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-full-truckload/",
+      "destination": "/full-truckload/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-heavy-haul",
+      "destination": "/flatbed-heavy-haul/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-heavy-haul/",
+      "destination": "/flatbed-heavy-haul/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-less-than-truckload-ltl",
+      "destination": "/ltl/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-less-than-truckload-ltl/",
+      "destination": "/ltl/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-intermodal",
+      "destination": "/intermodal/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-intermodal/",
+      "destination": "/intermodal/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-trade-shows",
+      "destination": "/trade-shows/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-trade-shows/",
+      "destination": "/trade-shows/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-contact-us",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-contact-us/",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-get-a-free-quote",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-get-a-free-quote/",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-set-an-appointment",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-set-an-appointment/",
+      "destination": "/quote/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-contact-us/documents",
+      "destination": "/documents/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-contact-us/documents/",
+      "destination": "/documents/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-photo-gallery",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-photo-gallery/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-blog",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-blog/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-notice",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-notice/",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/1st-choice-logistics-do-not-sell-or-share-my-personal-information",
+      "destination": "/do-not-sell/",
+      "permanent": true
+    },
+    {
+      "source": "/1st-choice-logistics-do-not-sell-or-share-my-personal-information/",
+      "destination": "/do-not-sell/",
+      "permanent": true
+    },
+    {
+      "source": "/fcl-is-tia-performance-certificated-member",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/fcl-is-tia-performance-certificated-member/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/the-smartway-partnership-program",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/the-smartway-partnership-program/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/break-safety-week-to-start-august-21st",
+      "destination": "/blog/break-safety-week-to-start-august-21st/",
+      "permanent": true
+    },
+    {
+      "source": "/break-safety-week-to-start-august-21st/",
+      "destination": "/blog/break-safety-week-to-start-august-21st/",
+      "permanent": true
+    },
+    {
+      "source": "/2022-operation-safe-driver-week",
+      "destination": "/blog/2022-operation-safe-driver-week/",
+      "permanent": true
+    },
+    {
+      "source": "/2022-operation-safe-driver-week/",
+      "destination": "/blog/2022-operation-safe-driver-week/",
+      "permanent": true
+    },
+    {
+      "source": "/cvsa-2022-roadcheck",
+      "destination": "/blog/cvsa-2022-roadcheck/",
+      "permanent": true
+    },
+    {
+      "source": "/cvsa-2022-roadcheck/",
+      "destination": "/blog/cvsa-2022-roadcheck/",
+      "permanent": true
+    },
+    {
+      "source": "/wbenc-certified",
+      "destination": "/blog/wbenc-certified/",
+      "permanent": true
+    },
+    {
+      "source": "/wbenc-certified/",
+      "destination": "/blog/wbenc-certified/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-communication",
+      "destination": "/blog/how-to-choose-communication/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-communication/",
+      "destination": "/blog/how-to-choose-communication/",
+      "permanent": true
+    },
+    {
+      "source": "/new-eldt-regulations",
+      "destination": "/blog/new-eldt-regulations/",
+      "permanent": true
+    },
+    {
+      "source": "/new-eldt-regulations/",
+      "destination": "/blog/new-eldt-regulations/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-freight-broker-transparency",
+      "destination": "/blog/how-to-choose-a-freight-broker-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-freight-broker-transparency/",
+      "destination": "/blog/how-to-choose-a-freight-broker-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/happy-new-year",
+      "destination": "/blog/happy-new-year/",
+      "permanent": true
+    },
+    {
+      "source": "/happy-new-year/",
+      "destination": "/blog/happy-new-year/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-freight-broker-part-ii-customer-service",
+      "destination": "/blog/how-to-choose-a-freight-broker-part-ii-customer-service/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-freight-broker-part-ii-customer-service/",
+      "destination": "/blog/how-to-choose-a-freight-broker-part-ii-customer-service/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-partner-networks",
+      "destination": "/blog/logistics-partner-networks/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-partner-networks/",
+      "destination": "/blog/logistics-partner-networks/",
+      "permanent": true
+    },
+    {
+      "source": "/3-ways-to-streamline-your-logistic-services",
+      "destination": "/blog/3-ways-to-streamline-your-logistic-services/",
+      "permanent": true
+    },
+    {
+      "source": "/3-ways-to-streamline-your-logistic-services/",
+      "destination": "/blog/3-ways-to-streamline-your-logistic-services/",
+      "permanent": true
+    },
+    {
+      "source": "/4-ways-to-prevent-cargo-damage",
+      "destination": "/blog/4-ways-to-prevent-cargo-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/4-ways-to-prevent-cargo-damage/",
+      "destination": "/blog/4-ways-to-prevent-cargo-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/4-factors-affecting-the-price-of-delivery",
+      "destination": "/blog/4-factors-affecting-the-price-of-delivery/",
+      "permanent": true
+    },
+    {
+      "source": "/4-factors-affecting-the-price-of-delivery/",
+      "destination": "/blog/4-factors-affecting-the-price-of-delivery/",
+      "permanent": true
+    },
+    {
+      "source": "/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions",
+      "destination": "/blog/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/",
+      "permanent": true
+    },
+    {
+      "source": "/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/",
+      "destination": "/blog/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/",
+      "permanent": true
+    },
+    {
+      "source": "/the-best-practices-to-prevent-cargo-damage",
+      "destination": "/blog/the-best-practices-to-prevent-cargo-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/the-best-practices-to-prevent-cargo-damage/",
+      "destination": "/blog/the-best-practices-to-prevent-cargo-damage/",
+      "permanent": true
+    },
+    {
+      "source": "/how-logistics-can-benefit-supply-chains",
+      "destination": "/blog/how-logistics-can-benefit-supply-chains/",
+      "permanent": true
+    },
+    {
+      "source": "/how-logistics-can-benefit-supply-chains/",
+      "destination": "/blog/how-logistics-can-benefit-supply-chains/",
+      "permanent": true
+    },
+    {
+      "source": "/marketing-your-logistics-business-online",
+      "destination": "/blog/marketing-your-logistics-business-online/",
+      "permanent": true
+    },
+    {
+      "source": "/marketing-your-logistics-business-online/",
+      "destination": "/blog/marketing-your-logistics-business-online/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-insights-ways-to-streamline-your-delivery-service",
+      "destination": "/blog/logistics-insights-ways-to-streamline-your-delivery-service/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-insights-ways-to-streamline-your-delivery-service/",
+      "destination": "/blog/logistics-insights-ways-to-streamline-your-delivery-service/",
+      "permanent": true
+    },
+    {
+      "source": "/logistics-blog/page/:n",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
       ]
     }
   ]

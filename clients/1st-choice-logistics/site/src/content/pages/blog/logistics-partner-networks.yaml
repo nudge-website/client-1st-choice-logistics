@@ -1,0 +1,33 @@
+# Archived blog post: www.1stchoicelogistics.us/logistics-partner-networks, published November 17, 2021.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: "How to Choose a Freight Broker, Part I: Partner Networks"
+description: Shippers need to look for a number of criteria when choosing a freight broker to transport goods. Often, a shipper’s first question will be “How…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "How to Choose a Freight Broker, Part I: Partner Networks"
+    lede: Published November 17, 2021. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/how-to-choose-networking-blog.jpg
+      alt: Two people shaking hands over a desk with freight broker article title overlay.
+    items:
+      - label: p
+        body: Shippers need to look for a number of criteria when choosing a freight broker to transport goods. Often, a shipper’s first question will be “How much?” But while price is an important factor, low rates don’t always translate into high satisfaction, and no broker can really guarantee that they can get the lowest price every time.
+      - label: p
+        body: Price is driven by various fluctuating industry factors, including fuel and equipment costs, driver availability, and demand. The degree to which each of these factors might affect a particular freight broker depends on their existing connections and partnerships.
+      - label: p
+        body: In other words, the broker who strives to maintain, update, and expand their network of capable carriers will be the one best equipped to find you a fair market price.
+      - label: p
+        body: At FCL, we develop relationships by thoroughly vetting carriers, communicating with their dispatch teams, and establishing clear partnership expectations. We understand that tracking and communicating up-to-date information is critical to our customers, and that our customers’ success depends on how the carrier performs and keeps us informed.
+      - label: p
+        body: 1st Choice Logistics is a certified women-owned company. We routinely help large organizations and public entities meet contract requirements for diversity while offering the best logistics service in the region. We are service-driven, and the needs of our customers are what motivate us to be the best.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

@@ -1,0 +1,33 @@
+# Archived blog post: www.1stchoicelogistics.us/break-safety-week-to-start-august-21st, published August 16, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: Break Safety Week to start August 21st | 1st Choice Logistics
+description: As part of Operation Airbrake, the Commercial Vehicle Safety Alliance will be holding their Brake Safety Week from Sunday, August 21st through…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: Break Safety Week to start August 21st
+    lede: Published August 16, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/2022-break-safety-week.jpg
+      alt: Red stop sign graphic announcing CSVA Break Safety Week starting August 21st.
+    items:
+      - label: p
+        body: As part of Operation Airbrake, the Commercial Vehicle Safety Alliance will be holding their Brake Safety Week from Sunday, August 21st through Saturday, August 27th. Inspectors will be focusing on brake hose and tubing chafing violations in particular. The CSVA has provided a guide with tips on how to prevent and avoid such violations.
+      - label: p
+        body: This event follows the CSVA’s unannounced Brake Safety Day that took place on April 27th, 2022, where 1290 commercial vehicles, 14% of total vehicles inspected, were put out of service due to brake-related violations.
+      - label: p
+        body: For the 2020 Break Safety Week, 43565 vehicles were inspected across North America with 11.8% of inspected vehicles being removed from service due to break-related violations. The CSVA included in their 2022 event report a visual chart explaining the five severity levels of brake hose chafing. Although 15% of inspected vehicles had brake hose chafing violations, only 2% had chafing severe enough to be removed from service.
+      - label: p
+        body: In 2021, 35764 inspections carried out in North America for Brake Safety Week resulted in 4301 vehicles being taken out of service due to brake-related violations. There were 5667 reported brake hose violations, but only 941 of these violations were severe enough for the vehicle to be removed from service, making up 22% of all vehicles removed for brake-related violations.
+      - label: p
+        body: "Follow these links to learn more about Operation Break Safety and the CSVA: Resources for Drivers and Mechanics Break Safety Week Dates"
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

@@ -1,7 +1,7 @@
 {
   "slug": "1st-choice-logistics",
   "sample": null,
-  "generated": "2026-11-23T05:24:24.859Z",
+  "generated": "2026-11-23T07:37:19.501Z",
   "served": "clients/1st-choice-logistics/site/.vercel/output/static",
   "viewports": [
     360,
@@ -15,6 +15,120 @@
     {
       "route": "/",
       "dir": "reports/verify/home",
+      "high": 0,
+      "medium": 0,
+      "low": 5,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (49 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "check": "hero-fit",
+          "severity": "low",
+          "message": "the hero does not fit the first screen (built before the rule (2026-11-23): reported, not blocking)",
+          "detail": "phone-small 360x640: runs 607px below the top of the fixed bar (div \"1st Choice Logistics\"); below it: h1 \"Expedited, truckload and flatbed freight, broker\", p \"One call or text to a person who knows your frei\", a \"Get a Free Quote\" and more (also at phone)",
+          "viewports": [
+            "phone-small 360x640",
+            "phone 390x664"
+          ],
+          "shots": [
+            "clients/1st-choice-logistics/reports/verify/hero/home-phone-small.png",
+            "clients/1st-choice-logistics/reports/verify/hero/home-phone.png"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/ltl/",
+      "dir": "reports/verify/ltl",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/",
+      "dir": "reports/verify/blog",
       "high": 0,
       "medium": 0,
       "low": 4,
@@ -63,106 +177,6 @@
       ]
     },
     {
-      "route": "/ltl/",
-      "dir": "reports/verify/ltl",
-      "high": 0,
-      "medium": 0,
-      "low": 4,
-      "consoleErrors": 0,
-      "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
-      "findings": [
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "12/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-360"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "11/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-390",
-            "tablet-768"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "6/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "laptop-1024"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "5/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "desktop-1440",
-            "wide-1920"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        }
-      ]
-    },
-    {
-      "route": "/blog/",
-      "dir": "reports/verify/blog",
-      "high": 0,
-      "medium": 0,
-      "low": 4,
-      "consoleErrors": 0,
-      "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (27 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
-      "findings": [
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "12/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-360"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "11/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-390",
-            "tablet-768"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "6/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "laptop-1024"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "5/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "desktop-1440",
-            "wide-1920"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        }
-      ]
-    },
-    {
       "route": "/about/",
       "dir": "reports/verify/about",
       "high": 0,
@@ -170,7 +184,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -179,7 +193,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -189,7 +203,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -198,7 +212,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -208,7 +222,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -220,7 +234,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (43 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (45 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -229,7 +243,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 43 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 45 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -239,7 +253,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 43 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 45 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -248,7 +262,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 43 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 45 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -258,7 +272,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 43 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 45 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -270,7 +284,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (27 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (29 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -279,7 +293,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -289,7 +303,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -298,7 +312,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -308,7 +322,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -320,7 +334,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (28 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -329,7 +343,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 28 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -339,7 +353,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 28 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -348,7 +362,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 28 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -358,7 +372,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 28 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -367,10 +381,10 @@
       "dir": "reports/verify/millwork",
       "high": 0,
       "medium": 0,
-      "low": 4,
+      "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (40 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (42 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -379,7 +393,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 40 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -389,7 +403,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 40 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -398,7 +412,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 40 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -408,7 +422,27 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 40 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "check": "hero-fit",
+          "severity": "low",
+          "message": "the hero does not fit the first screen (built before the rule (2026-11-23): reported, not blocking)",
+          "detail": "laptop 1280x720: runs 410px below the screen; everything in it is on screen but the section runs on past the bottom: size it to the screen left under the header (100svh less the header), padding included (also at phone-small, phone, desktop, wide)",
+          "viewports": [
+            "phone-small 360x640",
+            "phone 390x664",
+            "laptop 1280x720",
+            "desktop 1440x790",
+            "wide 1920x960"
+          ],
+          "shots": [
+            "clients/1st-choice-logistics/reports/verify/hero/millwork-phone-small.png",
+            "clients/1st-choice-logistics/reports/verify/hero/millwork-phone.png",
+            "clients/1st-choice-logistics/reports/verify/hero/millwork-laptop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/millwork-desktop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/millwork-wide.png"
+          ]
         }
       ]
     },
@@ -420,6 +454,56 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (42 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 42 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/services/",
+      "dir": "reports/verify/services",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
       "focusNote": "focus-visible reconciled (40 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
@@ -463,56 +547,6 @@
       ]
     },
     {
-      "route": "/services/",
-      "dir": "reports/verify/services",
-      "high": 0,
-      "medium": 0,
-      "low": 4,
-      "consoleErrors": 0,
-      "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (38 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
-      "findings": [
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "12/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-360"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 38 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "11/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "mobile-390",
-            "tablet-768"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 38 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "6/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "laptop-1024"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 38 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        },
-        {
-          "severity": "low",
-          "check": "focus-visible",
-          "message": "5/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "desktop-1440",
-            "wide-1920"
-          ],
-          "reconciled": "dropped to low: real Tab walk over 38 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
-        }
-      ]
-    },
-    {
       "route": "/documents/",
       "dir": "reports/verify/documents",
       "high": 0,
@@ -520,7 +554,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (34 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (36 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -529,7 +563,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 34 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 36 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -539,7 +573,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 34 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 36 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -548,7 +582,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 34 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 36 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -558,7 +592,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 34 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 36 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -567,10 +601,10 @@
       "dir": "reports/verify/expedited",
       "high": 0,
       "medium": 0,
-      "low": 4,
+      "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -579,7 +613,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -589,7 +623,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -598,7 +632,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -608,7 +642,27 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "check": "hero-fit",
+          "severity": "low",
+          "message": "the hero does not fit the first screen (built before the rule (2026-11-23): reported, not blocking)",
+          "detail": "laptop 1280x720: runs 410px below the screen; everything in it is on screen but the section runs on past the bottom: size it to the screen left under the header (100svh less the header), padding included (also at phone-small, phone, desktop, wide)",
+          "viewports": [
+            "phone-small 360x640",
+            "phone 390x664",
+            "laptop 1280x720",
+            "desktop 1440x790",
+            "wide 1920x960"
+          ],
+          "shots": [
+            "clients/1st-choice-logistics/reports/verify/hero/expedited-phone-small.png",
+            "clients/1st-choice-logistics/reports/verify/hero/expedited-phone.png",
+            "clients/1st-choice-logistics/reports/verify/hero/expedited-laptop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/expedited-desktop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/expedited-wide.png"
+          ]
         }
       ]
     },
@@ -620,7 +674,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (44 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (46 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -629,7 +683,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 44 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 46 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -639,7 +693,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 44 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 46 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -648,7 +702,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 44 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 46 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -658,7 +712,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 44 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 46 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -670,7 +724,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -679,7 +733,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -689,7 +743,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -698,7 +752,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -708,7 +762,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -720,7 +774,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (27 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (29 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -729,7 +783,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -739,7 +793,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -748,7 +802,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -758,7 +812,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 27 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 29 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -770,7 +824,7 @@
       "low": 4,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -779,7 +833,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -789,7 +843,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -798,7 +852,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -808,7 +862,7 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -817,10 +871,10 @@
       "dir": "reports/verify/full-truckload",
       "high": 0,
       "medium": 0,
-      "low": 4,
+      "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -829,7 +883,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -839,7 +893,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -848,7 +902,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -858,7 +912,27 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "check": "hero-fit",
+          "severity": "low",
+          "message": "the hero does not fit the first screen (built before the rule (2026-11-23): reported, not blocking)",
+          "detail": "laptop 1280x720: runs 410px below the screen; everything in it is on screen but the section runs on past the bottom: size it to the screen left under the header (100svh less the header), padding included (also at phone-small, phone, desktop, wide)",
+          "viewports": [
+            "phone-small 360x640",
+            "phone 390x664",
+            "laptop 1280x720",
+            "desktop 1440x790",
+            "wide 1920x960"
+          ],
+          "shots": [
+            "clients/1st-choice-logistics/reports/verify/hero/full-truckload-phone-small.png",
+            "clients/1st-choice-logistics/reports/verify/hero/full-truckload-phone.png",
+            "clients/1st-choice-logistics/reports/verify/hero/full-truckload-laptop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/full-truckload-desktop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/full-truckload-wide.png"
+          ]
         }
       ]
     },
@@ -867,10 +941,10 @@
       "dir": "reports/verify/flatbed-heavy-haul",
       "high": 0,
       "medium": 0,
-      "low": 4,
+      "low": 5,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (31 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (33 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
@@ -879,7 +953,7 @@
           "viewports": [
             "mobile-360"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -889,7 +963,7 @@
             "mobile-390",
             "tablet-768"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -898,7 +972,7 @@
           "viewports": [
             "laptop-1024"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "low",
@@ -908,16 +982,4001 @@
             "desktop-1440",
             "wide-1920"
           ],
-          "reconciled": "dropped to low: real Tab walk over 31 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 33 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "check": "hero-fit",
+          "severity": "low",
+          "message": "the hero does not fit the first screen (built before the rule (2026-11-23): reported, not blocking)",
+          "detail": "laptop 1280x720: runs 410px below the screen; everything in it is on screen but the section runs on past the bottom: size it to the screen left under the header (100svh less the header), padding included (also at phone-small, phone, desktop, wide)",
+          "viewports": [
+            "phone-small 360x640",
+            "phone 390x664",
+            "laptop 1280x720",
+            "desktop 1440x790",
+            "wide 1920x960"
+          ],
+          "shots": [
+            "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-phone-small.png",
+            "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-phone.png",
+            "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-laptop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-desktop.png",
+            "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-wide.png"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/blog/happy-new-year/",
+      "dir": "reports/verify/blog-happy-new-year",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/wbenc-certified/",
+      "dir": "reports/verify/blog-wbenc-certified",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/cvsa-2022-roadcheck/",
+      "dir": "reports/verify/blog-cvsa-2022-roadcheck",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/new-eldt-regulations/",
+      "dir": "reports/verify/blog-new-eldt-regulations",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/logistics-partner-networks/",
+      "dir": "reports/verify/blog-logistics-partner-networks",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/how-to-choose-communication/",
+      "dir": "reports/verify/blog-how-to-choose-communication",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/4-ways-to-prevent-cargo-damage/",
+      "dir": "reports/verify/blog-4-ways-to-prevent-cargo-damage",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/2022-operation-safe-driver-week/",
+      "dir": "reports/verify/blog-2022-operation-safe-driver-week",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/break-safety-week-to-start-august-21st/",
+      "dir": "reports/verify/blog-break-safety-week-to-start-august-21st",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/how-logistics-can-benefit-supply-chains/",
+      "dir": "reports/verify/blog-how-logistics-can-benefit-supply-chains",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/marketing-your-logistics-business-online/",
+      "dir": "reports/verify/blog-marketing-your-logistics-business-online",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/4-factors-affecting-the-price-of-delivery/",
+      "dir": "reports/verify/blog-4-factors-affecting-the-price-of-delivery",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/the-best-practices-to-prevent-cargo-damage/",
+      "dir": "reports/verify/blog-the-best-practices-to-prevent-cargo-damage",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/3-ways-to-streamline-your-logistic-services/",
+      "dir": "reports/verify/blog-3-ways-to-streamline-your-logistic-services",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/how-to-choose-a-freight-broker-transparency/",
+      "dir": "reports/verify/blog-how-to-choose-a-freight-broker-transparency",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/how-to-choose-a-freight-broker-part-ii-customer-service/",
+      "dir": "reports/verify/blog-how-to-choose-a-freight-broker-part-ii-customer-service",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/logistics-insights-ways-to-streamline-your-delivery-service/",
+      "dir": "reports/verify/blog-logistics-insights-ways-to-streamline-your-delivery-service",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/blog/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/",
+      "dir": "reports/verify/blog-5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions",
+      "high": 0,
+      "medium": 0,
+      "low": 4,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (30 keyboard stops, 0 missing rings, 4 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-390",
+            "tablet-768"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "6/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "laptop-1024"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 30 stops found every measurable stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     }
   ],
+  "hero": {
+    "rule": "advisory",
+    "since": null,
+    "waived": "",
+    "why": "built before the rule (2026-11-23): reported, not blocking",
+    "viewports": [
+      {
+        "name": "phone-small",
+        "width": 360,
+        "height": 640,
+        "what": "a small Android phone in Chrome"
+      },
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 664,
+        "what": "an iPhone in Safari or an app's browser, with its bars showing"
+      },
+      {
+        "name": "laptop",
+        "width": 1280,
+        "height": 720,
+        "what": "a 13 inch laptop's browser window"
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 790,
+        "what": "a 1440x900 screen, less the browser's bars"
+      },
+      {
+        "name": "wide",
+        "width": 1920,
+        "height": 960,
+        "what": "a 1920x1080 screen, less the browser's bars"
+      }
+    ],
+    "failing": 5,
+    "routes": [
+      {
+        "route": "/",
+        "ok": false,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1194,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 607,
+            "boxOver": 607,
+            "below": [
+              {
+                "what": "h1 \"Expedited, truckload and flatbed freight, broker\"",
+                "bottom": 601
+              },
+              {
+                "what": "p \"One call or text to a person who knows your frei\"",
+                "bottom": 697
+              },
+              {
+                "what": "a \"Get a Free Quote\"",
+                "bottom": 785
+              },
+              {
+                "what": "span \"Get a Free Quote\"",
+                "bottom": 771
+              },
+              {
+                "what": "a \"Call 702-946-3700\"",
+                "bottom": 853
+              },
+              {
+                "what": "span \"Call 702-946-3700\"",
+                "bottom": 839
+              }
+            ],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/home-phone-small.png"
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1118,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 507,
+            "boxOver": 507,
+            "below": [
+              {
+                "what": "p \"One call or text to a person who knows your frei\"",
+                "bottom": 644
+              },
+              {
+                "what": "a \"Get a Free Quote\"",
+                "bottom": 732
+              },
+              {
+                "what": "span \"Get a Free Quote\"",
+                "bottom": 717
+              },
+              {
+                "what": "a \"Call 702-946-3700\"",
+                "bottom": 800
+              },
+              {
+                "what": "span \"Call 702-946-3700\"",
+                "bottom": 785
+              },
+              {
+                "what": "p \"Women-owned. WBENC certified.\"",
+                "bottom": 844
+              }
+            ],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/home-phone.png"
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 720,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 790,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 960,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/ltl/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 503,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/about/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 579,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 579,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 478,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 513,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/quote/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 330,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 330,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 403,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 428,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 428,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/terms/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 185,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 185,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 268,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/privacy/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 332,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 303,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 271,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/millwork/",
+        "ok": false,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 781,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 194,
+            "boxOver": 194,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/millwork-phone-small.png"
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 760,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 149,
+            "boxOver": 149,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/millwork-phone.png"
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1130,
+            "limit": 720,
+            "bar": null,
+            "over": 410,
+            "boxOver": 410,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/millwork-laptop.png"
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1142,
+            "limit": 790,
+            "bar": null,
+            "over": 352,
+            "boxOver": 352,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/millwork-desktop.png"
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1144,
+            "limit": 960,
+            "bar": null,
+            "over": 184,
+            "boxOver": 184,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/millwork-wide.png"
+          }
+        ]
+      },
+      {
+        "route": "/partners/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 579,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 579,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 513,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/services/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 513,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 441,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/documents/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 364,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 364,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/expedited/",
+        "ok": false,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 781,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 194,
+            "boxOver": 194,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/expedited-phone-small.png"
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 798,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 187,
+            "boxOver": 187,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/expedited-phone.png"
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1130,
+            "limit": 720,
+            "bar": null,
+            "over": 410,
+            "boxOver": 410,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/expedited-laptop.png"
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1142,
+            "limit": 790,
+            "bar": null,
+            "over": 352,
+            "boxOver": 352,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/expedited-desktop.png"
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1144,
+            "limit": 960,
+            "bar": null,
+            "over": 184,
+            "boxOver": 184,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/expedited-wide.png"
+          }
+        ]
+      },
+      {
+        "route": "/industries/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 475,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 475,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/intermodal/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 441,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/do-not-sell/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 249,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 217,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/trade-shows/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 541,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 427,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 439,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 441,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/full-truckload/",
+        "ok": false,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 743,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 156,
+            "boxOver": 156,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/full-truckload-phone-small.png"
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 722,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 111,
+            "boxOver": 111,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/full-truckload-phone.png"
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1130,
+            "limit": 720,
+            "bar": null,
+            "over": 410,
+            "boxOver": 410,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/full-truckload-laptop.png"
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1142,
+            "limit": 790,
+            "bar": null,
+            "over": 352,
+            "boxOver": 352,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/full-truckload-desktop.png"
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1142,
+            "limit": 960,
+            "bar": null,
+            "over": 182,
+            "boxOver": 182,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/full-truckload-wide.png"
+          }
+        ]
+      },
+      {
+        "route": "/flatbed-heavy-haul/",
+        "ok": false,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 743,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 156,
+            "boxOver": 156,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-phone-small.png"
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 760,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 149,
+            "boxOver": 149,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-phone.png"
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1130,
+            "limit": 720,
+            "bar": null,
+            "over": 410,
+            "boxOver": 410,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-laptop.png"
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1142,
+            "limit": 790,
+            "bar": null,
+            "over": 352,
+            "boxOver": 352,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-desktop.png"
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 1144,
+            "limit": 960,
+            "bar": null,
+            "over": 184,
+            "boxOver": 184,
+            "below": [],
+            "cut": [],
+            "ok": false,
+            "shot": "clients/1st-choice-logistics/reports/verify/hero/flatbed-heavy-haul-wide.png"
+          }
+        ]
+      },
+      {
+        "route": "/blog/happy-new-year/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 303,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 303,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 271,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 285,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/wbenc-certified/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/cvsa-2022-roadcheck/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/new-eldt-regulations/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/logistics-partner-networks/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/how-to-choose-communication/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/4-ways-to-prevent-cargo-damage/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/2022-operation-safe-driver-week/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/break-safety-week-to-start-august-21st/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/how-logistics-can-benefit-supply-chains/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/marketing-your-logistics-business-online/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/4-factors-affecting-the-price-of-delivery/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/the-best-practices-to-prevent-cargo-damage/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/3-ways-to-streamline-your-logistic-services/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 335,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 321,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 345,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/how-to-choose-a-freight-broker-transparency/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/how-to-choose-a-freight-broker-part-ii-customer-service/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/logistics-insights-ways-to-streamline-your-delivery-service/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 367,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 375,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 405,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      },
+      {
+        "route": "/blog/5-strategies-to-recover-time-and-costs-caused-by-global-shipping-disruptions/",
+        "ok": true,
+        "skipped": null,
+        "sizes": [
+          {
+            "size": "phone-small",
+            "width": 360,
+            "height": 640,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 431,
+            "limit": 587,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "phone",
+            "width": 390,
+            "height": 664,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 399,
+            "limit": 611,
+            "bar": "div \"1st Choice Logistics\"",
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "laptop",
+            "width": 1280,
+            "height": 720,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 429,
+            "limit": 720,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "desktop",
+            "width": 1440,
+            "height": 790,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 790,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          },
+          {
+            "size": "wide",
+            "width": 1920,
+            "height": 960,
+            "how": "the first section (nothing is marked data-hero)",
+            "heroTop": 72,
+            "heroBottom": 465,
+            "limit": 960,
+            "bar": null,
+            "over": 0,
+            "boxOver": 0,
+            "below": [],
+            "cut": [],
+            "ok": true
+          }
+        ]
+      }
+    ]
+  },
   "scroll": null,
   "totals": {
     "high": 0,
     "medium": 0,
-    "low": 72,
+    "low": 149,
     "consoleErrors": 0
   }
 }

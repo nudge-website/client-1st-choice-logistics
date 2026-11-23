@@ -1,0 +1,45 @@
+# Archived blog post: www.1stchoicelogistics.us/how-to-choose-communication, published February 22, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: "How to Choose a Freight Broker, Part IV: Communication"
+description: Shippers need to consider a number of factors when choosing a freight broker. As mentioned in our previous post, there are several factors that can…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "How to Choose a Freight Broker, Part IV: Communication"
+    lede: Published February 22, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/how-to-choose-communication-smaller.jpg
+      alt: Two logistics team members looking at clipboard paperwork next to a blue truck cab
+    items:
+      - label: p
+        body: Shippers need to consider a number of factors when choosing a freight broker. As mentioned in our previous post, there are several factors that can affect the price and delivery of 3PL services.
+      - label: p
+        body: When these one or more of these variable factors occur, communication is key to providing top-notch service. Up-to-date notifications on shipments schedules, along with information on when and how a 3PL addresses potential issues, allows shippers to prioritize their time and focus on more important things.
+      - label: p
+        body: Corina D. says,
+      - label: quote
+        body: “One of the many reasons why I have used 1st Choice Logistics for so long is because of the prompt responses and the constant updates with [our] hot shot orders.”
+      - label: p
+        body: Jacqueline C. shared,
+      - label: quote
+        body: “You’re able to clearly communicate and give us your all when it comes to our customer’s freight.”
+      - label: p
+        body: Michele B. says,
+      - label: quote
+        body: “I love how fast you both respond to my initial request & also how I don’t have to ask for updates on my shipments.”
+      - label: p
+        body: And that’s the exact type of feedback we strive to receive.
+      - label: p
+        body: 1st Choice Logistics will provide numerous tracking updates for a single shipment at the shipper’s request. We will send clients notifications on when their shipment has been picked up along with a second message including the Bill of Lading. We can also send up to four location updates a day with potential delay predictions. Additional communications will occur when the delivery is completed with a signed bill of lading.
+      - label: p
+        body: 1st Choice Logistics is a certified women-owned company. We help large organizations and public entities meet contract requirements for diversity while offering the best logistics service in the region. We are service-driven, and the needs of our customers are what motivate us to be the best.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

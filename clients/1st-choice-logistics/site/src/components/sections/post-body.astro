@@ -1,0 +1,91 @@
+---
+/**
+ * post.body, every archived blog post: the post's own picture, then its words
+ * in the single 68ch reading column the terms and privacy pages use (Prose).
+ * Each item is one block of the post, in order: `p` a paragraph, `ol` or `ul`
+ * a list item (consecutive ones form one list, `title` is its bold lead),
+ * `quote` a customer's words as the post quoted them, `h` a subheading.
+ */
+import { Image } from "astro:assets";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+
+type Item = (typeof s.items)[number];
+type Block = { kind: "ol" | "ul"; items: Item[] } | { kind: "one"; item: Item };
+const blocks: Block[] = [];
+for (const it of s.items) {
+  const tag = it.label === "ol" || it.label === "ul" ? it.label : null;
+  const last = blocks[blocks.length - 1];
+  if (tag && last && last.kind === tag) last.items.push(it);
+  else if (tag) blocks.push({ kind: tag, items: [it] });
+  else blocks.push({ kind: "one", item: it });
+}
+---
+<section class="pb" aria-label={fact(site, s.link?.label ?? site.name)}>
+  <div class="wrap">
+    <div class="pb__col">
+      {s.image && (
+        <figure class="pb__fig">
+          <Image src={s.image.src} alt={s.image.alt} widths={[480, 760, 1140]} sizes="(min-width: 800px) 68ch, 100vw" class="pb__img" />
+        </figure>
+      )}
+      {blocks.map((b) =>
+        b.kind === "one" ? (
+          b.item.label === "quote" ? (
+            <blockquote class="pb__quote">{fact(site, b.item.body)}</blockquote>
+          ) : b.item.label === "h" ? (
+            <h2 class="pb__h">{fact(site, b.item.body)}</h2>
+          ) : (
+            <p>{fact(site, b.item.body)}</p>
+          )
+        ) : b.kind === "ol" ? (
+          <ol class="pb__list">
+            {b.items.map((li) => <li>{li.title && <strong>{fact(site, li.title)}. </strong>}{fact(site, li.body)}</li>)}
+          </ol>
+        ) : (
+          <ul class="pb__list">
+            {b.items.map((li) => <li>{li.title && <strong>{fact(site, li.title)}. </strong>}{fact(site, li.body)}</li>)}
+          </ul>
+        ),
+      )}
+      {s.note && <p class="pb__note">{fact(site, s.note)}</p>}
+      {s.link && <p><a href={s.link.href} class="pb__link">{s.link.label}</a></p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .pb { background: var(--color-card); padding-block: clamp(2rem, 4vw, 3rem) var(--section-y); }
+  .pb__col { max-width: 68ch; display: grid; gap: 1rem; color: var(--color-secondary); }
+  .pb__fig { margin: 0 0 1rem; }
+  .pb__img { width: 100%; height: auto; border-radius: var(--radius, 0); }
+  .pb__h { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; margin-top: 1rem; }
+  .pb__list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.75rem; }
+  .pb__list li::marker { color: var(--color-accent); }
+  .pb__list strong { color: var(--color-primary); font-weight: 600; }
+  .pb__quote {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-accent);
+    color: var(--color-foreground);
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+  .pb__note { color: var(--color-foreground); font-weight: 500; margin-top: 1rem; }
+  .pb__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>

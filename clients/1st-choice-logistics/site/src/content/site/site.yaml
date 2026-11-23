@@ -37,6 +37,12 @@ footer:
     - { href: "/terms/", label: "Terms and conditions", key: terms }
     - { href: "/privacy/", label: "Privacy notice", key: privacy }
     - { href: "/do-not-sell/", label: "Do not sell or share my personal information", key: do-not-sell }
+  # Linked from every footer of the old site, and a "keep" line in the website
+  # check; the brief names LinkedIn as their one other channel. Addresses from
+  # the harvest (source/), restored 2026-11-23 at verify (review.md High 3).
+  social:
+    - { href: "https://www.linkedin.com/company/1st-choice-logistics-llc", label: "LinkedIn" }
+    - { href: "https://www.facebook.com/1stchoicelogistics/", label: "Facebook" }
   fine: "Women-owned business, WBENC certified. FCL LLC dba 1st Choice Logistics."
 forms:
   sent: "Thank you. Your request is with us, and a person will come back to you with a price."

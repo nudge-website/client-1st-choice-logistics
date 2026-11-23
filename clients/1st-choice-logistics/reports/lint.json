@@ -2,7 +2,7 @@
   "target": "1st-choice-logistics",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 6,
     "info": 0
   },
   "strict": false,
@@ -22,6 +22,42 @@
       "file": "site/src/assets/sprinter-grass-crop1.jpg",
       "line": 0,
       "message": "image is 618KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
+      "source": "media budget (scripts/media.mjs)",
+      "excerpt": ""
+    },
+    {
+      "id": "media-weight",
+      "severity": "warn",
+      "file": "site/src/assets/blog/new-year-2022-border-ln.jpg",
+      "line": 0,
+      "message": "image is 513KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
+      "source": "media budget (scripts/media.mjs)",
+      "excerpt": ""
+    },
+    {
+      "id": "media-weight",
+      "severity": "warn",
+      "file": "site/src/assets/blog/streamline-your-logistics-1.jpg",
+      "line": 0,
+      "message": "image is 628KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
+      "source": "media budget (scripts/media.mjs)",
+      "excerpt": ""
+    },
+    {
+      "id": "media-weight",
+      "severity": "warn",
+      "file": "site/src/assets/blog/2022-road-check-sized.jpg",
+      "line": 0,
+      "message": "image is 589KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
+      "source": "media budget (scripts/media.mjs)",
+      "excerpt": ""
+    },
+    {
+      "id": "media-weight",
+      "severity": "warn",
+      "file": "site/src/assets/blog/how-to-prevent-cargo-damage-1.jpg",
+      "line": 0,
+      "message": "image is 1.0MB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy",
       "source": "media budget (scripts/media.mjs)",
       "excerpt": ""
     }

@@ -1,0 +1,28 @@
+---
+/**
+ * One archived blog post, the "plain article template" direction.md names for
+ * the blog (row 2). Each post is a data file under src/content/pages/blog/,
+ * its words as published on the old site, so this page only composes the two
+ * sections and every post shares them. Added 2026-11-23 at verify: the
+ * archive listed 18 posts with addresses and no page answered at any of them
+ * (reports/verify/review.md, High 2), and the operator approved the fix.
+ */
+import { getCollection, getEntry } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { byId } from "../../lib/content";
+import Head from "../../components/sections/post-head.astro";
+import Body from "../../components/sections/post-body.astro";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("pages", (e) => e.id.startsWith("blog/"));
+  return posts.map((e) => ({ params: { slug: e.id.replace(/^blog\//, "") }, props: { id: e.id } }));
+}
+
+const { id } = Astro.props;
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", id))!.data);
+---
+<Base page={id}>
+  <Head site={site} s={s["head"]} />
+  <Body site={site} s={s["body"]} />
+</Base>

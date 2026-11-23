@@ -1,0 +1,35 @@
+# Archived blog post: www.1stchoicelogistics.us/2022-operation-safe-driver-week, published July 4, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: The 2022 Operation Safe Driver Week | 1st Choice Logistics
+description: The 2022 Operation Safe Driver Week (OSDW) will be held from Sunday, July 10th through Saturday, July 16th. This event is hosted by the Commercial…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: The 2022 Operation Safe Driver Week
+    lede: Published July 4, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/osd-week-2022-3.jpg
+      alt: Speed limit sign alongside an Operation Safe Driver Week graphic.
+    items:
+      - label: p
+        body: The 2022 Operation Safe Driver Week (OSDW) will be held from Sunday, July 10th through Saturday, July 16th. This event is hosted by the Commercial Vehicle Safety Alliance (CVSA) and will focus on speeding incidents and will be carried out by law enforcement officers across the United States, Canada, and Mexico.
+      - label: p
+        body: As noted on the CVSA’s page for the event,
+      - label: quote
+        body: “Roadway fatalities increased 24% [in 2020] over the previous 12-month period, despite miles driven dropping 13%. With the decrease in the number of vehicles on our roadways last year due to the pandemic, we expected a decrease in roadway fatalities; however, not only did the rate of roadway deaths increase, that increase is the highest estimated year-over-year jump the National Safety Council has calculated in 96 years.”
+      - label: p
+        body: Last year’s OSDW also focused on speeding, as overall combined speeding violations (i.e. commercial and passenger vehicles) have been on the rise for several years. Commercial vehicle speeding citations during the 2020 event rose by 60% from the preceding year despite reduced traffic during the pandemic. Moreover, speeding citations made up 50% of the total violations given during the 2020 OSDW. Other recorded violations included failure to wear a seat belt, failure to follow traffic control devices, using a hand-held phone, and improper lane changes.
+      - label: p
+        body: For the 2021 OSDW event, international CMV speeding citations dropped by 28% to 1690 counts but continued to be the number one violation, making up 42% of the total violations. At 1325 of the speeding citations, 78% of the international CMV speeding citations were issued in the United States.
+      - label: p
+        body: For more information about the CVSA and Operation Safe Driver Week, visit https://www.cvsa.org/programs/operation-safe-driver/operation-safe-driver-week/.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

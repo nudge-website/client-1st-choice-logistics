@@ -1,7 +1,8 @@
 ---
 /**
  * The footer: the practical block (the one number, the email, the one
- * address in Henderson), the pages, and the one certification they keep.
+ * address in Henderson, then their LinkedIn and Facebook), the pages, and
+ * the one certification they keep.
  * Every word is from site.yaml.
  */
 import { Icon } from "astro-icon/components";
@@ -40,6 +41,11 @@ const year = new Date().getFullYear();
           <span>{site.address}</span>
         </span>
       )}
+      {site.footer.social.length > 0 && (
+        <p class="foot__social">
+          {site.footer.social.map((l) => <a href={l.href} class="foot__link" rel="noopener">{l.label}</a>)}
+        </p>
+      )}
     </div>
     <nav class="foot__pages" aria-label="Footer">
       {site.footer.pages.map((l) => <a href={l.href}>{l.label}</a>)}
@@ -70,6 +76,8 @@ const year = new Date().getFullYear();
   }
   .foot__line { margin-top: 0.75rem; max-width: 34ch; color: #d6d3d1; font-size: var(--text-small); }
   .foot__reach { display: grid; gap: 0.25rem; align-content: start; }
+  .foot__social { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; }
+  .foot__social .foot__link { text-decoration: underline; text-underline-offset: 4px; }
   .foot__link {
     display: inline-flex;
     align-items: center;

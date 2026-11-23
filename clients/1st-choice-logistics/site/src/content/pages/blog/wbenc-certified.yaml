@@ -1,0 +1,31 @@
+# Archived blog post: www.1stchoicelogistics.us/wbenc-certified, published March 1, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: FCL is Women's Business Enterprise National Council Certified
+description: The Women’s Business Enterprise National Council (WBENC) is a 501(c)(3) nonprofit that spotlights and certifies women-owned businesses. To become…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: FCL is Women's Business Enterprise National Council Certified
+    lede: Published March 1, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/wbec-blog-1500x.jpg
+      alt: Smiling businesswoman working at a laptop beside text about WBENC certification
+    items:
+      - label: p
+        body: The Women’s Business Enterprise National Council (WBENC) is a 501(c)(3) nonprofit that spotlights and certifies women-owned businesses. To become WBENC certified, a business must be at least 51% women-owned, controlled, operated, and managed. The business’s highest title must be held by a woman, and the women owners must be U.S. citizens or legal residents.
+      - label: p
+        body: FCL is 100% American and women-owned, and our owner and CEO/COO is Destiny Jimenez.
+      - label: p
+        body: The WBENC offers its members a wealth of resources and learning opportunities, including scholarships for executive education courses, grants to business pitch competitions and trainings, and generational outreach programs.
+      - label: p
+        body: Learn more at https://www.wbenc.org/certification/.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

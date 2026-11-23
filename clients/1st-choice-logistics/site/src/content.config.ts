@@ -104,6 +104,9 @@ const site = defineCollection({
       .object({
         line: z.string().optional(),
         pages: z.array(link).default([]),
+        // Their own profiles elsewhere, linked from every footer (the website
+        // check's "keep" line: LinkedIn and Facebook, from the old site).
+        social: z.array(link).default([]),
         fine: z.string().optional(),
         signup: z
           .object({

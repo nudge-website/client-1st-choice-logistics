@@ -1,0 +1,31 @@
+# Archived blog post: www.1stchoicelogistics.us/cvsa-2022-roadcheck, published May 9, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: "Starting next week: The CVSA 2022 International Roadcheck"
+description: The Commercial Vehicle Safety Alliance’s 2022 International Roadcheck event has been scheduled for Tuesday, May 17 through Thursday, May 19. For…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "Starting next week: The CVSA 2022 International Roadcheck"
+    lede: Published May 9, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/2022-road-check-sized.jpg
+      alt: Mechanic crouching to inspect a truck tire with a clipboard beside roadcheck text
+    items:
+      - label: p
+        body: The Commercial Vehicle Safety Alliance’s 2022 International Roadcheck event has been scheduled for Tuesday, May 17 through Thursday, May 19. For 2022, the CVSA primary area of focus will be wheel end components, which contribute to commercial vehicle load support, stability, and braking mechanisms. Inspectors will be using the North American Standard Level I Inspection and will be checking the condition of wheels, rims, hubs, and tires.
+      - label: p
+        body: This international event will be taking place across the United States, Canada, and Mexico. Drivers often opt to stay close to home during this time, contributing to preexisting capacity issues and rising OTR rates.
+      - label: p
+        body: To see the the full details about the roadcheck’s inspection procedures, refer to this flyer from the CVSA.
+      - label: p
+        body: Learn more about the CVSA and the 2022 International Roadcheck at www.cvsa.org/programs/international-roadcheck/.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

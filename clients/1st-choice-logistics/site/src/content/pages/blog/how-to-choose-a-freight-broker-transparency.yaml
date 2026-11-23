@@ -1,0 +1,39 @@
+# Archived blog post: www.1stchoicelogistics.us/how-to-choose-a-freight-broker-transparency, published January 25, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: "How to Choose a Freight Broker, Part III: Transparency"
+description: Shippers need to look for a number of criteria when choosing a freight broker to transport goods.
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "How to Choose a Freight Broker, Part III: Transparency"
+    lede: Published January 25, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/how-to-choose-transparency.jpg
+      alt: Two business colleagues reviewing paperwork together at an office desk near a laptop
+    items:
+      - label: p
+        body: Shippers need to look for a number of criteria when choosing a freight broker to transport goods.
+      - label: p
+        body: As mentioned in our previous posts, there are several unavoidable factors that can delay or interfere with a shipment. Some brokers will offer a specific rate and schedule before booking a carrier, risking the chance that their promised service plan might fall through. And even with the best laid plans, brokers and carriers can’t control variable obstacles like weather and traffic.
+      - label: p
+        body: Developing backup plans for such variables can be a lot of work, but a great freight broker will embrace that work and take responsibility for much of the heavy lifting when a shipment gets off schedule.
+      - label: p
+        body: Here at FCL, we know to always expect the unexpected and realize that hiding from mistakes doesn’t make them go away. That’s why we adopt transparency as one of the defining features of our customer service.
+      - label: p
+        body: 1st Choice Logistics is proud of how this approach has earned the confidence of our customers.
+      - label: p
+        body: Darwin reports,
+      - label: quote
+        body: “It really comes down to that I trust you. I know that you will communicate with me. I know that you will get me the hard copy POD’s when I need them. I know that if there’s an issue you let me know. You don’t hide from mistakes…You never overpromise just to get business.”
+      - label: p
+        body: 1st Choice Logistics is a certified women-owned company. We routinely help large organizations and public entities meet contract requirements for diversity while offering the best logistics service in the region. We are service-driven, and the needs of our customers are what motivate us to be the best.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

@@ -1,0 +1,39 @@
+# Archived blog post: www.1stchoicelogistics.us/4-factors-affecting-the-price-of-delivery, published July 20, 2021.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: 4 Factors Affecting the Price of Delivery
+description: Predicting total delivery service costs might feel like guesswork, but this shouldn’t be the case. It is possible to provide your customers with an…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: 4 Factors Affecting the Price of Delivery
+    lede: Published July 20, 2021. Kept as it was published on our earlier blog, and not updated since.
+  - image:
+      src: ../../../assets/blog/price-of-delivery-wp-1.jpg
+      alt: Calculator and pen on financial graph paper with text about delivery price factors.
+    id: body
+    kind: article
+    items:
+      - label: p
+        body: "Predicting total delivery service costs might feel like guesswork, but this shouldn’t be the case. It is possible to provide your customers with an overall cost estimate before requesting a quote from a freight broker. Here are some factors to consider when creating a delivery cost estimate:"
+      - label: ul
+        title: Weight and Dimensions
+        body: Delivery service providers have specific pricing for different sizes of freight. Options can range from standard size pallets to oversize freight. Different freight sizes may also be charged according to their necessary packaging and transportation methods.
+      - label: ul
+        title: Address
+        body: Freight brokers usually follow either a business or residential delivery route. Accessorial charges might occur if the recipient is in a residential area because the delivery requires the driver to take a detour from the usual business route.
+      - label: ul
+        title: Delivery Schedule
+        body: Expedited delivery costs more than regular processing. Couriers also have an average hourly rate. You might end up paying even more if you schedule the delivery during the rush hour.
+      - label: ul
+        title: Mileage
+        body: The mileage aspect of transportation costs factor into a courier’s average hourly rate. The more miles between pickup and delivery, the more hours it will take to deliver, and thus, the more hours charged by the courier.
+      - label: p
+        body: Contact us for a free quote to learn more about our pricing and the factors that go into these rates.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

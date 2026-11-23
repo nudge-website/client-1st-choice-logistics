@@ -1,0 +1,33 @@
+# Archived blog post: www.1stchoicelogistics.us/new-eldt-regulations, published January 31, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: Resources on the New Entry Level Driver Training Provider Regulations
+description: On February 7th, the Federal Motor Carrier Safety Administration (FMCSA) will be enacting new Entry-Level Driving Training regulations. These…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: Resources on the New Entry Level Driver Training Provider Regulations
+    lede: Published January 31, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/trainer-provider-registry.jpg
+      alt: Infographic listing five registration requirements for training providers with icons and descriptions.
+    items:
+      - label: p
+        body: On February 7th, the Federal Motor Carrier Safety Administration (FMCSA) will be enacting new Entry-Level Driving Training regulations. These regulations aim to standardize commercial driver training (CDLT) practices and will affect trainers and new commercial learner’s permit applicants.
+      - label: p
+        body: Training providers will have to register with the FMCSA via a login.gov account. In order to successfully register, providers must verify their compliance with curricula, instructor, facility, licensing, and vehicle regulations.
+      - label: p
+        body: Prospective commercial drivers who obtain their learners permits on or after February 7th, 2022, will not have a required minimum number of instruction hours. Rather, CDL applicants must complete all of the of training curriculum with a registered training provider, regardless of how long it takes, before undergoing their commercial driver’s license test. Any certifications, learning permits, and training executed before February 7th, 2022, will still be valid and will not be affected by these new regulations, so current registered drivers will most likely notice very little change.
+      - label: p
+        body: To learn more about these regulations and who they cover, visit the FMCSA’s Training Provider Registry page at https://tpr.fmcsa.dot.gov/.
+      - label: p
+        body: To find a visual breakdown of these changes, refer to this handy fact sheet from the American Trucking Association and this presentation from the FMCSA.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

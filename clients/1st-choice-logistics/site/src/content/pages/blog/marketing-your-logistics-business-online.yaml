@@ -1,0 +1,33 @@
+# Archived blog post: www.1stchoicelogistics.us/marketing-your-logistics-business-online, published September 30, 2020.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: Marketing Your Logistics Business Online
+description: Many businesses partner with a logistics company to minimize their transit costs, increase their productivity, and achieve customer satisfaction.…
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: Marketing Your Logistics Business Online
+    lede: Published September 30, 2020. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/marketing-your-logistics-business-online.jpg
+      alt: Cargo trucks, stacked shipping containers, and a freight airplane under a bright sunset sky
+    items:
+      - label: p
+        body: Many businesses partner with a logistics company to minimize their transit costs, increase their productivity, and achieve customer satisfaction. If you think about it, the logistics in South San Francisco, California can be a profitable business, especially if you put your mind and effort into it.
+      - label: p
+        body: Once you have established your logistics operations, the next thing to do is to market your services to promote to potential clients and partners. You can start with branding. When you create a brand for your transportation company, it creates an image for your business.
+      - label: p
+        body: Creating a website will also help you immensely because the world has already touched the digital department for quite some time. People nowadays check the legitimacy of the business by looking them up online.
+      - label: p
+        body: Of course, don’t forget about social media; this is a powerful tool consisting of various online platforms that can help you build rapport with your potential clients and partners. You will want to do your best to answer their questions and address concerns that they have. This will help gain their trust in your business.
+      - label: p
+        body: 1st Choice Logistics is a reliable and Logistics company in California that can offer quality freight services to clients and partners. For inquiries, please contact us today!
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

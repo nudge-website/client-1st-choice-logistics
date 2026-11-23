@@ -1,0 +1,43 @@
+# Archived blog post: www.1stchoicelogistics.us/how-to-choose-a-freight-broker-part-ii-customer-service, published December 15, 2021.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: "How to Choose a Freight Broker, Part II: Customer Service"
+description: Shippers need to look for a number of criteria when choosing a freight broker to transport goods.
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: "How to Choose a Freight Broker, Part II: Customer Service"
+    lede: Published December 15, 2021. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/how-to-choose-customer-service.jpg
+      alt: Smiling customer service representative wearing a headset with graphic text about freight brokers.
+    items:
+      - label: p
+        body: Shippers need to look for a number of criteria when choosing a freight broker to transport goods.
+      - label: p
+        body: Customer service can be a major differentiator between freight brokers. But of course, no one would ever admit that they provide lousy service. The best brokers operate with the understanding that long-term professional relationships are built on high customer service standards.
+      - label: p
+        body: At 1st Choice Logistics, we prioritize communication and transparency. We understand that our customers turn to us because our expertise and market knowledge makes their shipping lives easier. That’s why we assign a support team member to be each customer’s personal point of contact.
+      - label: p
+        body: "And here are the results of that strategy. Craig L. had to say about 1st Choice Logistics:"
+      - label: quote
+        body: “The level of customer service is above and beyond anyone else we use. It feels like we are your only customer.”
+      - label: p
+        body: Jacqueline C. shared,
+      - label: quote
+        body: “I [choose] you guys because it’s like working with family…I always turn to you guys when we have a big project because I don’t trust anyone else we work with.”
+      - label: p
+        body: Michele B. says,
+      - label: quote
+        body: “[FCL is] very consistent with how you work and very fair on pricing for each lane.”
+      - label: p
+        body: 1st Choice Logistics is a certified women-owned company. We routinely help large organizations and public entities meet contract requirements for diversity while offering the best logistics service in the region. We are service-driven, and the needs of our customers are what motivate us to be the best.
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive

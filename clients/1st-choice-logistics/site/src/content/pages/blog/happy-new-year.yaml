@@ -1,0 +1,23 @@
+# Archived blog post: www.1stchoicelogistics.us/happy-new-year, published January 1, 2022.
+# Fetched 2026-11-23 at verify, which the operator approved twice. The words are as published,
+# minus the minority owned wording (brief.md, the client) and any dash (rule 2). The picture is
+# the post's own, from the catalogue (its web copy). Each item is one block: label p (a paragraph),
+# ol or ul (a list item; title is its bold lead), quote, or h (a subheading).
+title: Happy New Year! | 1st Choice Logistics
+description: A New Year greeting from 1st Choice Logistics, from the blog archive, published January 1, 2022.
+nav_key: blog
+sections:
+  - id: head
+    kind: header
+    headline: Happy New Year!
+    lede: Published January 1, 2022. Kept as it was published on our earlier blog, and not updated since.
+  - id: body
+    kind: article
+    image:
+      src: ../../../assets/blog/new-year-2022-border-ln.jpg
+      alt: Happy New Year greeting with fireworks from 1st Choice Logistics for 2022
+    items: []
+    note: For anything current, call {site.phone}.
+    link:
+      href: /blog/
+      label: Back to the blog archive
