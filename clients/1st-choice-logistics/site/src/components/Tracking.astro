@@ -1,0 +1,179 @@
+---
+/**
+ * Tracking: the client's measurement ids and Nudge's own counter, printed into
+ * <head> by every layout.
+ *
+ * The ids come from src/tracking.json, written by `scripts/tracking.mjs
+ * sync-site` from clients/<slug>/tracking.json; nothing here is typed by hand.
+ * The policy is references/integrations/tracking.md: the client's own ids are
+ * kept (they carry the audiences, ad learning and history), only the three
+ * tools the ads and the website check need are placed (Meta pixel, Google Ads
+ * conversions, Google Analytics), and an id a kept Tag Manager container
+ * already fires is left to the container and only told about events, so
+ * nothing counts twice.
+ *
+ * Live or test. The client's tags fire only on the live site. A staging link
+ * (a preview deployment), the board's own preview and a local build run in
+ * test mode: Meta and Google are never loaded, every event is logged to the
+ * console and to window.__nudgeTest.fired instead, and the counter marks it as
+ * a test so no number on the board includes it. Measured before this: every
+ * operator preview and every test lead sent from a staging link reached the
+ * client's ad accounts, and Meta learnt from them. A test is an address that
+ * can only be one (a -staging.vercel.app link, an IP address, localhost, a
+ * nudge.new host), or a preview build (VERCEL_ENV, baked in by Vercel at
+ * build) on any other vercel.app address. ?nudge_test=1 puts a live page in
+ * test mode for the rest of the visit (?nudge_test=0 takes it out), for
+ * clicking around production.
+ *
+ * Events, with the same names on every site and landing page, so a report
+ * reads as one history across a redesign:
+ *   PageView      every page, sent here on load
+ *   Lead          a form sent. Forms that post through src/lib/forms.ts report
+ *                 it themselves (forms-client.ts); call
+ *                 window.nudgeTrack('Lead') only where a form the site does
+ *                 not handle succeeds (the client's own form tool)
+ *   Contact       a tap on a phone number or an email address
+ *   BookingClick  a tap on the booking action (any link marked data-track="booking")
+ *   FormStart     the first keystroke in a form: the counter and Google
+ *                 Analytics only, because Meta and Google Ads do not need it
+ *
+ * Every event also goes to Nudge's counter (collector/), with where the visit
+ * came from, kept for the visit in sessionStorage: its ad click ids and utm
+ * values, and the site that sent it. The counter keeps no cookie and nothing
+ * personal. The board's Tracking & analytics tab is built from it.
+ *
+ * Usage: import Tracking from '../components/Tracking.astro', then <Tracking />
+ * inside <head>.
+ */
+import tracking from '../tracking.json';
+
+const ids = tracking?.ids || {};
+const config = JSON.stringify({
+  env: process.env.VERCEL_ENV || '',
+  client: tracking?.client || '',
+  collect: tracking?.collect || '',
+  meta: ids.meta_pixel || '',
+  ga4: ids.ga4 || '',
+  gtm: ids.gtm || '',
+  ads: ids.google_ads || '',
+  adsLead: ids.google_ads_lead_label || '',
+  adsCall: ids.google_ads_call_label || '',
+  adsBooking: ids.google_ads_booking_label || '',
+  tiktok: ids.tiktok_pixel || '',
+}).replace(/</g, '\\u003c');
+const any = Object.values(ids).some(Boolean) || Boolean(tracking?.collect);
+---
+{any && <script is:inline set:html={`window.__nudgeTracking = ${config};`} />}
+{any && <script is:inline>
+(function () {
+  var c = window.__nudgeTracking || {};
+  var host = location.hostname;
+
+  // ---- live or test -----------------------------------------------------------
+  var TEST_HOST = /^(localhost|127\.\d+\.\d+\.\d+|\d+\.\d+\.\d+\.\d+|\[?::1\]?)$|\.(local|trycloudflare\.com)$|-staging\.vercel\.app$|(^|\.)nudge\.new$/;
+  var forced = null;
+  try {
+    var q0 = new URLSearchParams(location.search).get('nudge_test');
+    if (q0 === '1') sessionStorage.setItem('nudge-test', '1');
+    if (q0 === '0') sessionStorage.removeItem('nudge-test');
+    forced = sessionStorage.getItem('nudge-test') === '1';
+  } catch (e) { /* storage blocked: no override */ }
+  // A preview build is a test on a vercel.app address (the staging link, a
+  // deployment's own address). On the client's own domain it can only be a
+  // preview promoted to production by hand in Vercel, which is live.
+  var preview = c.env === 'preview' || c.env === 'development';
+  var live = !forced && !TEST_HOST.test(host) && !(preview && /\.vercel\.app$/.test(host));
+  window.__nudgeTest = live ? null : { reason: forced ? 'nudge_test' : TEST_HOST.test(host) ? 'address ' + host : 'built for ' + c.env, fired: [] };
+
+  // ---- where this visit came from, kept for the visit --------------------------
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'ttclid', 'msclkid'];
+  var src = null, fresh = {}, q = new URLSearchParams(location.search);
+  KEYS.forEach(function (k) { var v = q.get(k); if (v) fresh[k] = v.slice(0, 200); });
+  try { src = JSON.parse(sessionStorage.getItem('nudge-src') || 'null'); } catch (e) { src = null; }
+  if (!src || Object.keys(fresh).length) {
+    src = fresh;
+    try { var r = document.referrer ? new URL(document.referrer) : null; if (r && r.hostname !== host) src.ref = r.hostname.slice(0, 120); } catch (e) { /* no referrer */ }
+    src.land = location.pathname.slice(0, 120);
+    try { sessionStorage.setItem('nudge-src', JSON.stringify(src)); } catch (e) { /* storage blocked */ }
+  }
+  window.__nudgeSource = src;
+
+  // ---- Nudge's counter ----------------------------------------------------------
+  function count(name, extra) {
+    if (!c.collect || !c.client) return;
+    var body = JSON.stringify(Object.assign({ v: 1, c: c.client, s: 'site', e: name, p: location.pathname.slice(0, 160), src: src, t: live ? 0 : 1 }, extra || {}));
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(c.collect, new Blob([body], { type: 'text/plain' }))) return;
+    } catch (e) { /* fall through */ }
+    try { fetch(c.collect, { method: 'POST', body: body, keepalive: true, mode: 'no-cors', headers: { 'content-type': 'text/plain' } }); } catch (e) { /* the page never waits on the counter */ }
+  }
+
+  // ---- the client's tags, on the live site only -----------------------------------
+  function load(src2) { var s = document.createElement('script'); s.async = true; s.src = src2; document.head.appendChild(s); }
+  window.dataLayer = window.dataLayer || [];
+  if (live) {
+    if (c.gtm) { window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); load('https://www.googletagmanager.com/gtm.js?id=' + c.gtm); }
+    if (c.ga4 || c.ads) {
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      if (c.ga4) window.gtag('config', c.ga4);
+      if (c.ads) window.gtag('config', c.ads);
+      load('https://www.googletagmanager.com/gtag/js?id=' + (c.ga4 || c.ads));
+    }
+    if (c.meta) {
+      /* eslint-disable */
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      /* eslint-enable */
+      window.fbq('init', c.meta); window.fbq('track', 'PageView');
+    }
+    if (c.tiktok) {
+      /* eslint-disable */
+      !function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.load=function(e){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{};ttq._i[e]=[];ttq._i[e]._u=i;var o=d.createElement("script");o.type="text/javascript";o.async=!0;o.src=i+"?sdkid="+e+"&lib="+t;var a=d.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};ttq.load(c.tiktok);ttq.page()}(window,document,'ttq');
+      /* eslint-enable */
+    }
+  } else {
+    console.info('[nudge] test mode (' + window.__nudgeTest.reason + '): Meta and Google are not loaded; events are logged and counted as tests');
+  }
+
+  // One call for every event, whatever is installed. The dataLayer always
+  // hears it, so a kept container that fires the pixel itself gets it too.
+  var LABEL = { Lead: c.adsLead, Contact: c.adsCall, BookingClick: c.adsBooking };
+  var STANDARD = { Lead: 1, Contact: 1, PageView: 1 };
+  window.nudgeTrack = function (name, data) {
+    data = data || {};
+    var id = data.eventID || ('ev-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7));
+    var toAds = name !== 'FormStart';
+    if (live) {
+      window.dataLayer.push(Object.assign({ event: name }, data));
+      if (window.fbq && toAds) window.fbq(STANDARD[name] ? 'track' : 'trackCustom', name, data, { eventID: id });
+      if (window.gtag) window.gtag('event', name === 'Lead' ? 'generate_lead' : name, data);
+      if (toAds && window.gtag && c.ads && LABEL[name]) window.gtag('event', 'conversion', { send_to: c.ads + '/' + LABEL[name] });
+      if (window.ttq && name === 'Lead') window.ttq.track('SubmitForm');
+    } else {
+      var would = [];
+      if (c.meta && toAds) would.push('Meta ' + c.meta);
+      if (c.ga4) would.push('Google Analytics ' + c.ga4);
+      if (toAds && c.ads && LABEL[name]) would.push('Google Ads ' + c.ads + '/' + LABEL[name]);
+      if (c.gtm) would.push('Tag Manager ' + c.gtm);
+      window.__nudgeTest.fired.push({ event: name, data: data, would: would, at: new Date().toISOString() });
+      console.info('[nudge] test event', name, data, would.length ? 'would reach: ' + would.join(', ') : 'reaches no ad platform');
+    }
+    if (name !== 'PageView') count(name, { via: data.via || (name === 'Lead' ? 'other' : undefined), k: String(data.method || data.placement || data.form || '').slice(0, 40) || undefined });
+  };
+
+  count('PageView');
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/^(tel|mailto):/i.test(href)) window.nudgeTrack('Contact', { method: href.split(':')[0] });
+    else if (a.getAttribute('data-track') === 'booking') window.nudgeTrack('BookingClick', { placement: a.getAttribute('data-placement') || '' });
+  }, true);
+  var started = false;
+  document.addEventListener('input', function (e) {
+    if (started || !e.target.closest || !e.target.closest('form')) return;
+    started = true; window.nudgeTrack('FormStart', {});
+  }, true);
+})();
+</script>}

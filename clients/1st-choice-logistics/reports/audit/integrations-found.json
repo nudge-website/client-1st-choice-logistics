@@ -1,0 +1,56 @@
+{
+  "source": "https://www.1stchoicelogistics.us/",
+  "scanned": "2026-11-23T04:42:30Z",
+  "pages": [
+    "https://www.1stchoicelogistics.us/",
+    "https://www.1stchoicelogistics.us/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.9",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/modernizr-custom-v2.7.1.min.js",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/jquery-1.9.0.min.js",
+    "https://www.1stchoicelogistics.us/wp-content/themes/firstchoicel/js/calcheight.min.js",
+    "https://www.1stchoicelogistics.us/logistics-get-a-free-quote",
+    "https://www.1stchoicelogistics.us/logistics-contact-us",
+    "https://www.1stchoicelogistics.us/logistics-contact-us/documents",
+    "https://www.1stchoicelogistics.us/logistics-set-an-appointment",
+    "https://www.1stchoicelogistics.us/feed",
+    "https://www.1stchoicelogistics.us/comments/feed",
+    "https://www.1stchoicelogistics.us/logistics-in-south-san-francisco-california"
+  ],
+  "dismissed": {},
+  "found": [
+    {
+      "key": "google-analytics",
+      "tool": "Google Analytics",
+      "kind": "tracking",
+      "playbook": null,
+      "pages": [
+        "home",
+        "/logistics-get-a-free-quote",
+        "/logistics-contact-us",
+        "/logistics-contact-us/documents",
+        "/logistics-set-an-appointment",
+        "/logistics-in-south-san-francisco-california"
+      ],
+      "evidence": [],
+      "details": {
+        "ids": [
+          "G-03J1RDMH3H"
+        ]
+      },
+      "note": "Found on their current site (https://www.1stchoicelogistics.us/) by scripts/integrations-found.mjs, 2026-11-23: Google Analytics (Tracking), on home, /logistics-get-a-free-quote, /logistics-contact-us, /logistics-contact-us/documents, /logistics-set-an-appointment, /logistics-in-south-san-francisco-california. Read from the page: ids G-03J1RDMH3H. That is what the old site ran, not a decision: confirm with the client that they still use it and want it on the new site before building on it, and map it onto the new site's actions in brief.md."
+    },
+    {
+      "key": "form:handled by script",
+      "tool": "A form sent by script (tool not identified)",
+      "kind": "form",
+      "playbook": null,
+      "pages": [
+        "home"
+      ],
+      "evidence": [
+        "home: form asks for First_Name, Last_Name, Email_Address, Question_or_Comment; sends to handled by script"
+      ],
+      "details": {},
+      "note": "Found on their current site (https://www.1stchoicelogistics.us/) by scripts/integrations-found.mjs, 2026-11-23: A form sent by script (tool not identified) (Form), on home. Evidence: home: form asks for First_Name, Last_Name, Email_Address, Question_or_Comment; sends to handled by script. That is what the old site ran, not a decision: confirm with the client that they still use it and want it on the new site before building on it, and map it onto the new site's actions in brief.md."
+    }
+  ]
+}

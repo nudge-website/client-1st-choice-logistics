@@ -1,0 +1,47 @@
+---
+/**
+ * millwork.project. A project that can be named (brief dependency: two or
+ * three millwork projects). Until the client sends one this is a bracketed
+ * slot, shown as such, and a quote from a customer stands beside it.
+ */
+import { getCollection } from "astro:content";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
+const review = reviews[2]?.data;
+---
+<section class="pj" aria-labelledby="pj-h" data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap pj__grid">
+    <div class="pj__slot" data-reveal>
+      <h2 id="pj-h" class="pj__h">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="pj__lede">{fact(site, s.lede)}</p>}
+    </div>
+    {review && (
+      <figure class="pj__quote" data-reveal style="--i: 2">
+        <blockquote><p>{review.quote}</p></blockquote>
+        <figcaption>{review.name}</figcaption>
+      </figure>
+    )}
+  </div>
+</section>
+
+<style>
+  .pj { padding-block: var(--section-y); background: var(--color-background); }
+  .pj__grid { display: grid; gap: var(--space-2xl); }
+  .pj__slot { padding: clamp(1.5rem, 4vw, 3rem); border: 1px dashed var(--color-muted-foreground); border-radius: var(--radius-lg); }
+  .pj__h { font-size: var(--text-display); color: var(--color-primary); }
+  .pj__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-muted-foreground); max-width: 40ch; }
+  .pj__quote { margin: 0; align-self: center; }
+  .pj__quote blockquote { margin: 0; }
+  .pj__quote p { font-family: var(--font-display); font-size: var(--text-statement); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; color: var(--color-primary); }
+  .pj__quote figcaption { margin-top: 1rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+  @media (min-width: 900px) {
+    .pj__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); }
+  }
+</style>

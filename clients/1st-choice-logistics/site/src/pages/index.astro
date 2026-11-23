@@ -1,0 +1,24 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Hero from "../components/sections/home-hero.astro";
+import How from "../components/sections/home-how.astro";
+import Services from "../components/sections/home-services.astro";
+import Millwork from "../components/sections/home-millwork.astro";
+import Lanes from "../components/sections/home-lanes.astro";
+import Trust from "../components/sections/home-trust.astro";
+import Close from "../components/sections/home-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "home"))!.data);
+---
+<Base page="home">
+  <Hero site={site} s={s.hero} />
+  <How site={site} s={s.how} />
+  <Services site={site} s={s.services} />
+  <Millwork site={site} s={s.millwork} />
+  <Lanes site={site} s={s.lanes} />
+  <Trust site={site} s={s.trust} />
+  <Close site={site} s={s.close} />
+</Base>

@@ -1,0 +1,167 @@
+---
+/**
+ * quote.form. The one quote form (website check: origin, destination, ready
+ * date, freight type and a phone number; the brief adds weight). Visible
+ * labels above every field, helper text beneath each label, fields in pairs
+ * on subgrid so labels, helpers and inputs line up whatever the copy does.
+ * Posts to /api/quote/ (src/lib/forms.ts), which saves the lead and emails it.
+ *
+ * The lane board's links arrive here as ?origin=&destination= and the script
+ * fills those two fields, so the visitor starts at the ready date.
+ */
+import { fact, action } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const f = Object.fromEntries(s.items.map((it) => [it.label ?? "", it]));
+const required = new Set(["origin", "destination", "ready", "freight", "phone"]);
+const submit = action(site, s.cta ?? "quote");
+const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = [
+  [{ name: "origin", type: "text", auto: "off" }, { name: "destination", type: "text", auto: "off" }],
+  [{ name: "ready", type: "date" }, { name: "freight", type: "select" }],
+  [{ name: "weight", type: "text", auto: "off" }, { name: "phone", type: "tel", auto: "tel" }],
+  [{ name: "name", type: "text", auto: "name" }, { name: "company", type: "text", auto: "organization" }],
+  [{ name: "email", type: "email", auto: "email", wide: true }],
+  [{ name: "message", type: "textarea", wide: true }],
+];
+---
+<section class="qf" aria-labelledby="qf-h" id="form">
+  <div class="wrap">
+    <form class="qf__form" method="post" action="/api/quote/" data-status="form" novalidate={false}>
+      <h2 id="qf-h" class="qf__label">{fact(site, s.label)}</h2>
+      <input type="hidden" name="form" value="form" />
+      <input type="hidden" name="page" value="/quote/" />
+      <div class="qf__trap" aria-hidden="true">
+        <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+      </div>
+      <div class="qf__grid">
+        {rows.map((row) =>
+          row.map((field) => {
+            const it = f[field.name];
+            const req = required.has(field.name);
+            const hid = `qf-${field.name}-help`;
+            return (
+              <div class:list={["qf__field", { "qf__field--wide": field.wide }]}>
+                <label for={`qf-${field.name}`} class="qf__l">
+                  <span>{it?.title}</span>
+                  {req && <span class="qf__req">Required</span>}
+                </label>
+                <span id={hid} class="qf__help">{it?.body}</span>
+                {field.type === "select" ? (
+                  <select id={`qf-${field.name}`} name={field.name} required={req} aria-describedby={hid} class="qf__in">
+                    <option value="" />
+                    {s.list.map((o) => <option value={o}>{o}</option>)}
+                  </select>
+                ) : field.type === "textarea" ? (
+                  <textarea id={`qf-${field.name}`} name={field.name} rows="4" aria-describedby={hid} class="qf__in" />
+                ) : (
+                  <input
+                    id={`qf-${field.name}`}
+                    name={field.name}
+                    type={field.type}
+                    required={req}
+                    autocomplete={field.auto}
+                    inputmode={field.name === "weight" ? "numeric" : undefined}
+                    aria-describedby={hid}
+                    class="qf__in"
+                  />
+                )}
+              </div>
+            );
+          }),
+        )}
+      </div>
+      <div class="qf__foot">
+        <button type="submit" class="qf__submit">{submit.label}</button>
+        {s.note && <p class="qf__note">{fact(site, s.note)}</p>}
+      </div>
+      <p id="form-sent" class="qf__status qf__status--ok" role="status" hidden>{fact(site, site.forms.sent)}</p>
+      <p id="form-failed" class="qf__status qf__status--bad" role="alert" hidden>{fact(site, site.forms.failed)}</p>
+    </form>
+  </div>
+</section>
+
+<script>
+  import "../../lib/forms-client";
+  // The lane board hands over a lane; fill it in and leave the rest to them.
+  const q = new URLSearchParams(location.search);
+  for (const k of ["origin", "destination"]) {
+    const v = q.get(k);
+    const el = document.getElementById(`qf-${k}`) as HTMLInputElement | null;
+    if (v && el && !el.value) el.value = v.slice(0, 120);
+  }
+</script>
+
+<style>
+  .qf { background: var(--color-background); padding-bottom: var(--section-y); }
+  .qf__form {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+  }
+  .qf__label { font-size: var(--text-title); color: var(--color-primary); margin-bottom: var(--space-lg); }
+  /* The honeypot. Out of the layout and out of the tab order; a bot reading
+     the markup still sees and fills it. */
+  .qf__trap { display: none; }
+  .qf__grid { display: grid; gap: 1.5rem; }
+  .qf__field { display: grid; gap: 0.375rem; align-content: start; }
+  .qf__l { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-weight: 600; color: var(--color-primary); }
+  .qf__req { font-size: 0.8125rem; font-weight: 500; color: var(--color-muted-foreground); }
+  .qf__help { font-size: 0.875rem; color: var(--color-muted-foreground); }
+  .qf__in {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 0.875rem;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--color-foreground);
+    background: var(--color-card);
+    border: 1px solid #a8a29e;
+    border-radius: var(--radius);
+    transition: border-color 200ms ease, box-shadow 200ms ease;
+    box-sizing: border-box;
+  }
+  textarea.qf__in { min-height: 7.5rem; resize: vertical; }
+  /* :focus-within as well: a date field takes focus in its inner day, month
+     and year parts, and the ring has to show on the field around them. */
+  .qf__in:focus-visible,
+  .qf__in:focus-within,
+  .qf__in:focus { outline: 2px solid var(--color-accent); outline-offset: 1px; border-color: var(--color-primary); }
+  .qf__in:user-invalid { border-color: var(--color-destructive); }
+  .qf__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: var(--space-xl); }
+  .qf__submit {
+    min-height: 3.5rem;
+    padding: 0 2rem;
+    border: 0;
+    border-radius: var(--radius);
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 200ms ease;
+  }
+  .qf__submit:hover { background: #8a5306; }
+  .qf__submit:disabled { opacity: 0.6; cursor: progress; }
+  .qf__note { font-size: 0.875rem; color: var(--color-muted-foreground); }
+  .qf__status { margin-top: var(--space-md); padding: 1rem 1.25rem; border-radius: var(--radius); font-weight: 500; }
+  .qf__status--ok { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .qf__status--bad { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+  .qf__status:target { display: block; }
+  @media (min-width: 720px) {
+    .qf__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; row-gap: 1.75rem; }
+    @supports (grid-template-rows: subgrid) {
+      .qf__grid { grid-auto-rows: auto auto auto; }
+      .qf__field { grid-row: span 3; grid-template-rows: subgrid; gap: 0; }
+      .qf__help { margin-bottom: 0.375rem; }
+      .qf__l { margin-bottom: 0.25rem; }
+    }
+    .qf__field--wide { grid-column: 1 / -1; }
+  }
+</style>

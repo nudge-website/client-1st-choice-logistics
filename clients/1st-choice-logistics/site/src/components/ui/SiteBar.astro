@@ -1,0 +1,105 @@
+---
+/**
+ * The bar. Horizontal, across the top of every page, always (CLAUDE.md,
+ * Navigation). Treatment: opaque white, a hairline beneath, fixed, its own
+ * height token (--rail-h). The logo is their harvested one on white, which is
+ * why the bar is white rather than the page's stone.
+ */
+import { Image } from "astro:assets";
+import Action from "./Action.astro";
+import logo from "../../assets/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-.jpg";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  current?: string;
+}
+const { site, current } = Astro.props;
+const call = site.actions.find((a) => a.key === "call");
+---
+<header class="bar">
+  <div class="wrap bar__in">
+    <a href="/" class="bar__brand">
+      <Image src={logo} alt={site.name} width={128} height={111} loading="eager" class="bar__logo" />
+    </a>
+    <nav class="bar__nav" aria-label="Main">
+      {site.nav.map((l) => (
+        <a href={l.href} aria-current={l.key === current ? "page" : undefined}>{l.label}</a>
+      ))}
+    </nav>
+    <div class="bar__acts">
+      {call && <a href={call.target} class="bar__call">{call.label}</a>}
+      <Action site={site} name="quote" />
+    </div>
+  </div>
+</header>
+
+<style>
+  .bar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 50;
+    height: var(--rail-h);
+    background: var(--color-card);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .bar__in {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 2.5vw, 2.5rem);
+  }
+  .bar__brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    min-height: 44px;
+    flex: none;
+  }
+  .bar__logo { width: auto; height: 3.25rem; }
+  .bar__nav {
+    display: none;
+    gap: 1.75rem;
+    margin-left: auto;
+  }
+  .bar__nav a {
+    font-size: var(--text-small);
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    color: var(--color-secondary);
+    padding: 0.75rem 0;
+    background: linear-gradient(currentColor, currentColor) no-repeat left calc(100% - 0.5rem) / 0 1px;
+    transition: background-size 250ms var(--ease-out), color 200ms ease;
+  }
+  .bar__nav a:hover,
+  .bar__nav a[aria-current="page"] { color: var(--color-primary); background-size: 100% 1px; }
+  .bar__acts {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-left: auto;
+  }
+  .bar__call {
+    display: none;
+    font-weight: 600;
+    font-size: var(--text-small);
+    text-decoration: none;
+    white-space: nowrap;
+    color: var(--color-primary);
+    padding: 0.75rem 0;
+  }
+  .bar__call:hover { color: var(--color-accent); }
+
+  @media (max-width: 899px) {
+    .bar__acts :global(.act) { min-height: 2.75rem; padding: 0 1rem; font-size: 0.9375rem; }
+  }
+  @media (min-width: 900px) {
+    .bar__nav { display: flex; }
+    .bar__acts { margin-left: 0; }
+  }
+  @media (min-width: 1100px) {
+    .bar__call { display: inline-block; }
+  }
+</style>

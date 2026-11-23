@@ -1,0 +1,55 @@
+---
+/**
+ * The close, shared by every page that ends on the action: a full bleed band
+ * (a photograph where the section carries one, otherwise the dark field), the
+ * line, Get a Free Quote and the phone. The copy sits on its own scrim.
+ */
+import { Image } from "astro:assets";
+import Action from "./Action.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+}
+const { site, s, id } = Astro.props;
+---
+<section class:list={["close", { "close--photo": !!s.image }]} aria-labelledby={`${id}-h`}>
+  {s.image && (
+    <div class="close__media" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+      <Image src={s.image.src} alt={s.image.alt} widths={[640, 1200, 1600]} sizes="100vw" class="close__img" />
+    </div>
+  )}
+  <div class="wrap close__in">
+    <div class="close__copy" data-reveal>
+      <h2 id={`${id}-h`} class="close__h">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="close__lede">{fact(site, s.lede)}</p>}
+      <div class="close__acts">
+        <Action site={site} name={s.cta ?? "quote"} size="lg" />
+        <Action site={site} name="call" variant="onDark" size="lg" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .close { position: relative; background: var(--color-primary); color: #fff; overflow: hidden; }
+  .close__media { position: absolute; inset: 0; }
+  .close__img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
+  .close__in { position: relative; z-index: 1; isolation: isolate; padding-block: var(--section-y); }
+  .close--photo .close__in { min-height: min(46rem, 85svh); display: flex; align-items: flex-end; }
+  .close__copy { position: relative; max-width: 40rem; }
+  .close--photo .close__copy::before {
+    content: "";
+    position: absolute;
+    inset: -3rem -4rem -3rem -4rem;
+    z-index: -1;
+    background: radial-gradient(ellipse at 40% 55%, rgba(12, 10, 9, 0.8) 0%, rgba(12, 10, 9, 0.6) 50%, rgba(12, 10, 9, 0) 78%);
+    pointer-events: none;
+  }
+  .close__h { font-size: var(--text-display); max-width: 16ch; }
+  .close__lede { margin-top: 1.25rem; font-size: 1.125rem; color: #f5f5f4; max-width: 40ch; }
+  .close__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+</style>

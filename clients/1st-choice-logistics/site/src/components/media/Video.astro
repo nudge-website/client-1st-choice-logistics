@@ -1,0 +1,180 @@
+---
+/**
+ * One self-hosted video, in one of two modes.
+ *
+ *   loop   decorative: silent, repeats, plays only while on screen. For a hero
+ *          or a banner. No autoplay attribute: a script starts it when it
+ *          scrolls into view and pauses it when it leaves, so a clip below
+ *          the fold costs nothing until someone reaches it (preload="none").
+ *          It never starts for prefers-reduced-motion or Save-Data, and it
+ *          carries a pause button, because motion longer than five seconds
+ *          needs a way to stop it (WCAG 2.2.2).
+ *   watch  content: a person presses play, with the browser's controls and
+ *          the sound. Captions when the clip has speech (WCAG 1.2.2).
+ *
+ * Both files come from the catalogue's compressed web copy, never the
+ * original: `node scripts/brand-assets.mjs list <slug> --kind video` names
+ * them (the "ship" line). Copy both into src/assets/, keeping the names:
+ *
+ *   import clip from "../../assets/<id>.mp4";
+ *   import poster from "../../assets/<id>-poster.jpg";
+ *   <Video src={clip} poster={poster} label={s.video_label} mode="loop" />
+ *
+ * Vite gives the .mp4 a hashed url under /_astro/, so it is cached for good.
+ * The poster goes through astro:assets like any image, which is also what
+ * shows when the video does not play. The label is content and lives in the
+ * page's yaml (rule 9); the button words are chrome and can be passed in.
+ */
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  src: string;
+  poster: ImageMetadata;
+  label: string;
+  mode?: "loop" | "watch";
+  captions?: string;
+  fit?: "cover" | "contain";
+  class?: string;
+  pauseLabel?: string;
+  playLabel?: string;
+}
+
+const {
+  src,
+  poster,
+  label,
+  mode = "loop",
+  captions,
+  fit = "cover",
+  class: className = "",
+  pauseLabel = "Pause video",
+  playLabel = "Play video",
+} = Astro.props;
+
+const still = await getImage({ src: poster, width: Math.min(poster.width, 1920), format: "webp" });
+---
+
+{
+  mode === "loop" ? (
+    <div class:list={["video", "video-loop", className]} data-video-loop style={`--fit:${fit}`}>
+      <video
+        muted
+        loop
+        playsinline
+        disablepictureinpicture
+        preload="none"
+        poster={still.src}
+        width={poster.width}
+        height={poster.height}
+        aria-label={label}
+      >
+        <source src={src} type="video/mp4" />
+      </video>
+      <button type="button" class="video-toggle" aria-label={pauseLabel} data-pause={pauseLabel} data-play={playLabel} hidden>
+        <span class="video-glyph" aria-hidden="true" />
+      </button>
+    </div>
+  ) : (
+    <div class:list={["video", "video-watch", className]} style={`--fit:${fit}`}>
+      <video controls playsinline preload="none" poster={still.src} width={poster.width} height={poster.height} aria-label={label}>
+        <source src={src} type="video/mp4" />
+        {captions && <track kind="captions" src={captions} default />}
+      </video>
+    </div>
+  )
+}
+
+<style>
+  .video {
+    position: relative;
+    overflow: hidden;
+  }
+  .video video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: var(--fit, cover);
+  }
+  .video-toggle {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 999px;
+    background: rgb(0 0 0 / 0.55);
+    color: #fff;
+    cursor: pointer;
+  }
+  .video-toggle:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+  /* Two bars while playing, a triangle while paused. Drawn with borders,
+     not a path, and only ever these two shapes. */
+  .video-glyph {
+    width: 12px;
+    height: 14px;
+    border-left: 4px solid currentColor;
+    border-right: 4px solid currentColor;
+  }
+  .video-toggle[data-state="paused"] .video-glyph {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 7px 0 7px 12px;
+    border-color: transparent transparent transparent currentColor;
+    margin-left: 3px;
+  }
+</style>
+
+<script>
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const saveData = Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData);
+
+  for (const box of document.querySelectorAll<HTMLElement>("[data-video-loop]")) {
+    const video = box.querySelector("video");
+    const btn = box.querySelector<HTMLButtonElement>(".video-toggle");
+    if (!video || !btn) continue;
+    // What the visitor wants. A press of the button wins over everything.
+    let wanted = !reduce.matches && !saveData;
+    let visible = false;
+
+    const sync = () => {
+      const playing = !video.paused;
+      btn.dataset.state = playing ? "playing" : "paused";
+      btn.setAttribute("aria-label", (playing ? btn.dataset.pause : btn.dataset.play) || "");
+    };
+    const apply = () => {
+      if (wanted && visible) video.play().catch(() => {});
+      else video.pause();
+    };
+
+    new IntersectionObserver(
+      ([entry]) => {
+        visible = entry.isIntersecting;
+        apply();
+      },
+      { rootMargin: "200px 0px" },
+    ).observe(box);
+
+    btn.hidden = false;
+    btn.addEventListener("click", () => {
+      wanted = video.paused;
+      apply();
+    });
+    video.addEventListener("play", sync);
+    video.addEventListener("pause", sync);
+    reduce.addEventListener("change", () => {
+      if (reduce.matches) {
+        wanted = false;
+        apply();
+      }
+    });
+    sync();
+  }
+</script>

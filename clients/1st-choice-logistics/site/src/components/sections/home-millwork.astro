@@ -1,0 +1,71 @@
+---
+/**
+ * home.millwork. The pointer to the work they most want more of. Layered
+ * image crop frames: the picture is cropped wide, with a hairline frame set
+ * off behind it, and the copy sits in the open column beside it.
+ */
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="mw" aria-labelledby="mw-h">
+  <div class="wrap mw__grid">
+    {s.image && (
+      <div class="mw__frame" data-reveal data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+        <Image src={s.image.src} alt={s.image.alt} widths={[640, 1024, 1376]} sizes="(min-width: 900px) 58vw, 100vw" class="mw__img" />
+      </div>
+    )}
+    <div class="mw__copy" data-reveal style="--i: 2">
+      <h2 id="mw-h" class="mw__h">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="mw__lede">{fact(site, s.lede)}</p>}
+      {s.link && (
+        <a href={s.link.href} class="mw__link">
+          <span>{s.link.label}</span>
+          <Icon name="ph:arrow-right" aria-hidden="true" />
+        </a>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .mw { padding-block: var(--section-y); background: var(--color-background); overflow: hidden; }
+  .mw__grid { display: grid; gap: var(--space-xl); align-items: center; }
+  .mw__frame { position: relative; }
+  .mw__frame::before {
+    content: "";
+    position: absolute;
+    inset: 1.5rem -1.5rem -1.5rem 1.5rem;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-lg);
+    z-index: 0;
+  }
+  .mw__img { position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-radius: var(--radius-lg); }
+  .mw__h { font-size: var(--text-display); color: var(--color-primary); max-width: 16ch; }
+  .mw__lede { margin-top: 1.25rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 38ch; }
+  .mw__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: var(--space-md);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.0625rem;
+    color: var(--color-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--color-accent);
+  }
+  .mw__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .mw__link:hover svg { transform: translateX(4px); }
+  @media (min-width: 900px) {
+    .mw__grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); }
+  }
+</style>

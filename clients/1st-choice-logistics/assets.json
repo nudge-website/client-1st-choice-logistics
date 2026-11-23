@@ -1,0 +1,20 @@
+[
+  {
+    "name": "millwork-load",
+    "model": "gemini-3-pro-image",
+    "ar": "16:9",
+    "prompt": "Inside the open rear doors of a clean, empty-walled dry van trailer at a loading dock, finished architectural millwork is being carried: tall walnut cabinet panels and a long reception desk section, each wrapped in quilted grey moving blankets and strapped upright to the trailer wall with load bars and ratchet straps, corners protected with cardboard edge guards. Soft early morning daylight falls across the blankets and the wooden trailer floor. Calm, careful, orderly, premium. Plain unbranded trailer with no lettering, no logos, no signage, no people."
+  },
+  {
+    "name": "jobsite-arrival",
+    "model": "gemini-3.1-flash-image",
+    "ar": "4:3",
+    "prompt": "A plain white unbranded box truck backed up to the service entrance of a newly built luxury mountain home under construction in the late afternoon, timber and stone facade, snow capped peaks in the far distance, a short ramp down from the truck, blanket wrapped cabinetry visible inside the open doors. Quiet, unhurried, golden light. No lettering, no logos, no signage, no readable text, no faces."
+  },
+  {
+    "name": "flatbed-desert",
+    "model": "gemini-3.1-flash-image",
+    "ar": "4:3",
+    "prompt": "A flatbed tractor trailer carrying a tarped load of steel beams on a two lane desert highway in southern Nevada at dusk, red rock and creosote on either side, long low sun, the truck seen from a low three quarter angle in motion. Plain unbranded white cab and trailer with no lettering, no logos, no signage, no readable text."
+  }
+]

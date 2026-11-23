@@ -1,0 +1,24 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/millwork-head.astro";
+import Protect from "../components/sections/millwork-protect.astro";
+import Schedule from "../components/sections/millwork-schedule.astro";
+import Lanes from "../components/sections/millwork-lanes.astro";
+import Equipment from "../components/sections/millwork-equipment.astro";
+import Project from "../components/sections/millwork-project.astro";
+import Close from "../components/sections/millwork-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "millwork"))!.data);
+---
+<Base page="millwork">
+  <Head site={site} s={s.head} />
+  <Protect site={site} s={s.protect} />
+  <Schedule site={site} s={s.schedule} />
+  <Lanes site={site} s={s.lanes} />
+  <Equipment site={site} s={s.equipment} />
+  <Project site={site} s={s.project} />
+  <Close site={site} s={s.close} />
+</Base>

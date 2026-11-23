@@ -1,0 +1,38 @@
+---
+/** quote.next. What happens after the form, three short steps across on hairlines. */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="qn" aria-labelledby="qn-h">
+  <div class="wrap qn__grid">
+    <h2 id="qn-h" class="qn__h" data-reveal>{fact(site, s.headline)}</h2>
+    <ol class="qn__list">
+      {s.items.map((it, i) => (
+        <li class="qn__item" data-reveal style={`--i: ${i}`}>
+          <h3 class="qn__t">{fact(site, it.title)}</h3>
+          {it.body && <p class="qn__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .qn { background: var(--color-card); padding-block: var(--section-y); border-top: 1px solid var(--color-border); }
+  .qn__grid { display: grid; gap: var(--space-xl); }
+  .qn__h { font-size: var(--text-display); color: var(--color-primary); }
+  .qn__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-lg); }
+  .qn__item { padding-top: 1.25rem; border-top: 1px solid var(--color-foreground); }
+  .qn__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .qn__b { margin-top: 0.5rem; color: var(--color-muted-foreground); max-width: 32ch; }
+  @media (min-width: 900px) {
+    .qn__grid { grid-template-columns: minmax(0, 0.7fr) minmax(0, 2fr); align-items: start; }
+    .qn__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  }
+</style>

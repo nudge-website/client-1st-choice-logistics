@@ -1,0 +1,24 @@
+---
+/** quote.head. The page's heading, large, on the stone field, with the line that says what happens. */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="qh" aria-labelledby="qh-h">
+  <div class="wrap qh__in">
+    <h1 id="qh-h" class="qh__h">{fact(site, s.headline)}</h1>
+    {s.lede && <p class="qh__lede">{fact(site, s.lede)}</p>}
+  </div>
+</section>
+
+<style>
+  .qh { background: var(--color-background); padding-block: clamp(3rem, 7vw, 6rem) clamp(2rem, 4vw, 3.5rem); }
+  .qh__in { display: grid; gap: 1.25rem; }
+  .qh__h { font-size: var(--text-display); letter-spacing: -0.03em; color: var(--color-primary); max-width: 22ch; }
+  .qh__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+</style>

@@ -1,0 +1,103 @@
+---
+/**
+ * The signature move: the lane board. The project lanes the client listed,
+ * set like a departures board on vertical rhythm lines. Each lane is a link
+ * to the quote form with its origin and destination already filled in
+ * (src/components/sections/quote-form.astro reads them), so a project
+ * manager who sees their lane is one tap from a priced request. On hover or
+ * focus the line between the two cities draws across (clip-path only).
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id: string;
+  tone?: "light" | "dark";
+}
+const { site, s, id, tone = "dark" } = Astro.props;
+const lanes = s.items.map((it) => {
+  const [from, to] = (it.title ?? "").split(" to ");
+  return { ...it, from, to };
+});
+---
+<section class:list={["lanes", `lanes--${tone}`]} aria-labelledby={`${id}-h`}>
+  <div class="wrap">
+    <div class="lanes__head">
+      <h2 id={`${id}-h`} class="lanes__h" data-reveal>{fact(site, s.headline)}</h2>
+      {s.lede && <p class="lanes__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="lanes__list">
+      {lanes.map((l, i) => (
+        <li data-reveal style={`--i: ${i % 3}`}>
+          <a href={l.href} class="lane" aria-label={l.title}>
+            <span class="lane__from">{l.from}</span>
+            <span class="lane__line" aria-hidden="true"><span class="lane__draw"></span></span>
+            <span class="lane__to">{l.to}</span>
+            <Icon name="ph:arrow-up-right" aria-hidden="true" class="lane__go" />
+          </a>
+        </li>
+      ))}
+    </ul>
+    {s.note && <p class="lanes__note">{fact(site, s.note)}</p>}
+  </div>
+</section>
+
+<style>
+  .lanes { padding-block: var(--section-y); }
+  .lanes--dark { background: var(--color-primary); color: #fff; --line: rgba(255, 255, 255, 0.18); --soft: #d6d3d1; --hi: var(--color-accent-on-dark); }
+  .lanes--light { background: var(--color-card); color: var(--color-primary); --line: var(--color-border); --soft: var(--color-muted-foreground); --hi: var(--color-accent); }
+  .lanes__head { display: grid; gap: 1rem; margin-bottom: var(--space-xl); }
+  .lanes__h { font-size: var(--text-display); max-width: 18ch; }
+  .lanes__lede { color: var(--soft); max-width: 40ch; }
+  .lanes__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    border-top: 1px solid var(--line);
+  }
+  .lanes__list li { border-bottom: 1px solid var(--line); }
+  .lane {
+    display: grid;
+    grid-template-columns: minmax(0, auto) minmax(2rem, 1fr) minmax(0, auto) auto;
+    align-items: center;
+    gap: 1rem;
+    min-height: 4.25rem;
+    padding-block: 0.75rem;
+    color: inherit;
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-size: clamp(1.125rem, 2vw, 1.625rem);
+    font-weight: 550;
+    letter-spacing: -0.015em;
+  }
+  .lane__line { position: relative; height: 1px; background: var(--line); }
+  .lane__draw {
+    position: absolute;
+    inset: -0.5px 0;
+    background: var(--hi);
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 450ms var(--ease-out);
+  }
+  .lane__go { width: 1.375rem; height: 1.375rem; color: var(--hi); transition: transform 200ms var(--ease-out); }
+  .lane:hover .lane__draw,
+  .lane:focus-visible .lane__draw { clip-path: inset(0 0 0 0); }
+  .lane:hover .lane__go,
+  .lane:focus-visible .lane__go { transform: translate(3px, -3px); }
+  .lanes__note { margin-top: var(--space-lg); color: var(--soft); }
+  @media (min-width: 900px) {
+    .lanes__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+    .lanes__list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; }
+    .lane { font-size: 1.125rem; gap: 0.75rem; }
+    .lane__from, .lane__to { white-space: nowrap; }
+  }
+  @media (min-width: 1200px) {
+    .lane { font-size: 1.375rem; gap: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .lane__draw { transition: none; }
+  }
+</style>

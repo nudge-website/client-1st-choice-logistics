@@ -5134,6 +5134,224 @@
         "sha256": "7c4d730d75668e54dd97f6994b373bc22dd260b6c8a9de3dddf14c80f62412b0",
         "made": "2026-11-12"
       }
+    },
+    {
+      "id": "millwork-load",
+      "file": "assets/generated/millwork-load.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Inside the open rear doors of a clean, empty-walled dry van trailer at a loading dock, finished architectural millwork is being carried: tall walnut cabinet panels and a long reception desk section, each wrapped in quilted grey moving blankets and strapped upright to the trailer wall with load bars and ratchet straps, corners protected with cardboard edge guards. Soft early morning daylight falls across the blankets and the wooden trailer floor. Calm, careful, orderly, premium. Plain unbranded trailer with no lettering, no logos, no signage, no people.",
+      "sha256": "df6d405cd3a6b00d2bd23cf1e3e1742cd67b0b1a78a66318c05d5950bf535949",
+      "bytes": 781437,
+      "format": "jpg",
+      "w": 1376,
+      "h": 768,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "millwork",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.92
+        },
+        {
+          "tag": "truck interior",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.88
+        },
+        {
+          "tag": "padded furniture",
+          "confidence": 0.85
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        },
+        {
+          "tag": "fulltruckload",
+          "confidence": 0.75
+        },
+        {
+          "tag": "detail",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "The interior of a freight trailer loaded with padded wooden furniture and custom cabinetry secured with yellow cargo straps.",
+      "alt_hint": "Padded wooden cabinetry strapped inside the back of a delivery truck trailer",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-23T04:45:14.818Z",
+      "placeholder": true,
+      "added": "2026-11-23",
+      "notes": "gemini-3-pro-image, 16:9",
+      "web": {
+        "file": "assets/web/millwork-load.jpg",
+        "bytes": 266657,
+        "w": 1376,
+        "h": 768,
+        "format": "jpg",
+        "ssim": 0.9901,
+        "sha256": "082103475c95205a0b9203485e490f914a5db9ed74bc83501d503abe1591a6aa",
+        "made": "2026-11-23"
+      }
+    },
+    {
+      "id": "jobsite-arrival",
+      "file": "assets/generated/jobsite-arrival.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "A plain white unbranded box truck backed up to the service entrance of a newly built luxury mountain home under construction in the late afternoon, timber and stone facade, snow capped peaks in the far distance, a short ramp down from the truck, blanket wrapped cabinetry visible inside the open doors. Quiet, unhurried, golden light. No lettering, no logos, no signage, no readable text, no faces.",
+      "sha256": "bf9d46b035919f4a8c09f035d947e129ab5c7e1d31b8907cba9d8c63b5680fb2",
+      "bytes": 1004012,
+      "format": "jpg",
+      "w": 1200,
+      "h": 896,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "box truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "millwork",
+          "confidence": 0.95
+        },
+        {
+          "tag": "delivery",
+          "confidence": 0.95
+        },
+        {
+          "tag": "workers",
+          "confidence": 0.9
+        },
+        {
+          "tag": "mountains",
+          "confidence": 0.9
+        },
+        {
+          "tag": "ramp",
+          "confidence": 0.85
+        },
+        {
+          "tag": "services",
+          "confidence": 0.85
+        },
+        {
+          "tag": "residential",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "Two workers unload a padded piece of custom millwork down a ramp from a white box truck outside a mountain timber home.",
+      "alt_hint": "Workers unloading wrapped millwork furniture from a box truck outside a mountain home",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-23T04:45:15.675Z",
+      "placeholder": true,
+      "added": "2026-11-23",
+      "notes": "gemini-3.1-flash-image, 4:3",
+      "web": {
+        "file": "assets/web/jobsite-arrival.jpg",
+        "bytes": 390487,
+        "w": 1200,
+        "h": 896,
+        "format": "jpg",
+        "ssim": 0.9908,
+        "sha256": "b6465dfbcb91946676da5bb39c5dd12425e6d89426fa1962665aefa003260513",
+        "made": "2026-11-23"
+      }
+    },
+    {
+      "id": "flatbed-desert",
+      "file": "assets/generated/flatbed-desert.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "A flatbed tractor trailer carrying a tarped load of steel beams on a two lane desert highway in southern Nevada at dusk, red rock and creosote on either side, long low sun, the truck seen from a low three quarter angle in motion. Plain unbranded white cab and trailer with no lettering, no logos, no signage, no readable text.",
+      "sha256": "6054bc99071834b2e1b40a5490c921409c4e8928d5ce6b35b99fd014925db2df",
+      "bytes": 839809,
+      "format": "jpg",
+      "w": 1200,
+      "h": 896,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "semi truck",
+          "confidence": 0.98
+        },
+        {
+          "tag": "flatbed",
+          "confidence": 0.95
+        },
+        {
+          "tag": "desert",
+          "confidence": 0.95
+        },
+        {
+          "tag": "flatbed heavy haul",
+          "confidence": 0.9
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.9
+        },
+        {
+          "tag": "nevada",
+          "confidence": 0.85
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.85
+        },
+        {
+          "tag": "sunset",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A white semi truck hauls a flatbed loaded with construction materials along a desert highway near red rock mountains at sunset.",
+      "alt_hint": "White flatbed semi truck driving on a desert highway past red rock mountains",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-23T04:45:16.661Z",
+      "placeholder": true,
+      "added": "2026-11-23",
+      "notes": "gemini-3.1-flash-image, 4:3",
+      "web": {
+        "file": "assets/web/flatbed-desert.jpg",
+        "bytes": 296160,
+        "w": 1200,
+        "h": 896,
+        "format": "jpg",
+        "ssim": 0.991,
+        "sha256": "b3c631f0b648919b5cb0e7ccbe3c98e360b3c2eedac3ad38cc7f85b6bd0e2711",
+        "made": "2026-11-23"
+      }
     }
   ]
 }

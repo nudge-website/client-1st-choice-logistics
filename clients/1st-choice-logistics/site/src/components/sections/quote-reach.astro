@@ -1,0 +1,86 @@
+---
+/**
+ * quote.reach. The contact half of the page: the number set huge on the dark
+ * field so it reads at arm's length, then the email and the one address in
+ * Henderson, and the third customer quote.
+ */
+import { Icon } from "astro-icon/components";
+import { getCollection } from "astro:content";
+import { fact, action } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const call = action(site, s.cta ?? "call");
+const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
+const review = reviews[1]?.data;
+---
+<section class="rc" aria-labelledby="rc-h">
+  <div class="wrap rc__grid">
+    <div class="rc__main" data-reveal>
+      <h2 id="rc-h" class="rc__h">{fact(site, s.headline)}</h2>
+      {s.body.map((p) => <p class="rc__p">{fact(site, p)}</p>)}
+      <a href={call.target} class="rc__call">
+        <Icon name="ph:phone" aria-hidden="true" />
+        <span>{call.label}</span>
+      </a>
+    </div>
+    <div class="rc__side" data-reveal style="--i: 2">
+      {site.email && (
+        <a href={`mailto:${site.email}`} class="rc__line">
+          <Icon name="ph:envelope-simple" aria-hidden="true" />
+          <span>{site.email}</span>
+        </a>
+      )}
+      {site.address && (
+        <p class="rc__line">
+          <Icon name="ph:map-pin" aria-hidden="true" />
+          <span>{site.address}</span>
+        </p>
+      )}
+      {review && (
+        <figure class="rc__quote">
+          <blockquote><p>{review.quote}</p></blockquote>
+          <figcaption>{review.name}</figcaption>
+        </figure>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .rc { background: var(--color-primary); color: #fff; padding-block: var(--section-y); }
+  .rc__grid { display: grid; gap: var(--space-2xl); }
+  .rc__h { font-size: var(--text-display); }
+  .rc__p { margin-top: 1rem; color: #e7e5e4; max-width: 40ch; }
+  .rc__call {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.875rem;
+    min-height: 44px;
+    margin-top: var(--space-xl);
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4.4vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 2px solid var(--color-accent-on-dark);
+  }
+  .rc__call svg { width: 0.8em; height: 0.8em; color: var(--color-accent-on-dark); flex: none; }
+  .rc__call:hover { color: var(--color-accent-on-dark); }
+  .rc__side { display: grid; gap: 0.5rem; align-content: end; }
+  .rc__line { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 44px; color: #fff; text-decoration: none; }
+  .rc__line svg { width: 1.25rem; height: 1.25rem; color: var(--color-accent-on-dark); flex: none; }
+  a.rc__line:hover span { text-decoration: underline; text-underline-offset: 4px; }
+  .rc__quote { margin: var(--space-lg) 0 0; padding-left: 1.25rem; border-left: 2px solid var(--color-accent-on-dark); }
+  .rc__quote blockquote { margin: 0; }
+  .rc__quote p { font-size: 1.125rem; line-height: 1.5; }
+  .rc__quote figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: #d6d3d1; }
+  @media (min-width: 900px) {
+    .rc__grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: end; gap: clamp(3rem, 6vw, 6rem); }
+  }
+</style>

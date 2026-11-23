@@ -1,0 +1,126 @@
+{
+  "design_system": {
+    "project_name": "1st-choice-logistics",
+    "category": "Luxury/Premium Brand",
+    "pattern": {
+      "name": "Scroll-Triggered Storytelling",
+      "sections": "Intro hook > Chapter 1 (problem) > Chapter 2 (journey) > Chapter 3 (solution) > Climax CTA",
+      "cta_placement": "End of each chapter (mini) + Final climax CTA",
+      "color_strategy": "Progressive reveal. Each chapter has distinct color. Building intensity.",
+      "conversion": "Keep the narrative understandable without scroll-driven effects. Use progress indicator. Mobile: simplify animations. Keep DOM reading order complete; disable parallax and scroll-scrub under reduced motion. Pause scroll animation when offscreen or hidden and render each chapter in its final readable state under reduced motion."
+    },
+    "style": {
+      "id": "liquid-glass",
+      "name": "Liquid Glass",
+      "type": "Platform/Material",
+      "effects": "Lensing and refraction, adaptive translucency, and fluid morph transitions aligned to Apple platform behavior",
+      "keywords": "dynamic material, optical glass, translucency, lensing, refraction, fluid morphing, system navigation",
+      "best_for": "Apple-platform navigation, controls, and system-aligned app chrome",
+      "performance": "cost:moderate|drivers:animation,blur",
+      "accessibility": "risk:conditional|requires:contrast-text-4.5,keyboard,visible-focus,reduced-motion",
+      "light_mode": "supported",
+      "dark_mode": "supported"
+    },
+    "colors": {
+      "primary": "#1C1917",
+      "on_primary": "#FFFFFF",
+      "secondary": "#44403C",
+      "on_secondary": "#FFFFFF",
+      "accent": "#A16207",
+      "on_accent": "#FFFFFF",
+      "background": "#FAFAF9",
+      "foreground": "#0C0A09",
+      "card": "#FFFFFF",
+      "card_foreground": "#0C0A09",
+      "muted": "#E8ECF0",
+      "muted_foreground": "#475569",
+      "border": "#D6D3D1",
+      "destructive": "#DC2626",
+      "on_destructive": "#FFFFFF",
+      "ring": "#1C1917",
+      "notes": "Premium black + gold accent [Accent adjusted from #CA8A04]",
+      "cta": "#A16207",
+      "text": "#0C0A09",
+      "on_cta": "#FFFFFF"
+    },
+    "typography": {
+      "heading": "Cormorant",
+      "body": "Montserrat",
+      "mood": "luxury, high-end, fashion, elegant, refined, premium",
+      "best_for": "Fashion brands, luxury e-commerce, jewelry, high-end services",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap",
+      "css_import": "@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');"
+    },
+    "key_effects": "Lensing and refraction, adaptive translucency, and fluid morph transitions aligned to Apple platform behavior",
+    "anti_patterns": "Cheap visuals + Fast animations",
+    "decision_rules": {
+      "must_have": [
+        "constraint:high-quality-imagery",
+        "constraint:storytelling"
+      ]
+    },
+    "activated_rules": [
+      {
+        "condition": "must_have",
+        "actions": [
+          "constraint:high-quality-imagery",
+          "constraint:storytelling"
+        ]
+      }
+    ],
+    "constraints": [
+      "high-quality-imagery",
+      "storytelling"
+    ],
+    "reasoning_default": false,
+    "source_identities": {
+      "product": "Luxury/Premium Brand",
+      "reasoning": "Luxury/Premium Brand",
+      "style": "liquid-glass",
+      "color": "Luxury/Premium Brand",
+      "typography": "Luxury Serif",
+      "landing": "Scroll-Triggered Storytelling"
+    },
+    "source_derivations": {
+      "color_mode": null
+    },
+    "severity": "HIGH",
+    "dials": {
+      "variance": 5,
+      "variance_label": "Balanced / Modern",
+      "motion": 4,
+      "motion_label": "Standard",
+      "density": 3,
+      "density_label": "Spacious"
+    },
+    "motion_snippet": {
+      "Category": "Stagger List",
+      "Intensity Tier": "Standard",
+      "Trigger": "load or scroll",
+      "Duration": "300-450ms",
+      "Easing": "back.out(1.4)",
+      "GSAP Snippet": "gsap.from('.grid-item', { opacity: 0, scale: 0.92, y: 16, duration: 0.4, stagger: { each: 0.06, from: 'start', grid: 'auto' }, ease: 'back.out(1.4)' });",
+      "Framework Notes": "grid: 'auto' lets GSAP infer rows/columns from a CSS grid layout for a natural wave stagger; Use matchMedia('(prefers-reduced-motion: reduce)') to skip non-essential motion and render the final state immediately",
+      "Do": "Combine with from: 'center' for a bento-grid layout to draw the eye inward first",
+      "Don't": "Don't use back.out on dense data tables; the overshoot reads as sloppy on informational UI",
+      "Performance Notes": "Group DOM writes; avoid interleaving layout reads (getBoundingClientRect) between staggered tweens"
+    },
+    "spacing_scale": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "24px",
+      "lg": "32px",
+      "xl": "48px",
+      "2xl": "64px",
+      "3xl": "96px"
+    }
+  },
+  "persistence": {
+    "status": "success",
+    "design_system_dir": "/home/ubuntu/studio-live/clients/1st-choice-logistics/design-system/1st-choice-logistics",
+    "master_file": "/home/ubuntu/studio-live/clients/1st-choice-logistics/design-system/1st-choice-logistics/MASTER.md",
+    "created_files": [
+      "/home/ubuntu/studio-live/clients/1st-choice-logistics/design-system/1st-choice-logistics/MASTER.md"
+    ]
+  }
+}

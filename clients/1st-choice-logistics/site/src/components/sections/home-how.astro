@@ -1,0 +1,62 @@
+---
+/**
+ * home.how. One plain sentence near the top saying how they move freight
+ * (website check, Copy), set as a statement: off-grid editorial, the sentence
+ * large across two thirds, the two supporting lines lower right.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap how__grid">
+    <h2 id="how-h" class="how__h" data-reveal>{fact(site, s.headline)}</h2>
+    <div class="how__side" data-reveal style="--i: 2">
+      {s.body.map((p) => <p>{fact(site, p)}</p>)}
+      {s.link && (
+        <a href={s.link.href} class="how__link">
+          <span>{s.link.label}</span>
+          <Icon name="ph:arrow-right" aria-hidden="true" />
+        </a>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .how { padding-block: var(--section-y); background: var(--color-background); }
+  .how__grid { display: grid; gap: var(--space-xl); }
+  .how__h {
+    font-size: var(--text-statement);
+    font-weight: 550;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    max-width: 30ch;
+    color: var(--color-primary);
+  }
+  .how__side { display: grid; gap: 1rem; align-content: start; max-width: 36ch; color: var(--color-secondary); }
+  .how__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  .how__link span { background: linear-gradient(currentColor, currentColor) no-repeat left bottom / 100% 1px; padding-bottom: 2px; }
+  .how__link svg { width: 1.125rem; height: 1.125rem; transition: transform 200ms var(--ease-out); }
+  .how__link:hover svg { transform: translateX(3px); }
+  @media (min-width: 900px) {
+    .how__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .how__h { grid-column: 1 / span 8; }
+    .how__side { grid-column: 9 / span 4; margin-top: 6rem; }
+  }
+</style>

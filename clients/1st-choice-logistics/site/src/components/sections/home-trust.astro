@@ -1,0 +1,62 @@
+---
+/**
+ * home.trust. Three facts, set as a typographic strip with a large accent
+ * rule over each, not three cards. WBENC only, at the client's request; no
+ * number that does not trace to brief.proof. The second customer quote sits
+ * beneath the strip.
+ */
+import { getCollection } from "astro:content";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
+const review = reviews[1]?.data;
+---
+<section class="tr" aria-labelledby="tr-h">
+  <div class="wrap">
+    <h2 id="tr-h" class="tr__h" data-reveal>{fact(site, s.headline)}</h2>
+    <ul class="tr__list">
+      {s.items.map((it, i) => (
+        <li class="tr__item" data-reveal style={`--i: ${i}`}>
+          <h3 class="tr__t">{fact(site, it.title)}</h3>
+          {it.body && <p class="tr__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ul>
+    {review && (
+      <figure class="tr__quote" data-reveal>
+        <blockquote><p>{review.quote}</p></blockquote>
+        <figcaption>{review.name}</figcaption>
+      </figure>
+    )}
+  </div>
+</section>
+
+<style>
+  .tr { padding-block: var(--section-y); background: var(--color-background); }
+  .tr__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .tr__list { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; gap: var(--space-xl); }
+  .tr__item { padding-top: 1.5rem; border-top: 3px solid var(--color-accent); }
+  .tr__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .tr__b { margin-top: 0.75rem; color: var(--color-secondary); max-width: 34ch; }
+  .tr__quote { margin: var(--space-3xl) 0 0; max-width: 46rem; }
+  .tr__quote blockquote { margin: 0; }
+  .tr__quote p {
+    font-family: var(--font-display);
+    font-size: var(--text-statement);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--color-primary);
+  }
+  .tr__quote figcaption { margin-top: 1rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+  @media (min-width: 800px) {
+    .tr__list { grid-template-columns: 1.15fr 1fr 0.85fr; gap: clamp(2rem, 4vw, 4rem); }
+    .tr__quote { margin-left: auto; }
+  }
+</style>

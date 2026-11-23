@@ -1,18 +1,39 @@
 {
   "identity": {
     "name": "1st Choice Logistics",
-    "tagline": "",
+    "tagline": "A women-owned freight broker in Henderson, Nevada.",
     "logo": "cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001",
-    "colors": [],
+    "colors": [
+      {
+        "role": "Primary",
+        "hex": "#1c1917"
+      },
+      {
+        "role": "Secondary",
+        "hex": "#44403c"
+      },
+      {
+        "role": "Accent",
+        "hex": "#a16207"
+      },
+      {
+        "role": "Background",
+        "hex": "#fafaf9"
+      },
+      {
+        "role": "Text",
+        "hex": "#0c0a09"
+      }
+    ],
     "fonts": {
-      "heading": "",
-      "body": ""
+      "heading": "Schibsted Grotesk",
+      "body": "Instrument Sans"
     }
   },
   "facts": {
-    "phone": "",
-    "email": "",
-    "address": "",
+    "phone": "702-946-3700",
+    "email": "info@1stchoicelogistics.us",
+    "address": "2831 St Rose Pkwy, Suite 200/284, Henderson, NV 89052",
     "hours": [],
     "website": "https://www.1stchoicelogistics.us/",
     "booking_url": ""
@@ -37,8 +58,14 @@
     "identity.name": "brief.md",
     "identity.logo": "assets",
     "facts.website": "brief.md",
-    "rules": "brief.md"
+    "rules": "brief.md",
+    "identity.tagline": "site.yaml",
+    "identity.colors": "the built site",
+    "identity.fonts": "direction.md",
+    "facts.phone": "site.yaml",
+    "facts.email": "site.yaml",
+    "facts.address": "site.yaml"
   },
-  "updated": "2026-11-23T04:42:06Z",
+  "updated": "2026-11-23T05:00:01Z",
   "updated_by": "studio"
 }

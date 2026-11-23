@@ -1,0 +1,9 @@
+{
+  "client": "1st-choice-logistics",
+  "collect": "",
+  "ids": {
+    "ga4": "G-03J1RDMH3H"
+  },
+  "via_gtm": [],
+  "events": "PageView, Lead, Contact (phone and email taps), BookingClick (the booking action), FormStart"
+}

@@ -1,0 +1,141 @@
+/*
+ * Tokens, defined once. Colour roles are the 16 from
+ * design-system/1st-choice-logistics/MASTER.md (ui-ux-pro-max, contrast
+ * adjusted), accepted unchanged: the brief supplies no brand palette, and the
+ * gold accent already sits beside the amber of their compass star logo.
+ * Type is the direction's override (Schibsted Grotesk over Cormorant; see
+ * direction.md). Spacing is MASTER's scale at density 3.
+ */
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1c1917;
+  --color-on-primary: #ffffff;
+  --color-secondary: #44403c;
+  --color-on-secondary: #ffffff;
+  --color-accent: #a16207;
+  --color-on-accent: #ffffff;
+  --color-background: #fafaf9;
+  --color-foreground: #0c0a09;
+  --color-card: #ffffff;
+  --color-card-foreground: #0c0a09;
+  --color-muted: #e8ecf0;
+  --color-muted-foreground: #475569;
+  --color-border: #d6d3d1;
+  --color-destructive: #dc2626;
+  --color-on-destructive: #ffffff;
+  --color-ring: #1c1917;
+
+  /* The one tint used on dark photography: the accent lifted to pass 4.5:1 on
+     the primary. Measured: #e0a63a on #1c1917 is 8.4:1. */
+  --color-accent-on-dark: #e0a63a;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --section-y: clamp(4.5rem, 9vw, 8.5rem);
+
+  --rail-h: 4.5rem;
+  --radius: 4px;
+  --radius-lg: 8px;
+
+  --font-display: "Schibsted Grotesk Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Instrument Sans Variable", "Helvetica Neue", Arial, sans-serif;
+
+  /* Type scale: big type, little text (the client's Flexport pick). */
+  --text-hero: clamp(2.375rem, 4.4vw, 4.5rem);
+  --text-display: clamp(2rem, 4.2vw, 3.75rem);
+  --text-statement: clamp(1.625rem, 3.1vw, 2.75rem);
+  --text-title: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-body: 1.0625rem;
+  --text-small: 0.9375rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-on-accent: var(--color-on-accent);
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-border: var(--color-border);
+  --color-destructive: var(--color-destructive);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+html {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--rail-h) + 1rem);
+}
+
+body {
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p { margin: 0; text-wrap: pretty; }
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Reveal on enter, once (motion 4). The script in Base.astro adds .is-in. */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+    transition-delay: calc(var(--i, 0) * 70ms);
+  }
+  .js [data-reveal].is-in {
+    opacity: 1;
+    transform: none;
+  }
+}

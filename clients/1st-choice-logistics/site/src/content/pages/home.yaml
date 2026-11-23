@@ -1,0 +1,83 @@
+# Home. Draft words from brief.md (positioning, promise, actions, proof) and
+# the old site's About page. studio-copy settles them.
+title: "Freight Broker in Henderson, NV | 1st Choice Logistics"
+description: "Women-owned freight broker in Henderson, Nevada for expedited, hot shot, truckload, flatbed and millwork project loads. One call or text to a person."
+nav_key: home
+sections:
+  - id: hero
+    kind: image-first
+    headline: "Expedited, truckload and flatbed freight, brokered from Henderson, Nevada."
+    lede: "One call or text to a person who knows your freight, and your load handled to the job site."
+    cta: quote
+    note: "Women-owned. WBENC certified."
+    image:
+      src: ../../assets/truck-sunset-resized.jpg
+      alt: "A tractor trailer at rest in low evening light, its headlamps on."
+
+  - id: how
+    kind: statement
+    headline: "We are a freight broker. We match your load with the right carrier from our network, and one person stays on it from pickup to delivery."
+    body:
+      - "You call or text, you get a person who already knows how you ship. Last minute changes are handled on the same call."
+      - "Tracking links arrive by email as the load moves, so nobody has to chase anybody."
+
+  - id: services
+    kind: index
+    headline: "What we arrange"
+    lede: "Tell us what you need moved and we will come back with a price."
+    image:
+      src: ../../assets/sprinter-grass-crop1.jpg
+      alt: "A white cargo van on an open highway on a clear day."
+    items:
+      - { title: "Expedited and hot shot", body: "Time sensitive loads, with the whereabouts of your shipment kept current the whole way." }
+      - { title: "Full truckload", body: "A carrier matched from our network, on a 48 or 53 foot trailer." }
+      - { title: "Flatbed and heavy haul", body: "Flatbed, step deck, oversize, partial flatbed and Conestoga." }
+      - { title: "LTL", body: "No shipment too small. We issue the bill of lading and arrange pickup and delivery." }
+      - { title: "Intermodal", body: "Rail for the long leg, when cost matters more than time." }
+      - { title: "Trade shows", body: "Exhibits to the show floor with carriers who know how a venue runs." }
+
+  - id: millwork
+    kind: split
+    headline: "Finished millwork, to the job site, on the day the site is ready for it."
+    lede: "Cabinetry, panels and fixtures, blanket wrapped and strapped, arranged around the contractor's schedule rather than the truck's."
+    link: { href: "/millwork/", label: "Millwork and project deliveries" }
+    image:
+      src: ../../assets/millwork-load.jpg
+      alt: "Blanket wrapped walnut cabinetry strapped upright inside an open trailer."
+      placeholder: true
+      generated: gemini
+
+  - id: lanes
+    kind: board
+    headline: "Project lanes we have run"
+    lede: "Pick a lane to start a quote with it filled in."
+    items:
+      - { title: "Seattle to New York", href: "/quote/?origin=Seattle&destination=New%20York" }
+      - { title: "Seattle to Aspen", href: "/quote/?origin=Seattle&destination=Aspen" }
+      - { title: "Aspen to Seattle", href: "/quote/?origin=Aspen&destination=Seattle" }
+      - { title: "New York to Aspen", href: "/quote/?origin=New%20York&destination=Aspen" }
+      - { title: "Seattle to Los Angeles", href: "/quote/?origin=Seattle&destination=Los%20Angeles" }
+      - { title: "Seattle to San Francisco", href: "/quote/?origin=Seattle&destination=San%20Francisco" }
+      - { title: "Seattle to Yellowstone", href: "/quote/?origin=Seattle&destination=Yellowstone" }
+      - { title: "Seattle to Austin", href: "/quote/?origin=Seattle&destination=Austin" }
+      - { title: "Seattle to Palm Beach", href: "/quote/?origin=Seattle&destination=Palm%20Beach" }
+    note: "Not on the list? Ask for your lane the same way."
+
+  - id: trust
+    kind: facts
+    headline: "Why customers keep us"
+    items:
+      - { title: "Women-owned, WBENC certified", body: "Owned and run by {facts.owner}, and certified by the Women's Business Enterprise National Council." }
+      - { title: "Your shipping department", body: "We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery." }
+      - { title: "A person, not a portal", body: "The person who quotes your load is the person who answers when you call about it." }
+
+  - id: close
+    kind: band
+    headline: "Tell us what you need moved."
+    lede: "Origin, destination, the day it is ready and what it is. We come back with a price."
+    cta: quote
+    image:
+      src: ../../assets/flatbed-desert.jpg
+      alt: "A flatbed carrying a tarped load on a desert highway at dusk."
+      placeholder: true
+      generated: gemini

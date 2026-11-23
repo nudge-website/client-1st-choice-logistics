@@ -1,0 +1,18 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/quote-head.astro";
+import Form from "../components/sections/quote-form.astro";
+import Next from "../components/sections/quote-next.astro";
+import Reach from "../components/sections/quote-reach.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "quote"))!.data);
+---
+<Base page="quote">
+  <Head site={site} s={s.head} />
+  <Form site={site} s={s.form} />
+  <Next site={site} s={s.next} />
+  <Reach site={site} s={s.reach} />
+</Base>

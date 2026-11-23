@@ -1,0 +1,63 @@
+---
+/**
+ * One action from site.yaml, printed with its one label (rule 3). The label
+ * and the target come from the data; this decides only how it looks.
+ *   solid    the accent button, for the primary action
+ *   ghost    a hairline button, for the secondary action
+ *   onDark   ghost, for use over photography or the primary field
+ */
+import { Icon } from "astro-icon/components";
+import { action } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  name: string;
+  variant?: "solid" | "ghost" | "onDark";
+  size?: "md" | "lg";
+  full?: boolean;
+}
+const { site, name, variant = "solid", size = "md", full = false } = Astro.props;
+const a = action(site, name);
+const icon = a.target.startsWith("tel:") ? "ph:phone" : "ph:arrow-right";
+---
+<a
+  href={a.target}
+  class:list={["act", `act--${variant}`, `act--${size}`, { "act--full": full }]}
+>
+  <span>{a.label}</span>
+  <Icon name={icon} aria-hidden="true" class="act__icon" />
+</a>
+
+<style>
+  .act {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    min-height: 3rem;
+    padding: 0 1.375rem;
+    border-radius: var(--radius);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: -0.005em;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms var(--ease-out);
+  }
+  .act--lg { min-height: 3.5rem; padding: 0 1.75rem; font-size: 1.0625rem; }
+  .act--full { width: 100%; }
+  .act__icon { width: 1.125rem; height: 1.125rem; flex: none; transition: transform 200ms var(--ease-out); }
+  .act:hover .act__icon { transform: translateX(3px); }
+
+  .act--solid { background: var(--color-accent); color: var(--color-on-accent); border: 1px solid var(--color-accent); }
+  .act--solid:hover { background: #8a5306; border-color: #8a5306; }
+
+  .act--ghost { background: transparent; color: var(--color-primary); border: 1px solid var(--color-primary); }
+  .act--ghost:hover { background: var(--color-primary); color: var(--color-on-primary); }
+
+  .act--onDark { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.7); }
+  .act--onDark:hover { background: #fff; color: var(--color-primary); border-color: #fff; }
+</style>

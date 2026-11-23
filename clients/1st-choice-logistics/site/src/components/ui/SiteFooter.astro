@@ -1,0 +1,108 @@
+---
+/**
+ * The footer: the practical block (the one number, the email, the one
+ * address in Henderson), the pages, and the one certification they keep.
+ * Every word is from site.yaml.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+}
+const { site } = Astro.props;
+const call = site.actions.find((a) => a.key === "call");
+const year = new Date().getFullYear();
+---
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__lead">
+      <p class="foot__name">{site.name}</p>
+      <p class="foot__line">{fact(site, site.footer.line)}</p>
+    </div>
+    <div class="foot__reach">
+      {call && (
+        <a href={call.target} class="foot__link">
+          <Icon name="ph:phone" aria-hidden="true" />
+          <span>{call.label}</span>
+        </a>
+      )}
+      {site.email && (
+        <a href={`mailto:${site.email}`} class="foot__link">
+          <Icon name="ph:envelope-simple" aria-hidden="true" />
+          <span>{site.email}</span>
+        </a>
+      )}
+      {site.address && (
+        <span class="foot__link">
+          <Icon name="ph:map-pin" aria-hidden="true" />
+          <span>{site.address}</span>
+        </span>
+      )}
+    </div>
+    <nav class="foot__pages" aria-label="Footer">
+      {site.footer.pages.map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
+  </div>
+  <div class="wrap foot__base">
+    <span>{fact(site, site.footer.fine)}</span>
+    <span>&copy; {year} {site.name}</span>
+  </div>
+</footer>
+
+<style>
+  .foot {
+    background: var(--color-primary);
+    color: #e7e5e4;
+    padding-block: var(--space-3xl) var(--space-xl);
+  }
+  .foot__grid {
+    display: grid;
+    gap: var(--space-xl);
+  }
+  .foot__name {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+    color: #fff;
+  }
+  .foot__line { margin-top: 0.75rem; max-width: 34ch; color: #d6d3d1; font-size: var(--text-small); }
+  .foot__reach { display: grid; gap: 0.25rem; align-content: start; }
+  .foot__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px;
+    color: #fff;
+    text-decoration: none;
+    font-size: var(--text-small);
+  }
+  .foot__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent-on-dark); flex: none; }
+  a.foot__link:hover span { text-decoration: underline; text-underline-offset: 4px; }
+  .foot__pages { display: grid; gap: 0.25rem; align-content: start; }
+  .foot__pages a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #e7e5e4;
+    text-decoration: none;
+    font-size: var(--text-small);
+  }
+  .foot__pages a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+  .foot__base {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+    margin-top: var(--space-2xl);
+    padding-top: var(--space-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 0.875rem;
+    color: #d6d3d1;
+  }
+  @media (min-width: 800px) {
+    .foot__grid { grid-template-columns: 1.4fr 1.2fr 0.8fr; }
+  }
+</style>

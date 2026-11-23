@@ -1,0 +1,12 @@
+---
+/** home.lanes. The lane board, on the dark field (src/components/ui/LaneBoard.astro). */
+import LaneBoard from "../ui/LaneBoard.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<LaneBoard site={site} s={s} id="home-lanes" tone="dark" />
