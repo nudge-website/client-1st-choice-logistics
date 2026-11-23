@@ -277,7 +277,7 @@ share one shape so they read as a set.
 | 1 | head | heading split | Destiny, a women-owned company | portrait from the client when sent (`--faces --origin brand`); none until then, never a stock face | float-up |
 | 2 | story | off-grid statement | her story, acting as the customer's shipping department | none | float-up |
 | 3 | wbenc | three fact strip | WBENC only (no SmartWay, TIA or minority owned) | none | staggered float-up |
-| 4 | quotes | quote column, three large quotes on hairlines | the three customer quotes once permitted | none | staggered float-up |
+| 4 | quotes | quote column, three stacked white cards, each with a large accent quotation mark and the words in quotation marks (stacked, not a three card row; operator 2026-11-23) | the three customer quotes once permitted | none | staggered float-up |
 | 5 | close | dark band | both actions | none | float-up |
 
 ### documents

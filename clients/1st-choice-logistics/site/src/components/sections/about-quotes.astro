@@ -1,8 +1,11 @@
 ---
 /**
- * about.quotes. The three customer quotes in one column on hairlines, large,
- * the heading held to the left. Real reviewers only (src/content/reviews/),
- * permission pending (brief.proof).
+ * about.quotes. The three customer quotes as cards in one column, each with a
+ * large accent quotation mark and the words inside quotation marks, the
+ * heading held to the left with its top level with the first card's text
+ * (operator request 2026-11-23: "in cards, and have quotes"; the hairline list
+ * read plain). Stacked, never three in a row (direction.md sections).
+ * Real reviewers only (src/content/reviews/), permission pending (brief.proof).
  */
 import { getCollection } from "astro:content";
 import { fact } from "../../lib/content";
@@ -21,9 +24,9 @@ const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b
     <ul class="aq__list">
       {reviews.map((r, i) => (
         <li data-reveal style={`--i: ${i}`}>
-          <figure class="aq__fig">
-            <blockquote><p>{r.data.quote}</p></blockquote>
-            <figcaption>{r.data.name}</figcaption>
+          <figure class="aq__card">
+            <blockquote class="aq__q"><p>{r.data.quote}</p></blockquote>
+            <figcaption class="aq__by">{r.data.name}</figcaption>
           </figure>
         </li>
       ))}
@@ -34,22 +37,63 @@ const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b
 <style>
   .aq { padding-block: var(--section-y); background: var(--color-background); }
   .aq__grid { display: grid; gap: var(--space-xl); }
-  .aq__h { font-size: var(--text-display); color: var(--color-primary); max-width: 12ch; }
-  .aq__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-foreground); }
-  .aq__list li { padding-block: clamp(1.75rem, 3.5vw, 2.75rem); border-bottom: 1px solid var(--color-border); }
-  .aq__fig { margin: 0; }
-  .aq__fig blockquote { margin: 0; }
-  .aq__fig p {
+  .aq__h { font-size: var(--text-display); color: var(--color-primary); max-width: 12ch; margin: 0; line-height: 1.02; }
+  .aq__list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(1rem, 2vw, 1.5rem); }
+  .aq__list li { margin: 0; }
+  .aq__card {
+    --pad: clamp(1.5rem, 3.5vw, 2.5rem);
+    margin: 0;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: clamp(1rem, 2.5vw, 1.75rem);
+    align-items: start;
+    padding: var(--pad);
+    background: var(--color-card);
+    color: var(--color-card-foreground);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 10px 28px -14px rgb(0 0 0 / 0.14);
+  }
+  /* The mark has its own column, so the quote and the name share one left edge. */
+  .aq__card::before {
+    content: "\201C";
+    grid-row: 1 / span 2;
     font-family: var(--font-display);
-    font-size: clamp(1.375rem, 2.4vw, 2rem);
+    font-size: clamp(3.5rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 0.85;
+    color: var(--color-accent);
+  }
+  .aq__q { margin: 0; grid-column: 2; }
+  .aq__q p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.1vw, 1.75rem);
     font-weight: 500;
-    line-height: 1.25;
+    line-height: 1.3;
     letter-spacing: -0.02em;
     color: var(--color-primary);
-    max-width: 38ch;
+    max-width: 40ch;
+    quotes: "\201C" "\201D";
   }
-  .aq__fig figcaption { margin-top: 0.875rem; color: var(--color-muted-foreground); font-size: var(--text-small); }
+  .aq__q p::before { content: open-quote; }
+  .aq__q p::after { content: close-quote; }
+  .aq__by {
+    grid-column: 2;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-muted-foreground);
+    font-size: var(--text-small);
+  }
+  @media (max-width: 479px) {
+    .aq__card { grid-template-columns: minmax(0, 1fr); }
+    .aq__card::before { grid-row: auto; margin-bottom: 0.25rem; }
+    .aq__q, .aq__by { grid-column: 1; }
+  }
   @media (min-width: 900px) {
     .aq__grid { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.6fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+    /* The heading's top sits level with the top of the first card's words. */
+    .aq__h { padding-top: clamp(1.5rem, 3.5vw, 2.5rem); }
   }
 </style>
