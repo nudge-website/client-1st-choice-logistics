@@ -63,6 +63,17 @@
         "modifications: Removed the line \"Pick a lane to start a quote with it filled in.\" from",
         "modifications: Section headings on every page now say plainly what the section is. For"
       ]
+    },
+    {
+      "at": "2026-11-23T12:31:20Z",
+      "deployment": "dpl_2QQ5Et7jPUgsxnNJ5ju17vHmnLfY",
+      "url": "https://1st-choice-logistics-nlhanl5a0-kushalriqs-projects.vercel.app",
+      "commit": "edf988dee7c0650890abb0e4b7b17f55fc92e54b",
+      "changes": [
+        "modifications: Every page's main heading is now short and plain (for example Home: 'Fre",
+        "modifications: On a phone the scroll animations are stronger and the effects that only",
+        "modifications: In the home page's freight services list, the arrows now line up in one"
+      ]
     }
   ]
 }
