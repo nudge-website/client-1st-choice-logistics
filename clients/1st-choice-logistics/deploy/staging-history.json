@@ -50,6 +50,19 @@
       "changes": [
         "lint: Lint found 0 errors and 6 warnings. Compressing the site's images took t"
       ]
+    },
+    {
+      "at": "2026-11-23T10:06:44Z",
+      "deployment": "dpl_9mHfMEktG13wFRXuFyvYqscjwxPp",
+      "url": "https://1st-choice-logistics-pi254ot5f-kushalriqs-projects.vercel.app",
+      "commit": "1cc018dca821ebfcc5a775b2011d08e0d7a3d90d",
+      "changes": [
+        "modifications: The home page's services list and the Services page's list now show the",
+        "modifications: On the Partners page, each service in the Loads we can take list now has",
+        "modifications: A small truck now drives down the timeline bar on the millwork schedulin",
+        "modifications: Removed the line \"Pick a lane to start a quote with it filled in.\" from",
+        "modifications: Section headings on every page now say plainly what the section is. For"
+      ]
     }
   ]
 }
