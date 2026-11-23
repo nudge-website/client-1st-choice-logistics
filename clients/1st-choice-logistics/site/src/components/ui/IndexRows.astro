@@ -65,6 +65,26 @@ const { site, s, id, tone = "card" } = Astro.props;
   .ix__t--link svg { width: 1.375rem; height: 1.375rem; flex: none; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
   .ix__t--link:hover svg { transform: translateX(4px); }
   .ix__b { color: var(--color-muted-foreground); max-width: 52ch; }
+  /* Since 2026-11-23 (operator: "cool transitions"): a row with a link draws an
+     accent line along its foot on hover and focus, and its title steps right. */
+  .ix__row { position: relative; }
+  .ix__row::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    transition: transform 600ms var(--ease-out);
+  }
+  .ix__row:has(.ix__t--link:hover)::after,
+  .ix__row:has(.ix__t--link:focus-visible)::after { transform: scaleX(1); }
+  .ix__t--link span { transition: transform 300ms var(--ease-out); }
+  .ix__t--link:hover span { transform: translateX(6px); }
+  .ix__t--link:hover svg { transform: translateX(10px); }
   .ix__note { margin-top: var(--space-lg); color: var(--color-secondary); max-width: 60ch; }
   @media (min-width: 900px) {
     .ix__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }

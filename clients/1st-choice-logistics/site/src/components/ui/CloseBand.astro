@@ -32,6 +32,22 @@ const { site, s, id } = Astro.props;
       </div>
     </div>
   </div>
+  {!s.image && (
+    <div class="close__road" data-reveal aria-hidden="true">
+      <span class="close__lane"></span>
+      <span class="close__drive">
+        <svg viewBox="0 0 96 40" width="96" height="40" class="close__truck" focusable="false">
+          <rect x="1" y="4" width="62" height="26" rx="2" fill="#f5f5f4" />
+          <rect x="7" y="14" width="50" height="3" fill="var(--color-accent)" />
+          <path d="M66 30 V10 H82 L94 21 V30 Z" fill="var(--color-accent-on-dark)" />
+          <path d="M80 13 L90 21.5 H80 Z" fill="var(--color-primary)" />
+          <circle cx="14" cy="32" r="6" fill="var(--color-foreground)" stroke="#f5f5f4" stroke-width="2" />
+          <circle cx="30" cy="32" r="6" fill="var(--color-foreground)" stroke="#f5f5f4" stroke-width="2" />
+          <circle cx="82" cy="32" r="6" fill="var(--color-foreground)" stroke="#f5f5f4" stroke-width="2" />
+        </svg>
+      </span>
+    </div>
+  )}
 </section>
 
 <style>
@@ -52,4 +68,28 @@ const { site, s, id } = Astro.props;
   .close__h { font-size: var(--text-display); max-width: 16ch; }
   .close__lede { margin-top: 1.25rem; font-size: 1.125rem; color: #f5f5f4; max-width: 40ch; }
   .close__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+
+  /* Since 2026-11-23 (operator: "no visual elements, cool transitions"): on the
+     dark close, a road along the foot of the band and a truck that pulls in
+     along it when the band arrives, once. Transform only; reduced motion sees
+     it parked. */
+  .close:not(.close--photo) .close__in { padding-bottom: calc(var(--section-y) + 3rem); }
+  .close__road { position: absolute; left: 0; right: 0; bottom: clamp(1.25rem, 3vw, 2rem); height: 44px; pointer-events: none; }
+  .close__lane {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background: repeating-linear-gradient(90deg, rgba(245, 245, 244, 0.35) 0 18px, transparent 18px 34px);
+  }
+  .close__drive { position: absolute; inset: 0 0 4px 0; transform: translateX(calc(100% - 96px - 8vw)); }
+  .close__truck { position: absolute; left: 0; bottom: 0; display: block; }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js) .close__road[data-reveal] { opacity: 1; transform: none; }
+    :global(.js) .close__drive { transform: translateX(-120px); transition: transform 3200ms cubic-bezier(0.3, 0.1, 0.2, 1) 300ms; }
+    :global(.js) .close__road.is-in .close__drive { transform: translateX(calc(100% - 96px - 8vw)); }
+    :global(.js) .close__road.is-in .close__lane { animation: close-lane 3200ms cubic-bezier(0.3, 0.1, 0.2, 1) 300ms both; }
+    @keyframes close-lane { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  }
 </style>

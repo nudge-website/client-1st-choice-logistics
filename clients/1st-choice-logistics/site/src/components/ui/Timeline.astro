@@ -4,7 +4,11 @@
  * shape, signed at sample), the heading held to the left on desktop. No
  * numbers on the steps: the order is carried by the rule and the marks on it.
  * A step still bracketed for the client is set in the muted colour.
+ * Since 2026-11-23 (operator: "a small truck going on the timeline on the
+ * left bar") a truck drives down the rail with the scroll, the rail filling
+ * behind it and each mark lighting as it passes (RailTruck.astro).
  */
+import RailTruck from "./RailTruck.astro";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
@@ -21,14 +25,17 @@ const { site, s, id } = Astro.props;
       <h2 id={`${id}-h`} class="tl__h" data-reveal>{fact(site, s.headline)}</h2>
       {s.lede && <p class="tl__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
     </div>
-    <ol class="tl__steps">
-      {s.items.map((it, i) => (
-        <li class:list={["tl__step", { "tl__step--open": it.placeholder }]} data-reveal style={`--i: ${i}`} data-placeholder={it.placeholder ? "true" : undefined}>
-          <h3 class="tl__t">{fact(site, it.title)}</h3>
-          {it.body && <p class="tl__b">{fact(site, it.body)}</p>}
-        </li>
-      ))}
-    </ol>
+    <div class="tl__track" data-rail>
+      <RailTruck />
+      <ol class="tl__steps">
+        {s.items.map((it, i) => (
+          <li class:list={["tl__step", { "tl__step--open": it.placeholder }]} data-rail-step data-reveal style={`--i: ${i}`} data-placeholder={it.placeholder ? "true" : undefined}>
+            <h3 class="tl__t">{fact(site, it.title)}</h3>
+            {it.body && <p class="tl__b">{fact(site, it.body)}</p>}
+          </li>
+        ))}
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -37,20 +44,31 @@ const { site, s, id } = Astro.props;
   .tl__grid { display: grid; gap: var(--space-xl); }
   .tl__h { font-size: var(--text-display); color: var(--color-primary); max-width: 15ch; }
   .tl__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 36ch; }
-  .tl__steps { list-style: none; margin: 0; padding: 0 0 0 1.75rem; border-left: 1px solid var(--color-foreground); display: grid; gap: var(--space-lg); }
+  .tl__track { position: relative; --rail-x: 0.75rem; padding: 0.25rem 0 0.5rem 2.75rem; }
+  .tl__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xl); }
   .tl__step { position: relative; }
+  /* The mark, centred on the rail (rail at 0.75rem + 1px, track padding 2.75rem). */
   .tl__step::before {
     content: "";
     position: absolute;
-    left: calc(-1.75rem - 5px);
-    top: 0.45rem;
-    width: 9px;
-    height: 9px;
+    z-index: 3;
+    left: calc(-2rem + 1px - 6px);
+    top: 0.4rem;
+    width: 12px;
+    height: 12px;
     background: var(--color-accent);
     transform: rotate(45deg);
+    transition: background-color 300ms var(--ease-out), transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out);
   }
-  .tl__step--open::before { background: var(--color-card); border: 1px solid var(--color-muted-foreground); }
-  .tl__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  :global(.rt-on) .tl__step:not(.is-passed)::before {
+    background: var(--color-card);
+    box-shadow: inset 0 0 0 1.5px var(--color-muted-foreground);
+    transform: rotate(45deg) scale(0.8);
+  }
+  .tl__step.is-passed::before { outline: 1.5px solid color-mix(in srgb, var(--color-accent) 35%, transparent); outline-offset: 3px; }
+  .tl__step--open::before { background: var(--color-card); box-shadow: inset 0 0 0 1.5px var(--color-muted-foreground); }
+  .tl__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; transition: color 400ms var(--ease-out); }
+  :global(.rt-on) .tl__step:not(.is-passed) .tl__t { color: var(--color-secondary); }
   .tl__b { margin-top: 0.5rem; color: var(--color-muted-foreground); max-width: 48ch; }
   @media (min-width: 900px) {
     .tl__grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }

@@ -62,7 +62,7 @@ const spanMd = n % 2 === 1 ? 2 : 1;
     border: 1px solid var(--color-border);
   }
   .bn__cell { position: relative; background: var(--cell); padding: clamp(1.5rem, 3vw, 2.25rem); }
-  .bn__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .bn__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; padding-right: 1.75rem; }
   .bn__b { margin-top: 0.625rem; color: var(--color-muted-foreground); max-width: 36ch; }
   .bn__cell--open .bn__b { font-style: italic; }
   .bn__link {
@@ -78,6 +78,35 @@ const spanMd = n % 2 === 1 ? 2 : 1;
   .bn__link::after { content: ""; position: absolute; inset: 0; }
   .bn__link svg { width: 1.25rem; height: 1.25rem; transition: transform 200ms var(--ease-out); }
   .bn__cell:hover .bn__link svg { transform: translateX(4px); }
+  /* Since 2026-11-23 (operator: "no visual elements, cool transitions"): an
+     accent bar across the top of each cell, short until the cell is hovered,
+     a corner mark that turns on hover. Transform only. */
+  .bn__cell::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 3px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0.12);
+    transition: transform 600ms var(--ease-out);
+  }
+  .bn__cell::after {
+    content: "";
+    position: absolute;
+    top: clamp(1.5rem, 3vw, 2.25rem);
+    right: clamp(1.5rem, 3vw, 2.25rem);
+    width: 9px;
+    height: 9px;
+    border: 1.5px solid var(--color-accent);
+    transform: rotate(45deg);
+    transition: transform 500ms var(--ease-out), background-color 300ms var(--ease-out);
+  }
+  .bn__cell:hover::before { transform: scaleX(1); }
+  .bn__cell:hover::after { transform: rotate(225deg); background: var(--color-accent); }
+  .bn__cell--open::before { transform: scaleX(0); }
   .bn__cell:has(.bn__link:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: -2px; }
   @media (min-width: 640px) {
     .bn__cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }

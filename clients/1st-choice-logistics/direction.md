@@ -6,7 +6,7 @@ read: "Big photographs of the road and the load, big plain type, very few words:
 design_read: "Reading this as: a referral check site for seasoned shipping and millwork project managers, with a calm premium language, leaning toward editorial minimalism with full bleed photography."
 dials:
   variance: 5
-  motion: 4
+  motion: 5
   density: 3
 theme: light
 stack: astro
@@ -35,6 +35,7 @@ variation:
   motion_languages:
     - "cinematic fade-through energy"
     - "staggered float-up energy"
+    - "freight in motion: a truck that drives the timeline rails with the scroll, route drawings on the depth heads, a truck pulling in along the dark close (2026-11-23, operator request)"
 fingerprint:
   pattern: "image-first trust and action: full bleed hero, one sentence statement, services index, millwork split, lane board, three facts, photographic close band"
   nav: "opaque white bar with a hairline beneath, fixed, logo left, two page links, the phone and Get a Free Quote right; a slim two button bar along the bottom edge on phones"
@@ -74,7 +75,7 @@ text" is the clearest instruction in the form.
 | Dial | Value | Reason from brief |
 |------|-------|-------------------|
 | variance | 5 | professional-services preset 4 to 6; premium-minimal would take it to 4, held at 5 because the lane board and the off-grid statement need some asymmetry to stop the page reading as a template |
-| motion | 4 | preset 3 to 4, premium-minimal minus 1 gives 3; plus 1 for the photograph settling on load, which is what makes a big photo feel premium. Scroll reveals once, no pinning or scrubbing |
+| motion | 4 | preset 3 to 4, premium-minimal minus 1 gives 3; plus 1 for the photograph settling on load, which is what makes a big photo feel premium. Scroll reveals once, no pinning. Raised to 5 on 2026-11-23 at the operator's request ("the other pages look quite plain, no illustrations or cool transitions; a small truck going on the timeline"): every timeline rail carries a truck that follows the scroll (transform only, `ui/RailTruck.astro`), each depth head without a photograph closes on a route drawing with a truck driving it on load, the dark close band has a truck pulling in, and the strip, index rows and bento carry accent bars that draw in and on hover. All of it parks still under reduced motion |
 | density | 3 | the client asked for "not too much text"; preset 4 to 5 less 1 for premium-minimal less 1 for the explicit instruction |
 
 ## Design system

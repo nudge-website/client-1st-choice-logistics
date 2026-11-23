@@ -3,8 +3,11 @@
  * millwork.schedule. Job site scheduling as a timeline on one vertical rule,
  * the job site picture held beside it on desktop. No numbers on the steps:
  * the order is carried by the rule and the marks on it.
+ * Since 2026-11-23, at the operator's request, a small truck drives down the
+ * rule with the scroll and lights each step as it reaches it (RailTruck.astro).
  */
 import { Image } from "astro:assets";
+import RailTruck from "../ui/RailTruck.astro";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
@@ -19,14 +22,17 @@ const { site, s } = Astro.props;
     <div class="sc__main">
       <h2 id="sc-h" class="sc__h" data-reveal>{fact(site, s.headline)}</h2>
       {s.lede && <p class="sc__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
-      <ol class="sc__steps">
-        {s.items.map((it, i) => (
-          <li class="sc__step" data-reveal style={`--i: ${i}`}>
-            <h3 class="sc__t">{fact(site, it.title)}</h3>
-            {it.body && <p class="sc__b">{fact(site, it.body)}</p>}
-          </li>
-        ))}
-      </ol>
+      <div class="sc__track" data-rail>
+        <RailTruck />
+        <ol class="sc__steps">
+          {s.items.map((it, i) => (
+            <li class="sc__step" data-rail-step data-reveal style={`--i: ${i}`}>
+              <h3 class="sc__t">{fact(site, it.title)}</h3>
+              {it.body && <p class="sc__b">{fact(site, it.body)}</p>}
+            </li>
+          ))}
+        </ol>
+      </div>
     </div>
     {s.image && (
       <figure class="sc__fig" data-reveal style="--i: 2" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
@@ -41,19 +47,29 @@ const { site, s } = Astro.props;
   .sc__grid { display: grid; gap: var(--space-2xl); }
   .sc__h { font-size: var(--text-display); color: var(--color-primary); max-width: 15ch; }
   .sc__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); }
-  .sc__steps { list-style: none; margin: var(--space-xl) 0 0; padding: 0 0 0 1.75rem; border-left: 1px solid var(--color-foreground); display: grid; gap: var(--space-lg); }
+  .sc__track { position: relative; --rail-x: 0.75rem; margin-top: var(--space-xl); padding: 0.25rem 0 0.5rem 2.75rem; }
+  .sc__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xl); }
   .sc__step { position: relative; }
   .sc__step::before {
     content: "";
     position: absolute;
-    left: calc(-1.75rem - 5px);
-    top: 0.45rem;
-    width: 9px;
-    height: 9px;
+    z-index: 3;
+    left: calc(-2rem + 1px - 6px);
+    top: 0.4rem;
+    width: 12px;
+    height: 12px;
     background: var(--color-accent);
     transform: rotate(45deg);
+    transition: background-color 300ms var(--ease-out), transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out);
   }
-  .sc__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  :global(.rt-on) .sc__step:not(.is-passed)::before {
+    background: var(--color-background);
+    box-shadow: inset 0 0 0 1.5px var(--color-muted-foreground);
+    transform: rotate(45deg) scale(0.8);
+  }
+  .sc__step.is-passed::before { outline: 1.5px solid color-mix(in srgb, var(--color-accent) 35%, transparent); outline-offset: 3px; }
+  .sc__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; transition: color 400ms var(--ease-out); }
+  :global(.rt-on) .sc__step:not(.is-passed) .sc__t { color: var(--color-secondary); }
   .sc__b { margin-top: 0.5rem; color: var(--color-muted-foreground); max-width: 44ch; }
   .sc__fig { margin: 0; }
   .sc__img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: var(--radius-lg); }
