@@ -17,12 +17,28 @@
     "website": "https://www.1stchoicelogistics.us/",
     "booking_url": ""
   },
-  "rules": [],
+  "rules": [
+    "702-946-3700 as the one phone number, tappable everywhere",
+    "Get a Free Quote as the label customers already know",
+    "The truck size guide, credit application, bill of lading and claim form PDFs customers already download",
+    "Terms and conditions page",
+    "Every old address redirected: /logistics-get-a-free-quote, /logistics-contact-us, /logistics-set-an-appointment, /logistics-services, /logistics-divisions, /logistics-expedited, /logistics-full-truckload, /logistics-heavy-haul, /logistics-less-than-truckload-ltl, /logistics-intermodal, /logistics-trade-shows, /logistics-contact-us/documents, /industries, /privacy-notice, /terms-and-conditions, /logistics-photo-gallery, /logistics-in-south-san-francisco-california, /logistics-blog and every post",
+    "Client, must avoid: No mention that we are carrier",
+    "Client, must avoid: no logos on equipment",
+    "Client, must avoid: Remove TIA Logo and SmartWay",
+    "Client, must avoid: Remove Minority owned. Only want woman owned with WBENC certification",
+    "Client, must avoid: Remove the line 75% of customers are 3pls",
+    "Client, must have: Truck size guide, Terms and conditions",
+    "Freight broker wording throughout: we arrange, we match, our carrier network; never our trucks, our drivers or our fleet",
+    "No number that does not trace to proof: the 98.5% and the 50 years stay off until sourced",
+    "No names of the 3PLs or forwarders they work behind, and no share of customers who are 3PLs"
+  ],
   "sources": {
     "identity.name": "brief.md",
     "identity.logo": "assets",
-    "facts.website": "brief.md"
+    "facts.website": "brief.md",
+    "rules": "brief.md"
   },
-  "updated": "2026-11-16T10:31:12Z",
+  "updated": "2026-11-23T04:42:06Z",
   "updated_by": "studio"
 }
