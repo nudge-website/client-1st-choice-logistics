@@ -37,11 +37,9 @@ sections:
             customer without chasing us for it."
         }
       - {
-          title: "Credit and paperwork",
-          body: "Fill in the credit application once, and every load after is invoiced on
-            the terms it sets. Bills of lading and claim forms are on the
-            documents page.",
-          href: "/documents/"
+          title: "A truck behind every rate",
+          body: "On live shipments we do not quote until we have a truck to back the rate,
+            so the price you pass to your customer is one we can move."
         }
       - {
           title: "Terms in writing",

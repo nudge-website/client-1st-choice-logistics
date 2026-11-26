@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "24655183254f"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "93ae09800676"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -200,26 +200,17 @@ headline: Updates
 body: If our practices change, we will update this page and provide notice before selling or sharing any personal information.
 
 ## Page: documents
-meta_title: Shipping Documents and Forms | 1st Choice Logistics
-meta_description: Download the truck size guide, credit application, bill of lading and loss and damage claim form from 1st Choice Logistics, Henderson, Nevada.
+meta_title: Truck Size Guide | 1st Choice Logistics
+meta_description: Download the truck size guide from 1st Choice Logistics, Henderson, Nevada: which truck or trailer your freight fits.
 
 ### Section 1: head (header)
-headline: Documents and forms
-subtext: Download, fill in and email them to info@1stchoicelogistics.us, or call 702-946-3700 if you would rather we walk you through one.
+headline: Truck size guide
+subtext: Download it to see which truck your freight fits, or call 702-946-3700 and we will tell you.
 
 ### Section 2: files (documents)
 item: Truck size guide :: Which truck or trailer your freight fits, with door openings and how many pallets each one holds. :: Download the truck size guide (PDF)
-item: Credit application :: Fill it in once to open an account. Loads after that are invoiced on the terms it sets. :: Download the credit application (PDF)
-item: Bill of lading :: For shippers who prepare their own. Check every line before the freight is handed over. :: Download the bill of lading (PDF)
-item: Loss and damage claim form :: Note any damage on the delivery receipt when the load arrives, then send this form. Damage found after unpacking has a short reporting window, set out in our terms. :: Download the claim form (PDF)
 image: 1-truck-guide-thumbnail-1200x.jpg
 alt: The first page of the 1st Choice Logistics truck size guide, showing trucks from a sprinter van to a 53 foot tractor trailer.
-image: 2-credit-app-thumbnail-1200x.jpg
-alt: The first page of the 1st Choice Logistics credit application.
-image: 3-bill-of-lading-thumbnail-1200x.jpg
-alt: The first page of the 1st Choice Logistics bill of lading.
-image: 4-damage-claim-thumbnail-1200x.jpg
-alt: The first page of the 1st Choice Logistics loss and damage claim form.
 link: Terms and conditions -> /terms/
 note: Rates, claims and payment are governed by our terms and conditions.
 
@@ -509,7 +500,7 @@ body: We talk to you, not to your customer, unless you ask us to. Your relations
 headline: How it works
 item: One person per load :: The person who quotes it is the person who answers when you call or text about it. Last minute changes are handled on the same call.
 item: Tracking links :: Sent by email as the load moves, so you can pass the status to your customer without chasing us for it.
-item: Credit and paperwork :: Fill in the credit application once, and every load after is invoiced on the terms it sets. Bills of lading and claim forms are on the documents page.
+item: A truck behind every rate :: On live shipments we do not quote until we have a truck to back the rate, so the price you pass to your customer is one we can move.
 item: Terms in writing :: Our terms and conditions are published, so you know how rates, cancellations and claims are handled before the first load.
 
 ### Section 4: services (index)

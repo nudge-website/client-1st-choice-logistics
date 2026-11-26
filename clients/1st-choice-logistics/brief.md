@@ -54,7 +54,7 @@ assets:
 must_not_change:
   - "702-946-3700 as the one phone number, tappable everywhere"
   - "Get a Free Quote as the label customers already know"
-  - "The truck size guide, credit application, bill of lading and claim form PDFs customers already download"
+  - "The truck size guide PDF customers already download (credit application, bill of lading and claim form removed at the operator's request, 2026-11-26)"
   - "Terms and conditions page"
   - "Every old address redirected: /logistics-get-a-free-quote, /logistics-contact-us, /logistics-set-an-appointment, /logistics-services, /logistics-divisions, /logistics-expedited, /logistics-full-truckload, /logistics-heavy-haul, /logistics-less-than-truckload-ltl, /logistics-intermodal, /logistics-trade-shows, /logistics-contact-us/documents, /industries, /privacy-notice, /terms-and-conditions, /logistics-photo-gallery, /logistics-in-south-san-francisco-california, /logistics-blog and every post"
 constraints:
@@ -221,7 +221,7 @@ high end job sites; the right equipment arranged for any size of load.
 | partners | For 3PLs and forwarders | How they work behind a reseller's brand, communication and tracking, credit and paperwork; no share, no partner names |
 | industries | Replace the hijacked page with the trades they serve | Millwork and fixtures, trade shows, the rest from the projects they send |
 | about | Destiny, a women-owned company, why customers stay | Her story, the three testimonials once permitted, WBENC only |
-| documents | Keep the PDFs customers already use | Truck size guide, credit application, bill of lading, claim form |
+| documents | Keep the PDFs customers already use | Truck size guide only (the other three removed 2026-11-26, operator's request) |
 | quote | Get a Free Quote and contact, one page | The one form (origin, destination, ready date, freight type, weight, phone), 702-946-3700, info@1stchoicelogistics.us, Henderson address |
 | blog | The 20 posts kept as a dated archive | Dates shown, no homepage box; TIA and SmartWay posts dropped and redirected |
 | terms | Terms and conditions, required by the client | Their current text |
