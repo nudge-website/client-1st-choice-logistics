@@ -97,6 +97,9 @@ const site = defineCollection({
     phone: z.string().optional(),
     phone_href: z.string().optional(),
     email: z.string().optional(),
+    // Where form leads are emailed, when it is not the public address above.
+    // Never printed on a page; read only by src/lib/forms.ts.
+    forms_to: z.string().optional(),
     address: z.string().optional(),
     hours: z.array(z.string()).default([]),
     actions: z.array(action).min(1),

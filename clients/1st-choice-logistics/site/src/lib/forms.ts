@@ -166,11 +166,13 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
     user_agent: clean(ctx.request.headers.get("user-agent"), 300),
   }, key);
 
-  const to = site?.email;
+  // site.forms_to when set (the operator asked on 2026-11-26 for quote leads
+  // to go to dj@, while info@ stays the address the site shows), else site.email.
+  const to = site?.forms_to || site?.email;
   const resendKey = process.env.RESEND_API_KEY;
   const from = process.env.FORMS_FROM;
   if (!to || !resendKey || !from) {
-    console.error(`form '${spec.subject}': not configured (${[!to && "site.email", !resendKey && "RESEND_API_KEY", !from && "FORMS_FROM"].filter(Boolean).join(", ")})`);
+    console.error(`form '${spec.subject}': not configured (${[!to && "site.forms_to or site.email", !resendKey && "RESEND_API_KEY", !from && "FORMS_FROM"].filter(Boolean).join(", ")})`);
     return saved ? reply(true) : reply(false, 503);
   }
 
