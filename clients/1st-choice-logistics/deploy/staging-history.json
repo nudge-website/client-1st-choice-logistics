@@ -142,6 +142,15 @@
       "changes": [
         "modifications: On phones the top bar was cutting off the menu button at the right edge."
       ]
+    },
+    {
+      "at": "2026-11-26T12:46:14Z",
+      "deployment": "dpl_DXRvaVai2Wa7vkbycUCKAjwRkxfr",
+      "url": "https://1st-choice-logistics-g9mjb4onx-kushalriqs-projects.vercel.app",
+      "commit": "448580748e7b370ea28ceed8b1d589bae2d25eca",
+      "changes": [
+        "modifications: On the Millwork page the truck photo now fills the hero behind the headi"
+      ]
     }
   ]
 }
