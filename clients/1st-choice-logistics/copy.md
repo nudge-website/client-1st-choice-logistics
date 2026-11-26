@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "4bc4ab7b7ce6"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "24655183254f"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -477,7 +477,7 @@ note: Not on the list? Ask for your lane the same way.
 
 ### Section 4: equipment (strip)
 headline: Trailer types
-item: Dry van :: 48 or 53 foot
+item: Dry van :: 53 foot
 item: Flatbed :: Full or partial
 item: Step deck :: For taller pieces
 item: Conestoga :: Flatbed loading, covered

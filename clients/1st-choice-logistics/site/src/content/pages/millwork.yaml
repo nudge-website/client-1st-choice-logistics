@@ -91,7 +91,7 @@ sections:
     kind: strip
     headline: "Trailer types"
     items:
-      - { title: "Dry van", body: "48 or 53 foot" }
+      - { title: "Dry van", body: "53 foot" }
       - { title: "Flatbed", body: "Full or partial" }
       - { title: "Step deck", body: "For taller pieces" }
       - { title: "Conestoga", body: "Flatbed loading, covered" }
