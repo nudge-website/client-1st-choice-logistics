@@ -1,0 +1,13 @@
+{
+  "id": "resend",
+  "name": "Website forms by email (Resend)",
+  "slug": "1st-choice-logistics",
+  "playbook": "references/integrations/resend.md",
+  "added": "2026-11-26T12:48:35Z",
+  "added_by": "kushal",
+  "summary": "",
+  "flows": [],
+  "tasks": [],
+  "status": "planning",
+  "updated": "2026-11-26T12:48:35Z"
+}
