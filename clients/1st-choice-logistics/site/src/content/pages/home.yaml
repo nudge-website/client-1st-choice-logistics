@@ -1,6 +1,6 @@
 # Home. Settled by studio-copy from brief.md (positioning, promise, actions,
 # proof) and the old site's About page, rewritten as a broker.
-title: "Freight Broker in Henderson, NV | 1st Choice Logistics"
+title: "Trusted Freight Broker | 1st Choice Logistics"
 description: "Women-owned freight broker in Henderson, Nevada for expedited, hot
   shot, truckload, flatbed and millwork project loads. One call or text to a
   person."
@@ -8,14 +8,14 @@ nav_key: home
 sections:
   - id: hero
     kind: image-first
-    headline: "Your trusted freight broker in Henderson, Nevada"
+    headline: "Your freight, in trusted hands from pickup to delivery"
     lede: "One call or text to a person who knows your freight, and your load
       handled to the job site."
     cta: quote
     note: "Women-owned. WBENC certified."
     image:
-      src: ../../assets/truck-sunset-resized.jpg
-      alt: "A tractor trailer at rest in low evening light, its headlamps on."
+      src: ../../assets/sprinter-grass-crop1.jpg
+      alt: "A white Sprinter cargo van on an open highway on a clear day."
 
   - id: how
     kind: statement
@@ -45,8 +45,8 @@ sections:
     headline: "Our freight services"
     lede: "Tell us what you need moved and we will come back with a price."
     image:
-      src: ../../assets/sprinter-grass-crop1.jpg
-      alt: "A white cargo van on an open highway on a clear day."
+      src: ../../assets/truck-sunset-resized.jpg
+      alt: "A tractor trailer at rest in low evening light, its headlamps on."
     items:
       - {
           title: "Expedited and hot shot",

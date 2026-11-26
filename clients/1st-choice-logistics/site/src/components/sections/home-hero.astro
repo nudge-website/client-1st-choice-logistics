@@ -62,7 +62,10 @@ const review = reviews[0]?.data;
     overflow: hidden;
   }
   .hero__media { position: relative; height: 42svh; min-height: 15rem; overflow: hidden; }
-  .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block; }
+  /* 2026-11-26, operator: the hero is now their Sprinter van photograph, the
+     van right of centre, so the crop holds it in frame and the copy sits on
+     the road and sky to its left. */
+  .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 60%; display: block; }
   .hero__in {
     position: relative;
     z-index: 1;
@@ -110,7 +113,7 @@ const review = reviews[0]?.data;
       align-items: flex-end;
     }
     .hero__media { position: absolute; inset: 0; height: auto; }
-    .hero__img { object-position: 20% 50%; }
+    .hero__img { object-position: 60% 55%; }
     .hero__in {
       width: 100%;
       grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);

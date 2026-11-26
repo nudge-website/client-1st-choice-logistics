@@ -1,0 +1,7 @@
+# Word for word off their Google Business Profile, read 2026-11-26 by
+# scripts/reviews.mjs (source/reviews.json). 5 stars. Added at the operator's
+# request: "pull the latest testimonials from their google business profile".
+name: "Kristin Mayeshiba, Google review"
+quote: "Amazing service! Timely communication any time of day, any day of the week. Incredibly knowledgeable of the industry, pays attention to details, when requesting specific equipment or pick up/delivery parameters. When you use their service you know your load is in good hands!"
+source: "Google review, FCL LLC dba 1st Choice Logistics listing, read 2026-11-26"
+order: 2

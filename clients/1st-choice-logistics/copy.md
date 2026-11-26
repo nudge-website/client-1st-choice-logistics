@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "fa97c1d3e05c"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "c5de08f695a2"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -27,14 +27,14 @@ fact owner: Destiny Jimenez
 fact certification: WBENC
 
 ## Page: home
-meta_title: Freight Broker in Henderson, NV | 1st Choice Logistics
+meta_title: Trusted Freight Broker | 1st Choice Logistics
 meta_description: Women-owned freight broker in Henderson, Nevada for expedited, hot shot, truckload, flatbed and millwork project loads. One call or text to a person.
 
 ### Section 1: hero (image-first)
-headline: Your trusted freight broker in Henderson, Nevada
+headline: Your freight, in trusted hands from pickup to delivery
 subtext: One call or text to a person who knows your freight, and your load handled to the job site.
-image: truck-sunset-resized.jpg
-alt: A tractor trailer at rest in low evening light, its headlamps on.
+image: sprinter-grass-crop1.jpg
+alt: A white Sprinter cargo van on an open highway on a clear day.
 cta: Get a Free Quote
 note: Women-owned. WBENC certified.
 
@@ -53,8 +53,8 @@ item: Flatbed and heavy haul :: Flatbed, step deck, oversize, partial flatbed an
 item: LTL :: No shipment too small. We issue the bill of lading and arrange pickup and delivery.
 item: Intermodal :: Rail for the long leg, when cost matters more than time.
 item: Trade shows :: Exhibits to the show floor with carriers who know how a venue runs.
-image: sprinter-grass-crop1.jpg
-alt: A white cargo van on an open highway on a clear day.
+image: truck-sunset-resized.jpg
+alt: A tractor trailer at rest in low evening light, its headlamps on.
 link: Every service -> /services/
 
 ### Section 4: millwork (split)
@@ -707,6 +707,12 @@ lede: A person comes back to you with a price, or call 702-946-3700.
 cta: Get a Free Quote
 
 ## Reviews
+> 1st Choice has been running hot shots for me for years. Destiny and Richard are phenomenal. They get back quotes quickly and ensure the loads go smoothly and communicate if there are any issues. Not much more you could ask for. On top of that, they are really good people.
+> Darwin Paz, Google review, Google review, FCL LLC dba 1st Choice Logistics listing, read 2026-11-26
+
+> Amazing service! Timely communication any time of day, any day of the week. Incredibly knowledgeable of the industry, pays attention to details, when requesting specific equipment or pick up/delivery parameters. When you use their service you know your load is in good hands!
+> Kristin Mayeshiba, Google review, Google review, FCL LLC dba 1st Choice Logistics listing, read 2026-11-26
+
 > The communication and responsiveness of 1st Choice Logistics is heads and shoulders above the industry norm. I am never in doubt on the status of my shipment.
 > Justin Bain, Distribution Manager, Butter London, 1st Choice Logistics website, About page
 

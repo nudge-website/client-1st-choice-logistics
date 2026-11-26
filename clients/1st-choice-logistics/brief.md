@@ -19,6 +19,8 @@ proof:
   - "Project delivery lanes run: Seattle to New York, Seattle to Aspen, Aspen to Seattle, New York to Aspen, Seattle to Los Angeles, Seattle to San Francisco, Seattle to Yellowstone, Seattle to Austin, Seattle to Palm Beach. Source: the form, question 2, 2026-11-23"
   - "Equipment arranged: flatbed, step deck, oversize, partial flatbed, Conestoga; 48 or 53 foot trailers. Source: their old site, Heavy Haul and Full Truckload"
   - "Customers get automated tracking links by email from the TMS. Source: the call, 2026-11-12"
+  - "Quote, Darwin Paz, Google review (5 stars), word for word. Source: their Google Business Profile, FCL LLC dba 1st Choice Logistics (https://www.google.com/maps/place/FCL+LLC+dba+1st+Choice+Logistics/@36.0084149,-115.1112394,17z), read 2026-11-26 by reviews.mjs into source/reviews.json. Consent: the operator asked for the latest Google testimonials on the home page, 2026-11-26"
+  - "Quote, Kristin Mayeshiba, Google review (5 stars), word for word. Source: their Google Business Profile, same listing, read 2026-11-26. Consent: the operator, 2026-11-26. The listing's 4.5 from 15 reviews is not shown on the site"
   - "Quote, Justin Bain, Distribution Manager, Butter London. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Leon Roswess, Station Manager, Service by Air. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Rob Mccord, Shipping Manager, Keep Rockin'. Source: old About page. unverified: permission to keep it not yet given"
