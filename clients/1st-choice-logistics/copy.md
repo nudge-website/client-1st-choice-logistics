@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "c5de08f695a2"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "1d5fafa43f77"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -620,16 +620,18 @@ meta_description: Expedited, hot shot, full truckload, flatbed, heavy haul, LTL,
 ### Section 1: head (header)
 headline: Freight services
 subtext: A freight broker: we match your load with a carrier from our network, and stay on it.
+image: truck-sunset-resized.jpg
+alt: A tractor trailer at rest in low evening light, its headlamps on.
 cta: Get a Free Quote
 
 ### Section 2: list (index)
 headline: What we ship
 lede: If your load does not fit one of these, call and describe it. Most things can be moved.
 item: Expedited and hot shot :: Time sensitive loads, from a cargo van to a hot shot flatbed, with the whereabouts of your shipment kept current the whole way.
-item: Full truckload :: A whole trailer for your freight, 48 or 53 foot, matched from our carrier network to your lane and your date.
+item: Full truckload :: A whole 53 foot trailer for your freight, matched from our carrier network to your lane and your date.
 item: Flatbed and heavy haul :: Flatbed, step deck, oversize, partial flatbed and Conestoga, for loads that do not go in a box.
 item: LTL :: Less than a truckload. We issue the bill of lading and arrange pickup and delivery with a partner carrier.
-item: Intermodal :: Truck to rail to truck, for long distances when cost matters more than time.
+item: Intermodal / Drayage :: Truck to rail to truck, for long distances when cost matters more than time. Drayage is for port pick up and delivery.
 item: Trade shows :: Exhibits to the show floor in your delivery slot, and home again when the show closes.
 note: We do not run trucks of our own. We plan the move, choose the carrier, watch the load and answer your calls about it.
 
@@ -643,7 +645,7 @@ link: Millwork and project deliveries -> /millwork/
 
 ### Section 4: close (band)
 headline: Get a freight quote
-lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a price.
+lede: Origin, destination, the day it is ready and what it is. A person comes back to you with a quote.
 image: 21716112626u23589i.jpg
 alt: A white tractor trailer on a two lane road beside a grassy hill and pine trees.
 cta: Get a Free Quote

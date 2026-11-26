@@ -13,6 +13,9 @@ sections:
     lede: "A freight broker: we match your load with a carrier from our network, and
       stay on it."
     cta: quote
+    image:
+      src: ../../assets/truck-sunset-resized.jpg
+      alt: "A tractor trailer at rest in low evening light, its headlamps on."
 
   - id: list
     kind: index
@@ -29,8 +32,8 @@ sections:
         }
       - {
           title: "Full truckload",
-          body: "A whole trailer for your freight, 48 or 53 foot, matched from our carrier
-            network to your lane and your date.",
+          body: "A whole 53 foot trailer for your freight, matched from our carrier network
+            to your lane and your date.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }
@@ -49,9 +52,9 @@ sections:
           icon: "ph:package"
         }
       - {
-          title: "Intermodal",
+          title: "Intermodal / Drayage",
           body: "Truck to rail to truck, for long distances when cost matters more than
-            time.",
+            time. Drayage is for port pick up and delivery.",
           href: "/intermodal/",
           icon: "ph:train"
         }
@@ -83,7 +86,7 @@ sections:
     kind: band
     headline: "Get a freight quote"
     lede: "Origin, destination, the day it is ready and what it is. A person comes
-      back to you with a price."
+      back to you with a quote."
     cta: quote
     image:
       src: ../../assets/21716112626u23589i.jpg
