@@ -34,7 +34,7 @@ const docs = s.items.map((it, i) => ({
 ---
 <section class="df" aria-label={fact(site, s.link?.label ?? site.name)}>
   <div class="wrap">
-    <ul class="df__grid">
+    <ul class={docs.length > 1 ? "df__grid df__grid--pair" : "df__grid"}>
       {docs.map((d, i) => (
         <li class="df__doc" data-reveal style={`--i: ${i % 2}`} data-placeholder={d.present ? undefined : "true"}>
           {d.image && (
@@ -95,7 +95,9 @@ const docs = s.items.map((it, i) => ({
     .df__doc { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: 1.75rem; }
     .df__thumb { max-width: none; }
   }
+  /* 2026-11-26: with one document left, a two column grid left an empty grey
+     cell (the 1px gap colour) beside it. Two columns only when there are two. */
   @media (min-width: 1000px) {
-    .df__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .df__grid--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>
