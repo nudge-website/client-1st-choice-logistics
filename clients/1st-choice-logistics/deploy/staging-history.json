@@ -133,6 +133,15 @@
         "modifications: The bar at the bottom of the phone screen (Call 702-946-3700 and Get a F",
         "modifications: The grey block beside the truck size guide on the Documents page was an"
       ]
+    },
+    {
+      "at": "2026-11-26T12:19:40Z",
+      "deployment": "dpl_4HqX6szovoSLhThLxdWUV5EGpKu9",
+      "url": "https://1st-choice-logistics-2huibnzx9-kushalriqs-projects.vercel.app",
+      "commit": "f3b51a431aa1b2b5a914d2526e55f55bda88f322",
+      "changes": [
+        "modifications: On phones the top bar was cutting off the menu button at the right edge."
+      ]
     }
   ]
 }
