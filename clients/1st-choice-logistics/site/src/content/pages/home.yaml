@@ -76,7 +76,8 @@ sections:
         }
       - {
           title: "Intermodal / Drayage",
-          body: "Rail for the long leg, when cost matters more than time.",
+          body: "Rail for the long leg when cost matters more than time, and drayage for
+            port pick up and delivery.",
           href: "/intermodal/",
           icon: "ph:train"
         }
