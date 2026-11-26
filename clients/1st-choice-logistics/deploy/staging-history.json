@@ -104,6 +104,25 @@
       "changes": [
         "modifications: Every page now has a favicon: their FCL compass-star mark from their own"
       ]
+    },
+    {
+      "at": "2026-11-26T11:57:40Z",
+      "deployment": "dpl_HszQPWpZaVnLjGVVuBmVYdJjvTxC",
+      "url": "https://1st-choice-logistics-jm37j6s8x-kushalriqs-projects.vercel.app",
+      "commit": "ebfb0d8218eaa026efa85a304f49cebe63146a6b",
+      "changes": [
+        "modifications: The Intermodal page is now 'Intermodal and drayage' (every port and rail",
+        "modifications: On the For 3PLs page, the 'Credit and paperwork' card is replaced by 'A",
+        "modifications: On the Millwork page, under Trailer types, Dry van now reads \"53 foot\" i",
+        "modifications: On the Services, Industries and Partners pages, every service arrow now",
+        "modifications: On desktop, each service's description now sits level with its title on",
+        "modifications: The home page's Intermodal / Drayage card now reads \"Rail for the long l",
+        "modifications: On the home page services list, \"Intermodal/Drayage\" is now \"Intermodal",
+        "modifications: On the home page, the women-owned card in Why Choose Us no longer names",
+        "modifications: The services page header no longer has the truck photo: it now shows onl",
+        "modifications: Services page: the quote band now says a person comes back with a quote",
+        "modifications: Home page: tab title is now 'Trusted Freight Broker | 1st Choice Logisti"
+      ]
     }
   ]
 }

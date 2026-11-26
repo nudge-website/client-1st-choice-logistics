@@ -1,5 +1,5 @@
 {
-  "commit": "f31b370584e4a2b4df3c474f8e89d5c59dd7092a",
+  "commit": "ebfb0d8218eaa026efa85a304f49cebe63146a6b",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "1st-choice-logistics-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1795438662830,
-    "buildingAt": 1795438663783,
+    "bootedAt": 1795694234958,
+    "buildingAt": 1795694236642,
     "buildSkipped": false,
-    "createdAt": 1795438662830,
+    "createdAt": 1795694234958,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1795438663783,
-      "timeToReady": 18260
+      "startTime": 1795694236642,
+      "timeToReady": 23462
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "f31b370584e4a2b4df3c474f8e89d5c59dd7092a",
+      "sha": "ebfb0d8218eaa026efa85a304f49cebe63146a6b",
       "repoId": 1448106579
     },
-    "id": "dpl_Ap8pPjAmdLYBBUXznHkneAA4mtkc",
-    "initReadyAt": 1795438682043,
+    "id": "dpl_HszQPWpZaVnLjGVVuBmVYdJjvTxC",
+    "initReadyAt": 1795694260104,
     "name": "1st-choice-logistics",
     "meta": {
       "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: Every page now has a favicon: their FCL compass-star mark from their own (studio server, kushal)",
+      "githubCommitMessage": "modifications: The Intermodal page is now 'Intermodal and drayage' (every port and rail (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-1st-choice-logistics",
-      "githubCommitSha": "f31b370584e4a2b4df3c474f8e89d5c59dd7092a",
+      "githubCommitSha": "ebfb0d8218eaa026efa85a304f49cebe63146a6b",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-1st-choice-logistics",
@@ -60,7 +60,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1795438682043,
+    "ready": 1795694260104,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -74,7 +74,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "1st-choice-logistics-d43l58vo1-kushalriqs-projects.vercel.app",
+    "url": "1st-choice-logistics-jm37j6s8x-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -86,27 +86,27 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "1st-choice-logistics",
       "project_id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
-      "deployment_id": "dpl_Ap8pPjAmdLYBBUXznHkneAA4mtkc",
+      "deployment_id": "dpl_HszQPWpZaVnLjGVVuBmVYdJjvTxC",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_ozmit7kxf",
-        "createdAt": 1795438660928,
+        "id": "bld_nbbwagc9y",
+        "createdAt": 1795694232012,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1795438660928,
+        "readyStateAt": 1795694232012,
         "output": [
           {
-            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-428917b48b489a6a4973c0e753418616c3__",
-            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-428917b48b489a6a4973c0e753418616c3"
+            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-4391e9fea999e2638eeb9ad0d0510fecc2__",
+            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-4391e9fea999e2638eeb9ad0d0510fecc2"
           }
         ]
       }
     ],
-    "aliasAssignedAt": 1795438682257,
+    "aliasAssignedAt": 1795694260303,
     "build": {
       "env": [
         "CI",
@@ -162,6 +162,7 @@
         "VERCEL_IMMUTABLE_STATIC_REFCOUNT_ENABLED",
         "VERCEL_IMMUTABLE_STATIC_MARK_LIVE_UPLOADS_ONLY",
         "VERCEL_WRITE_BUILD_OUTPUT_CONFIG",
+        "VERCEL_NEXT_ADAPTER_PRERENDER_BYPASS_POLICIES",
         "VERCEL_ENABLE_FUNCTION_CONFIGS_WORKER",
         "VERCEL_USE_HASHED_ISR_CACHE_KEY",
         "VERCEL_ENABLE_STAGED_BUILD_CONTAINER_ROLLOUT",
@@ -172,22 +173,19 @@
         "VERCEL_PREFER_NEXTJS_PREVIEW_COMMENTS_INJECTION",
         "VERCEL_FASTAPI_STATIC_CDN",
         "VERCEL_PYTHON_PROXY",
-        "VERCEL_ENABLE_VHS_FUNCTION_IMAGES",
-        "VERCEL_ENABLE_PREVIEW_HIVE_ONLY_FUNCTIONS",
         "VERCEL_BUILD_OUTPUTS_DOWNLOAD_FILE_SEMA",
-        "VERCEL_BUILD_OUTPUTS_S3_SEMA",
-        "VERCEL_BUILD_OUTPUTS_PATHS_METADATA_UPLOAD_SEMA",
         "VERCEL_BUILD_OUTPUTS_GO_CPU_RESERVE",
         "VERCEL_BUILD_OUTPUTS_GO_MAX_IN_FLIGHT",
         "VERCEL_BUILD_OUTPUTS_GO_MAX_SOCKETS",
+        "VERCEL_BUILD_OUTPUTS_GO_MAX_BULK_STREAMS",
         "VERCEL_BUILD_OUTPUTS_TRANSFER_BUDGET_MB",
-        "VERCEL_BUILD_OUTPUTS_S3_OUTPUT_RECORDS_SEMA",
-        "VERCEL_BUILD_OUTPUTS_S3_HEAD_SEMA",
+        "VERCEL_BUILD_OUTPUTS_MAX_PACKS_ON_DISK_MB",
         "VERCEL_LOCAL_NPM_PROXY",
         "VERCEL_LOCKFILE_SCANNER",
         "VERCEL_NODE_MODULES_SCANNER",
         "VERCEL_ENABLE_BLOCKED_PACKAGE_ENFORCEMENT",
         "VERCEL_ENABLE_MALWARE_MANIFEST",
+        "VERCEL_ENABLE_OSV_SHADOW_RULES",
         "VERCEL_EXPERIMENTAL_BUILD_CONCURRENCY",
         "VERCEL_BUILDAH_STORE_CACHE",
         "VERCEL_ENABLE_GIT_PERFORMANCE_CONFIGURATION",
@@ -240,7 +238,6 @@
         "REACT_APP_VERCEL_OBSERVABILITY_CLIENT_CONFIG",
         "PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG",
         "VITE_VERCEL_OBSERVABILITY_CLIENT_CONFIG",
-        "VERCEL_BUILD_OUTPUTS_POST_LAMBDA_SEMA",
         "VERCEL_EDGE_MIDDLEWARE_MEMORY_SIZE",
         "VERCEL_EDGE_FUNCTIONS_MEMORY_SIZE",
         "VERCEL_EDGE_FUNCTIONS_BATCH_SIZE",
@@ -303,7 +300,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/Ap8pPjAmdLYBBUXznHkneAA4mtkc",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/HszQPWpZaVnLjGVVuBmVYdJjvTxC",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
