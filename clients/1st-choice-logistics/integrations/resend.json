@@ -5,9 +5,94 @@
   "playbook": "references/integrations/resend.md",
   "added": "2026-11-26T12:48:35Z",
   "added_by": "kushal",
-  "summary": "",
-  "flows": [],
-  "tasks": [],
-  "status": "planning",
-  "updated": "2026-11-26T12:48:35Z"
+  "summary": "The quote form on the website emails every request to info@1stchoicelogistics.us through the studio's Resend account, with the visitor's address as reply-to, after saving it to the site's lead store",
+  "flows": [
+    {
+      "from": "Quote form",
+      "page": "/quote/",
+      "fields": [
+        "name",
+        "company",
+        "phone",
+        "email",
+        "origin",
+        "destination",
+        "ready",
+        "freight",
+        "container",
+        "weight",
+        "message"
+      ],
+      "today": "posts to /api/quote/ (src/lib/forms.ts): saved to the lead store, then emailed through Resend",
+      "to": "an email to info@1stchoicelogistics.us (site.email), subject Quote request, reply-to the visitor's email when given",
+      "unsure": "that it lands in their inbox and not spam: test-send",
+      "seen": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "site-forms",
+      "title": "The quote form posts to the site's own handler and emails site.email",
+      "owner": "agent",
+      "needs": [],
+      "after": "build",
+      "why": "A mailto form loses most enquiries; the handler saves and emails every one",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "Already built: quote-form.astro posts to /api/quote/ (src/pages/api/quote/index.ts, forms.ts handle), honeypot field, brief capabilities.forms key quote spam honeypot; forms.ts emails site.email = info@1stchoicelogistics.us (site.yaml line 9) with reply_to the visitor's email; staging GET /api/quote/ answers 405 (measured 2026-11-26). No site change made.",
+      "note": null
+    },
+    {
+      "id": "keys-on-site",
+      "title": "Mint this client's Resend key and set it and the sender on the Vercel project",
+      "owner": "agent",
+      "requires": [
+        "RESEND_ADMIN_KEY",
+        "FORMS_FROM"
+      ],
+      "needs": [
+        "site-forms"
+      ],
+      "why": "The deployed handler reads RESEND_API_KEY and FORMS_FROM at request time",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "deploy ledger env-vars done: set RESEND_API_KEY, FORMS_FROM, LEADS_KEY; resend.mjs status own_key true (forms-1st-choice-logistics minted); lead-store done; staging-deploy, staging-smoke and security done at https://1st-choice-logistics-staging.vercel.app, so the staged build already reads the keys.",
+      "note": null,
+      "owner_reason": "the studio holds RESEND_ADMIN_KEY, FORMS_FROM"
+    },
+    {
+      "id": "test-send",
+      "title": "Send one test quote from the staging link and check it reaches info@1stchoicelogistics.us",
+      "owner": "operator",
+      "needs": [
+        "keys-on-site"
+      ],
+      "why": "The one real send is the proof; nothing else posts to a live form",
+      "steps": [
+        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
+        "Fill in every required field, with your own email address in the email field",
+        "Press Get a Free Quote and check the thank you line appears",
+        "Ask the client whether an email titled [Test] Quote request arrived at info@1stchoicelogistics.us (check spam too)",
+        "Check that pressing reply on it addresses your own email",
+        "Mark done, or write what went wrong"
+      ],
+      "ticked": [],
+      "expects": "confirm",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    }
+  ],
+  "status": "needs-you",
+  "updated": "2026-11-26T12:49:56Z"
 }

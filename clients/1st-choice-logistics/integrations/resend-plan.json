@@ -1,0 +1,27 @@
+{
+  "summary": "The quote form on the website emails every request to info@1stchoicelogistics.us through the studio's Resend account, with the visitor's address as reply-to, after saving it to the site's lead store",
+  "access": [],
+  "flows": [
+    { "from": "Quote form", "page": "/quote/", "fields": ["name", "company", "phone", "email", "origin", "destination", "ready", "freight", "container", "weight", "message"],
+      "today": "posts to /api/quote/ (src/lib/forms.ts): saved to the lead store, then emailed through Resend",
+      "to": "an email to info@1stchoicelogistics.us (site.email), subject Quote request, reply-to the visitor's email when given",
+      "unsure": "that it lands in their inbox and not spam: test-send", "seen": false }
+  ],
+  "tasks": [
+    { "id": "site-forms", "title": "The quote form posts to the site's own handler and emails site.email", "owner": "agent", "after": "build",
+      "why": "A mailto form loses most enquiries; the handler saves and emails every one" },
+    { "id": "keys-on-site", "title": "Mint this client's Resend key and set it and the sender on the Vercel project", "owner": "agent",
+      "requires": ["RESEND_ADMIN_KEY", "FORMS_FROM"], "needs": ["site-forms"],
+      "why": "The deployed handler reads RESEND_API_KEY and FORMS_FROM at request time" },
+    { "id": "test-send", "title": "Send one test quote from the staging link and check it reaches info@1stchoicelogistics.us", "owner": "operator", "needs": ["keys-on-site"],
+      "why": "The one real send is the proof; nothing else posts to a live form",
+      "steps": [
+        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
+        "Fill in every required field, with your own email address in the email field",
+        "Press Get a Free Quote and check the thank you line appears",
+        "Ask the client whether an email titled [Test] Quote request arrived at info@1stchoicelogistics.us (check spam too)",
+        "Check that pressing reply on it addresses your own email",
+        "Mark done, or write what went wrong"
+      ], "expects": "confirm" }
+  ]
+}
