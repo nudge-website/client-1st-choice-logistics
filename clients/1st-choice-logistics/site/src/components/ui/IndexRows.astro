@@ -62,7 +62,13 @@ const { site, s, id, tone = "card" } = Astro.props;
     margin: 0;
   }
   .ix__row--open .ix__t { color: var(--color-muted-foreground); font-weight: 500; font-size: var(--text-title); }
-  .ix__t--link { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; min-height: 44px; }
+  /* Since 2026-11-26 (operator: "arrows should be aligned on the services page
+     as well"): the arrow sat right after each title, so it moved with the
+     title's length. As on home.services, the link spans the title column and
+     the label takes the free width, so every arrow lines up at the column's
+     right edge (Services, Industries and Partners all print this). */
+  .ix__t--link { display: flex; width: 100%; align-items: center; gap: 0.625rem; text-decoration: none; min-height: 44px; }
+  .ix__lbl { flex: 1 1 auto; min-width: 0; }
   .ix__t--link svg { width: 1.375rem; height: 1.375rem; flex: none; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
   .ix__t--link:hover svg { transform: translateX(4px); }
   .ix__b { color: var(--color-muted-foreground); max-width: 52ch; }
