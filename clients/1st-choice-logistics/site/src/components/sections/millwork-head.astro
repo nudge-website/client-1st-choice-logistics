@@ -1,8 +1,10 @@
 ---
 /**
- * millwork.head. The page's own image-first opening: the picture full width
- * and shorter than the home hero, the headline below it on the stone field so
- * the page reads as a depth page, not a second home page.
+ * millwork.head. The page's own opening, the photograph full bleed behind it
+ * (operator's request, 2026-11-26): the headline, lede and both actions sit on
+ * the picture under a black tint so every line reads white on dark. Kept
+ * shorter than a full screen and sized in svh so the whole hero lands on the
+ * first screen on a phone and a desktop.
  */
 import { Image } from "astro:assets";
 import Action from "../ui/Action.astro";
@@ -15,32 +17,55 @@ interface Props {
 }
 const { site, s } = Astro.props;
 ---
-<section class="mh" aria-labelledby="mh-h">
+<section class="mh" aria-labelledby="mh-h" data-hero>
+  {s.image && (
+    <div class="mh__media" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+      <Image src={s.image.src} alt={s.image.alt} widths={[640, 1024, 1376, 1920]} sizes="100vw" loading="eager" fetchpriority="high" class="mh__img" />
+    </div>
+  )}
+  <div class="mh__tint" aria-hidden="true"></div>
   <div class="wrap mh__top">
     <h1 id="mh-h" class="mh__h">{fact(site, s.headline)}</h1>
     <div class="mh__side">
       {s.lede && <p class="mh__lede">{fact(site, s.lede)}</p>}
       <div class="mh__acts">
         <Action site={site} name={s.cta ?? "quote"} size="lg" />
-        <Action site={site} name="call" variant="ghost" size="lg" />
+        <Action site={site} name="call" variant="onDark" size="lg" />
       </div>
     </div>
   </div>
-  {s.image && (
-    <div class="mh__media" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
-      <Image src={s.image.src} alt={s.image.alt} widths={[640, 1024, 1376]} sizes="100vw" loading="eager" fetchpriority="high" class="mh__img" />
-    </div>
-  )}
 </section>
 
 <style>
-  .mh { background: var(--color-background); padding-top: clamp(2.5rem, 6vw, 5rem); }
-  .mh__top { display: grid; gap: var(--space-lg); padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
-  .mh__h { font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: var(--color-primary); max-width: 17ch; }
-  .mh__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 36ch; }
+  .mh {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    min-height: min(46rem, 78svh);
+    background: #111;
+    color: #fff;
+  }
+  .mh__media { position: absolute; inset: 0; z-index: -2; }
+  .mh__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* The black tint: a flat 55% everywhere, deepening toward the words. */
+  .mh__tint {
+    position: absolute; inset: 0; z-index: -1;
+    background:
+      linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.15) 60%, rgba(0, 0, 0, 0) 100%),
+      rgba(0, 0, 0, 0.5);
+  }
+  .mh__top {
+    width: 100%;
+    display: grid;
+    gap: var(--space-lg);
+    padding-top: clamp(3rem, 8vw, 6rem);
+    padding-bottom: clamp(2.5rem, 6vw, 5rem);
+  }
+  .mh__h { font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: #fff; max-width: 17ch; }
+  .mh__lede { font-size: 1.125rem; color: rgba(255, 255, 255, 0.88); max-width: 36ch; }
   .mh__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
-  .mh__media { overflow: hidden; }
-  .mh__img { width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 44rem; object-fit: cover; display: block; }
   @media (min-width: 900px) {
     .mh__top { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: end; gap: clamp(2rem, 5vw, 5rem); }
   }
