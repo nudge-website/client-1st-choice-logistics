@@ -114,7 +114,11 @@ const { site, s } = Astro.props;
   }
   @media (min-width: 900px) {
     .svc__grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; gap: clamp(3rem, 6vw, 6rem); }
-    .svc__row { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2rem; align-items: baseline; }
+    /* Since 2026-11-26 (operator: "the text on the left and the text on the
+       right are not aligned"): rows aligned on the baseline, and the link's
+       baseline is its icon tile's foot, so every line sat a line lower than
+       its title. Both columns are now centred on each other in the row. */
+    .svc__row { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2rem; align-items: center; }
     .svc__fig { position: sticky; top: calc(var(--rail-h) + 2rem); }
   }
 </style>
