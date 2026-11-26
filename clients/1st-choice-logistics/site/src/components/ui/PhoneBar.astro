@@ -36,7 +36,12 @@ const call = site.actions.find((a) => a.key === "call");
     inset: auto 0 0 0;
     z-index: 40;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    /* minmax(0, 1fr), not 1fr (2026-11-26, operator: "check if these are
+       getting clipped on the phone version"): a 1fr track will not shrink
+       below its content, so on a phone near 360px the call half's number
+       widened its track and pushed the quote half's arrow off the right
+       edge. Both halves are now held to half the screen each. */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 1px;
     background: var(--color-border);
     border-top: 1px solid var(--color-border);
@@ -54,6 +59,14 @@ const call = site.actions.find((a) => a.key === "call");
     font-size: 0.9375rem;
     text-decoration: none;
     white-space: nowrap;
+    min-width: 0;
+  }
+  .pbar__a span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  /* The smallest phones (360 to 400px wide): a touch smaller type and tighter
+     spacing, so both labels and both symbols fit whole. */
+  @media (max-width: 400px) {
+    .pbar__a { gap: 0.375rem; padding: 0 0.25rem; font-size: 0.875rem; }
+    .pbar__a svg { width: 1rem; height: 1rem; }
   }
   .pbar__a svg { width: 1.125rem; height: 1.125rem; flex: none; }
   .pbar__a--call { background: var(--color-card); color: var(--color-primary); }
