@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "e98137efaf33"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "faaba4b89906"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -51,7 +51,7 @@ item: Expedited and hot shot :: Time sensitive loads, with the whereabouts of yo
 item: Full truckload :: A carrier matched from our network, on a 48 or 53 foot trailer.
 item: Flatbed and heavy haul :: Flatbed, step deck, oversize, partial flatbed and Conestoga.
 item: LTL :: No shipment too small. We issue the bill of lading and arrange pickup and delivery.
-item: Intermodal :: Rail for the long leg, when cost matters more than time.
+item: Intermodal/Drayage :: Rail for the long leg, when cost matters more than time.
 item: Trade shows :: Exhibits to the show floor with carriers who know how a venue runs.
 image: truck-sunset-resized.jpg
 alt: A tractor trailer at rest in low evening light, its headlamps on.
@@ -79,7 +79,7 @@ note: Not on the list? Ask for your lane the same way.
 
 ### Section 6: trust (facts)
 headline: Why choose us
-item: Women-owned, WBENC certified :: Owned and run by Destiny Jimenez, and certified by the Women's Business Enterprise National Council.
+item: Women-owned, WBENC certified :: Women-owned and run, and certified by the Women's Business Enterprise National Council.
 item: Your shipping department :: We act as the shipping department for customers who would rather not run one, from the first call to the signed delivery.
 item: A person, not a portal :: The person who quotes your load is the person who answers when you call about it.
 

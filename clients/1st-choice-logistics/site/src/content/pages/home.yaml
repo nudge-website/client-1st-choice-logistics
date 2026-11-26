@@ -75,7 +75,7 @@ sections:
           icon: "ph:package"
         }
       - {
-          title: "Intermodal",
+          title: "Intermodal/Drayage",
           body: "Rail for the long leg, when cost matters more than time.",
           href: "/intermodal/",
           icon: "ph:train"
@@ -143,7 +143,7 @@ sections:
       - {
           title: "Women-owned, WBENC certified",
           icon: "ph:seal-check",
-          body: "Owned and run by {facts.owner}, and certified by the Women's Business
+          body: "Women-owned and run, and certified by the Women's Business
             Enterprise National Council."
         }
       - {
