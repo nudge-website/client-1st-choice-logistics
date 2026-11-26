@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "1d5fafa43f77"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "e98137efaf33"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -620,8 +620,6 @@ meta_description: Expedited, hot shot, full truckload, flatbed, heavy haul, LTL,
 ### Section 1: head (header)
 headline: Freight services
 subtext: A freight broker: we match your load with a carrier from our network, and stay on it.
-image: truck-sunset-resized.jpg
-alt: A tractor trailer at rest in low evening light, its headlamps on.
 cta: Get a Free Quote
 
 ### Section 2: list (index)

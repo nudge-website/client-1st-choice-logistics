@@ -13,9 +13,6 @@ sections:
     lede: "A freight broker: we match your load with a carrier from our network, and
       stay on it."
     cta: quote
-    image:
-      src: ../../assets/truck-sunset-resized.jpg
-      alt: "A tractor trailer at rest in low evening light, its headlamps on."
 
   - id: list
     kind: index
