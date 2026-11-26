@@ -1,0 +1,16 @@
+---
+/**
+ * intermodal.drayage. International drayage, beside domestic intermodal
+ * (operator, 2026-11-26). Shared shape: src/components/ui/IndexRows.astro,
+ * because the page already carries its one bento (intermodal.needs).
+ */
+import IndexRows from "../ui/IndexRows.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<IndexRows site={site} s={s} id="intermodal-drayage" tone="card" />

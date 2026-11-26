@@ -2,11 +2,20 @@
   "target": "1st-choice-logistics",
   "summary": {
     "errors": 0,
-    "warnings": 5,
+    "warnings": 6,
     "info": 0
   },
   "strict": false,
   "findings": [
+    {
+      "id": "meta-description-length",
+      "severity": "warn",
+      "file": "copy.md",
+      "line": 377,
+      "message": "meta_description over 155 characters",
+      "source": "seo basics",
+      "excerpt": "meta_description: Domestic intermodal in 53' containers and international drayage for 20', 40' and 45' containers, at every port and intermodal rail ramp nation"
+    },
     {
       "id": "video-preload",
       "severity": "warn",

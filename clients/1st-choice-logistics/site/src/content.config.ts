@@ -73,6 +73,7 @@ const section = (image: ImageFunction) =>
           icon: z.string().optional(),
           href: z.string().optional(),
           label: z.string().optional(),
+          options: z.array(z.string()).default([]), // a form field's choices (quote.form container sizes, 2026-11-26)
           placeholder: z.boolean().default(false),
         }),
       )

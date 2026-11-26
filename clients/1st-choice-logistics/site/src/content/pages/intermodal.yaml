@@ -1,33 +1,42 @@
-# Intermodal. Service page shape, no head image. From the old Intermodal
-# page: rail, when cost matters more than time.
-title: "Intermodal Rail Freight | 1st Choice Logistics"
-description: "Intermodal freight arranged door to door, with rail for the long
-  leg when cost matters more than time. A freight broker in Henderson, Nevada."
+# Intermodal and drayage. Service page shape, no head image. From the old
+# Intermodal page: rail, when cost matters more than time. Operator,
+# 2026-11-26: split into Domestic Intermodal (53' containers, 500+ miles, door
+# to door) and International Drayage (20', 40', 45', port and ramp to door,
+# LFD, demurrage, detention, chassis), and say every port and intermodal rail
+# ramp nationwide. The sizes and the 500 miles are the business's own service
+# terms (brief.proof).
+title: "Intermodal and Drayage | 1st Choice Logistics"
+description: "Domestic intermodal in 53' containers and international drayage
+  for 20', 40' and 45' containers, at every port and intermodal rail ramp
+  nationwide. A freight broker in Henderson, Nevada."
 nav_key: intermodal
 sections:
   - id: head
     kind: header
-    headline: "Intermodal rail freight"
-    lede: "Door to door: a truck at each end, the train in the middle, one person
-      arranging all of it."
+    headline: "Intermodal and drayage"
+    lede: "Domestic intermodal and international drayage at every port and
+      intermodal rail ramp nationwide, with one person arranging all of it."
     cta: quote
 
   - id: detail
     kind: timeline
-    headline: "How it works"
+    headline: "Domestic intermodal"
+    lede: "A cost effective alternative to a dry van on long hauls of 500 miles
+      or more, door to door in 53' containers."
     items:
       - {
-          title: "Picked up by truck",
-          body: "From your dock to the rail ramp, by a carrier from our network."
+          title: "Picked up at your door",
+          body: "A carrier from our network loads the 53' container at your dock and takes
+            it to the rail ramp."
         }
       - {
           title: "The long leg by rail",
-          body: "Slower than a truck over the same distance, and usually cheaper. Worth it
-            when the date has room."
+          body: "Usually cheaper than a dry van over the same distance, and worth it when
+            the date has room."
         }
       - {
-          title: "Delivered by truck",
-          body: "From the destination ramp to the receiver's door."
+          title: "Delivered to the door",
+          body: "From the destination ramp to the receiver's dock, by truck."
         }
       - {
           title: "One person throughout",
@@ -35,20 +44,48 @@ sections:
             us, and tracking links come by email."
         }
 
+  - id: drayage
+    kind: list
+    headline: "International drayage"
+    lede: "Port to door and ramp to door, at every port and intermodal rail ramp
+      nationwide."
+    items:
+      - {
+          title: "20', 40' and 45' containers",
+          body: "Port to door and rail ramp to door moves, for every standard
+            container size."
+        }
+      - {
+          title: "Last Free Day, watched",
+          body: "We track each container's Last Free Day and book the pick up before
+            it passes."
+        }
+      - {
+          title: "Demurrage and detention",
+          body: "Managed ahead of time, so the container leaves the terminal and goes
+            back empty before the charges start."
+        }
+      - {
+          title: "Chassis provided",
+          body: "The right chassis arranged for every move, including tri-axles for
+            heavy loads."
+        }
+
   - id: needs
     kind: list-columns
     headline: "What we need for a quote"
     items:
-      - { title: "Picking up from", body: "City and state, or a ZIP code." }
+      - { title: "Picking up from", body: "City and state, a ZIP code, or the port or ramp." }
       - { title: "Delivering to", body: "City and state, or a ZIP code." }
-      - { title: "Ready date", body: "And the latest it can arrive." }
+      - { title: "Ready date", body: "And the latest it can arrive, or the Last Free Day." }
       - { title: "Freight type", body: "What it is, and how it is packed." }
+      - { title: "Container size", body: "20', 40', 45' or 53'." }
       - { title: "Weight", body: "Approximate is fine, in pounds." }
       - { title: "Phone", body: "We call or text back on it." }
 
   - id: close
     kind: band
-    headline: "Get an intermodal quote"
+    headline: "Get an intermodal or drayage quote"
     lede: "Ask. We will tell you which way is cheaper and which is faster, or call
       {site.phone}."
     cta: quote

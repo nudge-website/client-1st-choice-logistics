@@ -33,6 +33,12 @@ sections:
         }
       - { label: freight, title: "Freight type", body: "Pick the closest" }
       - { label: weight, title: "Weight", body: "Approximate is fine, in pounds" }
+      - {
+          label: container,
+          title: "Container size",
+          body: "For intermodal or drayage, otherwise leave it blank",
+          options: ["20'", "40'", "45'", "53'"]
+        }
       - { label: phone, title: "Phone", body: "We call or text back on this number" }
       - { label: name, title: "Name", body: "Optional" }
       - { label: company, title: "Company", body: "Optional" }
@@ -47,7 +53,8 @@ sections:
       - "Full truckload"
       - "Flatbed or heavy haul"
       - "LTL"
-      - "Intermodal"
+      - "Domestic intermodal"
+      - "International drayage"
       - "Trade show"
       - "Millwork or project delivery"
       - "Something else"

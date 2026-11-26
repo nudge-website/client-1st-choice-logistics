@@ -9,7 +9,7 @@ export const prerender = false;
 export const POST: APIRoute = (ctx) =>
   handle(ctx, {
     subject: "Quote request",
-    fields: ["name", "company", "phone", "email", "origin", "destination", "ready", "freight", "weight", "message"],
+    fields: ["name", "company", "phone", "email", "origin", "destination", "ready", "freight", "container", "weight", "message"],
     required: ["phone", "origin", "destination", "ready", "freight"],
   });
 export const ALL: APIRoute = () => methodNotAllowed();

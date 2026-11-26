@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "93ae09800676"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "72152fec656d"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -373,32 +373,42 @@ alt: A flatbed carrying a tarped load on a desert highway at dusk.
 cta: Get a Free Quote
 
 ## Page: intermodal
-meta_title: Intermodal Rail Freight | 1st Choice Logistics
-meta_description: Intermodal freight arranged door to door, with rail for the long leg when cost matters more than time. A freight broker in Henderson, Nevada.
+meta_title: Intermodal and Drayage | 1st Choice Logistics
+meta_description: Domestic intermodal in 53' containers and international drayage for 20', 40' and 45' containers, at every port and intermodal rail ramp nationwide. A freight broker in Henderson, Nevada.
 
 ### Section 1: head (header)
-headline: Intermodal rail freight
-subtext: Door to door: a truck at each end, the train in the middle, one person arranging all of it.
+headline: Intermodal and drayage
+subtext: Domestic intermodal and international drayage at every port and intermodal rail ramp nationwide, with one person arranging all of it.
 cta: Get a Free Quote
 
 ### Section 2: detail (timeline)
-headline: How it works
-item: Picked up by truck :: From your dock to the rail ramp, by a carrier from our network.
-item: The long leg by rail :: Slower than a truck over the same distance, and usually cheaper. Worth it when the date has room.
-item: Delivered by truck :: From the destination ramp to the receiver's door.
+headline: Domestic intermodal
+lede: A cost effective alternative to a dry van on long hauls of 500 miles or more, door to door in 53' containers.
+item: Picked up at your door :: A carrier from our network loads the 53' container at your dock and takes it to the rail ramp.
+item: The long leg by rail :: Usually cheaper than a dry van over the same distance, and worth it when the date has room.
+item: Delivered to the door :: From the destination ramp to the receiver's dock, by truck.
 item: One person throughout :: You do not deal with the railroad or the drayage carriers. You deal with us, and tracking links come by email.
 
-### Section 3: needs (list-columns)
+### Section 3: drayage (list)
+headline: International drayage
+lede: Port to door and ramp to door, at every port and intermodal rail ramp nationwide.
+item: 20', 40' and 45' containers :: Port to door and rail ramp to door moves, for every standard container size.
+item: Last Free Day, watched :: We track each container's Last Free Day and book the pick up before it passes.
+item: Demurrage and detention :: Managed ahead of time, so the container leaves the terminal and goes back empty before the charges start.
+item: Chassis provided :: The right chassis arranged for every move, including tri-axles for heavy loads.
+
+### Section 4: needs (list-columns)
 headline: What we need for a quote
-item: Picking up from :: City and state, or a ZIP code.
+item: Picking up from :: City and state, a ZIP code, or the port or ramp.
 item: Delivering to :: City and state, or a ZIP code.
-item: Ready date :: And the latest it can arrive.
+item: Ready date :: And the latest it can arrive, or the Last Free Day.
 item: Freight type :: What it is, and how it is packed.
+item: Container size :: 20', 40', 45' or 53'.
 item: Weight :: Approximate is fine, in pounds.
 item: Phone :: We call or text back on it.
 
-### Section 4: close (band)
-headline: Get an intermodal quote
+### Section 5: close (band)
+headline: Get an intermodal or drayage quote
 lede: Ask. We will tell you which way is cheaper and which is faster, or call 702-946-3700.
 cta: Get a Free Quote
 
@@ -577,7 +587,8 @@ label: Your load
 - Full truckload
 - Flatbed or heavy haul
 - LTL
-- Intermodal
+- Domestic intermodal
+- International drayage
 - Trade show
 - Millwork or project delivery
 - Something else
@@ -586,6 +597,7 @@ item: Delivering to :: City and state, or the job site address :: destination
 item: Ready date :: The first day it can be picked up :: ready
 item: Freight type :: Pick the closest :: freight
 item: Weight :: Approximate is fine, in pounds :: weight
+item: Container size :: For intermodal or drayage, otherwise leave it blank :: container
 item: Phone :: We call or text back on this number :: phone
 item: Name :: Optional :: name
 item: Company :: Optional :: company

@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/intermodal-head.astro";
 import Detail from "../components/sections/intermodal-detail.astro";
+import Drayage from "../components/sections/intermodal-drayage.astro";
 import Needs from "../components/sections/intermodal-needs.astro";
 import Close from "../components/sections/intermodal-close.astro";
 
@@ -13,6 +14,7 @@ const s = byId((await getEntry("pages", "intermodal"))!.data);
 <Base page="intermodal">
   <Head site={site} s={s["head"]} />
   <Detail site={site} s={s["detail"]} />
+  <Drayage site={site} s={s["drayage"]} />
   <Needs site={site} s={s["needs"]} />
   <Close site={site} s={s["close"]} />
 </Base>

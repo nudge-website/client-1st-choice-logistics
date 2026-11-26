@@ -23,9 +23,10 @@ const submit = action(site, s.cta ?? "quote");
 const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = [
   [{ name: "origin", type: "text", auto: "off" }, { name: "destination", type: "text", auto: "off" }],
   [{ name: "ready", type: "date" }, { name: "freight", type: "select" }],
-  [{ name: "weight", type: "text", auto: "off" }, { name: "phone", type: "tel", auto: "tel" }],
+  // Container size, operator 2026-11-26: optional, its choices from the item's options.
+  [{ name: "container", type: "select" }, { name: "weight", type: "text", auto: "off" }],
+  [{ name: "phone", type: "tel", auto: "tel" }, { name: "email", type: "email", auto: "email" }],
   [{ name: "name", type: "text", auto: "name" }, { name: "company", type: "text", auto: "organization" }],
-  [{ name: "email", type: "email", auto: "email", wide: true }],
   [{ name: "message", type: "textarea", wide: true }],
 ];
 ---
@@ -54,7 +55,7 @@ const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = 
                 {field.type === "select" ? (
                   <select id={`qf-${field.name}`} name={field.name} required={req} aria-describedby={hid} class="qf__in">
                     <option value="" />
-                    {s.list.map((o) => <option value={o}>{o}</option>)}
+                    {(it?.options?.length ? it.options : s.list).map((o) => <option value={o}>{o}</option>)}
                   </select>
                 ) : field.type === "textarea" ? (
                   <textarea id={`qf-${field.name}`} name={field.name} rows="4" aria-describedby={hid} class="qf__in" />
