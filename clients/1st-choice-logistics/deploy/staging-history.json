@@ -151,6 +151,15 @@
       "changes": [
         "modifications: On the Millwork page the truck photo now fills the hero behind the headi"
       ]
+    },
+    {
+      "at": "2026-11-26T13:10:28Z",
+      "deployment": "dpl_5oLh3j3DDy8xWSKuJpiDRTTE6wr8",
+      "url": "https://1st-choice-logistics-pepsyoeek-kushalriqs-projects.vercel.app",
+      "commit": "0f10f15033681101f936a6d4568838c2716e706d",
+      "changes": [
+        "integrations: Website forms by email (Resend). Quote form leads now go to dj@1stchoicelogistics.us: a new s"
+      ]
     }
   ]
 }
