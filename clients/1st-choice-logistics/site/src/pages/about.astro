@@ -3,6 +3,7 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/about-head.astro";
+import Intro from "../components/sections/about-intro.astro";
 import What from "../components/sections/about-what.astro";
 import Who from "../components/sections/about-who.astro";
 import Values from "../components/sections/about-values.astro";
@@ -17,6 +18,7 @@ const s = byId((await getEntry("pages", "about"))!.data);
 ---
 <Base page="about">
   <Head site={site} s={s["head"]} />
+  <Intro site={site} s={s["intro"]} />
   <What site={site} s={s["what"]} />
   <Who site={site} s={s["who"]} />
   <Values site={site} s={s["values"]} />

@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "7e834a2f4e1a"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "24ae49a62ee6"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -101,11 +101,13 @@ meta_description: Founded in 2012, 1st Choice Logistics is a Nevada freight brok
 
 ### Section 1: head (header)
 headline: Logistics with a Human Touch
-body: Founded in 2012, 1st Choice Logistics is a woman-owned freight brokerage based in Nevada, providing customized transportation solutions to freight forwarders, 3PLs, manufacturers, and direct shippers.
-body: We combine industry experience, dependable carrier relationships, and personalized service to simplify transportation and give our customers confidence that their freight is in good hands.
 cta: Request a Freight Quote
 
-### Section 2: what (statement)
+### Section 2: intro (statement)
+body: Founded in 2012, 1st Choice Logistics is a woman-owned freight brokerage based in Nevada, providing customized transportation solutions to freight forwarders, 3PLs, manufacturers, and direct shippers.
+body: We combine industry experience, dependable carrier relationships, and personalized service to simplify transportation and give our customers confidence that their freight is in good hands.
+
+### Section 3: what (statement)
 headline: What We Do
 body: At 1st Choice Logistics, we do more than arrange transportation. We act as an extension of your team, managing the details so you can focus on running your business.
 body: From urgent hot shots and full truckloads to specialized project freight, intermodal, and drayage, we connect customers with transportation solutions tailored to their specific needs.
@@ -113,13 +115,13 @@ body: Our team prioritizes proactive communication, reliable capacity, transpare
 image: truck-sunset-resized.jpg
 alt: A loaded semi truck on the highway at sunset.
 
-### Section 3: who (cards)
+### Section 4: who (cards)
 headline: Who We Are
 item: A Trusted Transportation Partner :: Our network of vetted motor carriers allows us to coordinate transportation solutions based on each shipment's equipment, service, and delivery requirements.
 item: Personalized Service, Nationwide Reach :: We combine the flexibility and resources of a nationwide carrier network with the personalized attention of a boutique logistics company. Every customer matters, and every shipment receives the attention it deserves.
 item: Woman-Owned and Relationship-Driven :: As a woman-owned freight brokerage, we believe strong business relationships are built on trust, communication, consistency, and accountability.
 
-### Section 4: values (values)
+### Section 5: values (values)
 eyebrow: Our Core Values
 headline: What You Can Count On, Every Shipment
 item: Reliability :: We understand that your reputation depends on our performance. We prioritize dependable transportation, careful planning, and consistent execution to keep your shipments moving. :: 01
@@ -128,9 +130,9 @@ item: Peace of Mind :: We take ownership of the transportation details so you do
 item: Proactive Communication :: You shouldn't have to chase your logistics provider for answers. We prioritize responsiveness, timely shipment updates, and clear communication from quote to delivery. :: 04
 item: Personalized Service :: No two customers or shipments are exactly alike. Our team takes the time to understand your requirements and coordinate transportation solutions that fit your business. :: 05
 
-### Section 5: commit (commitments)
+### Section 6: commit (commitments)
 
-### Section 6: founder (letter)
+### Section 7: founder (letter)
 eyebrow: A Message From Our Founder
 body: I founded 1st Choice Logistics in 2012 with a simple belief: transportation should be built on relationships, trust, and accountability.
 body: I understand how frustrating it can be when communication falls short or when you have to constantly follow up to find out where your shipment is.
@@ -139,18 +141,18 @@ body: Our goal isn't just to move your freight. It's to earn your trust and beco
 label: {facts.owner}
 note: Founder, 1st Choice Logistics
 
-### Section 7: quotes (quotes)
+### Section 8: quotes (quotes)
 headline: What Our Customers Say
 label: Read on Google
 
-### Section 8: credentials (facts)
+### Section 9: credentials (facts)
 headline: Credentials
 item: Established 2012 :: Founded in Nevada by Destiny Jimenez, our Founder.
 item: Woman-Owned :: Owned and led by Destiny Jimenez.
 item: WBENC Certified :: Women's Business Enterprise National Council. National Certification Number 2005128103.
 item: Qualified Motor Carriers :: We coordinate transportation through qualified motor carriers and prioritize carrier compliance, insurance, safety, and shipment security.
 
-### Section 9: close (band)
+### Section 10: close (band)
 headline: Let's Talk About Your Next Shipment
 lede: Tell us where it is going, when it is ready and what it is. Our team will follow up with pricing and availability, or call 702-946-3700 to talk with us now.
 cta: Request a Freight Quote
