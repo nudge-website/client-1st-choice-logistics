@@ -1,6 +1,6 @@
 {
   "url": "https://1st-choice-logistics-staging.vercel.app",
-  "ran": "2026-11-26T13:10:30.230Z",
+  "ran": "2026-11-30T07:18:19.289Z",
   "results": [
     {
       "route": "/",
@@ -88,6 +88,11 @@
       "redirect": null
     },
     {
+      "route": "/direct-shippers/",
+      "status": 200,
+      "redirect": null
+    },
+    {
       "route": "/flatbed-heavy-haul/",
       "status": 200,
       "redirect": null
@@ -119,11 +124,6 @@
     },
     {
       "route": "/blog/how-to-choose-communication/",
-      "status": 200,
-      "redirect": null
-    },
-    {
-      "route": "/blog/4-ways-to-prevent-cargo-damage/",
       "status": 200,
       "redirect": null
     }

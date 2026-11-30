@@ -160,6 +160,19 @@
       "changes": [
         "integrations: Website forms by email (Resend). Quote form leads now go to dj@1stchoicelogistics.us: a new s"
       ]
+    },
+    {
+      "at": "2026-11-30T07:18:16Z",
+      "deployment": "dpl_HH774y3XnENSkrwNZ5hsSYBto2Dm",
+      "url": "https://1st-choice-logistics-htlzzmpf6-kushalriqs-projects.vercel.app",
+      "commit": "64cf0313f465e161d05da70acf9e7303d3ed3814",
+      "changes": [
+        "modifications: The whole home hero photograph now has a black tint over it, slightly da",
+        "modifications: The 'Your Time Matters to Us' card now uses the site's colours (near bla",
+        "modifications: In the Who We Serve menu and the footer's Industries served column, Mill",
+        "modifications: All six service pages (Full Truckload, LTL & Partials, Flatbed & Heavy H",
+        "modifications: The client's whole revision list is in. New home page in her words and o"
+      ]
     }
   ]
 }

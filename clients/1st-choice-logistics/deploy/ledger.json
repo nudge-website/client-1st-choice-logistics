@@ -228,9 +228,9 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "alias": "1st-choice-logistics-staging.vercel.app",
-        "deployment": "dpl_5oLh3j3DDy8xWSKuJpiDRTTE6wr8",
-        "hashed": "https://1st-choice-logistics-pepsyoeek-kushalriqs-projects.vercel.app",
-        "commit": "0f10f15033681101f936a6d4568838c2716e706d",
+        "deployment": "dpl_HH774y3XnENSkrwNZ5hsSYBto2Dm",
+        "hashed": "https://1st-choice-logistics-htlzzmpf6-kushalriqs-projects.vercel.app",
+        "commit": "64cf0313f465e161d05da70acf9e7303d3ed3814",
         "state": "READY",
         "target": "staging"
       },
@@ -270,14 +270,14 @@
           "/do-not-sell/",
           "/trade-shows/",
           "/full-truckload/",
+          "/direct-shippers/",
           "/flatbed-heavy-haul/",
           "/blog/happy-new-year/",
           "/blog/wbenc-certified/",
           "/blog/cvsa-2022-roadcheck/",
           "/blog/new-eldt-regulations/",
           "/blog/logistics-partner-networks/",
-          "/blog/how-to-choose-communication/",
-          "/blog/4-ways-to-prevent-cargo-damage/"
+          "/blog/how-to-choose-communication/"
         ]
       },
       "evidence": "reports/deploy/staging-smoke.json",
@@ -475,5 +475,5 @@
       ]
     }
   ],
-  "updated": "2026-11-26T13:10:35Z"
+  "updated": "2026-11-30T07:18:22Z"
 }
