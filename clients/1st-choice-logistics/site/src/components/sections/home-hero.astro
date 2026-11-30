@@ -94,7 +94,11 @@ const { site, s } = Astro.props;
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%);
+    /* The same 18% black over the photograph on a phone (operator,
+       2026-11-30), under the fade into the panel at its foot. */
+    background:
+      linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%),
+      rgba(0, 0, 0, 0.18);
     pointer-events: none;
   }
   .hero__in {
@@ -192,14 +196,13 @@ const { site, s } = Astro.props;
     /* 2026-11-30, operator, later again: "lighten the black overlay in hero
        by 30% more, it is still v strong". Every stop of the tint is 30%
        lighter (0.47 to 0.33 at its deepest), same shape and reach. */
+    /* 2026-11-30, operator, latest: "i just need the black overlay to have
+       15-20% opactiy, thats it". The tint over the photograph is now plain
+       black at 18%, even across the whole picture, replacing the gradient.
+       The fade of the photo's left edge into the dark field (the mask above)
+       is the merge, not the overlay, and is unchanged. */
     .hero__media::after {
-      background: linear-gradient(90deg,
-        rgba(39, 35, 32, 0.2) 0%,
-        rgba(39, 35, 32, 0.15) 10%,
-        rgba(39, 35, 32, 0.1) 20%,
-        rgba(39, 35, 32, 0.054) 30%,
-        rgba(39, 35, 32, 0.021) 40%,
-        rgba(39, 35, 32, 0) 52%);
+      background: rgba(0, 0, 0, 0.18);
     }
     .hero__img { object-position: 62% 55%; }
     .hero__in {
