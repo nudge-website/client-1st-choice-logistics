@@ -1,16 +1,19 @@
 ---
 /**
- * home.how. One plain sentence near the top saying how they move freight
- * (website check, Copy). Reworked 2026-11-23 at the operator's request ("the
- * alignment is off", "display the information visually"): the statement and
- * its lede now share one left edge, and the three supporting lines are three
- * blocks on a route, each with its symbol, joined by a line that draws across
- * as the section comes into view (clip-path only, never filter).
+ * home.how. "Why Choose 1st Choice Logistics", with a lede, three reasons and,
+ * beneath them, her response targets ("Your Time Matters to Us",
+ * ui/Commitments.astro), which she asked to see prominently on the home page
+ * (the client's revisions, 2026-11-30).
  *
- * 2026-11-30, the client's revisions: now "Why Choose 1st Choice Logistics",
- * with a lede and, beneath the three reasons, her response targets ("Your
- * Time Matters to Us", ui/Commitments.astro), which she asked to see
- * prominently on the home page.
+ * Redesigned 2026-11-30 (operator: "make the design of this section better").
+ * The three reasons sat loose on a dashed route with no edge to hold them.
+ * Now the heading and the lede share one row (heading left, lede right), and
+ * the reasons are three equal cards across the full width: a dark tile with
+ * the gold symbol, the reason, the line under it, and a gold bar along the
+ * top of the card that draws across as it arrives and stays lit on hover,
+ * where the card lifts and the tile turns gold. The response targets follow
+ * at the same full width. On a phone the cards stack, each with its tile
+ * beside the title.
  */
 import { Icon } from "astro-icon/components";
 import Commitments from "../ui/Commitments.astro";
@@ -25,11 +28,16 @@ const { site, s } = Astro.props;
 ---
 <section class="how" aria-labelledby="how-h">
   <div class="wrap">
-    <h2 id="how-h" class="how__h" data-reveal>{fact(site, s.headline)}</h2>
-    {s.lede && <p class="how__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
-    <ol class="how__route" data-reveal style="--i: 1">
+    <div class="how__head">
+      <div class="how__hw" data-reveal>
+        <span class="how__bar" aria-hidden="true"></span>
+        <h2 id="how-h" class="how__h">{fact(site, s.headline)}</h2>
+      </div>
+      {s.lede && <p class="how__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="how__cards">
       {s.items.map((it, i) => (
-        <li class="how__step" style={`--n: ${i}`}>
+        <li class="how__card" data-reveal style={`--i: ${i}`}>
           <span class="how__node" aria-hidden="true">
             {it.icon && <Icon name={it.icon} />}
           </span>
@@ -37,7 +45,7 @@ const { site, s } = Astro.props;
           {it.body && <p class="how__b">{fact(site, it.body)}</p>}
         </li>
       ))}
-    </ol>
+    </ul>
     {s.body.length > 0 && (
       <div class="how__side">{s.body.map((p) => <p>{fact(site, p)}</p>)}</div>
     )}
@@ -55,54 +63,71 @@ const { site, s } = Astro.props;
 
 <style>
   .how { padding-block: var(--section-y); background: var(--color-background); }
+  .how__head { display: grid; gap: 1rem; }
+  .how__hw { display: grid; gap: 1rem; }
+  .how__bar { display: block; width: 3rem; height: 3px; background: var(--color-accent); }
   .how__h {
     font-size: var(--text-statement);
-    font-weight: 550;
-    line-height: 1.15;
+    font-weight: 600;
+    line-height: 1.1;
     letter-spacing: -0.025em;
-    max-width: 28ch;
     color: var(--color-primary);
   }
-  .how__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 52ch; }
-  .how__commit { margin: var(--space-2xl) auto 0; max-width: 56rem; }
-  .how__route {
-    position: relative;
+  .how__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 52ch; }
+  .how__cards {
     list-style: none;
-    margin: var(--space-2xl) 0 0;
+    margin: var(--space-xl) 0 0;
     padding: 0;
     display: grid;
-    gap: var(--space-md);
+    gap: 1rem;
   }
-  .how__step {
+  .how__card {
     position: relative;
     display: grid;
     align-content: start;
-    gap: 0.75rem;
-    padding: var(--space-md);
+    gap: 0.875rem;
+    padding: clamp(1.5rem, 2.5vw, 2rem);
     background: var(--color-card);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    transition: transform 260ms var(--ease-out), border-color 260ms var(--ease-out), box-shadow 260ms var(--ease-out);
+    overflow: hidden;
+    transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out), border-color 260ms var(--ease-out);
   }
-  .how__step:hover {
+  .how__card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 3px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0.18);
+    transition: transform 700ms var(--ease-out);
+  }
+  .how__card:global(.is-in)::before { transform: scaleX(0.18); }
+  .how__card:hover::before { transform: scaleX(1); }
+  .how__card:hover {
     transform: translateY(-4px);
-    border-color: var(--color-accent);
-    box-shadow: 0 14px 30px -18px rgba(28, 25, 23, 0.35);
+    border-color: color-mix(in srgb, var(--color-accent) 55%, var(--color-border));
+    box-shadow: 0 18px 36px -22px rgba(28, 25, 23, 0.4);
   }
   .how__node {
     display: grid;
     place-items: center;
     width: 3.25rem;
     height: 3.25rem;
-    border-radius: 999px;
+    border-radius: var(--radius-lg);
     background: var(--color-primary);
     color: var(--color-accent-on-dark);
-    outline: 6px solid var(--color-background); /* masks the route behind the node */
+    transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out);
   }
   .how__node svg { width: 1.6rem; height: 1.6rem; }
-  .how__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .how__card:hover .how__node { background: var(--color-accent); color: var(--color-on-accent); }
+  .how__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; line-height: 1.2; }
   .how__b { color: var(--color-secondary); }
   .how__side { display: grid; gap: 1rem; margin-top: var(--space-lg); max-width: 60ch; color: var(--color-secondary); }
+  .how__commit { margin-top: var(--space-xl); }
   .how__link {
     display: inline-flex;
     align-items: center;
@@ -118,80 +143,27 @@ const { site, s } = Astro.props;
   .how__link:hover svg { transform: translateX(3px); }
 
   @media (min-width: 900px) {
-    .how__route { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
-    /* The route: a dashed line from the first node's centre to the last's,
-       drawn in the accent as the section arrives. Pseudo elements, so the
-       list holds only its steps. */
-    .how__route::before,
-    .how__route::after {
-      content: "";
-      position: absolute;
-      top: calc(var(--space-md) + 1.625rem - 1px);
-      left: 1.625rem;
-      right: calc((100% - 2 * var(--space-lg)) / 3 - 1.625rem);
-      height: 2px;
-      background: repeating-linear-gradient(90deg, var(--color-border) 0 8px, transparent 8px 14px);
-      z-index: 1;
-      pointer-events: none;
-    }
-    .how__route::after {
-      background: repeating-linear-gradient(90deg, var(--color-accent) 0 8px, transparent 8px 14px);
-      clip-path: inset(0 100% 0 0);
-      transition: clip-path 1400ms var(--ease-out) 300ms;
-    }
-    .how__route:global(.is-in)::after { clip-path: inset(0 0 0 0); }
-    .how__step { background: transparent; border-color: transparent; padding-inline: 0; }
-    .how__step:hover { transform: none; box-shadow: none; border-color: transparent; }
-    .how__node { position: relative; z-index: 2; }
-    .how__step:hover .how__node { background: var(--color-accent); color: var(--color-on-accent); }
-    .how__node { transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
+    .how__head { grid-template-columns: auto minmax(0, 1fr); align-items: end; column-gap: clamp(2rem, 5vw, 4rem); }
+    .how__lede { justify-self: end; }
+    .how__cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
   }
-  /* Since 2026-11-23 (operator: "the phone version looks a bit weak, the
-     animations are not visible"): the route drew only on a desktop. On a phone
-     it runs down the left, node to node, and draws as the section arrives;
-     each title sits level with its symbol and the line under it shares the
-     title's left edge, rather than three loose cards. */
+  /* A phone: each card's tile sits beside its title, the line under both. */
   @media (max-width: 899px) {
-    .how__route { gap: var(--space-lg); }
-    .how__step {
-      grid-template-columns: 3.25rem minmax(0, 1fr);
-      column-gap: 1.125rem;
-      row-gap: 0.25rem;
-      padding: 0;
-      background: transparent;
-      border: 0;
-    }
-    .how__step:hover { transform: none; box-shadow: none; }
-    .how__node { grid-row: 1 / span 2; position: relative; z-index: 2; align-self: start; }
-    .how__t { grid-column: 2; display: flex; align-items: center; min-height: 3.25rem; }
-    .how__b { grid-column: 2; }
-    .how__step:not(:last-child)::before,
-    .how__step:not(:last-child)::after {
-      content: "";
-      position: absolute;
-      left: calc(1.625rem - 1px);
-      top: 3.25rem;
-      bottom: calc(-1 * var(--space-lg));
-      width: 2px;
-      background: repeating-linear-gradient(180deg, var(--color-border) 0 6px, transparent 6px 11px);
-      pointer-events: none;
-    }
-    .how__step:not(:last-child)::after {
-      background: repeating-linear-gradient(180deg, var(--color-accent) 0 6px, transparent 6px 11px);
-      clip-path: inset(0 0 100% 0);
-      transition: clip-path 700ms var(--ease-out);
-      transition-delay: calc(var(--n, 0) * 450ms + 500ms);
-    }
-    .how__route:global(.is-in) .how__step::after { clip-path: inset(0 0 0 0); }
+    .how__card { grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: 1rem; row-gap: 0.5rem; }
+    .how__node { grid-row: 1; }
+    .how__t { grid-column: 2; align-self: center; }
+    .how__b { grid-column: 1 / -1; }
   }
-  /* The symbols pop in one after the other, on every width. */
+  /* The symbols pop in one after the other as the cards arrive. */
   @media (prefers-reduced-motion: no-preference) {
-    :global(.js) .how__node { transform: scale(0.5); opacity: 0; transition: transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 400ms var(--ease-out), background-color 220ms var(--ease-out), color 220ms var(--ease-out); transition-delay: calc(var(--n, 0) * 450ms + 250ms), calc(var(--n, 0) * 450ms + 250ms), 0s, 0s; }
-    :global(.js) .how__route:global(.is-in) .how__node { transform: none; opacity: 1; }
+    :global(.js) .how__node { transform: scale(0.5); opacity: 0; transition: transform 600ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 400ms var(--ease-out), background-color 220ms var(--ease-out), color 220ms var(--ease-out); transition-delay: calc(var(--i, 0) * 120ms + 250ms), calc(var(--i, 0) * 120ms + 250ms), 0s, 0s; }
+    :global(.js) .how__card:global(.is-in) .how__node { transform: none; opacity: 1; }
+    :global(.js) .how__card::before { transform: scaleX(0); }
+    :global(.js) .how__card:global(.is-in)::before { transform: scaleX(0.18); transition-delay: calc(var(--i, 0) * 120ms + 400ms); }
+    :global(.js) .how__card:global(.is-in):hover::before { transform: scaleX(1); transition-delay: 0s; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .how__route::after { transition: none; clip-path: none; }
-    .how__step::after { transition: none; clip-path: none; }
-    .how__step, .how__node { transition: none; }
+    .how__card, .how__node, .how__card::before { transition: none; }
+    .how__card:hover { transform: none; }
   }
 </style>

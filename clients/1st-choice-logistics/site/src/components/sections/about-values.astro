@@ -59,6 +59,11 @@ const { site, s } = Astro.props;
   }
   .vl .wrap { position: relative; }
   .vl__top { max-width: 46rem; }
+  /* 2026-11-30, operator: the heading on one line from a laptop up. */
+  @media (min-width: 900px) {
+    .vl__top { max-width: none; }
+    .vl__h { white-space: nowrap; }
+  }
   .vl__eye {
     font-size: var(--text-small);
     font-weight: 600;

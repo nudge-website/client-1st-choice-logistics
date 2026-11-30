@@ -54,9 +54,21 @@ const { site, s, id } = Astro.props;
   .close { position: relative; background: var(--color-primary); color: #fff; overflow: hidden; }
   .close__media { position: absolute; inset: 0; }
   .close__img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
-  .close__in { position: relative; z-index: 1; isolation: isolate; padding-block: var(--section-y); }
-  .close--photo .close__in { min-height: min(46rem, 85svh); display: flex; align-items: flex-end; }
-  .close__copy { position: relative; max-width: 40rem; }
+  /* 2026-11-30, operator (with a picture of the About page's close): "make
+     sure heading comes in a single line, description/body text comes in 1-2
+     lines, lets use 70-75% width of the section for the text and lets keep it
+     centre aligned, accordingly lets reduce the height of these sections
+     across the website". Every page's close is this one band, so the copy is
+     centred in 72% of the width, the heading holds one line from a laptop up,
+     the lede runs the full 72% (two lines at most), and the band lost its
+     tall photo minimum and a third of its padding. */
+  .close__in { position: relative; z-index: 1; isolation: isolate; padding-block: clamp(3rem, 6vw, 5rem); }
+  .close--photo .close__in { display: flex; justify-content: center; }
+  .close__copy { position: relative; width: 100%; margin-inline: auto; text-align: center; }
+  @media (min-width: 900px) {
+    .close__copy { width: 72%; }
+    .close__h { white-space: nowrap; }
+  }
   /* 2026-11-30, operator: "in the last cta sections as well, the dark tint
      should be all over the image, do this for all pages". The scrim that sat
      only behind the copy is gone; a black tint covers the whole photograph,
@@ -65,12 +77,13 @@ const { site, s, id } = Astro.props;
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.55) 50%, rgba(0, 0, 0, 0.48) 100%);
+    /* Even across, since the copy is centred (2026-11-30). */
+    background: rgba(0, 0, 0, 0.6);
     pointer-events: none;
   }
-  .close__h { font-size: var(--text-display); max-width: 16ch; }
-  .close__lede { margin-top: 1.25rem; font-size: 1.125rem; color: #f5f5f4; max-width: 40ch; }
-  .close__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+  .close__h { font-size: var(--text-display); }
+  .close__lede { margin: 1rem auto 0; font-size: 1.125rem; color: #f5f5f4; }
+  .close__acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: var(--space-lg); }
   /* Since 2026-11-23 (operator: "the alignments also need fixing"): on a
      phone the two buttons wrapped to uneven widths; they stack full width on
      the headline's edge, as the hero's do. */
@@ -83,7 +96,7 @@ const { site, s, id } = Astro.props;
      dark close, a road along the foot of the band and a truck that pulls in
      along it when the band arrives, once. Transform only; reduced motion sees
      it parked. */
-  .close:not(.close--photo) .close__in { padding-bottom: calc(var(--section-y) + 3rem); }
+  .close:not(.close--photo) .close__in { padding-bottom: calc(clamp(3rem, 6vw, 5rem) + 3rem); }
   .close__road { position: absolute; left: 0; right: 0; bottom: clamp(1.25rem, 3vw, 2rem); height: 44px; pointer-events: none; }
   .close__lane {
     position: absolute;

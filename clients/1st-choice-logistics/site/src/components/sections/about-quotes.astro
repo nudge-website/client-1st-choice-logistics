@@ -122,9 +122,14 @@ const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b
     .aq__card::before { grid-row: auto; margin-bottom: 0.25rem; }
     .aq__q, .aq__by { grid-column: 1; }
   }
+  /* 2026-11-30, operator: "What Our Customers Say" in a single line. It sat
+     in a narrow left column, three lines deep; it now heads the section on
+     one line and the reviews run two across under it, an odd last one the
+     full width. */
   @media (min-width: 900px) {
-    .aq__grid { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.6fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
-    /* The heading's top sits level with the top of the first card's words. */
-    .aq__h { padding-top: clamp(1.5rem, 3.5vw, 2.5rem); }
+    .aq__h { white-space: nowrap; }
+    .aq__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .aq__list li { display: grid; }
+    .aq__list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
 </style>

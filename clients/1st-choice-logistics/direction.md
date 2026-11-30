@@ -151,9 +151,9 @@ home and millwork, and available to any page that lists lanes.
 |---|---|
 | pattern | image-first trust and action: hero, statement, services index, millwork split, lane board, three facts, close band |
 | nav | opaque white bar, hairline beneath, fixed; logo, two page links, phone, Get a Free Quote; a two button bar along the bottom edge on phones |
-| hero | their own sunset truck photograph full bleed, large grotesk headline bottom left on its own scrim, both actions, WBENC line, a customer quote beside the button |
-| sections | alternating stone, white and near black fields, index rows and timelines on hairlines, no three card rows |
-| close | full bleed photograph band or near black field with one line and both actions, then the near black footer |
+| hero | split since 2026-11-30: large grotesk headline, lede and both actions on the dark field left, their own photograph right with a fade along its left edge only, no tint over the picture |
+| sections | alternating stone, white and near black fields, index rows and timelines on hairlines; equal card grids where the operator asked (home services, why choose us) |
+| close | photograph band (even tint) or near black field, centred in 72% of the width, a one line heading, a lede of two lines at most and both actions, short; then the near black footer |
 | signature | the lane board, each lane a link that fills the quote form |
 
 The cross client registry was removed on 2026-10-02, so there is nothing to
@@ -181,12 +181,23 @@ industries and millwork; it stays the site's signature there.
 
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | hero | full bleed image-first | Your Freight. Our Commitment., subhead, lede, Request a Freight Quote, Explore Our Services, the motto | sprinter-grass-crop1 | photo settles, copy rises |
-| 2 | how | route of three + response target card (stone) | Why Choose 1st Choice Logistics, three reasons, Your Time Matters to Us (5 min, 15 min) | none | float-up, route draws |
-| 3 | serve | two equal image panels (white) | 3PLs & Freight Forwarders, Direct Shippers, a button each | generated: who-3pl-crossdock, who-shipper-plant | float-up, image eases on hover |
-| 4 | services | index rows + sticky image (stone) | the seven services | truck-sunset-resized | staggered float-up |
+| 1 | hero | split image-first: words on the dark field left, photograph right with a left edge fade only (2026-11-30) | Your Freight. Our Commitment., subhead, lede, Request a Freight Quote, Explore Our Services, the motto | sprinter-grass-crop1 | photo settles, copy rises |
+| 2 | how | three equal reason cards + full width response target band with symbols (stone) | Why Choose 1st Choice Logistics, three reasons, Your Time Matters to Us (5 min, 15 min) | none | float-up, symbols pop, card bar draws |
+| 3 | serve | two equal horizontal cards, one under the other, image left (white) | 3PLs & Freight Forwarders, Direct Shippers, a button each | generated: who-3pl-crossdock, who-shipper-plant | float-up, image eases on hover |
+| 4 | services | grid of equal cards, four across, the eighth the quote action; no photograph (stone) | the seven services | none (operator, 2026-11-30) | staggered float-up |
 | 5 | millwork | layered crop frame split (white) | Specialized Millwork & Project Deliveries | generated: millwork-load | float-up |
-| 6 | reviews | two quote cards (near black) | the two Google reviews, linked to the listing | none | float-up |
+| 6 | reviews | two sideways quote cards, shorter band (near black) | the two Google reviews, linked to the listing | none | float-up |
+
+Amended 2026-11-30, the operator's review round: section headings (display
+and statement) are 75% of their old size, hero headings unchanged
+(`--text-display-hero` keeps the old display size for the quote and narrow
+page heads); section headings carry no ch cap, so the column sets their
+measure. Every page's close band is centred in 72% of the width, the heading
+on one line from a laptop up, and shorter. Every image-first page head
+(home, millwork and the six service pages) is now the split form: the words on
+the dark field left, the photograph from the column's middle out to the right
+edge, untinted except a fade along its left edge; on a phone the photograph
+sits above the words.
 | 7 | trust | four fact blocks (stone) | established 2012, WBENC and its number, qualified motor carriers, coverage | none | staggered float-up |
 | 8 | close | photographic band | Request a Freight Quote | generated: flatbed-desert | float-up |
 

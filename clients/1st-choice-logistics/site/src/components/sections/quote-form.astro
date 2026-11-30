@@ -346,8 +346,16 @@ const allSets: FieldSet[] = [...sets, { id: "pieces", fields: [] }, { id: "extra
       open(intlSet, im && international !== "" && picked("im_type") === international);
       if (weight) {
         // A container's weight is asked as cargo weight in its own group.
+        // 2026-11-30, the client ("required where applicable"): for
+        // Intermodal & Drayage Total weight is hidden and disabled, so it is
+        // neither asked, required nor sent; every other service requires it.
         weight.required = !im;
-        const box = weight.closest("[data-field]");
+        weight.disabled = im;
+        const box = weight.closest<HTMLElement>("[data-field]");
+        if (box) {
+          box.hidden = im;
+          if (im) { box.classList.remove("is-invalid"); weight.removeAttribute("aria-invalid"); }
+        }
         box?.querySelector('[data-tag="req"]')?.toggleAttribute("hidden", im);
         box?.querySelector('[data-tag="opt"]')?.toggleAttribute("hidden", !im);
       }

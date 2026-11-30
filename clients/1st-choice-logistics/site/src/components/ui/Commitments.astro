@@ -5,18 +5,27 @@
  * shipments can take longer.
  *
  * Rebuilt 2026-11-30 at the operator's request ("this card can be a lot
- * better, it should match the website's aesthetic"): the off palette green is
- * gone for the site's near black figures and gold accent, the text is left
- * aligned on hairlines like the index rows and timelines, a gold bar sits
- * above the heading, each figure has its unit beside it on one baseline, and
- * an accent bar draws across a figure on hover. Sizes are the seven text
- * styles only.
+ * better, it should match the website's aesthetic"): the site's near black
+ * figures and gold accent, hairlines like the index rows, a gold bar above
+ * the heading, each figure with its unit on one baseline, an accent bar that
+ * draws across a figure on hover. Sizes are the seven text styles only.
  *
- * Shown on home, about, partners and quote (her item 6). Every word is from
- * site.yaml `commitments`; the two figures are her own targets (brief.proof).
+ * Reworked the same day (operator: "stretch out this section by width, and
+ * that way height of this section will come down ... add icon or make it
+ * easy to scan, right now it is just text"): it fills the width it is given,
+ * and once that is wide enough (a container query, so it holds on every page
+ * that prints it) the heading and the two figures sit in one row of three,
+ * with the communication line and the note in one row under them. Each
+ * figure, the line and the note lead with a symbol in a gold tile, and the
+ * body lines are the short small text beside it.
+ *
+ * Shown on home, about, partners, direct shippers and quote. Every word is
+ * from site.yaml `commitments`; the two figures are her own targets
+ * (brief.proof).
  *
  *   tone   "light" on a pale or white section, "dark" on the near black field
  */
+import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
@@ -31,6 +40,7 @@ const H = headingLevel;
 const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
 ---
 {c && (
+  <div class="cm-box">
   <div class:list={["cm", `cm--${tone}`]} role="group" aria-labelledby={hid} data-reveal>
     <div class="cm__head">
       <span class="cm__bar" aria-hidden="true"></span>
@@ -41,6 +51,7 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
         <div class="cm__fig" style={`--i: ${i}`}>
           <dt class="cm__num">
             <span class="cm__row">
+              {it.icon && <span class="cm__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
               <span class="cm__n">{it.figure}</span>
               {it.unit && <span class="cm__u">{it.unit}</span>}
             </span>
@@ -54,17 +65,27 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
       <div class="cm__foot">
         {c.line && (
           <div class="cm__line">
-            <p class="cm__lt">{fact(site, c.line.title)}</p>
-            <p class="cm__lb">{fact(site, c.line.body)}</p>
+            {c.line.icon && <span class="cm__ic" aria-hidden="true"><Icon name={c.line.icon} /></span>}
+            <div class="cm__lw">
+              <p class="cm__lt">{fact(site, c.line.title)}</p>
+              <p class="cm__lb">{fact(site, c.line.body)}</p>
+            </div>
           </div>
         )}
-        {c.note && <p class="cm__note">{fact(site, c.note)}</p>}
+        {c.note && (
+          <p class="cm__note">
+            <Icon name="ph:info" aria-hidden="true" class="cm__ni" />
+            <span>{fact(site, c.note)}</span>
+          </p>
+        )}
       </div>
     )}
+  </div>
   </div>
 )}
 
 <style>
+  .cm-box { container-type: inline-size; width: 100%; }
   .cm {
     --cm-ink: var(--color-foreground);
     --cm-accent: var(--color-accent);
@@ -89,15 +110,11 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
   }
   .cm__head {
     display: grid;
+    align-content: center;
     gap: 1rem;
-    padding: clamp(1.75rem, 3.5vw, 2.75rem) clamp(1.25rem, 3.5vw, 2.75rem) clamp(1.25rem, 2.5vw, 1.75rem);
+    padding: 1.5rem clamp(1.25rem, 3vw, 2.25rem);
   }
-  .cm__bar {
-    display: block;
-    width: 3rem;
-    height: 3px;
-    background: var(--cm-accent);
-  }
+  .cm__bar { display: block; width: 3rem; height: 3px; background: var(--cm-accent); }
   .cm__h {
     margin: 0;
     font-family: var(--font-display);
@@ -107,20 +124,15 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
     line-height: 1.1;
     color: var(--cm-ink);
   }
-  .cm__figs {
-    margin: 0;
-    display: grid;
-    border-top: 1px solid var(--cm-rule);
-  }
+  .cm__figs { margin: 0; display: grid; border-top: 1px solid var(--cm-rule); }
   .cm__fig {
     position: relative;
     display: grid;
-    gap: 0.75rem;
+    gap: 0.5rem;
     align-content: start;
-    padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 2.75rem);
+    padding: 1.5rem clamp(1.25rem, 3vw, 2.25rem);
   }
   .cm__fig + .cm__fig { border-top: 1px solid var(--cm-rule); }
-  /* An accent bar along the top of each figure, drawing across on hover. */
   .cm__fig::before {
     content: "";
     position: absolute;
@@ -134,18 +146,32 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
     transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
   }
   .cm__fig:hover::before { transform: scaleX(1); }
-  .cm__num { display: grid; gap: 0.75rem; margin: 0; }
-  .cm__row { display: flex; align-items: baseline; gap: 0.4rem; }
+  .cm__num { display: grid; gap: 0.5rem; margin: 0; }
+  .cm__row { display: flex; align-items: center; gap: 0.5rem; }
+  .cm__ic {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-right: 0.375rem;
+    border-radius: var(--radius-lg);
+    background: color-mix(in srgb, var(--cm-accent) 14%, transparent);
+    color: var(--cm-accent);
+  }
+  .cm__ic svg { width: 60%; height: 60%; }
   .cm__n {
     font-family: var(--font-display);
-    font-size: var(--text-hero);
+    font-size: var(--text-display);
     font-weight: 650;
     letter-spacing: -0.045em;
-    line-height: 0.9;
+    line-height: 1;
     color: var(--cm-ink);
     font-variant-numeric: tabular-nums;
   }
   .cm__u {
+    align-self: flex-end;
+    padding-bottom: 0.2em;
     font-family: var(--font-display);
     font-size: var(--text-title);
     font-weight: 600;
@@ -160,22 +186,17 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
     line-height: 1.2;
     color: var(--cm-ink);
   }
-  .cm__b {
-    margin: 0;
-    max-width: 40ch;
-    font-size: var(--text-small);
-    line-height: 1.55;
-    color: var(--cm-soft);
-  }
+  .cm__b { margin: 0; max-width: 44ch; font-size: var(--text-small); line-height: 1.5; color: var(--cm-soft); }
   .cm__foot {
     display: grid;
     gap: 1rem;
-    padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 2.75rem);
+    padding: 1.25rem clamp(1.25rem, 3vw, 2.25rem);
     border-top: 1px solid var(--cm-rule);
     background: var(--color-background);
   }
   .cm--dark .cm__foot { background: rgba(255, 255, 255, 0.03); }
-  .cm__line { display: grid; gap: 0.5rem; }
+  .cm__line { display: flex; align-items: flex-start; gap: 0.5rem; }
+  .cm__lw { display: grid; gap: 0.25rem; }
   .cm__lt {
     margin: 0;
     font-family: var(--font-display);
@@ -185,30 +206,32 @@ const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
     line-height: 1.25;
     color: var(--cm-ink);
   }
-  .cm__lb {
-    margin: 0;
-    max-width: 56ch;
-    font-size: var(--text-small);
-    line-height: 1.55;
-    color: var(--cm-soft);
-  }
+  .cm__lb { margin: 0; max-width: 60ch; font-size: var(--text-small); line-height: 1.5; color: var(--cm-soft); }
   .cm__note {
     margin: 0;
-    max-width: 40ch;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    max-width: 44ch;
     font-size: var(--text-small);
     line-height: 1.5;
     color: var(--cm-soft);
-    padding-left: 0.875rem;
-    border-left: 2px solid var(--cm-accent);
   }
-  @media (min-width: 640px) {
+  .cm__note :global(.cm__ni) { flex: none; width: 1.125rem; height: 1.125rem; margin-top: 0.15em; color: var(--cm-accent); }
+
+  @container (min-width: 36rem) {
     .cm__figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .cm__fig + .cm__fig { border-top: 0; border-left: 1px solid var(--cm-rule); }
   }
-  @media (min-width: 900px) {
+  /* Wide: heading, figure, figure in one row; line and note in one row. */
+  @container (min-width: 56rem) {
+    .cm { grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr); }
+    .cm__head { border-right: 1px solid var(--cm-rule); }
+    .cm__figs { border-top: 0; }
     .cm__foot {
+      grid-column: 1 / -1;
       grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-      align-items: end;
+      align-items: center;
       column-gap: clamp(2rem, 4vw, 3.5rem);
     }
   }

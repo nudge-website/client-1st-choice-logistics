@@ -121,8 +121,9 @@ sections:
         error: "Please describe the freight."
       - label: weight
         title: "Total weight"
-        body: "In pounds, approximate is fine. For intermodal or drayage, give the
-          cargo weight in the container details instead."
+        # 2026-11-30: hidden for Intermodal & Drayage, which asks cargo weight
+        # in its own details, so the line no longer explains that.
+        body: "In pounds, approximate is fine."
         error: "Please enter the total weight in pounds."
       # Intermodal and drayage, shown only for that service
       - label: im_type

@@ -145,8 +145,8 @@ const site = defineCollection({
     commitments: z
       .object({
         headline: z.string(),
-        items: z.array(z.object({ figure: z.string(), unit: z.string().optional(), title: z.string(), body: z.string() })).default([]),
-        line: z.object({ title: z.string(), body: z.string() }).optional(),
+        items: z.array(z.object({ figure: z.string(), unit: z.string().optional(), title: z.string(), body: z.string(), icon: z.string().optional() })).default([]),
+        line: z.object({ title: z.string(), body: z.string(), icon: z.string().optional() }).optional(),
         note: z.string().optional(),
       })
       .optional(),

@@ -29,7 +29,7 @@ const { site, s } = Astro.props;
         <li class="sv__card" data-reveal style={`--i: ${i}`}>
           {it.image && (
             <div class="sv__media" data-placeholder={it.image.placeholder ? "true" : undefined} data-generated={it.image.generated}>
-              <Image src={it.image.src} alt={it.image.alt} widths={[480, 800, 1200]} sizes="(min-width: 800px) 46vw, 100vw" class="sv__img" />
+              <Image src={it.image.src} alt={it.image.alt} widths={[480, 800, 1200]} sizes="(min-width: 800px) 40vw, 100vw" class="sv__img" />
             </div>
           )}
           <div class="sv__body">
@@ -113,8 +113,16 @@ const { site, s } = Astro.props;
   @media (max-width: 479px) {
     .sv__btn { justify-self: stretch; justify-content: center; white-space: normal; text-align: center; padding-block: 0.625rem; }
   }
+  /* 2026-11-30, operator: "change layout of the content within the card to
+     be a horizontal layout and not vertical, both cards will be like one row
+     below the other". From 800px each card is one row, the picture on the
+     left (two fifths) and the words and button on the right, the second card
+     under the first at the same image width. A phone keeps the picture above. */
   @media (min-width: 800px) {
-    .sv__pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sv__pair { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+    .sv__card { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: auto; }
+    .sv__media { aspect-ratio: auto; height: 100%; min-height: 16rem; }
+    .sv__body { grid-template-rows: auto auto auto auto; align-content: center; }
   }
   @media (prefers-reduced-motion: reduce) {
     .sv__card, .sv__img { transition: none; }

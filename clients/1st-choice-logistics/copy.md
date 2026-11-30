@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "0cc537374420"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "e558bd2e9142"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -66,8 +66,7 @@ item: LTL & Partials :: Smaller and partial shipments, with the paperwork and ap
 item: Intermodal & Drayage :: Domestic intermodal and international container drayage through major U.S. ports and rail ramps.
 item: Trade Shows & Events :: Exhibits and displays to the venue on schedule, and home again after the show.
 item: Project & Job-Site Deliveries :: High-value, custom-built products delivered around construction and installation schedules.
-image: truck-sunset-resized.jpg
-alt: A tractor trailer at rest in low evening light, its headlamps on.
+cta: Request a Freight Quote
 
 ### Section 5: millwork (split)
 headline: Specialized Millwork & Project Deliveries
@@ -843,7 +842,7 @@ item: Destination :: Delivery city, state and ZIP code :: destination
 item: Pickup date :: The first day it can be picked up :: pickup
 item: Required delivery date :: If it has to arrive by a certain day :: delivery
 item: Commodity description :: What the freight is and how it is packed :: commodity
-item: Total weight :: In pounds, approximate is fine. For intermodal or drayage, give the cargo weight in the container details instead. :: weight
+item: Total weight :: In pounds, approximate is fine. :: weight
 item: Domestic intermodal or international drayage :: Which of the two this shipment is :: im_type
 item: Container size :: The container this cargo moves in :: container
 item: Cargo weight :: In pounds, approximate is fine :: cargo_weight

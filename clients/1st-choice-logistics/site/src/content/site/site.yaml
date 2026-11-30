@@ -40,9 +40,18 @@ nav:
     # 2026-11-30, operator: the menu is the two audiences and one link to the
     # whole Who We Serve page; the five industry anchors came off the menu
     # (they stay in the footer's Industries served column and on the page).
+    # 2026-11-30, operator, later the same day (the client's pending item): the
+    # five industries are back in the menu, between the two audiences and the
+    # whole page, with the footer's links to their blocks on /industries/.
+    # When an industry gets a page of its own, only its href changes here.
     children:
       - { href: "/partners/", label: "3PLs & Freight Forwarders", key: partners }
       - { href: "/direct-shippers/", label: "Direct Shippers", key: direct-shippers }
+      - { href: "/industries/#millwork", label: "Millwork & Architectural Products" }
+      - { href: "/industries/#manufacturing", label: "Manufacturing & Fabrication" }
+      - { href: "/industries/#construction", label: "Construction & Contractors" }
+      - { href: "/industries/#retail", label: "Retail & Distribution" }
+      - { href: "/industries/#trade-shows", label: "Trade Shows & Exhibits" }
       - { href: "/industries/", label: "All Industries We Serve" }
   - { href: "/about/", label: "About Us", key: about }
   - { href: "/documents/", label: "Resources", key: documents }
@@ -50,9 +59,10 @@ nav:
 commitments:
   headline: "Your Time Matters to Us"
   items:
-    - { figure: "5", unit: "min", title: "Email acknowledgment", body: "Our goal is to acknowledge customer emails within five minutes during staffed operating hours." }
-    - { figure: "15", unit: "min", title: "Pricing & availability", body: "For live shipment requests, our goal is to provide pricing and availability within 15 minutes during staffed quoting hours." }
+    - { figure: "5", unit: "min", icon: "ph:envelope-simple", title: "Email acknowledgment", body: "Our goal is to acknowledge customer emails within five minutes during staffed operating hours." }
+    - { figure: "15", unit: "min", icon: "ph:clock-countdown", title: "Pricing & availability", body: "For live shipment requests, our goal is to provide pricing and availability within 15 minutes during staffed quoting hours." }
   line:
+    icon: "ph:chat-circle-dots"
     title: "Proactive communication, from quote to delivery."
     body: "We keep our customers informed throughout the transportation process so they don't have to constantly follow up for updates."
   note: "During staffed hours. Complex or specialized shipments may require additional time."
