@@ -98,7 +98,7 @@ const { site, s } = Astro.props;
        2026-11-30), under the fade into the panel at its foot. */
     background:
       linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%),
-      rgba(0, 0, 0, 0.23); /* 0.18 + 30%, operator 2026-11-30 */
+      rgba(0, 0, 0, 0.3); /* 0.18 + 30%, then 0.23 + 30% (operator 2026-11-30) */
     pointer-events: none;
   }
   .hero__in {
@@ -241,6 +241,20 @@ const { site, s } = Astro.props;
       width: 100%;
       padding-block: var(--space-xl);
     }
+    /* 2026-11-30, operator: "reduce padding above and below the image by 20%
+       in the first fold hero, move the vehicle to the left by 10%, make the
+       black overlay stronger by 30% more". The hero is 20% shorter (it was
+       the whole first screen and the copy sat centred in it, so the space
+       above and below came from that height) and its padding 20% less; the
+       photograph is pulled 10% of the hero's width to the left (still 120%
+       wide, now overhanging 10% on each side); the tint is 30% deeper, 0.23
+       to 0.3, same shape and reach. */
+    .hero { min-height: calc((100dvh - var(--rail-h)) * 0.8); max-height: 48rem; }
+    .hero__in { padding-block: calc(var(--space-xl) * 0.8); }
+    .hero__img { margin-left: -10%; }
+    .hero__media::after {
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.3) 20%, rgba(0, 0, 0, 0) 55%);
+    }
     .hero__copy { position: relative; max-width: calc(52% - 2.5rem); }
     .hero__h { max-width: none; }
   }
@@ -264,7 +278,9 @@ const { site, s } = Astro.props;
      has settled, and the two buttons stack to the full width so their edges
      line up with the headline's. */
   @media (max-width: 899px) {
-    .hero__in { gap: var(--space-lg); padding-block: var(--space-lg) var(--space-xl); }
+    /* Padding 20% less and the van 10% further left (operator 2026-11-30). */
+    .hero__in { gap: var(--space-lg); padding-block: calc(var(--space-lg) * 0.8) calc(var(--space-xl) * 0.8); }
+    .hero__img { object-position: 90% 60%; }
     .hero__acts { margin-top: var(--space-md); }
   }
   @media (max-width: 559px) {
