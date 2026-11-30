@@ -58,9 +58,16 @@ const { site, s } = Astro.props;
 </section>
 
 <style>
+  /* 2026-11-30, operator: "reduce the black tint by 40% more, still v dark",
+     their reference a hero whose dark field reads deep rather than black.
+     The hero's own field is the primary lifted 40% in lightness (#1c1917,
+     about 10%, to #272320, about 14%), and the tint over the photograph is
+     40% lighter at every stop (0.33 to 0.2 at its deepest), same shape and
+     reach. Scoped to the hero; the palette token is unchanged. */
   .hero {
+    --hero-field: #272320;
     position: relative;
-    background: var(--color-primary);
+    background: var(--hero-field);
     color: #fff;
     overflow: hidden;
   }
@@ -87,7 +94,7 @@ const { site, s } = Astro.props;
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, rgba(28, 25, 23, 0) 65%, var(--color-primary) 100%);
+    background: linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%);
     pointer-events: none;
   }
   .hero__in {
@@ -187,12 +194,12 @@ const { site, s } = Astro.props;
        lighter (0.47 to 0.33 at its deepest), same shape and reach. */
     .hero__media::after {
       background: linear-gradient(90deg,
-        rgba(28, 25, 23, 0.33) 0%,
-        rgba(28, 25, 23, 0.25) 10%,
-        rgba(28, 25, 23, 0.17) 20%,
-        rgba(28, 25, 23, 0.09) 30%,
-        rgba(28, 25, 23, 0.035) 40%,
-        rgba(28, 25, 23, 0) 52%);
+        rgba(39, 35, 32, 0.2) 0%,
+        rgba(39, 35, 32, 0.15) 10%,
+        rgba(39, 35, 32, 0.1) 20%,
+        rgba(39, 35, 32, 0.054) 30%,
+        rgba(39, 35, 32, 0.021) 40%,
+        rgba(39, 35, 32, 0) 52%);
     }
     .hero__img { object-position: 62% 55%; }
     .hero__in {

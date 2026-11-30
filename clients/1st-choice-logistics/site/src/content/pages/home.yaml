@@ -15,9 +15,9 @@ sections:
     kind: image-first
     headline: "Your Freight. Our Commitment."
     subhead: "Reliable transportation solutions backed by real people who care."
-    lede: "From expedited loads to specialized project deliveries, we give
-      forwarders, 3PLs and direct shippers dependable capacity and personal
-      service."
+    lede: "From expedited shipments to specialized project deliveries, we
+      provide freight forwarders, 3PLs, and direct shippers with dependable
+      capacity, proactive communication, and personalized service."
     note: "Freight is the service. Peace of mind is the product."
     cta: quote
     link: { href: "/services/", label: "Explore Our Services" }
