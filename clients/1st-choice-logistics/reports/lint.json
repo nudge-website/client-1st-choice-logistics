@@ -2,11 +2,20 @@
   "target": "1st-choice-logistics",
   "summary": {
     "errors": 0,
-    "warnings": 6,
+    "warnings": 7,
     "info": 0
   },
   "strict": false,
   "findings": [
+    {
+      "id": "subtext-length",
+      "severity": "warn",
+      "file": "copy.md",
+      "line": 39,
+      "message": "hero subtext over 20 words",
+      "source": "taste \u00a714",
+      "excerpt": "subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactiv"
+    },
     {
       "id": "headline-length",
       "severity": "warn",

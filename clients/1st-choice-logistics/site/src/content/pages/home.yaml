@@ -15,15 +15,18 @@ sections:
     kind: image-first
     headline: "Your Freight. Our Commitment."
     subhead: "Reliable transportation solutions backed by real people who care."
-    lede: "From expedited shipments to specialized project deliveries, we
-      provide freight forwarders, 3PLs, and direct shippers with dependable
-      capacity, proactive communication, and personalized service."
+    lede: "From expedited shipments to specialized project deliveries, we provide
+      freight forwarders, 3PLs, and direct shippers with dependable capacity,
+      proactive communication, and personalized service."
     note: "Freight is the service. Peace of mind is the product."
     cta: quote
     link: { href: "/services/", label: "Explore Our Services" }
     image:
-      src: ../../assets/sprinter-grass-crop1.jpg
-      alt: "A white Sprinter cargo van on an open highway on a clear day."
+      src: ../../assets/sprinter-hero-wide.jpg
+      alt: "A white Sprinter cargo van on the right of an open highway, with the road
+        and grassland stretching away to the left under a clear sky."
+      placeholder: true
+      generated: gemini
 
   - id: how
     kind: statement
@@ -65,7 +68,8 @@ sections:
         link: { href: "/partners/", label: "Solutions for 3PLs & Freight Forwarders" }
         image:
           src: ../../assets/who-3pl-crossdock.jpg
-          alt: "Shrink wrapped pallets staged on a cross dock floor beside trailers backed into the dock doors."
+          alt: "Shrink wrapped pallets staged on a cross dock floor beside trailers backed
+            into the dock doors."
           placeholder: true
           generated: gemini
       - title: "Direct Shippers"
@@ -77,7 +81,8 @@ sections:
         link: { href: "/direct-shippers/", label: "Solutions for Direct Shippers" }
         image:
           src: ../../assets/who-shipper-plant.jpg
-          alt: "Blanket wrapped and crated pieces on pallets at a workshop door, a box truck with its liftgate lowered outside."
+          alt: "Blanket wrapped and crated pieces on pallets at a workshop door, a box
+            truck with its liftgate lowered outside."
           placeholder: true
           generated: gemini
 
@@ -184,8 +189,8 @@ sections:
       - {
           title: "North American coverage",
           icon: "ph:globe-hemisphere-west",
-          body: "Transportation throughout the United States, Canada and Mexico, subject to
-            lane and equipment availability."
+          body: "Transportation throughout the United States, Canada and Mexico, subject
+            to lane and equipment availability."
         }
 
   - id: close

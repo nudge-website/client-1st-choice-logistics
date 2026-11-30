@@ -5800,6 +5800,76 @@
         "sha256": "ee8b66f50b8914327abdb38c39e2f2248fa75b8fb976367e0b9b71eee8b64073",
         "made": "2026-11-30"
       }
+    },
+    {
+      "id": "sprinter-hero-wide",
+      "file": "assets/generated/sprinter-hero-wide.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Outpaint the attached photograph to a wide 21:9 frame. Keep the attached photograph exactly as it is, unchanged, placed on the right side of the new frame, so the white cargo van sits in the right third. Extend the scene to the left only: more of the same open highway with its white edge line and lane markings continuing, the same green and golden grassy roadside with a few small trees, and the same clear blue evening sky, same light, colour and perspective. The left half is empty road, grass and sky with no vehicles, no people, no signs. Seamless, no visible join.",
+      "sha256": "dfc84a6ac0d600a78d7ebea31da257279fa9b7ac93d5b63717efbdeb8b9ff20a",
+      "bytes": 715836,
+      "format": "jpg",
+      "w": 1584,
+      "h": 672,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "white cargo van",
+          "confidence": 0.98
+        },
+        {
+          "tag": "expedited",
+          "confidence": 0.95
+        },
+        {
+          "tag": "highway",
+          "confidence": 0.9
+        },
+        {
+          "tag": "delivery",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hot shot",
+          "confidence": 0.85
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A plain white cargo van drives along an open asphalt highway bordered by grassy fields under clear skies.",
+      "alt_hint": "White cargo van driving on an open rural highway during daytime.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T13:19:11.676Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 21:9",
+      "web": {
+        "file": "assets/web/sprinter-hero-wide.jpg",
+        "bytes": 330563,
+        "w": 1584,
+        "h": 672,
+        "format": "jpg",
+        "ssim": 0.9926,
+        "sha256": "36a5fecf67cff3c536361fde2f68394948748ecc3c8c46fd6de222abebe0d34b",
+        "made": "2026-11-30"
+      }
     }
   ]
 }

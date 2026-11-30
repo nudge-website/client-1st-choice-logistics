@@ -30,7 +30,7 @@ const { site, s } = Astro.props;
       <Image
         src={s.image.src}
         alt={s.image.alt}
-        widths={[640, 1024, 1440, 2134]}
+        widths={[640, 1024, 1584]}
         sizes="100vw"
         loading="eager"
         fetchpriority="high"
@@ -75,7 +75,7 @@ const { site, s } = Astro.props;
   /* 2026-11-26, operator: the hero is their Sprinter van photograph, the van
      right of centre, so the crop holds it in frame and the copy sits on the
      road and sky to its left. */
-  .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 60%; display: block; }
+  .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 80% 60%; display: block; }
   /* 2026-11-30, operator: "i want this whole hero image to have a black
      tint, not just behind the text". The scrim that sat only behind the copy
      block is gone; a black tint now covers the whole photograph, a little
@@ -217,7 +217,16 @@ const { site, s } = Astro.props;
       background: linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.18) 20%, rgba(0, 0, 0, 0) 55%);
     }
     .hero__copy { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 18px rgba(0, 0, 0, 0.35); }
-    .hero__img { object-position: 62% 55%; }
+    /* 2026-11-30, operator, after that again: "the image and text are
+       getting overlayed again, regenerate the image in a way that you extend
+       the image on the left, that way van/vehicle is on the right and on the
+       left we still have the image present, on top we have the 15-20%
+       overlay". The hero is now their van photograph extended to 21:9 with
+       Gemini (more road, grass and sky added on the left, the original
+       unchanged on the right), anchored to its right edge so the van stays in
+       the right third at every desktop width and the words sit on open road
+       and sky. The 18% tint over the left is unchanged. */
+    .hero__img { object-position: 100% 55%; }
     .hero__in {
       width: 100%;
       padding-block: var(--space-xl);

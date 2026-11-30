@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "a338fd499353"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "d3774d0aabf7"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -36,9 +36,9 @@ meta_description: Woman-owned freight brokerage in Henderson, Nevada: expedited,
 
 ### Section 1: hero (image-first)
 headline: Your Freight. Our Commitment.
-subtext: From expedited loads to specialized project deliveries, we give forwarders, 3PLs and direct shippers dependable capacity and personal service.
-image: sprinter-grass-crop1.jpg
-alt: A white Sprinter cargo van on an open highway on a clear day.
+subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactive communication, and personalized service.
+image: sprinter-hero-wide.jpg (placeholder)
+alt: A white Sprinter cargo van on the right of an open highway, with the road and grassland stretching away to the left under a clear sky.
 cta: Request a Freight Quote
 link: Explore Our Services -> /services/
 note: Freight is the service. Peace of mind is the product.

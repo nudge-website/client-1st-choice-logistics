@@ -1,7 +1,9 @@
 # Lint: 1st-choice-logistics
 
-**0 errors, 6 warnings, 0 info**
+**0 errors, 7 warnings, 0 info**
 
+- **WARN** `subtext-length` copy.md:39: hero subtext over 20 words  _(taste §14)_
+  `subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactiv`
 - **WARN** `headline-length` copy.md:546: headline is 25 words; 6-12 carries best  _(ogilvy)_
   `headline: From cost-effective domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor`
 - **WARN** `media-weight` site/src/assets/blog/how-to-prevent-cargo-damage-1.jpg: image is 794KB, over 500KB: run node scripts/media.mjs site <slug> (in place, same names), or ship the catalogue's web copy  _(media budget (scripts/media.mjs))_
