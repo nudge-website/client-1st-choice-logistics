@@ -2,7 +2,7 @@
 /**
  * The close, shared by every page that ends on the action: a full bleed band
  * (a photograph where the section carries one, otherwise the dark field), the
- * line, Get a Free Quote and the phone. The copy sits on its own scrim.
+ * line, Get a Free Quote and the phone. A black tint covers the whole photograph.
  */
 import { Image } from "astro:assets";
 import Action from "./Action.astro";
@@ -57,12 +57,15 @@ const { site, s, id } = Astro.props;
   .close__in { position: relative; z-index: 1; isolation: isolate; padding-block: var(--section-y); }
   .close--photo .close__in { min-height: min(46rem, 85svh); display: flex; align-items: flex-end; }
   .close__copy { position: relative; max-width: 40rem; }
-  .close--photo .close__copy::before {
+  /* 2026-11-30, operator: "in the last cta sections as well, the dark tint
+     should be all over the image, do this for all pages". The scrim that sat
+     only behind the copy is gone; a black tint covers the whole photograph,
+     as on the home hero, a little deeper on the left where the words sit. */
+  .close__media::after {
     content: "";
     position: absolute;
-    inset: -3rem -4rem -3rem -4rem;
-    z-index: -1;
-    background: radial-gradient(ellipse at 40% 55%, rgba(12, 10, 9, 0.8) 0%, rgba(12, 10, 9, 0.6) 50%, rgba(12, 10, 9, 0) 78%);
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.55) 50%, rgba(0, 0, 0, 0.48) 100%);
     pointer-events: none;
   }
   .close__h { font-size: var(--text-display); max-width: 16ch; }
