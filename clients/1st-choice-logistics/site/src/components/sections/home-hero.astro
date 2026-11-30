@@ -98,7 +98,7 @@ const { site, s } = Astro.props;
        2026-11-30), under the fade into the panel at its foot. */
     background:
       linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%),
-      rgba(0, 0, 0, 0.18);
+      rgba(0, 0, 0, 0.23); /* 0.18 + 30%, operator 2026-11-30 */
     pointer-events: none;
   }
   .hero__in {
@@ -227,6 +227,16 @@ const { site, s } = Astro.props;
        the right third at every desktop width and the words sit on open road
        and sky. The 18% tint over the left is unchanged. */
     .hero__img { object-position: 100% 55%; }
+    /* 2026-11-30, operator: "move the vehicle towards right side by 20%
+       more, inc the overlay black opacity by 30% more". The photograph is
+       laid 20% wider than the hero, still anchored to its right edge, and
+       the extra runs off the right side, so the van sits 20% of the hero's
+       width further right (the tip of its front bumper meets the screen
+       edge at 1440 and wider). The tint is 30% deeper: 0.18 to 0.23. */
+    .hero__img { width: 120%; max-width: none; }
+    .hero__media::after {
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.23) 0%, rgba(0, 0, 0, 0.23) 20%, rgba(0, 0, 0, 0) 55%);
+    }
     .hero__in {
       width: 100%;
       padding-block: var(--space-xl);
