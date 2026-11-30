@@ -49,6 +49,7 @@ const { site, s } = Astro.props;
       {s.items.length % 4 !== 0 && (
         <li class="svc__cell svc__cell--act" data-reveal style={`--i: ${s.items.length % 4}`}>
           <div class="svc__card svc__card--act">
+            {s.label && <h3 class="svc__act-h">{fact(site, s.label)}</h3>}
             <Action site={site} name={s.cta ?? "quote"} />
           </div>
         </li>
@@ -131,6 +132,18 @@ const { site, s } = Astro.props;
     background: var(--color-primary);
     border-color: var(--color-primary);
     min-height: 8rem;
+  }
+  /* A heading over the quote button, so the dark cell reads as a closing
+     card rather than a lone button (operator, 2026-11-30). */
+  .svc__card--act { gap: 1.25rem; text-align: center; }
+  .svc__act-h {
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: #fff;
+    max-width: 14ch;
   }
 
   @media (min-width: 600px) {

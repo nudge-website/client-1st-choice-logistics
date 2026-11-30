@@ -98,7 +98,7 @@ const { site, s } = Astro.props;
        2026-11-30), under the fade into the panel at its foot. */
     background:
       linear-gradient(to bottom, rgba(39, 35, 32, 0) 65%, var(--hero-field) 100%),
-      rgba(0, 0, 0, 0.3); /* 0.18 + 30%, then 0.23 + 30% (operator 2026-11-30) */
+      rgba(0, 0, 0, 0.39); /* 0.18 + 30%, then 0.23 + 30%, then 0.3 + 30% (operator 2026-11-30) */
     pointer-events: none;
   }
   .hero__in {
@@ -255,6 +255,14 @@ const { site, s } = Astro.props;
     .hero__media::after {
       background: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.3) 20%, rgba(0, 0, 0, 0) 55%);
     }
+    /* 2026-11-30, operator: "inc the above and below padding for the home
+       page hero by 105 more" (read as 10%, the % key missed), "inc black
+       overlay stronger by 30% more". Padding 0.8 to 0.88 of --space-xl; the
+       tint 0.3 to 0.39, same shape and reach. */
+    .hero__in { padding-block: calc(var(--space-xl) * 0.88); }
+    .hero__media::after {
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.39) 0%, rgba(0, 0, 0, 0.39) 20%, rgba(0, 0, 0, 0) 55%);
+    }
     .hero__copy { position: relative; max-width: calc(52% - 2.5rem); }
     .hero__h { max-width: none; }
   }
@@ -279,7 +287,7 @@ const { site, s } = Astro.props;
      line up with the headline's. */
   @media (max-width: 899px) {
     /* Padding 20% less and the van 10% further left (operator 2026-11-30). */
-    .hero__in { gap: var(--space-lg); padding-block: calc(var(--space-lg) * 0.8) calc(var(--space-xl) * 0.8); }
+    .hero__in { gap: var(--space-lg); padding-block: calc(var(--space-lg) * 0.88) calc(var(--space-xl) * 0.88); } /* 10% more (operator 2026-11-30) */
     .hero__img { object-position: 90% 60%; }
     .hero__acts { margin-top: var(--space-md); }
   }

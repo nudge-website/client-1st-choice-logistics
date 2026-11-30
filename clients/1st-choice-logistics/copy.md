@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "d3774d0aabf7"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "1d7d4bc7c14d"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -59,6 +59,7 @@ item: Direct Shippers :: Customized freight solutions for manufacturers, distrib
 ### Section 4: services (index)
 headline: Our Transportation Services
 lede: The right equipment and the right carrier for each shipment, coordinated across the United States, Canada and Mexico.
+label: Ready to move your freight?
 item: Expedited & Hot Shot :: Time-sensitive freight by Sprinter van, straight truck or hot shot, with updates as it moves.
 item: Full Truckload :: Dry van capacity on 48 or 53 foot trailers, matched to your schedule.
 item: Flatbed & Heavy Haul :: Flatbed, step deck, Conestoga and oversize freight, planned around permits and site access.

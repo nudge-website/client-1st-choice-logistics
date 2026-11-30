@@ -63,6 +63,8 @@ const { site, s } = Astro.props;
 
 <style>
   .how { padding-block: var(--section-y); background: var(--color-background); }
+  /* Padding above 25% less (operator, 2026-11-30). */
+  .how { padding-top: calc(var(--section-y) * 0.75); }
   .how__head { display: grid; gap: 1rem; }
   .how__hw { display: grid; gap: 1rem; }
   .how__bar { display: block; width: 3rem; height: 3px; background: var(--color-accent); }
