@@ -126,12 +126,16 @@ sections:
   - id: commit
     kind: commitments
 
-  # Item 8. `image` is the founder's portrait once she sends it: add
-  #   image: { src: ../../assets/<file>, alt: "Destiny Jimenez, Founder of 1st Choice Logistics." }
-  # and the letter gains a portrait column. Without it the letter stands alone.
+  # Item 8. The founder's headshot (2026-11-30, the operator: "take the
+  # headshot image from the brand bible, that is the founder's photo"),
+  # catalogue id how-to-pick-a-freight-broker-1, harvested from their site.
+  # With `image` the letter gains a portrait column beside it.
   - id: founder
     kind: letter
     eyebrow: "A Message From Our Founder"
+    image:
+      src: ../../assets/founder-headshot.jpg
+      alt: "{facts.owner}, {facts.owner_title} of {site.name}, smiling in front of a colourful mural."
     body:
       - "I founded 1st Choice Logistics in {facts.established} with a simple
         belief: transportation should be built on relationships, trust, and

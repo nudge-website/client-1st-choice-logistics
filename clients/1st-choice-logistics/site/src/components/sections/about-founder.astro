@@ -25,7 +25,7 @@ const [first, ...rest] = s.body;
   <div class="wrap af__grid">
     {s.image && (
       <figure class="af__portrait" data-reveal>
-        <Image src={s.image.src} alt={fact(site, s.image.alt)} widths={[400, 640, 900]} sizes="(min-width: 900px) 30vw, 80vw" loading="lazy" class="af__img" />
+        <Image src={s.image.src} alt={fact(site, s.image.alt)} widths={[360, 520]} sizes="(min-width: 900px) 30vw, 80vw" loading="lazy" class="af__img" />
       </figure>
     )}
     <div class="af__letter">
@@ -95,7 +95,9 @@ const [first, ...rest] = s.body;
   .af__name { font-family: var(--font-display); font-size: var(--text-title); font-weight: 600; letter-spacing: -0.015em; color: var(--color-primary); }
   .af__role { font-size: var(--text-small); color: var(--color-muted-foreground); }
   .af__portrait { margin: 0; overflow: hidden; border-radius: var(--radius-lg); max-width: 26rem; }
-  .af__img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+  /* The headshot they have is 520x347, landscape: a square crop keeps her at
+     close to its own resolution, where 4:5 would have enlarged it 1.6 times. */
+  .af__img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; }
   @media (min-width: 900px) {
     .af--portrait .af__grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
     .af__portrait { position: sticky; top: 7rem; max-width: none; }
