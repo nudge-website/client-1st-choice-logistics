@@ -187,6 +187,26 @@
         "modifications: On the About page, the two paragraphs starting \"Founded in 2012\" and \"We",
         "modifications: Every page's last call-to-action band now has a black tint over the whol"
       ]
+    },
+    {
+      "at": "2026-11-30T13:33:17Z",
+      "deployment": "dpl_4NPZmjg4BoAjs2H9b6PeuDFprksk",
+      "url": "https://1st-choice-logistics-4bratoo36-kushalriqs-projects.vercel.app",
+      "commit": "5f6698f29700d319c315ebfa536b68b81e9205b1",
+      "changes": [
+        "modifications: On the Resources page, the line 'Helpful tools for planning your shipmen",
+        "modifications: The home page hero has 30% more space above and below its words, on desk",
+        "modifications: The home page hero has 20% more space above and below its words on deskt",
+        "modifications: The dark quote card in the services grid now has the heading 'Ready to m",
+        "modifications: Home hero: the space above and below is 20% smaller (on a desktop the he",
+        "modifications: On a laptop or desktop the hero's van now sits 20% of the hero's width f",
+        "modifications: The home hero now uses a wider version of the van photo, extended on the",
+        "modifications: On laptops and desktops the van photograph now fills the whole hero edge",
+        "modifications: The black tint on the home page's main photo is now an even 18%, the sam",
+        "modifications: The home page hero line is now the client's own sentence, word for word.",
+        "modifications: The dark tint on the hero photo is 30% lighter. The hero line is 30% sho",
+        "modifications: The founder portrait is on About. Five sections have 30% less padding, f"
+      ]
     }
   ]
 }
