@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "e997e86fa180"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "0ef3f877aeb2"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -726,11 +726,13 @@ meta_description: A reliable transportation partner for 3PLs and freight forward
 
 ### Section 1: head (header)
 headline: Your Customers. Our Commitment.
-body: We understand that our performance reflects directly on your reputation. That's why we provide dependable transportation solutions, fast quote turnaround, and proactive communication that allow you to serve your customers with confidence.
-body: Whether you need expedited transportation, additional capacity, specialized equipment, or a reliable backup partner, 1st Choice Logistics is here to support your team.
 cta: Request a Freight Quote
 
-### Section 2: points (cards)
+### Section 2: intro (statement)
+body: We understand that our performance reflects directly on your reputation. That's why we provide dependable transportation solutions, fast quote turnaround, and proactive communication that allow you to serve your customers with confidence.
+body: Whether you need expedited transportation, additional capacity, specialized equipment, or a reliable backup partner, 1st Choice Logistics is here to support your team.
+
+### Section 3: points (cards)
 eyebrow: Why partner with us
 headline: Support That Protects Your Reputation
 label: Tell us about the shipment and we will come back with options.
@@ -747,18 +749,18 @@ item: Consistent point of contact :: One person who knows your shipments, so you
 item: Problem-solving and accountability :: When plans change on the road, we tell you early, own the issue and work toward the solution.
 cta: Request a Freight Quote
 
-### Section 3: primary (statement)
+### Section 4: primary (statement)
 eyebrow: Primary or backup
 headline: Your Primary Transportation Partner, Not Just a Backup
 body: We are glad to be the call you make when capacity is tight. We are just as ready to be your primary transportation partner, with one point of contact who learns your lanes, your customers and the way your team likes to work.
 body: Use us for one shipment, for overflow, or for your everyday freight. The attention and the communication are the same either way.
 link: Shipping your own freight? See how we work with direct shippers -> /direct-shippers/
 
-### Section 4: commit (commitments)
+### Section 5: commit (commitments)
 link: Read our terms and conditions -> /terms/
 fine: Quotes reflect current market conditions. Equipment and pricing are subject to availability and confirmation at the time of booking.
 
-### Section 5: services (index)
+### Section 6: services (index)
 headline: Transportation Services for Your Customers
 lede: Every service we coordinate is available to 3PLs and freight forwarders, under your brand.
 item: Expedited & Hot Shot
@@ -769,7 +771,7 @@ item: Intermodal & Drayage
 item: Trade Shows & Events
 item: Project & Job-Site Deliveries
 
-### Section 6: close (band)
+### Section 7: close (band)
 headline: Let's Support Your Next Shipment
 lede: Send us the lane, the date and the freight, or call 702-946-3700 to talk with our team.
 cta: Request a Freight Quote

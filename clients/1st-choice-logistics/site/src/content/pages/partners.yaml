@@ -15,6 +15,13 @@ sections:
     kind: header
     headline: "Your Customers. Our Commitment."
     subhead: "A Reliable Transportation Partner for 3PLs & Freight Forwarders"
+    cta: quote
+
+  # 2026-11-30, operator: the header "should only have the title, subtitle,
+  # ctas"; the two paragraphs "can be added as a section below the header".
+  # Moved here unchanged, as on the about page.
+  - id: intro
+    kind: statement
     body:
       - "We understand that our performance reflects directly on your
         reputation. That's why we provide dependable transportation solutions,
@@ -23,7 +30,6 @@ sections:
       - "Whether you need expedited transportation, additional capacity,
         specialized equipment, or a reliable backup partner, 1st Choice
         Logistics is here to support your team."
-    cta: quote
 
   # Her eleven key selling points. The twelfth cell is the action, so every
   # row of cards fills.

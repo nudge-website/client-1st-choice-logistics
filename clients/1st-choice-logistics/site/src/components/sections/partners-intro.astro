@@ -1,0 +1,58 @@
+---
+/**
+ * partners.intro. 2026-11-30, operator: the header "should only have the
+ * title, subtitle, ctas"; the two paragraphs ("We understand that our
+ * performance...", "Whether you need expedited transportation...") "can be
+ * added as a section below the header". The same shape as about.intro: the
+ * first paragraph set as a statement in the display face, the second beside
+ * it in body text, on a warm tint of the accent so it parts from the stone
+ * head above and the card ground of the selling points below. No heading of
+ * its own: the first paragraph names the section.
+ */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const [first, ...rest] = s.body;
+---
+<section class="pin" aria-labelledby="pin-lead">
+  <div class="wrap pin__grid">
+    <span class="pin__rule" aria-hidden="true"></span>
+    {first && <p id="pin-lead" class="pin__lead" data-reveal>{fact(site, first)}</p>}
+    {rest.length > 0 && (
+      <div class="pin__rest" data-reveal style="--i: 1">
+        {rest.map((p) => <p class="pin__p">{fact(site, p)}</p>)}
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .pin {
+    padding-block: var(--section-y);
+    background: color-mix(in srgb, var(--color-accent) 7%, var(--color-background));
+  }
+  .pin__grid { display: grid; gap: var(--space-md); align-items: start; }
+  .pin__rule { display: block; width: 3.5rem; height: 4px; border-radius: 2px; background: var(--color-accent); }
+  .pin__lead {
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 550;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    color: var(--color-primary);
+    max-width: 36ch;
+  }
+  .pin__rest { display: grid; gap: 0.875rem; }
+  .pin__p { color: var(--color-secondary); max-width: 46ch; }
+  @media (min-width: 900px) {
+    .pin__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-lg); row-gap: var(--space-md); }
+    .pin__rule { grid-column: 1 / -1; }
+    .pin__lead { grid-column: 1 / span 7; }
+    .pin__rest { grid-column: 8 / span 5; padding-top: 0.375rem; }
+  }
+</style>

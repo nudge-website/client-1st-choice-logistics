@@ -1,7 +1,9 @@
 ---
 /**
  * partners.head. The client's recommended opening (2026-11-30, item 9): the
- * headline, the subhead line, two paragraphs and both actions. The about
+ * headline, the subhead line and both actions. 2026-11-30, operator: the
+ * header carries only title, subtitle and actions; the two paragraphs moved
+ * to partners.intro below it. The about
  * head's shape (PageHead prints one lede only): heading large and left on the
  * stone field, the subhead in the accent, the paragraphs and actions beside
  * it, then the route drawing that closes every depth page's head.
@@ -24,7 +26,6 @@ const lane = "M24 44 C 210 30 300 86 470 74 S 700 24 860 36 S 1060 78 1176 60";
       {s.subhead && <p class="pth__sub">{fact(site, s.subhead)}</p>}
     </div>
     <div class="pth__side">
-      {s.body.map((p) => <p class="pth__p">{fact(site, p)}</p>)}
       {s.cta && (
         <div class="pth__acts">
           <Action site={site} name={s.cta} size="lg" />
@@ -84,8 +85,7 @@ const lane = "M24 44 C 210 30 300 86 470 74 S 700 24 860 36 S 1060 78 1176 60";
     max-width: 30ch;
   }
   .pth__side { display: grid; gap: 0.875rem; }
-  .pth__p { color: var(--color-secondary); max-width: 46ch; }
-  .pth__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+  .pth__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .pth__route { padding-bottom: clamp(0.75rem, 2vw, 1.5rem); }
   .pth__svg { display: block; width: 100%; height: auto; min-height: 2.5rem; overflow: visible; }
   .pth__lane { fill: none; stroke: var(--color-border); stroke-width: 2; stroke-dasharray: 2 9; stroke-linecap: round; }
