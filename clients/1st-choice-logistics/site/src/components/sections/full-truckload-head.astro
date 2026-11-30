@@ -1,6 +1,14 @@
 ---
-/** full-truckload.head. Shared shape: src/components/ui/PageHead.astro. */
-import PageHead from "../ui/PageHead.astro";
+/**
+ * full-truckload.head. The millwork head's shape (operator, 2026-11-30: "make
+ * headers of all the services pages the same way"): the photograph full bleed
+ * behind the opening, a black tint over it, the headline large and left, the
+ * lede and both actions beside it, white on dark. Sized in svh, shorter than a
+ * full screen, so the whole hero lands on the first screen.
+ */
+import { Image } from "astro:assets";
+import Action from "../ui/Action.astro";
+import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -8,5 +16,61 @@ interface Props {
   s: CollectionEntry<"pages">["data"]["sections"][number];
 }
 const { site, s } = Astro.props;
+const id = "full-truckload-head";
 ---
-<PageHead site={site} s={s} id="full-truckload-head" />
+<section class="ch" aria-labelledby={`${id}-h`} data-hero>
+  {s.image && (
+    <div class="ch__media" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+      <Image src={s.image.src} alt={s.image.alt} widths={[640, 1024, 1376, 1920]} sizes="100vw" loading="eager" fetchpriority="high" class="ch__img" />
+    </div>
+  )}
+  <div class="ch__tint" aria-hidden="true"></div>
+  <div class="wrap ch__top">
+    <h1 id={`${id}-h`} class="ch__h">{fact(site, s.headline)}</h1>
+    <div class="ch__side">
+      {s.lede && <p class="ch__lede">{fact(site, s.lede)}</p>}
+      <div class="ch__acts">
+        <Action site={site} name={s.cta ?? "quote"} size="lg" />
+        <Action site={site} name="call" variant="onDark" size="lg" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ch {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    min-height: min(46rem, 78svh);
+    background: #111;
+    color: #fff;
+  }
+  .ch__media { position: absolute; inset: 0; z-index: -2; }
+  .ch__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ch__tint {
+    position: absolute; inset: 0; z-index: -1;
+    background:
+      linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.15) 60%, rgba(0, 0, 0, 0) 100%),
+      rgba(0, 0, 0, 0.5);
+  }
+  .ch__top {
+    width: 100%;
+    display: grid;
+    gap: var(--space-lg);
+    padding-top: clamp(3rem, 8vw, 6rem);
+    padding-bottom: clamp(2.5rem, 6vw, 5rem);
+  }
+  .ch__h { font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: #fff; max-width: 17ch; }
+  .ch__lede { font-size: 1.125rem; color: rgba(255, 255, 255, 0.88); max-width: 36ch; }
+  .ch__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+  @media (min-width: 900px) {
+    .ch__top { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: end; gap: clamp(2rem, 5vw, 5rem); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ch__img { animation: ch-settle 1600ms var(--ease-out) both; }
+    @keyframes ch-settle { from { transform: scale(1.05); opacity: 0.7; } to { transform: none; opacity: 1; } }
+  }
+</style>

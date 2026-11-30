@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "5c51fb1e2b89"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "f77c74f22b4e"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -599,9 +599,11 @@ cta: Request a Freight Quote
 meta_title: LTL & Partial Truckload Freight | 1st Choice Logistics
 meta_description: LTL and partial truckload freight from a Las Vegas area freight brokerage: the bill of lading prepared, pickup and delivery arranged with a vetted carrier.
 
-### Section 1: head (header)
+### Section 1: head (image-first)
 headline: LTL & Partials
 subtext: Less than truckload and partial truckload shipments, coordinated with the same care as a full load.
+image: ltl-dock.jpg (placeholder)
+alt: Shrink wrapped pallets of boxed freight loaded into a trailer at a dock door.
 cta: Request a Freight Quote
 
 ### Section 2: detail (timeline)
@@ -935,9 +937,11 @@ body: Changes to Terms & Conditions: FCL LLC dba 1st Choice Logistics reserves t
 meta_title: Trade Show & Event Freight | 1st Choice Logistics
 meta_description: Trade show and exhibit freight delivered to the venue on its schedule and returned after the show, coordinated by a Las Vegas area freight brokerage.
 
-### Section 1: head (header)
+### Section 1: head (image-first)
 headline: Trade Shows & Events
 subtext: Exhibits, crates and displays delivered to the venue on its schedule, with the return planned before the show closes.
+image: trade-show-load-in.jpg (placeholder)
+alt: Exhibit crates and blanket wrapped display panels unloaded into an empty exhibit hall.
 cta: Request a Freight Quote
 
 ### Section 2: detail (timeline)

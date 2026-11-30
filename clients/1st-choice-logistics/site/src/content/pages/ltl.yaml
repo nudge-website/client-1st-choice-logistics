@@ -10,11 +10,19 @@ description: "LTL and partial truckload freight from a Las Vegas area freight
 nav_key: ltl
 sections:
   - id: head
-    kind: header
+    kind: image-first
     headline: "LTL & Partials"
     lede: "Less than truckload and partial truckload shipments, coordinated with
       the same care as a full load."
     cta: quote
+    # Generated 2026-11-30 (operator: every service page opens on a photograph
+    # like millwork; generate one where there is none). Rule 8: replace with
+    # their own photography.
+    image:
+      src: ../../assets/ltl-dock.jpg
+      alt: "Shrink wrapped pallets of boxed freight loaded into a trailer at a dock door."
+      placeholder: true
+      generated: gemini
 
   - id: detail
     kind: timeline

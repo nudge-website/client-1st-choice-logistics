@@ -11,11 +11,19 @@ description: "Trade show and exhibit freight delivered to the venue on its
 nav_key: trade-shows
 sections:
   - id: head
-    kind: header
+    kind: image-first
     headline: "Trade Shows & Events"
     lede: "Exhibits, crates and displays delivered to the venue on its schedule,
       with the return planned before the show closes."
     cta: quote
+    # Generated 2026-11-30 (operator: every service page opens on a photograph
+    # like millwork; generate one where there is none). Rule 8: replace with
+    # their own photography.
+    image:
+      src: ../../assets/trade-show-load-in.jpg
+      alt: "Exhibit crates and blanket wrapped display panels unloaded into an empty exhibit hall."
+      placeholder: true
+      generated: gemini
 
   - id: detail
     kind: timeline

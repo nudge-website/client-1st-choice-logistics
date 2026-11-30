@@ -193,7 +193,7 @@ industries and millwork; it stays the site's signature there.
 ### millwork (built)
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split over wide image | the page heading, who it is for, both actions | generated: millwork-load | image settles |
+| 1 | head | full bleed photo hero, black tint, words white on dark (operator, 2026-11-26) | the page heading, who it is for, both actions | generated: millwork-load | image settles |
 | 2 | protect | gapless bento 2x2 | what they protect on finished work (bracketed until confirmed) | none | staggered float-up |
 | 3 | schedule | timeline + image | job site scheduling: site date first, agreed window, changes on one call or text, tracking by email | generated: jobsite-arrival | staggered float-up |
 | 4 | lanes | lane board (dark) | the nine lanes | none | as home |
@@ -212,7 +212,7 @@ industries and millwork; it stays the site's signature there.
 ### expedited
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split over wide image | Expedited and hot shot, Henderson; both actions | sprinter-grass-crop1 | image settles |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | Expedited and hot shot, Henderson; both actions | sprinter-grass-crop1 | image settles |
 | 2 | detail | timeline | how a hot load is handled, typical lead time [to be confirmed], whereabouts kept current | none | staggered float-up |
 | 3 | equipment | five across strip (fewer cells allowed, every row fills) | equipment arranged | none | float-up |
 | 4 | needs | gapless bento | what the quote needs: origin, destination, ready date, freight, weight, phone | none | float-up |
@@ -221,7 +221,7 @@ industries and millwork; it stays the site's signature there.
 ### full-truckload
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split over wide image | Full truckload; both actions | truck-sunset-resized (crop to the trailer) or `--tag "semi truck" --origin harvest` | image settles |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | Full truckload; both actions | truck-sunset-resized (crop to the trailer) or `--tag "semi truck" --origin harvest` | image settles |
 | 2 | detail | timeline | carrier matched from the network, 48 or 53 foot, typical lead time [to be confirmed] | none | staggered float-up |
 | 3 | equipment | strip | dry van 48 or 53 foot | none | float-up |
 | 4 | needs | gapless bento | what the quote needs | none | float-up |
@@ -230,7 +230,7 @@ industries and millwork; it stays the site's signature there.
 ### flatbed-heavy-haul
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split over wide image | Flatbed and heavy haul; both actions | generated: flatbed-desert | image settles |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | Flatbed and heavy haul; both actions | generated: flatbed-desert | image settles |
 | 2 | detail | timeline | oversize planning, permits arranged by the carrier [to be confirmed], lead time [to be confirmed] | none | staggered float-up |
 | 3 | equipment | five across strip | flatbed, step deck, oversize, partial flatbed, Conestoga | none | float-up |
 | 4 | needs | gapless bento | what the quote needs, plus dimensions | none | float-up |
@@ -239,7 +239,7 @@ industries and millwork; it stays the site's signature there.
 ### ltl
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split, no image | LTL, no shipment too small; both actions | none | float-up |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | LTL and partials; both actions | generated: ltl-dock | image settles |
 | 2 | detail | timeline | bill of lading issued, pickup and delivery arranged with a partner carrier | none | staggered float-up |
 | 3 | needs | gapless bento | what the quote needs, plus pallet count [to be confirmed] | none | float-up |
 | 4 | close | photographic band | both actions | cropped-the-best-practices-to-prevent-cargo-damage | float-up |
@@ -247,7 +247,7 @@ industries and millwork; it stays the site's signature there.
 ### intermodal
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split, no image | Intermodal, rail for the long leg when cost matters more than time; both actions | none | float-up |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | Intermodal, rail for the long leg when cost matters more than time; both actions | generated: drayage-port | image settles |
 | 2 | detail | timeline | how a rail leg is arranged, door to door | none | staggered float-up |
 | 3 | needs | gapless bento | what the quote needs | none | float-up |
 | 4 | close | dark band | both actions | none | float-up |
@@ -255,7 +255,7 @@ industries and millwork; it stays the site's signature there.
 ### trade-shows
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split over wide image | Trade shows; both actions | generated: exhibit crates at a convention centre loading dock, no signage | image settles |
+| 1 | head | full bleed photo hero, as millwork (operator, 2026-11-30) | Trade shows; both actions | generated: trade-show-load-in | image settles |
 | 2 | detail | timeline | the venue's time slot, carriers who know how a venue runs, return freight | none | staggered float-up |
 | 3 | quote | large quote | Leon Roswess (trade shows) once permitted | none | float-up |
 | 4 | needs | gapless bento | what the quote needs, plus show and booth [to be confirmed] | none | float-up |

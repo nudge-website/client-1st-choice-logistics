@@ -5574,6 +5574,162 @@
         "sha256": "9c959465e86c437c9ccb5c5ff7f87079a89240c5406c7821fe1cce9bcf2cdbdc",
         "made": "2026-11-30"
       }
+    },
+    {
+      "id": "ltl-dock",
+      "file": "assets/generated/ltl-dock.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Photograph, realistic, documentary style: inside a clean freight warehouse loading dock, several shrink-wrapped pallets of mixed boxed freight being loaded into the open back of an unbranded white box trailer at a dock door, a pallet jack beside them, soft natural daylight from the open dock, muted neutral tones, wide shot with calm empty space on the left. No text, no logos, no people's faces, no signage.",
+      "sha256": "100955ad3ef32c05327fe345775bc3b5082634a141fe43cc369c4dd4d5fc3927",
+      "bytes": 864865,
+      "format": "jpg",
+      "w": 1376,
+      "h": 768,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "warehouse",
+          "confidence": 0.98
+        },
+        {
+          "tag": "loading dock",
+          "confidence": 0.95
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.95
+        },
+        {
+          "tag": "pallet jack",
+          "confidence": 0.92
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.92
+        },
+        {
+          "tag": "worker",
+          "confidence": 0.9
+        },
+        {
+          "tag": "ltl",
+          "confidence": 0.88
+        },
+        {
+          "tag": "truckload",
+          "confidence": 0.85
+        },
+        {
+          "tag": "services",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A warehouse worker operates a manual pallet jack to move shrink wrapped pallets of boxes near an open semi trailer at a loading dock door.",
+      "alt_hint": "Warehouse worker moving shrink wrapped box pallets into a trailer at a loading dock",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T06:37:10.514Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 16:9",
+      "web": {
+        "file": "assets/web/ltl-dock.jpg",
+        "bytes": 402359,
+        "w": 1376,
+        "h": 768,
+        "format": "jpg",
+        "ssim": 0.9926,
+        "sha256": "12181ad6d307abe197061eb258b076d5e1aa33a639e5f861f564cd004c2e5adb",
+        "made": "2026-11-30"
+      }
+    },
+    {
+      "id": "trade-show-load-in",
+      "file": "assets/generated/trade-show-load-in.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Photograph, realistic, documentary style: load-in day inside a large empty convention exhibit hall, wooden exhibit crates and blanket-wrapped display panels on pallets beside an unbranded freight truck at the open hall loading door, high ceiling with trusses, warm overhead light, muted neutral tones, wide shot with calm empty space on the left. No text, no logos, no readable signage, no faces.",
+      "sha256": "0c20b1031da76f8a1ebb7b1de23cd617fdec4c54884e184610026bd9bfcb5cc6",
+      "bytes": 867368,
+      "format": "jpg",
+      "w": 1376,
+      "h": 768,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "tradeshows",
+          "confidence": 0.95
+        },
+        {
+          "tag": "loading dock",
+          "confidence": 0.92
+        },
+        {
+          "tag": "crates",
+          "confidence": 0.88
+        },
+        {
+          "tag": "warehouse",
+          "confidence": 0.85
+        },
+        {
+          "tag": "workers",
+          "confidence": 0.85
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.85
+        },
+        {
+          "tag": "truck",
+          "confidence": 0.82
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.8
+        },
+        {
+          "tag": "process",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "Workers in safety vests unload wooden crates and pallets from a truck into a large convention hall.",
+      "alt_hint": "Workers unloading wooden crates and pallets from a truck inside a convention center.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T06:37:30.056Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 16:9",
+      "web": {
+        "file": "assets/web/trade-show-load-in.jpg",
+        "bytes": 395781,
+        "w": 1376,
+        "h": 768,
+        "format": "jpg",
+        "ssim": 0.9923,
+        "sha256": "4de57e9e75e6b743f9de9cea42d800fe2bae1c9a7d8a57f1b2b1a33952a92466",
+        "made": "2026-11-30"
+      }
     }
   ]
 }
