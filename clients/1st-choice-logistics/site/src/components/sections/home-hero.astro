@@ -168,8 +168,29 @@ const { site, s } = Astro.props;
       display: flex;
       align-items: center;
     }
-    .hero__media { position: absolute; inset: 0 0 0 var(--hero-split); height: auto; }
-    .hero__media::after { background: linear-gradient(90deg, var(--color-primary) 0%, rgba(28, 25, 23, 0.55) 10%, rgba(28, 25, 23, 0) 28%); }
+    /* 2026-11-30, operator: "overlay is very strong for the hero, reduce the
+       opacity by 15% and make the merge between overlay and the image subtle"
+       (their reference: a photograph that dissolves into the dark field). The
+       photograph's own left edge now fades out into the field over its first
+       fifth (a mask, set once, nothing animated), and the tint over it is 15%
+       lighter at its deepest (0.55 to 0.47) and eases out over twice the
+       distance, so there is no edge where the overlay stops. */
+    .hero__media {
+      position: absolute;
+      inset: 0 0 0 var(--hero-split);
+      height: auto;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.35) 7%, rgba(255, 255, 255, 0.8) 15%, #fff 24%);
+      mask-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.35) 7%, rgba(255, 255, 255, 0.8) 15%, #fff 24%);
+    }
+    .hero__media::after {
+      background: linear-gradient(90deg,
+        rgba(28, 25, 23, 0.47) 0%,
+        rgba(28, 25, 23, 0.36) 10%,
+        rgba(28, 25, 23, 0.24) 20%,
+        rgba(28, 25, 23, 0.13) 30%,
+        rgba(28, 25, 23, 0.05) 40%,
+        rgba(28, 25, 23, 0) 52%);
+    }
     .hero__img { object-position: 62% 55%; }
     .hero__in {
       width: 100%;

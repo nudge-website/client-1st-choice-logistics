@@ -1,5 +1,10 @@
 ---
-/** documents.head. Shared shape: src/components/ui/PageHead.astro. */
+/**
+ * documents.head. Shared shape: src/components/ui/PageHead.astro. Since
+ * 2026-11-30 (operator: "change design of first fold for resources section,
+ * it looks v off now") the full depth page head, with its buttons and route
+ * drawing, rather than the narrow head the legal pages use.
+ */
 import PageHead from "../ui/PageHead.astro";
 import type { CollectionEntry } from "astro:content";
 
@@ -9,4 +14,4 @@ interface Props {
 }
 const { site, s } = Astro.props;
 ---
-<PageHead site={site} s={s} id="documents-head" narrow />
+<PageHead site={site} s={s} id="documents-head" />

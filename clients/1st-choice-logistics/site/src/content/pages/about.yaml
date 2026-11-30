@@ -130,12 +130,14 @@ sections:
   # headshot image from the brand bible, that is the founder's photo"),
   # catalogue id how-to-pick-a-freight-broker-1, harvested from their site.
   # With `image` the letter gains a portrait column beside it.
+  # 2026-11-30, operator: "use the attached image for the founder image". Her
+  # studio portrait, catalogue id founder-portrait (origin brand).
   - id: founder
     kind: letter
     eyebrow: "A Message From Our Founder"
     image:
-      src: ../../assets/founder-headshot.jpg
-      alt: "{facts.owner}, {facts.owner_title} of {site.name}, smiling in front of a colourful mural."
+      src: ../../assets/founder-portrait.jpg
+      alt: "{facts.owner}, {facts.owner_title} of {site.name}, in a studio portrait."
     body:
       - "I founded 1st Choice Logistics in {facts.established} with a simple
         belief: transportation should be built on relationships, trust, and

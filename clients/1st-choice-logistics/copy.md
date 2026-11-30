@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "e558bd2e9142"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "047e06c74e0f"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -138,8 +138,8 @@ body: I understand how frustrating it can be when communication falls short or w
 body: That's why we've built our company around being responsive, transparent, and dependable. We want our customers to feel confident that when they hand us a shipment, they have a partner who genuinely cares about the outcome.
 body: Our goal isn't just to move your freight. It's to earn your trust and become the logistics partner you can consistently rely on.
 label: {facts.owner}
-image: founder-headshot.jpg
-alt: {facts.owner}, {facts.owner_title} of {site.name}, smiling in front of a colourful mural.
+image: founder-portrait.jpg
+alt: {facts.owner}, {facts.owner_title} of {site.name}, in a studio portrait.
 note: Founder, 1st Choice Logistics
 
 ### Section 8: quotes (quotes)
@@ -291,6 +291,7 @@ meta_description: Shipping resources from 1st Choice Logistics, a Las Vegas area
 ### Section 1: head (header)
 headline: Resources
 subtext: Helpful tools for planning your shipment, starting with our truck size guide. Questions? Call 702-946-3700 and our team will help.
+cta: Request a Freight Quote
 
 ### Section 2: files (documents)
 item: Truck size guide :: Which truck or trailer fits your freight, with door openings and how many pallets each one holds. :: Download the truck size guide (PDF)

@@ -35,7 +35,8 @@ const { site, s } = Astro.props;
   .awh { padding-block: var(--section-y); background: var(--color-background); }
   .awh__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
   .awh__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
-  .awh__list { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; gap: clamp(1rem, 2vw, 1.5rem); }
+  /* The space above the cards 35% less (operator, 2026-11-30). */
+  .awh__list { list-style: none; margin: calc(var(--space-xl) * 0.65) 0 0; padding: 0; display: grid; gap: clamp(1rem, 2vw, 1.5rem); }
   .awh__card {
     position: relative;
     overflow: hidden;

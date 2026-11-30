@@ -41,7 +41,8 @@ const { site, s } = Astro.props;
 </section>
 
 <style>
-  .tr { padding-block: var(--section-y); background: var(--color-background); }
+  /* Padding above and below 30% less (operator, 2026-11-30). */
+  .tr { padding-block: calc(var(--section-y) * 0.7); background: var(--color-background); }
   .tr__h { font-size: var(--text-display); color: var(--color-primary); }
   /* One line from a laptop up (operator, 2026-11-30). */
   @media (min-width: 900px) { .tr__h { white-space: nowrap; } }

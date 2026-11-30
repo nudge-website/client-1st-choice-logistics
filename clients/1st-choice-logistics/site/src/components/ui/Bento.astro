@@ -22,8 +22,11 @@ const n = s.items.length;
 const lg = n % 3 === 0 ? 3 : n % 2 === 0 ? 2 : 3;
 const spanLg = lg - ((n - 1) % lg);
 const spanMd = n % 2 === 1 ? 2 : 1;
+// Full width since 2026-11-30: as many across as fit four, every row full.
+const xl = n <= 4 ? Math.max(1, n) : n % 4 === 0 ? 4 : n % 3 === 0 ? 3 : 4;
+const spanXl = xl - ((n - 1) % xl);
 ---
-<section class:list={["bn", `bn--${tone}`]} aria-labelledby={`${id}-h`} style={`--cols: ${lg}; --span-lg: ${spanLg}; --span-md: ${spanMd}`}>
+<section class:list={["bn", `bn--${tone}`]} aria-labelledby={`${id}-h`} style={`--cols: ${lg}; --span-lg: ${spanLg}; --span-md: ${spanMd}; --cols-xl: ${xl}; --span-xl: ${spanXl}`}>
   <div class="wrap bn__grid">
     <div class="bn__head" data-reveal>
       <h2 id={`${id}-h`} class="bn__h">{fact(site, s.headline)}</h2>
@@ -112,9 +115,18 @@ const spanMd = n % 2 === 1 ? 2 : 1;
     .bn__cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .bn__cell:last-child { grid-column: span var(--span-md); }
   }
+  /* 2026-11-30, operator, "What we need for a quote": "change the layout of
+     this section to be vertical, title and below that the container with
+     details, the container full width and that way less tall, apply it
+     wherever we have a similar section". The heading now sits above the cells
+     at every width, and the cells take the whole page column, so a laptop
+     fits every item on one row (up to four across) instead of stacking them
+     beside the heading. */
+  .bn__grid { gap: var(--space-lg); }
+  .bn__h { max-width: none; }
+  .bn__lede { max-width: 60ch; }
   @media (min-width: 1000px) {
-    .bn__grid { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.5fr); align-items: start; }
-    .bn__cells { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
-    .bn__cell:last-child { grid-column: span var(--span-lg); }
+    .bn__cells { grid-template-columns: repeat(var(--cols-xl), minmax(0, 1fr)); }
+    .bn__cell:last-child { grid-column: span var(--span-xl); }
   }
 </style>
