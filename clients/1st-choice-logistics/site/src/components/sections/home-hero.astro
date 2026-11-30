@@ -2,7 +2,7 @@
 /**
  * home.hero. Massive image-first hero with restrained text (direction:
  * hero_architecture). Their own Sprinter van photograph full bleed; the copy
- * block sits bottom left on its own scrim. On a phone the picture sits above
+ * block sits bottom left, the whole photograph under a black tint. On a phone the picture sits above
  * a dark panel so the headline and the button are never on a bright patch of
  * sky.
  *
@@ -69,6 +69,18 @@ const { site, s } = Astro.props;
      right of centre, so the crop holds it in frame and the copy sits on the
      road and sky to its left. */
   .hero__img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 60%; display: block; }
+  /* 2026-11-30, operator: "i want this whole hero image to have a black
+     tint, not just behind the text". The scrim that sat only behind the copy
+     block is gone; a black tint now covers the whole photograph, a little
+     deeper on the left where the words sit so white text keeps its contrast
+     over the white van. */
+  .hero__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.55) 50%, rgba(0, 0, 0, 0.48) 100%);
+    pointer-events: none;
+  }
   .hero__in {
     position: relative;
     z-index: 1;
@@ -152,17 +164,7 @@ const { site, s } = Astro.props;
       width: 100%;
       padding-block: var(--space-2xl) var(--space-xl);
     }
-    /* The scrim is anchored to the copy block and sized to it, not a band
-       across the frame: it deepens only what is directly behind the words. */
     .hero__copy { position: relative; max-width: 46rem; }
-    .hero__copy::before {
-      content: "";
-      position: absolute;
-      inset: -4rem -8rem -3rem -40vw;
-      z-index: -1;
-      background: radial-gradient(ellipse at 35% 60%, rgba(12, 10, 9, 0.82) 0%, rgba(12, 10, 9, 0.6) 48%, rgba(12, 10, 9, 0) 78%);
-      pointer-events: none;
-    }
   }
 
   /* Cinematic fade-through: the photograph settles once on load. Transform
