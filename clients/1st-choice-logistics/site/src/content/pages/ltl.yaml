@@ -1,42 +1,47 @@
-# LTL. Service page shape, no head image. From the old LTL page (bill of
-# lading, partner carrier) and the terms (dock to dock, business to business).
-# The close band has no photograph: the harvested option is too small to run
-# full bleed.
-title: "LTL Freight, Less Than Truckload | 1st Choice Logistics"
-description: "LTL freight from a broker in Henderson, Nevada. We issue the bill
-  of lading and arrange pickup and delivery with a partner carrier. Get a free
-  quote."
+# LTL and partials. Service page shape, no head image: head, detail, needs,
+# related, close. From the old LTL page (bill of lading, partner carrier) and
+# the terms (dock to dock, business to business). Renamed LTL & Partials and
+# rewritten 2026-11-30 in the client's voice (change request items 1, 3 and
+# 17): partial truckload named, service-led rather than price-led.
+title: "LTL & Partial Truckload Freight | 1st Choice Logistics"
+description: "LTL and partial truckload freight from a Las Vegas area freight
+  brokerage: the bill of lading prepared, pickup and delivery arranged with a
+  vetted carrier."
 nav_key: ltl
 sections:
   - id: head
     kind: header
-    headline: "LTL freight"
-    lede: "Pay for the space your pallets use, not a whole trailer. We handle the
-      paperwork and the carrier."
+    headline: "LTL & Partials"
+    lede: "Less than truckload and partial truckload shipments, coordinated with
+      the same care as a full load."
     cta: quote
 
   - id: detail
     kind: timeline
-    headline: "How it works"
+    headline: "How we coordinate smaller shipments"
+    lede: "Smaller shipments still need the right paperwork, the right carrier
+      and clear communication. We handle all three."
     items:
       - {
           title: "The bill of lading",
-          body: "We prepare it from the details you give us, and you check it before the
+          body: "We prepare it from the details you give us, and you review it before the
             freight is handed over."
         }
       - {
-          title: "Pickup arranged",
-          body: "With one of our partner carriers, at your dock, on the day it is ready."
+          title: "LTL or partial truckload",
+          body: "Depending on the size of the shipment and how it needs to travel, we
+            recommend LTL or a partial truckload and coordinate it with a vetted carrier."
         }
       - {
-          title: "Delivered dock to dock",
-          body: "LTL is quoted business to business, dock to dock. Tell us when you ask
-            for a price if either end needs a liftgate, an appointment or inside
-            delivery, so the quote includes it."
+          title: "Delivery requirements confirmed",
+          body: "LTL is quoted business to business, dock to dock. Let us know when you
+            request a quote if either end needs a liftgate, an appointment or inside
+            delivery, so it is planned from the start."
         }
       - {
-          title: "Tracked",
-          body: "Tracking links by email, and a person to call if it is held up."
+          title: "Communication throughout",
+          body: "Tracking links by email, and a person to contact if anything holds the
+            shipment up."
         }
 
   - id: needs
@@ -48,10 +53,42 @@ sections:
       - { title: "Ready date", body: "The first day it can be picked up." }
       - { title: "Freight type", body: "What it is, and its class if you know it." }
       - { title: "Weight", body: "Total, in pounds." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
+
+  - id: related
+    kind: index
+    headline: "Related services"
+    lede: "As shipments grow or deadlines tighten, we coordinate the option that
+      fits."
+    items:
+      - {
+          title: "Full Truckload",
+          body: "Dedicated 48 or 53 foot capacity when the freight fills a trailer.",
+          href: "/full-truckload/",
+          icon: "ph:truck-trailer"
+        }
+      - {
+          title: "Expedited & Hot Shot",
+          body: "Dedicated Sprinter van and straight truck options for urgent freight.",
+          href: "/expedited/",
+          icon: "ph:lightning"
+        }
+      - {
+          title: "Trade Shows & Events",
+          body: "Exhibits and displays delivered to the venue on its schedule.",
+          href: "/trade-shows/",
+          icon: "ph:presentation-chart"
+        }
+      - {
+          title: "Direct Shippers",
+          body: "How we support businesses that ship their own freight.",
+          href: "/direct-shippers/",
+          icon: "ph:buildings"
+        }
 
   - id: close
     kind: band
-    headline: "Get an LTL quote"
-    lede: "Send the details for a price, or call {site.phone}."
+    headline: "Plan your next LTL or partial shipment"
+    lede: "Share the shipment details and we will follow up with the right option,
+      or call {site.phone}."
     cta: quote

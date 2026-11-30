@@ -1,8 +1,10 @@
 ---
 /**
- * The footer: the practical block (the one number, the email, the one
- * address in Henderson, then their LinkedIn and Facebook), the pages, and
- * the one certification they keep.
+ * The footer. Since 2026-11-30 (the client's item 15) it carries the company
+ * overview and the motto, the transportation services, the industries
+ * served, the company pages with Request a Quote, the contact block (the one
+ * number, the email, the Henderson address, LinkedIn and Facebook), and the
+ * Terms and Conditions and Privacy Policy links in the base line.
  * Every word is from site.yaml.
  */
 import { Icon } from "astro-icon/components";
@@ -20,39 +22,51 @@ const year = new Date().getFullYear();
   <div class="wrap foot__grid">
     <div class="foot__lead">
       <p class="foot__name">{site.name}</p>
+      {site.motto && <p class="foot__motto">{fact(site, site.motto)}</p>}
       <p class="foot__line">{fact(site, site.footer.line)}</p>
+      <div class="foot__reach">
+        {call && (
+          <a href={call.target} class="foot__link">
+            <Icon name="ph:phone" aria-hidden="true" />
+            <span>{call.label}</span>
+          </a>
+        )}
+        {site.email && (
+          <a href={`mailto:${site.email}`} class="foot__link">
+            <Icon name="ph:envelope-simple" aria-hidden="true" />
+            <span>{site.email}</span>
+          </a>
+        )}
+        {site.address && (
+          <span class="foot__link">
+            <Icon name="ph:map-pin" aria-hidden="true" />
+            <span>{site.address}</span>
+          </span>
+        )}
+        {site.footer.social.length > 0 && (
+          <p class="foot__social">
+            {site.footer.social.map((l) => (
+              <a href={l.href} class="foot__link" rel="noopener">
+                <Icon name={l.label === "LinkedIn" ? "ph:linkedin-logo" : l.label === "Facebook" ? "ph:facebook-logo" : "ph:arrow-up-right"} aria-hidden="true" />
+                <span>{l.label}</span>
+              </a>
+            ))}
+          </p>
+        )}
+      </div>
     </div>
-    <div class="foot__reach">
-      {call && (
-        <a href={call.target} class="foot__link">
-          <Icon name="ph:phone" aria-hidden="true" />
-          <span>{call.label}</span>
-        </a>
-      )}
-      {site.email && (
-        <a href={`mailto:${site.email}`} class="foot__link">
-          <Icon name="ph:envelope-simple" aria-hidden="true" />
-          <span>{site.email}</span>
-        </a>
-      )}
-      {site.address && (
-        <span class="foot__link">
-          <Icon name="ph:map-pin" aria-hidden="true" />
-          <span>{site.address}</span>
-        </span>
-      )}
-      {site.footer.social.length > 0 && (
-        <p class="foot__social">
-          {site.footer.social.map((l) => <a href={l.href} class="foot__link" rel="noopener">{l.label}</a>)}
-        </p>
-      )}
-    </div>
-    <nav class="foot__pages" aria-label="Footer">
-      {site.footer.pages.map((l) => <a href={l.href}>{l.label}</a>)}
-    </nav>
+    {site.footer.columns.map((col, i) => (
+      <nav class="foot__col" aria-labelledby={`foot-c${i}`}>
+        <p class="foot__h" id={`foot-c${i}`}>{col.heading}</p>
+        {col.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+    ))}
   </div>
   <div class="wrap foot__base">
     <span>{fact(site, site.footer.fine)}</span>
+    <nav class="foot__legal" aria-label="Legal">
+      {site.footer.pages.map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
     <span>&copy; {year} {site.name}</span>
   </div>
 </footer>
@@ -65,7 +79,7 @@ const year = new Date().getFullYear();
   }
   .foot__grid {
     display: grid;
-    gap: var(--space-xl);
+    gap: var(--space-xl) var(--space-lg);
   }
   .foot__name {
     font-family: var(--font-display);
@@ -74,10 +88,19 @@ const year = new Date().getFullYear();
     letter-spacing: -0.02em;
     color: #fff;
   }
-  .foot__line { margin-top: 0.75rem; max-width: 34ch; color: #d6d3d1; font-size: var(--text-small); }
-  .foot__reach { display: grid; gap: 0.25rem; align-content: start; }
+  .foot__motto {
+    margin-top: 0.75rem;
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    color: var(--color-accent-on-dark);
+    max-width: 24ch;
+  }
+  .foot__line { margin-top: 1rem; max-width: 46ch; color: #d6d3d1; font-size: var(--text-small); }
+  .foot__reach { display: grid; gap: 0.25rem; align-content: start; margin-top: var(--space-md); }
   .foot__social { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; }
-  .foot__social .foot__link { text-decoration: underline; text-underline-offset: 4px; }
   .foot__link {
     display: inline-flex;
     align-items: center;
@@ -89,8 +112,15 @@ const year = new Date().getFullYear();
   }
   .foot__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent-on-dark); flex: none; }
   a.foot__link:hover span { text-decoration: underline; text-underline-offset: 4px; }
-  .foot__pages { display: grid; gap: 0.25rem; align-content: start; }
-  .foot__pages a {
+  .foot__col { display: grid; gap: 0; align-content: start; }
+  .foot__h {
+    margin-bottom: 0.5rem;
+    font-family: var(--font-display);
+    font-size: var(--text-small);
+    font-weight: 600;
+    color: #fff;
+  }
+  .foot__col a, .foot__legal a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -98,11 +128,12 @@ const year = new Date().getFullYear();
     text-decoration: none;
     font-size: var(--text-small);
   }
-  .foot__pages a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+  .foot__col a:hover, .foot__legal a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
   .foot__base {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
+    align-items: center;
     gap: 0.5rem 2rem;
     margin-top: var(--space-2xl);
     padding-top: var(--space-md);
@@ -110,7 +141,14 @@ const year = new Date().getFullYear();
     font-size: 0.875rem;
     color: #d6d3d1;
   }
-  @media (min-width: 800px) {
-    .foot__grid { grid-template-columns: 1.4fr 1.2fr 0.8fr; }
+  .foot__legal { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+  .foot__legal a { font-size: 0.875rem; color: #d6d3d1; }
+  @media (min-width: 640px) {
+    .foot__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .foot__lead { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1080px) {
+    .foot__grid { grid-template-columns: 1.6fr 1fr 1.1fr 0.8fr; }
+    .foot__lead { grid-column: auto; }
   }
 </style>

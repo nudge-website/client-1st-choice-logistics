@@ -1,91 +1,132 @@
-# Intermodal and drayage. Service page shape, no head image. From the old
-# Intermodal page: rail, when cost matters more than time. Operator,
-# 2026-11-26: split into Domestic Intermodal (53' containers, 500+ miles, door
-# to door) and International Drayage (20', 40', 45', port and ramp to door,
-# LFD, demurrage, detention, chassis), and say every port and intermodal rail
-# ramp nationwide. The sizes and the 500 miles are the business's own service
-# terms (brief.proof).
-title: "Intermodal and Drayage | 1st Choice Logistics"
-description: "Domestic intermodal in 53' containers and international drayage
-  for 20', 40' and 45' containers, at every port and intermodal rail ramp
-  nationwide. A freight broker in Henderson, Nevada."
+# Intermodal and drayage. Rewritten 2026-11-30 from the client's own text
+# (change request item 11): Domestic Intermodal and International Drayage kept
+# as two sections, her headline, lede and capabilities word for word with the
+# dashes taken out. Her wording considerations are printed for the visitor in
+# the fine section: major U.S. ports and rail ramps rather than every one,
+# intermodal not always cheaper than trucking, no promise to prevent
+# demurrage, detention or storage, chassis and equipment subject to
+# availability, weight limits and permits, loading and unloading confirmed per
+# shipment. The sizes, 53' and "often 500+ miles" are the business's own
+# service terms (brief.proof).
+title: "Domestic Intermodal and Container Drayage | 1st Choice"
+description: "Domestic intermodal in 53' containers and international container
+  drayage through major U.S. ports and rail ramps, from a boutique freight
+  broker."
 nav_key: intermodal
 sections:
   - id: head
-    kind: header
-    headline: "Intermodal and drayage"
-    lede: "Domestic intermodal and international drayage at every port and
-      intermodal rail ramp nationwide, with one person arranging all of it."
+    kind: image-first
+    headline: "Intermodal & Drayage Solutions"
+    lede: "Nationwide port, rail, and inland transportation solutions designed
+      around your shipping requirements."
     cta: quote
+    image:
+      src: ../../assets/drayage-port.jpg
+      alt: "Shipping containers stacked at a port terminal, with a container on a
+        chassis waiting to leave the yard."
+      placeholder: true
+      generated: gemini
 
-  - id: detail
-    kind: timeline
-    headline: "Domestic intermodal"
-    lede: "A cost effective alternative to a dry van on long hauls of 500 miles
-      or more, door to door in 53' containers."
-    items:
-      - {
-          title: "Picked up at your door",
-          body: "A carrier from our network loads the 53' container at your dock and takes
-            it to the rail ramp."
-        }
-      - {
-          title: "The long leg by rail",
-          body: "Usually cheaper than a dry van over the same distance, and worth it when
-            the date has room."
-        }
-      - {
-          title: "Delivered to the door",
-          body: "From the destination ramp to the receiver's dock, by truck."
-        }
-      - {
-          title: "One person throughout",
-          body: "You do not deal with the railroad or the drayage carriers. You deal with
-            us, and tracking links come by email."
-        }
+  - id: intro
+    kind: intro
+    headline: "From cost-effective domestic intermodal transportation to
+      time-sensitive international container movements, we coordinate dependable
+      capacity, monitor critical deadlines, and provide proactive communication
+      throughout the shipment lifecycle."
+    links:
+      - { href: "#intermodal-domestic", label: "Domestic Intermodal" }
+      - { href: "#intermodal-drayage", label: "International Drayage" }
+
+  - id: domestic
+    kind: capabilities
+    eyebrow: "Domestic Intermodal"
+    headline: "A Cost-Effective Alternative to Long-Haul Trucking"
+    lede: "For qualifying long-distance shipments, domestic intermodal
+      transportation combines rail efficiency with the flexibility of truck
+      delivery."
+    label: "Our capabilities include"
+    list:
+      - "53' domestic container transportation"
+      - "Door-to-door transportation"
+      - "First- and last-mile trucking"
+      - "Long-haul transportation alternatives for suitable lanes, often 500+ miles"
+      - "Rail schedule, pickup, and delivery coordination"
+      - "Proactive shipment tracking and communication"
+    note: "We help customers evaluate whether intermodal transportation makes sense
+      based on cost, transit time, equipment availability, and delivery
+      requirements."
+    link: { href: "/quote/", label: "Ask us to compare intermodal and truckload for your lane" }
 
   - id: drayage
-    kind: list
-    headline: "International drayage"
-    lede: "Port to door and ramp to door, at every port and intermodal rail ramp
-      nationwide."
+    kind: capabilities
+    eyebrow: "International Drayage: Port & Rail"
+    headline: "From Port or Rail Ramp to Final Destination, We Manage the Details"
+    lede: "We coordinate container transportation through major U.S. ports and
+      inland rail terminals, helping importers, exporters, freight forwarders, and
+      3PLs manage time-sensitive container movements."
+    label: "Our capabilities include"
+    list:
+      - "20', 40', and 45' container transportation"
+      - "Port-to-door and rail-ramp-to-door deliveries"
+      - "Import and export container movements"
+      - "Chassis coordination"
+      - "Tri-axle chassis for qualifying heavy loads"
+      - "Last Free Day (LFD) monitoring"
+      - "Demurrage and detention risk management"
+      - "Empty container return coordination"
+      - "Terminal appointment coordination"
+      - "Proactive shipment communication"
+    links:
+      - { href: "/partners/", label: "Working with freight forwarders and 3PLs" }
+      - { href: "/quote/", label: "Request a drayage quote" }
+
+  - id: fine
+    kind: fine-print
+    headline: "Good to know before you book"
+    lede: "We would rather set clear expectations at the start than explain a
+      surprise at the end."
     items:
       - {
-          title: "20', 40' and 45' containers",
-          body: "Port to door and rail ramp to door moves, for every standard
-            container size."
+          title: "Intermodal is not always less expensive than trucking",
+          body: "It depends on the lane, the transit time you need and the equipment
+            available. We compare the options with you and recommend the one that
+            fits your shipment."
         }
       - {
-          title: "Last Free Day, watched",
-          body: "We track each container's Last Free Day and book the pick up before
-            it passes."
+          title: "Deadlines watched, charges kept to a minimum",
+          body: "We monitor Last Free Day and terminal appointments to minimize the risk
+            of demurrage, detention and storage charges. These charges can still
+            apply when terminals, vessels or rail schedules change outside anyone's
+            control."
         }
       - {
-          title: "Demurrage and detention",
-          body: "Managed ahead of time, so the container leaves the terminal and goes
-            back empty before the charges start."
+          title: "Specialized chassis and equipment",
+          body: "Tri-axle chassis and other specialized equipment are subject to
+            availability, legal weight limits and the permits a move requires."
         }
       - {
-          title: "Chassis provided",
-          body: "The right chassis arranged for every move, including tri-axles for
-            heavy loads."
+          title: "Loading and unloading",
+          body: "Loading and unloading are arranged and confirmed for each shipment, so
+            everyone knows who handles the freight at each end before it moves."
         }
+    note: "Coverage is through major U.S. ports and rail ramps. Ask about a specific
+      terminal and we will confirm it for your shipment."
 
   - id: needs
     kind: list-columns
     headline: "What we need for a quote"
     items:
-      - { title: "Picking up from", body: "City and state, a ZIP code, or the port or ramp." }
+      - { title: "Picking up from", body: "City and state, a ZIP code, or the port or rail ramp." }
       - { title: "Delivering to", body: "City and state, or a ZIP code." }
-      - { title: "Ready date", body: "And the latest it can arrive, or the Last Free Day." }
+      - { title: "Ready date", body: "And the delivery date you need, or the Last Free Day." }
       - { title: "Freight type", body: "What it is, and how it is packed." }
       - { title: "Container size", body: "20', 40', 45' or 53'." }
-      - { title: "Weight", body: "Approximate is fine, in pounds." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Weight", body: "An approximate figure is fine, in pounds." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
 
   - id: close
     kind: band
-    headline: "Get an intermodal or drayage quote"
-    lede: "Ask. We will tell you which way is cheaper and which is faster, or call
-      {site.phone}."
+    headline: "Plan your next intermodal or drayage move"
+    lede: "Tell us about the shipment and we will recommend the right option for
+      your timeline and requirements, or call {site.phone}."
     cta: quote

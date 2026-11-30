@@ -2,19 +2,28 @@
   "target": "1st-choice-logistics",
   "summary": {
     "errors": 0,
-    "warnings": 6,
+    "warnings": 7,
     "info": 0
   },
   "strict": false,
   "findings": [
     {
-      "id": "meta-description-length",
+      "id": "subtext-length",
       "severity": "warn",
       "file": "copy.md",
-      "line": 377,
-      "message": "meta_description over 155 characters",
-      "source": "seo basics",
-      "excerpt": "meta_description: Domestic intermodal in 53' containers and international drayage for 20', 40' and 45' containers, at every port and intermodal rail ramp nation"
+      "line": 39,
+      "message": "hero subtext over 20 words",
+      "source": "taste \u00a714",
+      "excerpt": "subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactiv"
+    },
+    {
+      "id": "headline-length",
+      "severity": "warn",
+      "file": "copy.md",
+      "line": 542,
+      "message": "headline is 25 words; 6-12 carries best",
+      "source": "ogilvy",
+      "excerpt": "headline: From cost-effective domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor"
     },
     {
       "id": "video-preload",

@@ -1,6 +1,12 @@
 ---
-/** quote.next. What happens after the form, three short steps across on hairlines. */
+/**
+ * quote.next. What happens after the form, three short steps across on
+ * hairlines, then the client's response targets (ui/Commitments.astro, her
+ * item 6 of 2026-11-30: shown prominently on the quote page), right after the
+ * form so the person who just sent it reads how soon they will hear back.
+ */
 import { fact } from "../../lib/content";
+import Commitments from "../ui/Commitments.astro";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -10,21 +16,25 @@ interface Props {
 const { site, s } = Astro.props;
 ---
 <section class="qn" aria-labelledby="qn-h">
-  <div class="wrap qn__grid">
-    <h2 id="qn-h" class="qn__h" data-reveal>{fact(site, s.headline)}</h2>
-    <ol class="qn__list">
-      {s.items.map((it, i) => (
-        <li class="qn__item" data-reveal style={`--i: ${i}`}>
-          <h3 class="qn__t">{fact(site, it.title)}</h3>
-          {it.body && <p class="qn__b">{fact(site, it.body)}</p>}
-        </li>
-      ))}
-    </ol>
+  <div class="wrap qn__wrap">
+    <div class="qn__grid">
+      <h2 id="qn-h" class="qn__h" data-reveal>{fact(site, s.headline)}</h2>
+      <ol class="qn__list">
+        {s.items.map((it, i) => (
+          <li class="qn__item" data-reveal style={`--i: ${i}`}>
+            <h3 class="qn__t">{fact(site, it.title)}</h3>
+            {it.body && <p class="qn__b">{fact(site, it.body)}</p>}
+          </li>
+        ))}
+      </ol>
+    </div>
+    <Commitments site={site} tone="light" headingLevel="h3" />
   </div>
 </section>
 
 <style>
   .qn { background: var(--color-card); padding-block: var(--section-y); border-top: 1px solid var(--color-border); }
+  .qn__wrap { display: grid; gap: var(--space-2xl); }
   .qn__grid { display: grid; gap: var(--space-xl); }
   .qn__h { font-size: var(--text-display); color: var(--color-primary); }
   .qn__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-lg); }

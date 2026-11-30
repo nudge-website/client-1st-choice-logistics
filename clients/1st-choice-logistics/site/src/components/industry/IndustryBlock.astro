@@ -1,0 +1,115 @@
+---
+/**
+ * One industry on the Who We Serve page (2026-11-30, the client's item 3):
+ * the heading, a short paragraph and the typical shipments, each a row that
+ * links to the service page that covers it. The section's own id is the
+ * anchor the nav's Who We Serve menu links to (/industries/#manufacturing).
+ *
+ * A block whose section carries `link` names the industry's own page and
+ * shows it as the block's button, so when an industry gets a page of its own
+ * the block hands off to it by adding that one field in industries.yaml, and
+ * the anchor keeps working for any old link.
+ *
+ * Used by src/components/sections/industries-<id>.astro, one per block.
+ *   tone   "stone" or "card", alternated by the page so no two neighbours match
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  tone?: "stone" | "card";
+}
+const { site, s, tone = "stone" } = Astro.props;
+const hid = `ib-${s.id}-h`;
+---
+<section id={s.id} class:list={["ib", `ib--${tone}`]} aria-labelledby={hid}>
+  <div class="wrap ib__grid">
+    <div class="ib__copy" data-reveal>
+      <h2 id={hid} class="ib__h">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="ib__lede">{fact(site, s.lede)}</p>}
+      {s.link && (
+        <a href={s.link.href} class="ib__page">
+          <span>{fact(site, s.link.label)}</span>
+          <Icon name="ph:arrow-right" aria-hidden="true" />
+        </a>
+      )}
+    </div>
+    <ul class="ib__list">
+      {s.items.map((it, i) => (
+        <li data-reveal style={`--i: ${i % 5}`}>
+          {it.href ? (
+            <a href={it.href} class="ib__row">
+              {it.icon && <span class="ib__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+              <span class="ib__t">{fact(site, it.title)}</span>
+              <Icon name="ph:arrow-right" aria-hidden="true" class="ib__go" />
+            </a>
+          ) : (
+            <div class="ib__row">
+              {it.icon && <span class="ib__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+              <span class="ib__t">{fact(site, it.title)}</span>
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .ib { padding-block: var(--section-y); scroll-margin-top: calc(var(--rail-h) + 1rem); }
+  .ib--stone { background: var(--color-background); --row: var(--color-card); }
+  .ib--card { background: var(--color-card); --row: var(--color-background); }
+  .ib__grid { display: grid; gap: var(--space-xl); }
+  .ib__h { font-size: var(--text-display); color: var(--color-primary); max-width: 16ch; }
+  .ib__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .ib__page {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-height: 3rem;
+    margin-top: var(--space-lg);
+    padding: 0 1.375rem;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius);
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+  .ib__page svg { width: 1.125rem; height: 1.125rem; transition: transform 200ms var(--ease-out); }
+  .ib__page:hover { background: var(--color-primary); color: var(--color-on-primary); }
+  .ib__page:hover svg { transform: translateX(3px); }
+  .ib__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.625rem; align-content: start; }
+  .ib__list li { display: grid; }
+  .ib__row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    min-height: 4.25rem;
+    padding: 0.875rem 1.25rem;
+    background: var(--row);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: transform 240ms var(--ease-out), border-color 240ms var(--ease-out);
+  }
+  a.ib__row:hover, a.ib__row:focus-visible { transform: translateX(6px); border-color: var(--color-accent); }
+  .ib__ic { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent); }
+  .ib__ic svg { width: 60%; height: 60%; }
+  .ib__t { font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+  .ib__go { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  a.ib__row:hover .ib__go { transform: translateX(4px); }
+  @media (min-width: 960px) {
+    .ib__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ib__row { transition: none; }
+    a.ib__row:hover { transform: none; }
+  }
+</style>

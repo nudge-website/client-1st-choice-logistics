@@ -6,6 +6,7 @@ import Head from "../components/sections/expedited-head.astro";
 import Detail from "../components/sections/expedited-detail.astro";
 import Equipment from "../components/sections/expedited-equipment.astro";
 import Needs from "../components/sections/expedited-needs.astro";
+import Related from "../components/sections/expedited-related.astro";
 import Close from "../components/sections/expedited-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -16,5 +17,6 @@ const s = byId((await getEntry("pages", "expedited"))!.data);
   <Detail site={site} s={s["detail"]} />
   <Equipment site={site} s={s["equipment"]} />
   <Needs site={site} s={s["needs"]} />
+  <Related site={site} s={s["related"]} />
   <Close site={site} s={s["close"]} />
 </Base>

@@ -5352,6 +5352,228 @@
         "sha256": "b3c631f0b648919b5cb0e7ccbe3c98e360b3c2eedac3ad38cc7f85b6bd0e2711",
         "made": "2026-11-23"
       }
+    },
+    {
+      "id": "who-3pl-crossdock",
+      "file": "assets/generated/who-3pl-crossdock.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Photograph, documentary style, natural light: the inside of a clean modern cross-dock warehouse, several plain white trailers backed into open dock doors, shrink-wrapped pallets staged on the floor in neat lanes, a pallet jack, high steel racking in soft focus. No faces, no text, no logos, no signage, no brand markings anywhere. Calm, professional, high end commercial photography, warm neutral tones.",
+      "sha256": "0c66572acb311d27fa3a0b0b8e089f5bb6a9244bf9306dc4cbe5acdf282a469f",
+      "bytes": 909813,
+      "format": "jpg",
+      "w": 1200,
+      "h": 896,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "warehouse",
+          "confidence": 0.98
+        },
+        {
+          "tag": "logistics",
+          "confidence": 0.95
+        },
+        {
+          "tag": "loading dock",
+          "confidence": 0.92
+        },
+        {
+          "tag": "pallet jack",
+          "confidence": 0.9
+        },
+        {
+          "tag": "boxes",
+          "confidence": 0.88
+        },
+        {
+          "tag": "cargo",
+          "confidence": 0.85
+        },
+        {
+          "tag": "ltl",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.75
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        },
+        {
+          "tag": "fulltruckload",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A warehouse worker pulls a loaded pallet jack past shrink wrapped boxes near loading dock doors with parked delivery trucks.",
+      "alt_hint": "Warehouse worker pulling a pallet of wrapped boxes near loading dock doors.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T06:14:50.066Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 4:3",
+      "web": {
+        "file": "assets/web/who-3pl-crossdock.jpg",
+        "bytes": 332187,
+        "w": 1200,
+        "h": 896,
+        "format": "jpg",
+        "ssim": 0.9903,
+        "sha256": "31874e3a150931b9101cb75e579553c47b0d8126fe6c88fdc40970f8e591726d",
+        "made": "2026-11-30"
+      }
+    },
+    {
+      "id": "who-shipper-plant",
+      "file": "assets/generated/who-shipper-plant.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Photograph, documentary style, natural light: a tidy fabrication and manufacturing workshop with a large open roll-up door, finished custom products wrapped in moving blankets and crated on pallets ready for pickup near the door, a plain white straight box truck with a lowered liftgate waiting outside. No faces, no text, no logos, no signage, no brand markings anywhere. Calm, professional, high end commercial photography, warm neutral tones.",
+      "sha256": "573c05b61497e996e27c71eb4756790d2657e9538511a2a5e2c90b4a85416431",
+      "bytes": 915111,
+      "format": "jpg",
+      "w": 1200,
+      "h": 896,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "warehouse",
+          "confidence": 0.95
+        },
+        {
+          "tag": "box truck",
+          "confidence": 0.95
+        },
+        {
+          "tag": "millwork",
+          "confidence": 0.9
+        },
+        {
+          "tag": "crates",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.85
+        },
+        {
+          "tag": "loading dock",
+          "confidence": 0.85
+        },
+        {
+          "tag": "worker",
+          "confidence": 0.8
+        },
+        {
+          "tag": "services",
+          "confidence": 0.75
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A worker in a workshop prepares blanket wrapped freight and wooden crates near an open garage door facing a white box truck.",
+      "alt_hint": "Blanket wrapped cargo on pallets and wooden crates inside a warehouse near a truck.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T06:14:53.252Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 4:3",
+      "web": {
+        "file": "assets/web/who-shipper-plant.jpg",
+        "bytes": 434535,
+        "w": 1200,
+        "h": 896,
+        "format": "jpg",
+        "ssim": 0.9927,
+        "sha256": "cafeec2fc00c7a22b3a720ab02053d1e48ebdb76d75051b252f6cfdda631cb60",
+        "made": "2026-11-30"
+      }
+    },
+    {
+      "id": "drayage-port",
+      "file": "assets/generated/drayage-port.jpg",
+      "kind": "image",
+      "origin": "generated",
+      "source": "Photograph, wide, golden hour: a container port terminal, a plain unbranded shipping container on a truck chassis in the foreground, stacked containers in muted solid colours and ship-to-shore gantry cranes behind. No text, no logos, no lettering, no numbers, no brand markings on any container, truck or crane. Calm, professional, high end commercial photography.",
+      "sha256": "9af3fbf82be04a81e6ebd59ba1eefa42504839f10dab085edce681e091a85068",
+      "bytes": 710726,
+      "format": "jpg",
+      "w": 1376,
+      "h": 768,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "intermodal",
+          "confidence": 0.95
+        },
+        {
+          "tag": "shipping containers",
+          "confidence": 0.95
+        },
+        {
+          "tag": "port",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freight",
+          "confidence": 0.9
+        },
+        {
+          "tag": "truck",
+          "confidence": 0.9
+        },
+        {
+          "tag": "crane",
+          "confidence": 0.85
+        },
+        {
+          "tag": "background",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A blue semi truck pulls a shipping container through a large port terminal filled with stacked cargo containers and gantry cranes during golden hour light.",
+      "alt_hint": "Blue truck hauling a container at a busy shipping port terminal",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-30T06:14:51.657Z",
+      "placeholder": true,
+      "added": "2026-11-30",
+      "notes": "gemini-3.1-flash-image, 16:9",
+      "web": {
+        "file": "assets/web/drayage-port.jpg",
+        "bytes": 189858,
+        "w": 1376,
+        "h": 768,
+        "format": "jpg",
+        "ssim": 0.9911,
+        "sha256": "9c959465e86c437c9ccb5c5ff7f87079a89240c5406c7821fe1cce9bcf2cdbdc",
+        "made": "2026-11-30"
+      }
     }
   ]
 }

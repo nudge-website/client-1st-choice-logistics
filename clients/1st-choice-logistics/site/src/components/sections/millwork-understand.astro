@@ -1,0 +1,17 @@
+---
+/**
+ * millwork.understand. What the client wants this page to say first
+ * (2026-11-30, item 12): that they understand the complexities of moving
+ * custom-built, high-value products and of delivering around construction and
+ * installation schedules. Shared shape: src/components/ui/Statement.astro.
+ */
+import Statement from "../ui/Statement.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<Statement site={site} s={s} id="millwork-understand" />

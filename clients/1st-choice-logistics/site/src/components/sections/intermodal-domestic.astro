@@ -1,0 +1,119 @@
+---
+/**
+ * intermodal.domestic. Domestic intermodal (change request item 11,
+ * 2026-11-30: "I like that Domestic Intermodal and International Drayage are
+ * now separated. Please retain this structure"). The eyebrow, heading and lede
+ * held to the left on desktop, the capabilities on hairlines beside them with
+ * a diamond mark each (the timeline's mark), then the closing line and the
+ * links out. intermodal.drayage prints its own fields through this same
+ * shape on the other field, so the two halves read as a pair.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+  id?: string;
+  tone?: "stone" | "card";
+}
+const { site, s, id = "intermodal-domestic", tone = "stone" } = Astro.props;
+const links = [...(s.link ? [s.link] : []), ...s.links];
+---
+<section id={id} class:list={["ic", `ic--${tone}`]} aria-labelledby={`${id}-h`}>
+  <div class="wrap ic__grid">
+    <div class="ic__head">
+      {s.eyebrow && <p class="ic__eye" data-reveal>{fact(site, s.eyebrow)}</p>}
+      <h2 id={`${id}-h`} class="ic__h" data-reveal style="--i: 1">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="ic__lede" data-reveal style="--i: 2">{fact(site, s.lede)}</p>}
+    </div>
+    <div class="ic__body">
+      {s.label && <h3 class="ic__label" data-reveal>{fact(site, s.label)}</h3>}
+      <ul class:list={["ic__list", { "ic__list--two": s.list.length > 6 }]}>
+        {s.list.map((li, i) => (
+          <li class="ic__item" data-reveal style={`--i: ${i % 4}`}>
+            <span class="ic__mark" aria-hidden="true"></span>
+            <span>{fact(site, li)}</span>
+          </li>
+        ))}
+      </ul>
+      {s.note && <p class="ic__note" data-reveal>{fact(site, s.note)}</p>}
+      {links.length > 0 && (
+        <ul class="ic__links" data-reveal>
+          {links.map((l) => (
+            <li>
+              <a href={l.href} class="ic__link">
+                <span>{l.label}</span>
+                <Icon name="ph:arrow-right" aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ic { padding-block: var(--section-y); }
+  .ic--stone { background: var(--color-background); }
+  .ic--card { background: var(--color-card); }
+  .ic__grid { display: grid; gap: var(--space-xl); }
+  .ic__eye {
+    font-size: var(--text-small);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .ic__h { margin-top: 0.75rem; font-size: var(--text-display); color: var(--color-primary); max-width: 16ch; }
+  .ic__lede { margin-top: 1.25rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 40ch; }
+  .ic__label { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; }
+  .ic__list {
+    list-style: none;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    display: grid;
+    border-top: 1px solid var(--color-foreground);
+  }
+  .ic__item {
+    position: relative;
+    display: flex;
+    gap: 0.875rem;
+    align-items: baseline;
+    padding: 0.875rem 0;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-foreground);
+  }
+  .ic__mark {
+    flex: none;
+    width: 9px;
+    height: 9px;
+    background: var(--color-accent);
+    transform: translateY(-1px) rotate(45deg);
+    transition: transform 400ms var(--ease-out);
+  }
+  .ic__item:hover .ic__mark { transform: translateY(-1px) rotate(225deg) scale(1.2); }
+  .ic__note { margin-top: var(--space-lg); color: var(--color-secondary); max-width: 52ch; }
+  .ic__links { list-style: none; margin: var(--space-md) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .ic__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .ic__link svg { width: 1.125rem; height: 1.125rem; flex: none; transition: transform 200ms var(--ease-out); }
+  .ic__link:hover svg { transform: translateX(4px); }
+  @media (min-width: 700px) {
+    .ic__list--two { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+  }
+  @media (min-width: 900px) {
+    .ic__grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+    .ic__head { position: sticky; top: calc(var(--rail-h) + 2rem); }
+  }
+</style>

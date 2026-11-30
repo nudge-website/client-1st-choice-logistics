@@ -1,0 +1,29 @@
+---
+/**
+ * about.commit. Her service-level commitments (2026-11-30, item 6), shown
+ * prominently on home, about, partners and quote. Every word is site.yaml
+ * `commitments`, printed by ui/Commitments.astro as a white card on the stone
+ * field, between the dark values band and the founder's letter.
+ */
+import Commitments from "../ui/Commitments.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="acm">
+  <div class="wrap acm__in">
+    <Commitments site={site} tone="light" />
+    {s.fine && <p class="acm__fine" data-reveal>{fact(site, s.fine)}</p>}
+  </div>
+</section>
+
+<style>
+  .acm { padding-block: var(--section-y); background: var(--color-background); }
+  .acm__in { max-width: 64rem; }
+  .acm__fine { margin: var(--space-md) auto 0; max-width: 60ch; text-align: center; font-size: var(--text-small); color: var(--color-muted-foreground); }
+</style>

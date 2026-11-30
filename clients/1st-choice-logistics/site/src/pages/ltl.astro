@@ -5,6 +5,7 @@ import { byId } from "../lib/content";
 import Head from "../components/sections/ltl-head.astro";
 import Detail from "../components/sections/ltl-detail.astro";
 import Needs from "../components/sections/ltl-needs.astro";
+import Related from "../components/sections/ltl-related.astro";
 import Close from "../components/sections/ltl-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -14,5 +15,6 @@ const s = byId((await getEntry("pages", "ltl"))!.data);
   <Head site={site} s={s["head"]} />
   <Detail site={site} s={s["detail"]} />
   <Needs site={site} s={s["needs"]} />
+  <Related site={site} s={s["related"]} />
   <Close site={site} s={s["close"]} />
 </Base>

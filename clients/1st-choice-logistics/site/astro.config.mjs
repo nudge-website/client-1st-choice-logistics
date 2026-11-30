@@ -39,6 +39,9 @@ export default defineConfig({
   integrations: [
     sitemap(),
     // Phosphor, one family, only the glyphs this site uses.
-    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down", "truck-fill", "map-pin-plus", "quotes-fill", "truck-trailer", "phone-call", "map-pin-line", "seal-check", "package", "user-circle-check", "lightning", "crane", "train", "presentation-chart", "door"] } }),
+    icon({ include: { ph: ["arrow-right", "arrow-up-right", "envelope-simple", "map-pin", "phone", "list", "x", "file-arrow-down", "truck-fill", "map-pin-plus", "quotes-fill", "truck-trailer", "phone-call", "map-pin-line", "seal-check", "package", "user-circle-check", "lightning", "crane", "train", "presentation-chart", "door",
+      // 2026-11-30, the client's revisions: the menus, who we serve, the
+      // commitments, credentials, the reworked quote form and the new pages.
+      "caret-down", "users-three", "factory", "buildings", "storefront", "hard-hat", "shipping-container", "clock", "chat-circle-dots", "shield-check", "handshake", "map-trifold", "path", "van", "warehouse", "boat", "certificate", "calendar-check", "paperclip", "plus", "trash", "star-fill", "google-logo", "linkedin-logo", "facebook-logo", "anchor", "globe-hemisphere-west", "target", "eye", "heart", "check", "check-circle", "user", "envelope", "headset", "compass", "medal", "scales", "lock", "clock-countdown", "timer", "truck", "cube", "stack", "wrench", "briefcase", "chats", "list-checks", "arrows-clockwise", "flag", "star", "quotes", "identification-badge", "calendar", "ruler", "upload-simple", "file", "x-circle", "warning-circle", "info", "arrow-down", "hammer"] } }),
   ],
 });

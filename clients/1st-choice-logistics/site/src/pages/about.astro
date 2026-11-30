@@ -3,10 +3,13 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/about-head.astro";
-import Story from "../components/sections/about-story.astro";
-import Wbenc from "../components/sections/about-wbenc.astro";
+import What from "../components/sections/about-what.astro";
+import Who from "../components/sections/about-who.astro";
 import Values from "../components/sections/about-values.astro";
+import Commit from "../components/sections/about-commit.astro";
+import Founder from "../components/sections/about-founder.astro";
 import Quotes from "../components/sections/about-quotes.astro";
+import Credentials from "../components/sections/about-credentials.astro";
 import Close from "../components/sections/about-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -14,9 +17,12 @@ const s = byId((await getEntry("pages", "about"))!.data);
 ---
 <Base page="about">
   <Head site={site} s={s["head"]} />
-  <Story site={site} s={s["story"]} />
-  <Wbenc site={site} s={s["wbenc"]} />
+  <What site={site} s={s["what"]} />
+  <Who site={site} s={s["who"]} />
   <Values site={site} s={s["values"]} />
+  <Commit site={site} s={s["commit"]} />
+  <Founder site={site} s={s["founder"]} />
   <Quotes site={site} s={s["quotes"]} />
+  <Credentials site={site} s={s["credentials"]} />
   <Close site={site} s={s["close"]} />
 </Base>

@@ -1,0 +1,63 @@
+---
+/**
+ * partners.commit. Her service-level commitments (2026-11-30, item 6), from
+ * site.yaml `commitments` through ui/Commitments.astro, as a white card on
+ * the stone field. Under it, the clarification she asked for in item 9 (a
+ * quote is subject to availability and confirmation at booking; "a truck
+ * behind every rate" is withdrawn) and the link to the published terms.
+ */
+import { Icon } from "astro-icon/components";
+import Commitments from "../ui/Commitments.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="pcm">
+  <div class="wrap pcm__in">
+    <Commitments site={site} tone="light" />
+    {(s.fine || s.link) && (
+      <div class="pcm__foot" data-reveal>
+        {s.fine && (
+          <p class="pcm__fine">
+            <Icon name="ph:info" aria-hidden="true" class="pcm__ic" />
+            <span>{fact(site, s.fine)}</span>
+          </p>
+        )}
+        {s.link && (
+          <a href={s.link.href} class="pcm__link">
+            <span>{fact(site, s.link.label)}</span>
+            <Icon name="ph:arrow-right" aria-hidden="true" />
+          </a>
+        )}
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .pcm { padding-block: var(--section-y); background: var(--color-background); }
+  .pcm__in { max-width: 64rem; }
+  .pcm__foot { margin-top: var(--space-md); display: grid; justify-items: center; gap: 0.75rem; text-align: center; }
+  .pcm__fine { display: inline-flex; align-items: flex-start; gap: 0.5rem; max-width: 62ch; font-size: var(--text-small); color: var(--color-muted-foreground); text-align: left; }
+  .pcm__ic { width: 1.125rem; height: 1.125rem; flex: none; margin-top: 0.2em; color: var(--color-accent); }
+  .pcm__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-small);
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 0.25em;
+  }
+  .pcm__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .pcm__link:hover svg { transform: translateX(4px); }
+</style>

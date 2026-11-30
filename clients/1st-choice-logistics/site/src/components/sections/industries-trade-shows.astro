@@ -1,0 +1,12 @@
+---
+/** industries.trade-shows. Anchor #trade-shows, hands off to /trade-shows/ through its `link`. Shared shape: src/components/industry/IndustryBlock.astro. */
+import IndustryBlock from "../industry/IndustryBlock.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<IndustryBlock site={site} s={s} tone="stone" />

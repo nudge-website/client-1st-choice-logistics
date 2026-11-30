@@ -1,0 +1,178 @@
+# Direct shippers (client's revisions, 2026-11-30, item 10): a page of its own,
+# separate from Who We Serve, with the same weight as the 3PL and freight
+# forwarder page. The opening is her recommended wording, word for word; the
+# eight capabilities and eight industries are hers. Written for experienced
+# shipping managers and for businesses that need more guidance alike.
+title: "Freight Solutions for Direct Shippers | 1st Choice Logistics"
+description: "Customized freight solutions for direct shippers: dedicated,
+  recurring, expedited and project deliveries, with personal attention and
+  proactive updates."
+nav_key: direct-shippers
+sections:
+  - id: head
+    kind: split-image
+    eyebrow: "Direct Shippers"
+    headline: "Your Freight. Our Responsibility."
+    subhead: "Transportation Solutions Built Around Your Business"
+    body:
+      - "Managing transportation shouldn't take time away from running your
+        business. At 1st Choice Logistics, we act as an extension of your team,
+        providing customized freight solutions with personal attention and
+        proactive communication."
+      - "Whether you ship regularly or need assistance with an occasional
+        project, we coordinate transportation based on your freight, schedule,
+        budget, and delivery requirements."
+      - "From pickup through delivery, our goal is to simplify the process,
+        protect your commitments, and give you peace of mind."
+    cta: quote
+    image:
+      src: ../../assets/who-shipper-plant.jpg
+      alt: "Palletized crates and wrapped freight inside a fabrication shop, a
+        worker checking a load and a box truck with its liftgate down at the
+        open door."
+      placeholder: true
+      generated: gemini
+
+  - id: capabilities
+    kind: cards
+    headline: "Freight solutions for the way you ship"
+    lede: "Every shipment is planned around your freight, your schedule and the
+      people waiting on the other end."
+    items:
+      - {
+          title: "Dedicated transportation",
+          body: "Equipment arranged for your shipment alone when it needs to travel without
+            sharing space or stops.",
+          icon: "ph:truck"
+        }
+      - {
+          title: "Recurring and scheduled shipments",
+          body: "Regular pickups planned around your production and delivery calendar, with
+            the same team coordinating each one.",
+          icon: "ph:calendar-check"
+        }
+      - {
+          title: "Expedited and time-sensitive shipments",
+          body: "When a deadline moves up, we work quickly to secure capacity and keep you
+            updated until the freight arrives.",
+          icon: "ph:lightning",
+          href: "/expedited/",
+          label: "Expedited and hot shot"
+        }
+      - {
+          title: "High-value and specialized freight",
+          body: "Careful carrier selection and clear handling instructions for freight that
+            is costly, delicate or hard to replace.",
+          icon: "ph:shield-check"
+        }
+      - {
+          title: "Full truckload and partial shipments",
+          body: "From a full 53' trailer to a partial load, matched to the size of your
+            shipment and your budget.",
+          icon: "ph:truck-trailer",
+          href: "/full-truckload/",
+          label: "Full truckload"
+        }
+      - {
+          title: "Shipment visibility and proactive updates",
+          body: "Tracking and status updates as the load moves, and a call or email from us
+            before you need to ask.",
+          icon: "ph:eye"
+        }
+      - {
+          title: "Project and job-site delivery coordination",
+          body: "Deliveries timed to when the site is ready, with contacts and receiving
+            details confirmed ahead of arrival.",
+          icon: "ph:hard-hat",
+          href: "/millwork/",
+          label: "Project deliveries"
+        }
+      - {
+          title: "Support for businesses without a shipping department",
+          body: "We guide you through what to prepare and what to expect, so shipping never
+            pulls you away from your work.",
+          icon: "ph:handshake"
+        }
+
+  - id: guidance
+    kind: two-column
+    headline: "Whether you have a shipping department or not"
+    lede: "Experienced shipping managers and businesses shipping for the first time
+      get the same person, the same attention and the same follow through."
+    groups:
+      - id: managers
+        eyebrow: "For shipping managers"
+        headline: "A partner who keeps up with you"
+        lede: "You know your freight and your lanes. You need a broker who responds
+          quickly, follows through and keeps you informed."
+        list:
+          - "Clear quotes for your lanes and equipment"
+          - "Carriers matched to your freight and delivery requirements"
+          - "Proactive updates your team and customers can rely on"
+          - "One point of contact who knows your shipments"
+      - id: guidance
+        eyebrow: "For businesses without a shipping department"
+        headline: "Guidance at every step"
+        lede: "You do not need to know the industry terms. We walk you through the
+          process and handle the coordination."
+        list:
+          - "Help describing your freight, its size and the pickup details"
+          - "Advice on the right equipment and service for the shipment"
+          - "Paperwork explained, from the bill of lading to delivery"
+          - "A person to call with questions at any point"
+
+  - id: industries
+    kind: tiles
+    headline: "Businesses we ship for"
+    lede: "Direct shippers across many industries trust us with freight that
+      matters to their customers."
+    items:
+      - { title: "Manufacturing", href: "/industries/#manufacturing", icon: "ph:factory" }
+      - {
+          title: "Millwork and custom cabinetry",
+          href: "/millwork/",
+          icon: "ph:door"
+        }
+      - { title: "Architectural products", href: "/millwork/", icon: "ph:buildings" }
+      - {
+          title: "Metal fabrication",
+          href: "/industries/#manufacturing",
+          icon: "ph:wrench"
+        }
+      - {
+          title: "Construction and contractors",
+          href: "/industries/#construction",
+          icon: "ph:hard-hat"
+        }
+      - {
+          title: "Retail and distribution",
+          href: "/industries/#retail",
+          icon: "ph:storefront"
+        }
+      - { title: "Commercial printing", href: "/industries/#retail", icon: "ph:stack" }
+      - {
+          title: "Trade shows and event production",
+          href: "/trade-shows/",
+          icon: "ph:presentation-chart"
+        }
+    link: { href: "/industries/", label: "See every industry we serve" }
+
+  - id: commitments
+    kind: commitments
+
+  - id: partners
+    kind: sibling
+    headline: "Working for a 3PL or freight forwarder?"
+    lede: "We work quietly behind your brand, with the same personal attention and
+      proactive communication on every load."
+    link: { href: "/partners/", label: "Solutions for 3PLs & Freight Forwarders" }
+
+  - id: close
+    kind: band
+    headline: "Tell us about your freight"
+    lede: "Origin, destination, the day it is ready and what is shipping. A person
+      comes back to you with a price, or call {site.phone} and talk it through."
+    cta: quote
+    image:
+      src: ../../assets/truck-sunset-resized.jpg
+      alt: "A tractor trailer at rest in low evening light, its headlamps on."

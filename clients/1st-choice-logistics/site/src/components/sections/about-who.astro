@@ -1,0 +1,84 @@
+---
+/**
+ * about.who. "Who We Are", her three blocks (2026-11-30, item 4), as three
+ * equal white cards on the stone field that fill the row. Woman-owned is the
+ * third of the three, present but not leading, as she asked. An icon in a
+ * soft accent tile on each; an accent bar draws across the top on hover.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="awh" aria-labelledby="awh-h">
+  <div class="wrap">
+    <h2 id="awh-h" class="awh__h" data-reveal>{fact(site, s.headline)}</h2>
+    {s.lede && <p class="awh__lede" data-reveal>{fact(site, s.lede)}</p>}
+    <ul class="awh__list" style={`--n: ${s.items.length}`}>
+      {s.items.map((it, i) => (
+        <li class="awh__card" data-reveal style={`--i: ${i}`}>
+          {it.icon && <span class="awh__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+          <h3 class="awh__t">{fact(site, it.title)}</h3>
+          {it.body && <p class="awh__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .awh { padding-block: var(--section-y); background: var(--color-background); }
+  .awh__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .awh__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .awh__list { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; gap: clamp(1rem, 2vw, 1.5rem); }
+  .awh__card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 10px 28px -16px rgb(0 0 0 / 0.14);
+    transition: border-color 300ms var(--ease-out), transform 300ms var(--ease-out);
+  }
+  .awh__card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 3px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0.15);
+    transition: transform 600ms var(--ease-out);
+  }
+  .awh__card:hover { border-color: var(--color-accent); transform: translateY(-3px); }
+  .awh__card:hover::before { transform: scaleX(1); }
+  .awh__ic {
+    display: inline-grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+    font-size: 1.5rem;
+  }
+  .awh__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; line-height: 1.2; }
+  .awh__b { color: var(--color-secondary); }
+  @media (min-width: 900px) {
+    .awh__list { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .awh__card, .awh__card::before { transition: none; }
+  }
+</style>

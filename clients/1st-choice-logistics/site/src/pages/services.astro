@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/services-head.astro";
 import List from "../components/sections/services-list.astro";
-import Millwork from "../components/sections/services-millwork.astro";
+import How from "../components/sections/services-how.astro";
 import Close from "../components/sections/services-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -13,6 +13,6 @@ const s = byId((await getEntry("pages", "services"))!.data);
 <Base page="services">
   <Head site={site} s={s["head"]} />
   <List site={site} s={s["list"]} />
-  <Millwork site={site} s={s["millwork"]} />
+  <How site={site} s={s["how"]} />
   <Close site={site} s={s["close"]} />
 </Base>

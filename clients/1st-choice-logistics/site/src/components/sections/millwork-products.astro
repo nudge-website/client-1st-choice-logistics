@@ -1,0 +1,102 @@
+---
+/**
+ * millwork.products. Her nine products and industries (2026-11-30, item 12)
+ * as equal tiles, three by three on a laptop, two across on a tablet and one
+ * on a phone, so every row fills. Beneath them, the related pages: the other
+ * people this page is for, so millwork reads as a specialty and not a limit.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="mp" aria-labelledby="mp-h">
+  <div class="wrap">
+    <div class="mp__head">
+      <div data-reveal>
+        <h2 id="mp-h" class="mp__h">{fact(site, s.headline)}</h2>
+      </div>
+      {s.lede && <p class="mp__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="mp__grid">
+      {s.items.map((it, i) => (
+        <li class="mp__tile" data-reveal style={`--i: ${i % 3}`}>
+          {it.icon && <span class="mp__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+          <h3 class="mp__t">{fact(site, it.title)}</h3>
+        </li>
+      ))}
+    </ul>
+    {s.links.length > 0 && (
+      <ul class="mp__links" data-reveal>
+        {s.links.map((l) => (
+          <li>
+            <a href={l.href} class="mp__link">
+              <span>{fact(site, l.label)}</span>
+              <Icon name="ph:arrow-right" aria-hidden="true" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</section>
+
+<style>
+  .mp { padding-block: var(--section-y); background: var(--color-card); }
+  .mp__head { display: grid; gap: 1rem; margin-bottom: var(--space-xl); }
+  .mp__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .mp__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .mp__grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+  .mp__tile {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+    min-height: 5.5rem;
+    padding: 1.125rem 1.25rem;
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: border-color 240ms var(--ease-out), transform 240ms var(--ease-out);
+  }
+  .mp__tile:hover { border-color: var(--color-accent); transform: translateY(-3px); }
+  .mp__ic { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent); }
+  .mp__ic svg { width: 60%; height: 60%; }
+  .mp__t { font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; color: var(--color-primary); }
+  .mp__links { list-style: none; margin: var(--space-lg) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+  .mp__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 0.3em;
+  }
+  .mp__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .mp__link:hover svg { transform: translateX(4px); }
+  @media (min-width: 640px) {
+    .mp__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Nine tiles in two columns leave one; it takes the whole row. */
+    .mp__tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  @media (min-width: 900px) {
+    .mp__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+  }
+  @media (min-width: 1024px) {
+    .mp__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .mp__tile:last-child:nth-child(odd) { grid-column: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mp__tile { transition: none; }
+    .mp__tile:hover { transform: none; }
+  }
+</style>

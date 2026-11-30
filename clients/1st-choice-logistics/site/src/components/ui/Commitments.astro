@@ -1,0 +1,130 @@
+---
+/**
+ * "Your Time Matters to Us": the client's two response targets as large
+ * figures, the proactive communication line beneath a hairline, and the small
+ * note that complex shipments can take longer. Laid out after the mark up the
+ * client sent with her revisions (2026-11-30): a white card, the heading
+ * centred, two figures side by side, a rule, the line, the note.
+ *
+ * Shown on home, about, partners and quote (her item 6). Every word is from
+ * site.yaml `commitments`; the two figures are her own targets (brief.proof).
+ *
+ *   tone   "light" on a pale or white section, "dark" on the near black field
+ */
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  tone?: "light" | "dark";
+  headingLevel?: "h2" | "h3";
+}
+const { site, tone = "light", headingLevel = "h2" } = Astro.props;
+const c = site.commitments;
+const H = headingLevel;
+const hid = `cm-h-${Math.random().toString(36).slice(2, 8)}`;
+---
+{c && (
+  <div class:list={["cm", `cm--${tone}`]} role="group" aria-labelledby={hid} data-reveal>
+    <H id={hid} class="cm__h">{fact(site, c.headline)}</H>
+    <dl class="cm__figs">
+      {c.items.map((it, i) => (
+        <div class="cm__fig" style={`--i: ${i}`}>
+          <dt class="cm__num">
+            <span class="cm__n">{it.figure}</span>
+            {it.unit && <span class="cm__u">{it.unit}</span>}
+            <span class="cm__t">{fact(site, it.title)}</span>
+          </dt>
+          <dd class="cm__b">{fact(site, it.body)}</dd>
+        </div>
+      ))}
+    </dl>
+    {c.line && (
+      <div class="cm__line">
+        <p class="cm__lt">{fact(site, c.line.title)}</p>
+        <p class="cm__lb">{fact(site, c.line.body)}</p>
+      </div>
+    )}
+    {c.note && <p class="cm__note">{fact(site, c.note)}</p>}
+  </div>
+)}
+
+<style>
+  .cm {
+    --cm-figure: #2f6b4f;
+    display: grid;
+    gap: clamp(1.25rem, 2.5vw, 1.75rem);
+    padding: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3.5rem);
+    border-radius: 1rem;
+    text-align: center;
+    background: var(--color-card);
+    color: var(--color-card-foreground);
+    border: 1px solid var(--color-border);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 18px 40px -24px rgb(0 0 0 / 0.22);
+  }
+  .cm--dark {
+    --cm-figure: #7fcfa4;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.16);
+    box-shadow: none;
+  }
+  .cm__h {
+    font-size: var(--text-statement);
+    letter-spacing: -0.025em;
+    color: inherit;
+  }
+  .cm__figs {
+    margin: 0;
+    display: grid;
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+  .cm__fig { display: grid; gap: 0.5rem; justify-items: center; align-content: start; }
+  .cm__num { display: grid; justify-items: center; gap: 0.25rem; margin: 0; }
+  .cm__n, .cm__u {
+    font-family: var(--font-display);
+    font-weight: 650;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--cm-figure);
+  }
+  .cm__n { font-size: clamp(3.5rem, 7vw, 5.25rem); }
+  .cm__u { font-size: clamp(1.5rem, 2.6vw, 2.125rem); margin-top: -0.25rem; }
+  /* The figure and its unit read as one, "5 min", on one baseline. */
+  @supports (display: contents) {
+    .cm__num { grid-template-columns: auto auto; column-gap: 0.4rem; align-items: baseline; }
+    .cm__t { grid-column: 1 / -1; }
+    .cm__u { margin-top: 0; }
+  }
+  .cm__t {
+    margin-top: 0.5rem;
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .cm__b {
+    margin: 0;
+    max-width: 34ch;
+    font-size: var(--text-small);
+    line-height: 1.5;
+    color: var(--color-muted-foreground);
+  }
+  .cm--dark .cm__b, .cm--dark .cm__lb, .cm--dark .cm__note { color: #d6d3d1; }
+  .cm__line {
+    display: grid;
+    gap: 0.5rem;
+    justify-items: center;
+    padding-top: clamp(1.25rem, 2.5vw, 1.75rem);
+    border-top: 1px solid var(--color-border);
+  }
+  .cm--dark .cm__line { border-color: rgba(255, 255, 255, 0.16); }
+  .cm__lt { font-size: var(--text-title); font-weight: 500; line-height: 1.3; color: inherit; }
+  .cm__lb { max-width: 52ch; font-size: var(--text-small); color: var(--color-muted-foreground); }
+  .cm__note { font-size: 0.875rem; color: var(--color-muted-foreground); max-width: 52ch; justify-self: center; }
+  @media (min-width: 640px) {
+    .cm__figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

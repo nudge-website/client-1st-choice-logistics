@@ -1,0 +1,64 @@
+---
+/**
+ * industries.coverage. Where they ship, in the client's words (2026-11-30,
+ * item 15): the United States, Canada and Mexico, with international and
+ * specialized transportation subject to lane and equipment availability. Set
+ * before the lane board so the lanes read as examples, not as the limit.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="cv" aria-labelledby="cv-h">
+  <div class="wrap cv__grid">
+    <span class="cv__ic" aria-hidden="true" data-reveal><Icon name="ph:globe-hemisphere-west" /></span>
+    <div class="cv__copy" data-reveal style="--i: 1">
+      <h2 id="cv-h" class="cv__h">{fact(site, s.headline)}</h2>
+      {s.lede && <p class="cv__lede">{fact(site, s.lede)}</p>}
+      {s.link && (
+        <a href={s.link.href} class="cv__link">
+          <span>{fact(site, s.link.label)}</span>
+          <Icon name="ph:arrow-right" aria-hidden="true" />
+        </a>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .cv { padding-block: var(--section-y); background: var(--color-card); }
+  .cv__grid { display: grid; gap: var(--space-lg); align-items: center; }
+  .cv__ic { display: inline-grid; place-items: center; width: clamp(5rem, 10vw, 8rem); height: clamp(5rem, 10vw, 8rem); border-radius: 999px; background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent); }
+  .cv__ic svg { width: 58%; height: 58%; }
+  .cv__h { font-size: var(--text-statement); color: var(--color-primary); letter-spacing: -0.025em; max-width: 24ch; }
+  .cv__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 56ch; }
+  .cv__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: var(--space-md);
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 0.3em;
+  }
+  .cv__link svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .cv__link:hover svg { transform: translateX(4px); }
+  @media (min-width: 760px) {
+    .cv__grid { grid-template-columns: auto minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* The globe turns a quarter once as the block arrives. Transform only. */
+    :global(.js) .cv__ic[data-reveal] svg { transform: rotate(-90deg); transition: transform 1600ms var(--ease-out) 200ms; }
+    :global(.js) .cv__ic[data-reveal].is-in svg { transform: none; }
+  }
+</style>

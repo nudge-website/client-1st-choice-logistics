@@ -11,7 +11,7 @@ dials:
 theme: light
 stack: astro
 grammar: multi-page
-pattern: "Image-first trust and action: hero, how we move freight, services index, millwork pointer, lane board, why customers stay, close"
+pattern: "Image-first trust and action: hero, why choose us with the response targets, who we serve (two equal panels), services index, millwork pointer, testimonials, credentials, close (client's order, 2026-11-30)"
 pattern_source: studio-overlay
 typography:
   heading: "Schibsted Grotesk"
@@ -37,12 +37,12 @@ variation:
     - "staggered float-up energy"
     - "freight in motion: a truck that drives the timeline rails with the scroll, route drawings on the depth heads, a truck pulling in along the dark close (2026-11-23, operator request)"
 fingerprint:
-  pattern: "image-first trust and action: full bleed hero, one sentence statement, services index, millwork split, lane board, three facts, photographic close band"
-  nav: "opaque white bar with a hairline beneath, fixed, logo left, two page links, the phone and Get a Free Quote right; a slim two button bar along the bottom edge on phones"
-  hero: "their own sunset truck photograph full bleed, a large grotesk headline bottom left on a scrim anchored to the copy, both actions, the WBENC line, one customer quote beside the button"
+  pattern: "image-first trust and action: full bleed hero, why choose us with the response target card, who we serve pair, services index, millwork split, dark testimonials, four credentials, photographic close band"
+  nav: "opaque white bar with a hairline beneath, fixed, logo left, two dropdown menus (Services, Who We Serve) then About Us, Resources and Contact, the phone and Request a Freight Quote right; one menu button below 1080px with the menus as groups; a slim two button bar along the bottom edge on phones (2026-11-30)"
+  hero: "their own Sprinter van photograph full bleed, a large grotesk headline bottom left on a scrim anchored to the copy, a subhead, Request a Freight Quote and Explore Our Services, the motto under a gold rule (2026-11-30)"
   sections: "alternating stone, white and near black fields; index rows and timelines on hairlines; one gapless bento per depth page at most; never three cards in a row"
   close: "a full bleed photograph band (or the near black field) with one line, Get a Free Quote and the phone, ahead of a near black footer with the practical block"
-  signature: "the lane board: the project lanes as route cards with a landmark drawing beside each city, each one link that opens the quote form with origin and destination already filled in, the line between the cities drawing across on hover and focus"
+  signature: "the lane board (on industries and millwork since 2026-11-30): the project lanes as route cards with a landmark drawing beside each city, each one link that opens the quote form with origin and destination already filled in, the line between the cities drawing across on hover and focus"
 ---
 
 # Direction: 1st Choice Logistics
@@ -175,13 +175,20 @@ share one shape so they read as a set.
 ### home (built)
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | hero | full bleed image-first | the one heading (what and where), the promise, Get a Free Quote, Call 702-946-3700, WBENC line, one customer quote | truck-sunset-resized | photo settles, copy rises |
-| 2 | how | off-grid statement | the one sentence on how they move freight (broker, carrier network, one person), changes by call or text, tracking links by email | none | float-up |
-| 3 | services | index rows + sticky image | the six services, a line each, link to each service page once built | sprinter-grass-crop1 | staggered float-up |
-| 4 | millwork | layered crop frame split | the millwork pointer, link to /millwork/ | generated: millwork-load | float-up |
-| 5 | lanes | lane board (dark) | the nine project lanes, each prefilling the quote | none | staggered float-up, line draws on hover |
-| 6 | trust | three fact strip + large quote | WBENC women-owned and Destiny, your shipping department, a person not a portal; a second customer quote | none | staggered float-up |
-| 7 | close | photographic band | tell us what you need moved, both actions | generated: flatbed-desert | float-up |
+Reordered and rewritten 2026-11-30 at the client's request (brief.md,
+"Revisions of 2026-11-30"). The lane board left the home page and lives on
+industries and millwork; it stays the site's signature there.
+
+| # | Section | Layout family | Content it carries | Imagery | Motion |
+|---|---------|---------------|--------------------|---------|--------|
+| 1 | hero | full bleed image-first | Your Freight. Our Commitment., subhead, lede, Request a Freight Quote, Explore Our Services, the motto | sprinter-grass-crop1 | photo settles, copy rises |
+| 2 | how | route of three + response target card (stone) | Why Choose 1st Choice Logistics, three reasons, Your Time Matters to Us (5 min, 15 min) | none | float-up, route draws |
+| 3 | serve | two equal image panels (white) | 3PLs & Freight Forwarders, Direct Shippers, a button each | generated: who-3pl-crossdock, who-shipper-plant | float-up, image eases on hover |
+| 4 | services | index rows + sticky image (stone) | the seven services | truck-sunset-resized | staggered float-up |
+| 5 | millwork | layered crop frame split (white) | Specialized Millwork & Project Deliveries | generated: millwork-load | float-up |
+| 6 | reviews | two quote cards (near black) | the two Google reviews, linked to the listing | none | float-up |
+| 7 | trust | four fact blocks (stone) | established 2012, WBENC and its number, qualified motor carriers, coverage | none | staggered float-up |
+| 8 | close | photographic band | Request a Freight Quote | generated: flatbed-desert | float-up |
 
 ### millwork (built)
 | # | Section | Layout family | Content it carries | Imagery | Motion |
@@ -254,22 +261,23 @@ share one shape so they read as a set.
 | 4 | needs | gapless bento | what the quote needs, plus show and booth [to be confirmed] | none | float-up |
 | 5 | close | dark band | both actions | none | float-up |
 
-### partners
-| # | Section | Layout family | Content it carries | Imagery | Motion |
-|---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split, no image | for 3PLs and forwarders; both actions | none | float-up |
-| 2 | how | off-grid statement | working behind the reseller's brand; no share, no partner names | none | float-up |
-| 3 | detail | gapless bento | communication, tracking links, credit and paperwork | none | staggered float-up |
-| 4 | services | index rows | the six services, linked | none | staggered float-up |
-| 5 | close | dark band | both actions | none | float-up |
+### partners (rewritten 2026-11-30, the client's item 9)
+head (Your Customers. Our Commitment.), points (the eleven selling points as
+equal cards), primary (a primary partner, not just a backup; dark), commit
+(the response targets and the availability note), services (the seven, linked),
+close.
 
-### industries
-| # | Section | Layout family | Content it carries | Imagery | Motion |
-|---|---------|---------------|--------------------|---------|--------|
-| 1 | head | heading split, no image | the trades they serve | none | float-up |
-| 2 | list | index rows | millwork and fixtures (links to /millwork/), trade shows (links to /trade-shows/), the rest from the projects they send [to be confirmed] | none | staggered float-up |
-| 3 | lanes | lane board | the nine lanes | none | as home |
-| 4 | close | photographic band | both actions | generated: flatbed-desert | float-up |
+### direct-shippers (new 2026-11-30, the client's item 10)
+head (Your Freight. Our Responsibility., generated who-shipper-plant),
+capabilities (eight equal cards), guidance (shipping managers and businesses
+without a shipping department, two panels, dark), industries (eight tiles),
+commitments, partners (the sibling 3PL page), close.
+
+### industries (rewritten 2026-11-30 as the Who We Serve hub)
+head, audiences (3PLs and direct shippers, two equal panels), manufacturing,
+construction, retail, millwork, trade-shows (each an anchored block, the
+targets of the Who We Serve menu; an industry page replaces its anchor),
+coverage, lanes (the lane board, framed as examples), close.
 
 ### about
 | # | Section | Layout family | Content it carries | Imagery | Motion |

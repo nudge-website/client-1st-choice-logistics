@@ -1,15 +1,18 @@
-# Full truckload. Service page shape. "Within one hour of request" from the
-# old page is unconfirmed (facts.md, unticked) and is not used.
+# Full truckload. Service page shape: head, detail, equipment, needs, related,
+# close. Rewritten 2026-11-30 in the client's voice (change request items 1
+# and 17): service-led rather than price-led. "Within one hour of request"
+# from the old page is unconfirmed (facts.md, unticked) and is not used.
 title: "Full Truckload Freight, 48 or 53 Foot | 1st Choice Logistics"
-description: "Full truckload freight on 48 or 53 foot trailers, matched from our
-  carrier network by a freight broker in Henderson, Nevada. Get a free quote."
+description: "Full truckload freight on 48 or 53 foot trailers, coordinated
+  through a nationwide network of vetted carriers by a Las Vegas area freight
+  brokerage."
 nav_key: full-truckload
 sections:
   - id: head
     kind: image-first
-    headline: "Full truckload freight"
-    lede: "One call puts your load in front of our carrier network, matched to your
-      lane and your date."
+    headline: "Full Truckload"
+    lede: "Dedicated trailer capacity coordinated around your lane, your schedule
+      and your receiving requirements."
     cta: quote
     image:
       src: ../../assets/truck-sunset-resized.jpg
@@ -17,22 +20,24 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "How it works"
+    headline: "How we coordinate your truckload"
+    lede: "You share the shipment once. We take care of the planning, the carrier
+      and the communication."
     items:
       - {
-          title: "You tell us the load",
-          body: "Origin, destination, the ready date, what it is and roughly what it
-            weighs."
+          title: "We learn the shipment",
+          body: "Origin, destination, ready date, the freight and its weight, and anything
+            either dock needs us to know."
         }
       - {
-          title: "We match a carrier",
-          body: "From our network, chosen for the lane, the date and the trailer the load
-            needs."
+          title: "We secure the right carrier",
+          body: "A qualified, vetted carrier from our network, selected for the lane, the
+            date and the trailer your freight requires."
         }
       - {
-          title: "Tracked to delivery",
-          body: "Tracking links by email as it moves. If the date changes, one call or
-            text to the person who booked it."
+          title: "We keep you informed",
+          body: "Tracking links by email as it moves, and one point of contact who updates
+            you if plans change."
         }
 
   - id: equipment
@@ -41,7 +46,7 @@ sections:
     items:
       - { title: "Dry van", body: "48 foot" }
       - { title: "Dry van", body: "53 foot" }
-      - { title: "Flatbed", body: "For loads that do not go in a box" }
+      - { title: "Flatbed", body: "For freight that loads from the side or top" }
       - { title: "Conestoga", body: "Flatbed loading, covered" }
 
   - id: needs
@@ -51,12 +56,45 @@ sections:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or the full address." }
       - { title: "Ready date", body: "The first day it can be picked up." }
-      - { title: "Freight type", body: "What it is, palletised or loose." }
-      - { title: "Weight", body: "Approximate is fine, in pounds." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Freight type", body: "What it is, palletized or loose." }
+      - { title: "Weight", body: "An approximate figure is fine, in pounds." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
+
+  - id: related
+    kind: index
+    headline: "Related services"
+    lede: "When a shipment does not need a full trailer, or needs more than one,
+      we coordinate the right option."
+    items:
+      - {
+          title: "LTL & Partials",
+          body: "Less than truckload and partial truckload for smaller shipments.",
+          href: "/ltl/",
+          icon: "ph:package"
+        }
+      - {
+          title: "Intermodal & Drayage",
+          body: "A rail alternative for qualifying long-haul lanes.",
+          href: "/intermodal/",
+          icon: "ph:train"
+        }
+      - {
+          title: "Expedited & Hot Shot",
+          body: "Time-critical freight when the schedule is tight.",
+          href: "/expedited/",
+          icon: "ph:lightning"
+        }
+      - {
+          title: "Direct Shippers",
+          body: "How we support manufacturers, distributors and businesses shipping their
+            own freight.",
+          href: "/direct-shippers/",
+          icon: "ph:buildings"
+        }
 
   - id: close
     kind: band
-    headline: "Get a full truckload quote"
-    lede: "Send the lane and the date for a price, or call {site.phone}."
+    headline: "Plan your next truckload"
+    lede: "Share the lane and the date and we will follow up with capacity and next
+      steps, or call {site.phone}."
     cta: quote

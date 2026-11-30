@@ -42,6 +42,19 @@ const link = z.object({
   key: z.string().optional(), // matches a page's nav_key, for aria-current
 });
 
+// A nav entry that may open a dropdown of its own links (operator, 2026-11-30:
+// a Services menu and a Who We Serve menu). An entry with children is a menu,
+// and its own href is where a visitor lands without opening it.
+const navItem = link.extend({
+  children: z.array(link).default([]),
+});
+
+// A titled column of links, for the footer.
+const linkColumn = z.object({
+  heading: z.string(),
+  links: z.array(link).default([]),
+});
+
 // One picture: the file, the alt text that is content rather than markup, an
 // optional caption that carries a benefit, and whether it is a stand in.
 const picture = (image: ImageFunction) =>
@@ -74,6 +87,11 @@ const section = (image: ImageFunction) =>
           href: z.string().optional(),
           label: z.string().optional(),
           options: z.array(z.string()).default([]), // a form field's choices (quote.form container sizes, 2026-11-26)
+          list: z.array(z.string()).default([]), // a short list inside one item (a panel's capabilities, 2026-11-30)
+          eyebrow: z.string().optional(),
+          error: z.string().optional(), // a form field's message when it is missing or invalid (2026-11-30)
+          link: link.optional(), // a button or quiet link out of one item (who we serve panels, 2026-11-30)
+          image: picture(image).optional(),
           placeholder: z.boolean().default(false),
         }),
       )
@@ -83,6 +101,22 @@ const section = (image: ImageFunction) =>
     label: z.string().optional(), // a short label on a sub block, such as a panel heading
     cta: z.string().optional(), // an action key from site.actions
     link: link.optional(), // a quiet link out of the section
+    links: z.array(link).default([]), // more than one link out (2026-11-30)
+    subhead: z.string().optional(), // a second, smaller heading line under the headline
+    groups: z
+      .array(
+        z.object({
+          id: z.string().optional(),
+          eyebrow: z.string().optional(),
+          headline: z.string().optional(),
+          lede: z.string().optional(),
+          body: z.array(z.string()).default([]),
+          list: z.array(z.string()).default([]),
+          note: z.string().optional(),
+          image: picture(image).optional(),
+        }),
+      )
+      .default([]), // sub blocks of one section, each with its own heading and list (2026-11-30)
     note: z.string().optional(),
     fine: z.string().optional(),
     placeholder: z.boolean().default(false),
@@ -103,11 +137,24 @@ const site = defineCollection({
     address: z.string().optional(),
     hours: z.array(z.string()).default([]),
     actions: z.array(action).min(1),
-    nav: z.array(link).default([]),
+    // The brand line the client asked to be shown throughout (2026-11-30).
+    motto: z.string().optional(),
+    nav: z.array(navItem).default([]),
+    // The response targets, the client's own (brief.proof, 2026-11-30), shown
+    // by ui/Commitments.astro on home, about, partners and quote.
+    commitments: z
+      .object({
+        headline: z.string(),
+        items: z.array(z.object({ figure: z.string(), unit: z.string().optional(), title: z.string(), body: z.string() })).default([]),
+        line: z.object({ title: z.string(), body: z.string() }).optional(),
+        note: z.string().optional(),
+      })
+      .optional(),
     footer: z
       .object({
         line: z.string().optional(),
         pages: z.array(link).default([]),
+        columns: z.array(linkColumn).default([]),
         // Their own profiles elsewhere, linked from every footer (the website
         // check's "keep" line: LinkedIn and Facebook, from the old site).
         social: z.array(link).default([]),
@@ -173,8 +220,10 @@ const reviews = defineCollection({
     name: z.string(),
     quote: z.string(),
     source: z.string().optional(),
+    url: z.string().optional(), // the original, linked from the quote (Google reviews, 2026-11-30)
     date: z.string().optional(),
     order: z.number().default(0),
+    home: z.boolean().default(false), // featured on the home page
   }),
 });
 

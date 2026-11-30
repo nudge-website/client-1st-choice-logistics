@@ -1,10 +1,11 @@
 ---
 /**
- * intermodal.drayage. International drayage, beside domestic intermodal
- * (operator, 2026-11-26). Shared shape: src/components/ui/IndexRows.astro,
- * because the page already carries its one bento (intermodal.needs).
+ * intermodal.drayage. International drayage, kept beside domestic intermodal
+ * (operator, 2026-11-26; the client asked to retain the split, 2026-11-30).
+ * The same shape as intermodal.domestic, on the white field, printing this
+ * section's own fields.
  */
-import IndexRows from "../ui/IndexRows.astro";
+import Domestic from "./intermodal-domestic.astro";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -13,4 +14,4 @@ interface Props {
 }
 const { site, s } = Astro.props;
 ---
-<IndexRows site={site} s={s} id="intermodal-drayage" tone="card" />
+<Domestic site={site} s={s} id="intermodal-drayage" tone="card" />

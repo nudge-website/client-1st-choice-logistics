@@ -1,0 +1,70 @@
+---
+/**
+ * intermodal.intro. The client's main introduction (change request item 11,
+ * 2026-11-30), one sentence set large on the white field under the head, with
+ * a jump to each of the two halves of the page (domestic intermodal and
+ * international drayage), so a visitor goes straight to the one they need.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="ii" aria-labelledby="intermodal-intro-h">
+  <div class="wrap ii__grid">
+    <span class="ii__rule" aria-hidden="true"></span>
+    <h2 id="intermodal-intro-h" class="ii__h" data-reveal>{fact(site, s.headline)}</h2>
+    {s.links.length > 0 && (
+      <ul class="ii__jumps" data-reveal style="--i: 1">
+        {s.links.map((l) => (
+          <li>
+            <a href={l.href} class="ii__jump">
+              <span>{l.label}</span>
+              <Icon name="ph:arrow-down" aria-hidden="true" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</section>
+
+<style>
+  .ii { padding-block: clamp(3.5rem, 7vw, 6rem); background: var(--color-card); border-bottom: 1px solid var(--color-border); }
+  .ii__grid { display: grid; gap: var(--space-lg); }
+  .ii__rule { display: block; width: 3.5rem; height: 4px; border-radius: 2px; background: var(--color-accent); }
+  .ii__h {
+    font-size: var(--text-statement);
+    font-weight: 550;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    max-width: 34ch;
+    color: var(--color-primary);
+  }
+  .ii__jumps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .ii__jump {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.125rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: border-color 200ms var(--ease-out), color 200ms var(--ease-out);
+  }
+  .ii__jump svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .ii__jump:hover { border-color: var(--color-accent); }
+  .ii__jump:hover svg { transform: translateY(3px); }
+  @media (max-width: 559px) {
+    .ii__jumps { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .ii__jump { width: 100%; justify-content: space-between; }
+  }
+</style>

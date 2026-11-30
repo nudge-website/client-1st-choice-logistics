@@ -1,0 +1,108 @@
+---
+/**
+ * direct-shippers.industries. The client's eight industries (2026-11-30, item
+ * 10) as equal tiles, four across on a laptop and two on a phone, each linking
+ * to the page or the Who We Serve block that covers it, then one quiet link to
+ * the whole list.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="di" aria-labelledby="di-h">
+  <div class="wrap">
+    <div class="di__head">
+      <div data-reveal>
+        <h2 id="di-h" class="di__h">{fact(site, s.headline)}</h2>
+      </div>
+      {s.lede && <p class="di__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="di__grid">
+      {s.items.map((it, i) => (
+        <li data-reveal style={`--i: ${i % 4}`}>
+          {it.href ? (
+            <a href={it.href} class="di__tile">
+              {it.icon && <span class="di__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+              <span class="di__t">{fact(site, it.title)}</span>
+              <Icon name="ph:arrow-right" aria-hidden="true" class="di__go" />
+            </a>
+          ) : (
+            <div class="di__tile">
+              {it.icon && <span class="di__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+              <h3 class="di__t">{fact(site, it.title)}</h3>
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+    {s.link && (
+      <a href={s.link.href} class="di__more" data-reveal>
+        <span>{fact(site, s.link.label)}</span>
+        <Icon name="ph:arrow-right" aria-hidden="true" />
+      </a>
+    )}
+  </div>
+</section>
+
+<style>
+  .di { padding-block: var(--section-y); background: var(--color-card); }
+  .di__head { display: grid; gap: 1rem; margin-bottom: var(--space-xl); }
+  .di__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .di__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .di__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .di__grid li { display: grid; }
+  .di__tile {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.875rem;
+    min-height: 5.5rem;
+    padding: 1.125rem 1.25rem;
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: transform 240ms var(--ease-out), border-color 240ms var(--ease-out);
+  }
+  a.di__tile:hover, a.di__tile:focus-visible { transform: translateY(-3px); border-color: var(--color-accent); }
+  .di__ic { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent); }
+  .di__ic svg { width: 60%; height: 60%; }
+  .di__t { font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; margin: 0; }
+  .di__go { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  a.di__tile:hover .di__go { transform: translateX(4px); }
+  .di__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: var(--space-lg);
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 0.3em;
+  }
+  .di__more svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .di__more:hover svg { transform: translateX(4px); }
+  @media (max-width: 479px) {
+    .di__grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (min-width: 900px) {
+    .di__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+  }
+  @media (min-width: 1100px) {
+    .di__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .di__tile { transition: none; }
+    a.di__tile:hover { transform: none; }
+  }
+</style>

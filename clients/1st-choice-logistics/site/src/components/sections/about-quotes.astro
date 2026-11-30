@@ -6,7 +6,11 @@
  * (operator request 2026-11-23: "in cards, and have quotes"; the hairline list
  * read plain). Stacked, never three in a row (direction.md sections).
  * Real reviewers only (src/content/reviews/), permission pending (brief.proof).
+ * Since 2026-11-30 (client, item 7): all five as written, and a review with a
+ * `url` links to its original under the section's `label` ("Read on Google"),
+ * in a new tab. The section is #reviews, which home links to.
  */
+import { Icon } from "astro-icon/components";
 import { getCollection } from "astro:content";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
@@ -18,7 +22,7 @@ interface Props {
 const { site, s } = Astro.props;
 const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
 ---
-<section class="aq" aria-labelledby="aq-h">
+<section class="aq" id="reviews" aria-labelledby="aq-h">
   <div class="wrap aq__grid">
     <h2 id="aq-h" class="aq__h" data-reveal>{fact(site, s.headline)}</h2>
     <ul class="aq__list">
@@ -26,7 +30,16 @@ const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b
         <li data-reveal style={`--i: ${i}`}>
           <figure class="aq__card">
             <blockquote class="aq__q"><p>{r.data.quote}</p></blockquote>
-            <figcaption class="aq__by">{r.data.name}</figcaption>
+            <figcaption class="aq__by">
+              <span>{r.data.name}</span>
+              {r.data.url && s.label && (
+                <a href={r.data.url} class="aq__src" target="_blank" rel="noopener">
+                  <Icon name="ph:google-logo" aria-hidden="true" />
+                  <span>{fact(site, s.label)}</span>
+                  <Icon name="ph:arrow-up-right" aria-hidden="true" />
+                </a>
+              )}
+            </figcaption>
           </figure>
         </li>
       ))}
@@ -85,7 +98,25 @@ const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b
     border-top: 1px solid var(--color-border);
     color: var(--color-muted-foreground);
     font-size: var(--text-small);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
   }
+  .aq__src {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 0.25em;
+  }
+  .aq__src svg { width: 1rem; height: 1rem; flex: none; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .aq__src:hover svg:last-child { transform: translate(2px, -2px); }
   @media (max-width: 479px) {
     .aq__card { grid-template-columns: minmax(0, 1fr); }
     .aq__card::before { grid-row: auto; margin-bottom: 0.25rem; }

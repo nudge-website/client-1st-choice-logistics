@@ -1,0 +1,75 @@
+---
+/**
+ * direct-shippers.head. The page's opening in the client's own words
+ * (2026-11-30, item 10): the headline, the subhead under it, her three
+ * paragraphs and both actions on the stone field, the picture beside them on
+ * a laptop and under them on a phone. The paragraphs are set small and the
+ * picture is held to the column's height so the opening stays compact.
+ */
+import { Image } from "astro:assets";
+import Action from "../ui/Action.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="dh" aria-labelledby="dh-h" data-hero>
+  <div class="wrap dh__grid">
+    <div class="dh__copy">
+      {s.eyebrow && <p class="dh__eyebrow">{fact(site, s.eyebrow)}</p>}
+      <h1 id="dh-h" class="dh__h">{fact(site, s.headline)}</h1>
+      {s.subhead && <p class="dh__sub">{fact(site, s.subhead)}</p>}
+      <div class="dh__body">
+        {s.body.map((p) => <p>{fact(site, p)}</p>)}
+      </div>
+      <div class="dh__acts">
+        <Action site={site} name={s.cta ?? "quote"} size="lg" />
+        <Action site={site} name="call" variant="ghost" size="lg" />
+      </div>
+    </div>
+    {s.image && (
+      <figure class="dh__fig" data-placeholder={s.image.placeholder ? "true" : undefined} data-generated={s.image.generated}>
+        <Image src={s.image.src} alt={s.image.alt} widths={[480, 800, 1200]} sizes="(min-width: 960px) 42vw, 100vw" loading="eager" fetchpriority="high" class="dh__img" />
+      </figure>
+    )}
+  </div>
+</section>
+
+<style>
+  .dh { background: var(--color-background); padding-block: clamp(2rem, 5vw, 4rem); border-bottom: 1px solid var(--color-border); }
+  .dh__grid { display: grid; gap: var(--space-xl); }
+  .dh__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-family: var(--font-display);
+    font-size: var(--text-small);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .dh__eyebrow::before { content: ""; width: 1.75rem; height: 2px; background: var(--color-accent); }
+  .dh__h { margin-top: 1rem; font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: var(--color-primary); max-width: 16ch; }
+  .dh__sub { margin-top: 1rem; font-family: var(--font-display); font-size: var(--text-title); font-weight: 550; letter-spacing: -0.015em; line-height: 1.25; color: var(--color-secondary); max-width: 32ch; }
+  .dh__body { display: grid; gap: 0.75rem; margin-top: var(--space-md); color: var(--color-secondary); font-size: var(--text-small); max-width: 58ch; }
+  .dh__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--space-lg); }
+  .dh__fig { margin: 0; overflow: hidden; border-radius: var(--radius-lg); }
+  .dh__img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  @media (max-width: 559px) {
+    .dh__acts { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .dh__acts :global(.act) { width: 100%; }
+  }
+  @media (min-width: 960px) {
+    .dh__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: stretch; gap: clamp(2.5rem, 5vw, 5rem); }
+    .dh__img { aspect-ratio: auto; min-height: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .dh__img { animation: dh-settle 1600ms var(--ease-out) both; }
+    @keyframes dh-settle { from { transform: scale(1.05); opacity: 0.7; } to { transform: none; opacity: 1; } }
+  }
+</style>

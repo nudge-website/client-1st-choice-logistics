@@ -1,80 +1,145 @@
-# For 3PLs and forwarders (brief assumption 3). No share of customers, no
-# partner names (client: "Remove the line 75% of customers are 3pls"). Credit
-# terms come from their own Terms and Conditions page.
-title: "Freight Broker for 3PLs and Forwarders | 1st Choice"
-description: "A freight broker that works quietly behind your brand: one person
-  on each load, tracking links, clean paperwork. For 3PLs and forwarders."
+# 3PLs and freight forwarders, strengthened in the client's words (her
+# revisions, 2026-11-30, items 6, 9 and 14). The opening is hers; the eleven
+# selling points are her list, each with a line in her voice; we are a primary
+# partner as well as a backup (her ask). No share of customers and no partner
+# names (earlier: "Remove the line" giving a share of customers). "A truck behind
+# every rate" is withdrawn: quotes are subject to availability and
+# confirmation at booking, printed as the commitments' fine note.
+title: "Freight Broker for 3PLs & Freight Forwarders | 1st Choice"
+description: "A reliable transportation partner for 3PLs and freight forwarders:
+  fast quotes, backup or primary capacity, vetted carriers and proactive
+  shipment updates."
 nav_key: partners
 sections:
   - id: head
     kind: header
-    headline: "Freight brokerage for 3PLs and forwarders"
-    lede: "Your customer stays yours. We move the freight, keep you told and keep
-      out of the way."
+    headline: "Your Customers. Our Commitment."
+    subhead: "A Reliable Transportation Partner for 3PLs & Freight Forwarders"
+    body:
+      - "We understand that our performance reflects directly on your
+        reputation. That's why we provide dependable transportation solutions,
+        fast quote turnaround, and proactive communication that allow you to
+        serve your customers with confidence."
+      - "Whether you need expedited transportation, additional capacity,
+        specialized equipment, or a reliable backup partner, 1st Choice
+        Logistics is here to support your team."
     cta: quote
 
-  - id: how
-    kind: statement
-    headline: "Your customers stay yours"
-    body:
-      - "You hand us the load and the deadline. We match a carrier from our
-        network and stay on it to delivery."
-      - "We talk to you, not to your customer, unless you ask us to. Your
-        relationship is not ours to take."
-
-  - id: detail
-    kind: list-columns
-    headline: "How it works"
+  # Her eleven key selling points. The twelfth cell is the action, so every
+  # row of cards fills.
+  - id: points
+    kind: cards
+    eyebrow: "Why partner with us"
+    headline: "Support That Protects Your Reputation"
     items:
       - {
-          title: "One person per load",
-          body: "The person who quotes it is the person who answers when you call or text
-            about it. Last minute changes are handled on the same call."
+          title: "Expedited and time-sensitive transportation",
+          icon: "ph:lightning",
+          body: "Hot shots and deadline-driven freight, coordinated with the urgency
+            your customer expects."
         }
       - {
-          title: "Tracking links",
-          body: "Sent by email as the load moves, so you can pass the status to your
-            customer without chasing us for it."
+          title: "Backup and overflow capacity",
+          icon: "ph:stack",
+          body: "Extra capacity when your usual carriers are full, so a busy week
+            never means turning a customer away."
         }
       - {
-          title: "A truck behind every rate",
-          body: "On live shipments we do not quote until we have a truck to back the rate,
-            so the price you pass to your customer is one we can move."
+          title: "Fast quote turnaround",
+          icon: "ph:timer",
+          body: "Pricing and availability back to you quickly, so you can answer
+            your customer while the request is still fresh."
         }
       - {
-          title: "Terms in writing",
-          body: "Our terms and conditions are published, so you know how rates,
-            cancellations and claims are handled before the first load.",
-          href: "/terms/"
+          title: "Vetted carrier network",
+          icon: "ph:shield-check",
+          body: "Your freight moves with qualified motor carriers, checked for
+            compliance, insurance and safety."
         }
+      - {
+          title: "Protection of customer relationships",
+          icon: "ph:handshake",
+          body: "Your customer stays yours. We work behind your brand and speak with
+            them only when you ask us to."
+        }
+      - {
+          title: "Proactive shipment communication",
+          icon: "ph:chat-circle-dots",
+          body: "Updates come to you before you have to ask, from pickup through
+            delivery."
+        }
+      - {
+          title: "Electronic shipment tracking, where available",
+          icon: "ph:map-trifold",
+          body: "Tracking links you can pass straight to your customer whenever the
+            carrier supports them."
+        }
+      - {
+          title: "Nationwide transportation solutions",
+          icon: "ph:globe-hemisphere-west",
+          body: "Coverage across the country through our carrier network, for a
+            single lane or many."
+        }
+      - {
+          title: "Specialized equipment",
+          icon: "ph:crane",
+          body: "Flatbed, heavy haul and other specialized equipment, matched to the
+            freight and the delivery site."
+        }
+      - {
+          title: "Consistent point of contact",
+          icon: "ph:headset",
+          body: "One person who knows your shipments, so you never have to explain a
+            load twice."
+        }
+      - {
+          title: "Problem-solving and accountability",
+          icon: "ph:check-circle",
+          body: "When plans change on the road, we tell you early, own the issue and
+            work toward the solution."
+        }
+    label: "Tell us about the shipment and we will come back with options."
+    cta: quote
+
+  # Her ask: a primary transportation partner, not only a backup option.
+  - id: primary
+    kind: statement
+    eyebrow: "Primary or backup"
+    headline: "Your Primary Transportation Partner, Not Just a Backup"
+    body:
+      - "We are glad to be the call you make when capacity is tight. We are just
+        as ready to be your primary transportation partner, with one point of
+        contact who learns your lanes, your customers and the way your team
+        likes to work."
+      - "Use us for one shipment, for overflow, or for your everyday freight. The
+        attention and the communication are the same either way."
+    link: { href: "/direct-shippers/", label: "Shipping your own freight? See how we work with direct shippers" }
+
+  # Item 6, the service-level commitments (site.yaml `commitments`), with the
+  # clarification she asked for in item 9 as the fine note.
+  - id: commit
+    kind: commitments
+    fine: "Quotes reflect current market conditions. Equipment and pricing are
+      subject to availability and confirmation at the time of booking."
+    link: { href: "/terms/", label: "Read our terms and conditions" }
 
   - id: services
     kind: index
-    headline: "Loads we can take"
+    headline: "Transportation Services for Your Customers"
+    lede: "Every service we coordinate is available to 3PLs and freight
+      forwarders, under your brand."
     items:
-      - { title: "Expedited and hot shot", href: "/expedited/", icon: "ph:lightning" }
-      - {
-          title: "Full truckload",
-          href: "/full-truckload/",
-          icon: "ph:truck-trailer"
-        }
-      - {
-          title: "Flatbed and heavy haul",
-          href: "/flatbed-heavy-haul/",
-          icon: "ph:crane"
-        }
-      - { title: "LTL", href: "/ltl/", icon: "ph:package" }
-      - { title: "Intermodal", href: "/intermodal/", icon: "ph:train" }
-      - { title: "Trade shows", href: "/trade-shows/", icon: "ph:presentation-chart" }
-      - {
-          title: "Millwork and project deliveries",
-          href: "/millwork/",
-          icon: "ph:door"
-        }
+      - { title: "Expedited & Hot Shot", href: "/expedited/", icon: "ph:lightning" }
+      - { title: "Full Truckload", href: "/full-truckload/", icon: "ph:truck-trailer" }
+      - { title: "Flatbed & Heavy Haul", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - { title: "LTL & Partials", href: "/ltl/", icon: "ph:package" }
+      - { title: "Intermodal & Drayage", href: "/intermodal/", icon: "ph:train" }
+      - { title: "Trade Shows & Events", href: "/trade-shows/", icon: "ph:presentation-chart" }
+      - { title: "Project & Job-Site Deliveries", href: "/millwork/", icon: "ph:door" }
 
   - id: close
     kind: band
-    headline: "Get a freight quote"
-    lede: "Lane, date and freight for a price, or call {site.phone} and talk to a
-      person."
+    headline: "Let's Support Your Next Shipment"
+    lede: "Send us the lane, the date and the freight, or call {site.phone} to
+      talk with our team."
     cta: quote

@@ -1,12 +1,16 @@
 ---
+// Home, in the client's order (2026-11-30): hero, why choose us, who we
+// serve, services, millwork and project deliveries, testimonials,
+// credentials, request a quote. The lane board left the home page.
 import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Hero from "../components/sections/home-hero.astro";
 import How from "../components/sections/home-how.astro";
+import Serve from "../components/sections/home-serve.astro";
 import Services from "../components/sections/home-services.astro";
 import Millwork from "../components/sections/home-millwork.astro";
-import Lanes from "../components/sections/home-lanes.astro";
+import Reviews from "../components/sections/home-reviews.astro";
 import Trust from "../components/sections/home-trust.astro";
 import Close from "../components/sections/home-close.astro";
 
@@ -16,9 +20,10 @@ const s = byId((await getEntry("pages", "home"))!.data);
 <Base page="home">
   <Hero site={site} s={s.hero} />
   <How site={site} s={s.how} />
+  <Serve site={site} s={s.serve} />
   <Services site={site} s={s.services} />
   <Millwork site={site} s={s.millwork} />
-  <Lanes site={site} s={s.lanes} />
+  <Reviews site={site} s={s.reviews} />
   <Trust site={site} s={s.trust} />
   <Close site={site} s={s.close} />
 </Base>

@@ -1,86 +1,234 @@
-# Get a Free Quote and contact, one page (brief, report 4.2). The one form:
-# origin, destination, ready date, freight type, weight, phone (check
-# criterion "one quote form ... asking for origin, destination, ready date,
-# freight type and a phone number").
-title: "Get a Free Freight Quote | 1st Choice Logistics"
-description: "Request a freight quote for expedited, truckload, flatbed, LTL or
-  millwork project loads. Or call 702-946-3700 and talk to a person."
+# Request a Freight Quote and contact, one page (brief, report 4.2).
+#
+# 2026-11-30, the client's revisions (her item 13, and item 6 for the response
+# targets, which ui/Commitments.astro prints from site.yaml on this page): the
+# form in two groups, Contact information and Shipment information, with her
+# required fields; the intermodal and drayage details shown only when that
+# service is picked; pieces with their own dimensions; attachments; an error
+# line per field; "free quote" wording gone. The contact section carries
+# id="contact" for the nav's Contact link.
+#
+# The form section's items are its fields: `label` is the field's name, the
+# template's key. Items whose label starts with an underscore are the form's
+# small words (the Required tag, the piece buttons). `groups` are the
+# fieldsets' legends, in order. Option lists live on their field.
+title: "Request a Freight Quote | 1st Choice Logistics"
+description: "Request a freight quote for expedited, truckload, flatbed, LTL,
+  intermodal, drayage or project freight. Or call 702-946-3700 and talk to our team."
 nav_key: quote
 sections:
   - id: head
     kind: header
-    headline: "Get a freight quote"
-    lede: "Tell us what you need moved and we will come back with a price."
+    headline: "Request a Freight Quote"
+    lede: "Tell us about your shipment and our team will review it and come back
+      to you with pricing and availability."
 
   - id: form
     kind: form
-    label: "Your load"
+    label: "Tell us about your shipment"
+    lede: "Prefer to send it another way? Call our team, or email the details and
+      any documents to our quoting inbox."
+    cta: quote
+    links:
+      - href: "mailto:quotes@1stchoicelogistics.us"
+        label: "quotes@1stchoicelogistics.us"
+    note: "Fields marked Required are the ones we need to quote your shipment."
+    fine: "Some details are missing or need a second look. Please check the
+      fields marked below."
+    groups:
+      - id: contact
+        eyebrow: "Contact information"
+      - id: shipment
+        eyebrow: "Shipment information"
+      - id: intermodal
+        eyebrow: "Intermodal and drayage details"
+        lede: "For intermodal and drayage shipments only. Answer what applies and
+          leave out anything you do not know yet."
+      - id: international
+        eyebrow: "International drayage"
+        lede: "For an import or export container moving through a port or rail
+          ramp."
+      - id: pieces
+        eyebrow: "Pieces and dimensions"
+        lede: "One row for each piece size, in inches. Add a row when pieces
+          differ, and leave this out if it does not apply."
+      - id: extra
+        eyebrow: "Instructions and documents"
     items:
-      - {
-          label: origin,
-          title: "Picking up from",
-          body: "City and state, or a ZIP code"
-        }
-      - {
-          label: destination,
-          title: "Delivering to",
-          body: "City and state, or the job site address"
-        }
-      - {
-          label: ready,
-          title: "Ready date",
-          body: "The first day it can be picked up"
-        }
-      - { label: freight, title: "Freight type", body: "Pick the closest" }
-      - { label: weight, title: "Weight", body: "Approximate is fine, in pounds" }
-      - {
-          label: container,
-          title: "Container size",
-          body: "For intermodal or drayage, otherwise leave it blank",
-          options: ["20'", "40'", "45'", "53'"]
-        }
-      - { label: phone, title: "Phone", body: "We call or text back on this number" }
-      - { label: name, title: "Name", body: "Optional" }
-      - { label: company, title: "Company", body: "Optional" }
-      - { label: email, title: "Email", body: "Optional, for the written quote" }
-      - {
-          label: message,
-          title: "Anything else",
-          body: "Dimensions, delivery window, site contact"
-        }
-    list:
-      - "Expedited or hot shot"
-      - "Full truckload"
-      - "Flatbed or heavy haul"
-      - "LTL"
-      - "Domestic intermodal"
-      - "International drayage"
-      - "Trade show"
-      - "Millwork or project delivery"
-      - "Something else"
-    note: "Fields marked required are the ones we need to price it."
-
-  - id: reach
-    kind: contact
-    headline: "Call us instead"
-    body:
-      - "Call and you get a person. Last minute changes are handled the same
-        way."
-    cta: call
+      # Contact information
+      - label: company
+        title: "Company name"
+        body: "The company the shipment is for"
+        error: "Please enter your company name."
+      - label: name
+        title: "Contact name"
+        body: "Who we should ask for"
+        error: "Please enter your name."
+      - label: email
+        title: "Email address"
+        body: "Your acknowledgment and quote are sent here"
+        error: "Please enter a valid email address, like name@company.com."
+      - label: phone
+        title: "Telephone number"
+        body: "If you would like a call back"
+        error: "Please enter a telephone number we can call, or leave it blank."
+      # Shipment information
+      - label: service
+        title: "Service needed"
+        body: "Pick the closest. Not sure is fine."
+        error: "Please choose a service, or Not sure."
+        options:
+          - "Expedited & Hot Shot"
+          - "Full Truckload"
+          - "Flatbed & Heavy Haul"
+          - "LTL & Partials"
+          - "Intermodal & Drayage"
+          - "Trade Shows & Events"
+          - "Project & Job-Site Delivery"
+          - "Not sure"
+      - label: equipment
+        title: "Equipment type"
+        body: "Choose Not sure and we will recommend one"
+        error: "Please choose an equipment type, or Not sure."
+        options:
+          - "Sprinter or cargo van"
+          - "Straight truck"
+          - "53' dry van"
+          - "Flatbed"
+          - "Step deck"
+          - "Conestoga"
+          - "Container"
+          - "Not sure"
+      - label: origin
+        title: "Origin"
+        body: "Pickup city, state and ZIP code"
+        error: "Please enter the pickup city, state and ZIP code."
+      - label: destination
+        title: "Destination"
+        body: "Delivery city, state and ZIP code"
+        error: "Please enter the delivery city, state and ZIP code."
+      - label: pickup
+        title: "Pickup date"
+        body: "The first day it can be picked up"
+        error: "Please choose a pickup date, today or later."
+      - label: delivery
+        title: "Required delivery date"
+        body: "If it has to arrive by a certain day"
+        error: "Please choose a delivery date on or after the pickup date."
+      - label: commodity
+        title: "Commodity description"
+        body: "What the freight is and how it is packed"
+        error: "Please describe the freight."
+      - label: weight
+        title: "Total weight"
+        body: "In pounds, approximate is fine. For intermodal or drayage, give the
+          cargo weight in the container details instead."
+        error: "Please enter the total weight in pounds."
+      # Intermodal and drayage, shown only for that service
+      - label: im_type
+        title: "Domestic intermodal or international drayage"
+        body: "Which of the two this shipment is"
+        error: "Please choose domestic intermodal or international drayage."
+        options:
+          - "Domestic intermodal"
+          - "International drayage"
+      - label: container
+        title: "Container size"
+        body: "The container this cargo moves in"
+        error: "Please choose a container size."
+        options: ["20'", "40'", "45'", "53'"]
+      - label: cargo_weight
+        title: "Cargo weight"
+        body: "In pounds, approximate is fine"
+        error: "Please enter the cargo weight in pounds."
+      - label: available
+        title: "Container availability date"
+        body: "When the container is ready to move, if known"
+        error: "Please choose a valid date."
+      - label: chassis
+        title: "Special chassis requirements"
+        body: "Tri-axle, overweight or anything else the container needs"
+      # International drayage only
+      - label: direction
+        title: "Import or export"
+        body: "Which way the container is moving"
+        error: "Please choose import or export."
+        options:
+          - "Import"
+          - "Export"
+      - label: port
+        title: "Port or rail ramp"
+        body: "Where the container is picked up or delivered"
+      - label: container_no
+        title: "Container number"
+        body: "If available"
+      - label: steamship
+        title: "Steamship line"
+        body: "If available"
+      - label: lfd
+        title: "Last Free Day"
+        body: "If known"
+        error: "Please choose a valid date."
+      - label: return_notes
+        title: "Empty container return instructions"
+        body: "If available"
+      # Pieces and dimensions, one row per piece size
+      - label: piece_qty
+        title: "Pieces"
+        error: "Please enter how many pieces, as a whole number."
+      - label: piece_length
+        title: "Length (in)"
+        error: "Please enter the length in inches."
+      - label: piece_width
+        title: "Width (in)"
+        error: "Please enter the width in inches."
+      - label: piece_height
+        title: "Height (in)"
+        error: "Please enter the height in inches."
+      - label: piece_weight
+        title: "Weight each (lbs)"
+        error: "Please enter the weight in pounds."
+      # Instructions and documents
+      - label: message
+        title: "Special instructions"
+        body: "Delivery window, appointments, liftgate, site contact"
+      - label: files
+        title: "Attachments"
+        body: "Optional. Up to 5 files and 4MB in total: PDF, photos, Word, Excel or
+          CSV. Larger files can be emailed to quotes@1stchoicelogistics.us."
+        error: "These files are over the limit of 5 files and 4MB in total. Please
+          send the request without them and email the files to
+          quotes@1stchoicelogistics.us."
+      # The form's small words
+      - label: _required
+        title: "Required"
+      - label: _optional
+        title: "Optional"
+      - label: _piece
+        title: "Piece size"
+      - label: _add
+        title: "Add another piece size"
+      - label: _remove
+        title: "Remove"
 
   - id: next
     kind: steps
-    headline: "What happens next"
+    headline: "What happens after you send it"
     items:
-      - {
-          title: "We read it",
-          body: "A person looks at the lane, the date and the freight."
-        }
-      - {
-          title: "We match a carrier",
-          body: "From our network, with the right equipment for the load."
-        }
-      - {
-          title: "You get a price",
-          body: "By phone or text on the number you gave, and by email if you left one."
-        }
+      - title: "You get a confirmation"
+        body: "An acknowledgment goes to the email address you gave, with a
+          summary of your request."
+      - title: "Our team reviews it"
+        body: "A person reads the lane, the dates, the equipment and the freight,
+          and calls or emails if anything needs clarifying."
+      - title: "We come back with pricing"
+        body: "Pricing and availability by email or phone. Equipment and rates
+          depend on carrier availability and are confirmed at booking."
+
+  - id: reach
+    kind: contact
+    headline: "Talk to our team directly"
+    body:
+      - "Call and you get a person, or email us any time. Last minute changes
+        are handled the same way."
+    cta: call

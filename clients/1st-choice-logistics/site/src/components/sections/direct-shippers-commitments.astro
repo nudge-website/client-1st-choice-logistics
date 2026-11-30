@@ -1,0 +1,29 @@
+---
+/**
+ * direct-shippers.commitments. Her response targets, "Your Time Matters to
+ * Us" (2026-11-30, item 6), the same card the 3PL page shows, so direct
+ * shippers are given the same promise. Every word is site.yaml `commitments`,
+ * printed by ui/Commitments.astro as a white card on the stone field.
+ */
+import Commitments from "../ui/Commitments.astro";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="dcm">
+  <div class="wrap dcm__in">
+    <Commitments site={site} tone="light" />
+    {s?.fine && <p class="dcm__fine" data-reveal>{fact(site, s.fine)}</p>}
+  </div>
+</section>
+
+<style>
+  .dcm { padding-block: var(--section-y); background: var(--color-background); }
+  .dcm__in { max-width: 60rem; }
+  .dcm__fine { margin-top: 1rem; text-align: center; font-size: var(--text-small); color: var(--color-muted-foreground); }
+</style>

@@ -6,14 +6,20 @@ category: ""             # the site library has no freight, logistics or brokera
 industry: "freight brokerage: expedited and hot shot, truckload, flatbed and heavy haul, LTL, intermodal, trade show and high end millwork project deliveries"
 mode: redesign-overhaul
 delegation: partial
-positioning: "A women-owned freight broker in Henderson, Nevada for seasoned shipping and project managers at small and mid sized companies who keep one or two transport vendors they trust, and want a person who answers the phone and handles the details."
-promise: "One call or text to a person who knows your freight, and your load handled to the job site without you chasing it."
-audience: "Seasoned people in their trade (3PL and forwarder desks, shipping managers, millwork project managers) who give their freight to one or two vendors they have learnt to trust, change plans at the last minute, and want a quick answer by phone or text. They arrive by referral and check the site before they call."
+positioning: "An experienced, professional, relationship-driven boutique freight brokerage, woman-owned and based in Henderson, Nevada since 2012, that combines personalized attention with the capabilities of a nationwide carrier network, for 3PLs and freight forwarders and for direct shippers in equal measure (client, 2026-11-30)."
+promise: "Your Freight. Our Commitment. Freight is the service. Peace of mind is the product: dependable capacity, proactive communication and personalized service from quote to delivery."
+audience: "Two audiences with equal weight (client, 2026-11-30): 3PLs and freight forwarders who need dependable capacity, expedited transportation and a partner that protects their customer relationships; and direct shippers (manufacturers, distributors, fabricators, construction companies, millwork and architectural products, retail, commercial printing, trade show and event production), from experienced shipping managers to businesses without a shipping department. Millwork and architectural products are a specialty, not the limit."
 actions:
-  - { key: quote, label: "Get a Free Quote", target: "/quote/", intent: "price a load", primary: true }
+  - { key: quote, label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: call, label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now" }
-pages: [home, millwork, services, expedited, full-truckload, flatbed-heavy-haul, ltl, intermodal, trade-shows, partners, industries, about, documents, quote, blog, terms, privacy, do-not-sell]
+motto: "Freight is the service. Peace of mind is the product."
+pages: [home, millwork, services, expedited, full-truckload, flatbed-heavy-haul, ltl, intermodal, trade-shows, partners, direct-shippers, industries, about, documents, quote, blog, terms, privacy, do-not-sell]
 proof:
+  - "Response targets: our goal is to acknowledge customer emails within five minutes during staffed operating hours, and to provide pricing and availability within 15 minutes for live shipment requests during staffed quoting hours; complex or specialized shipments may require additional time. Source: the client's revisions, item 6, sent by the operator 2026-11-30. Shown as goals, never as guarantees, by ui/Commitments.astro on home, about, partners and quote"
+  - "WBENC National Certification Number 2005128103. Source: the client's revisions, item 14, 2026-11-30"
+  - "Established 2012; Destiny Jimenez, Founder (the one title used on the site). Source: the client's revisions, items 4, 8 and 14, 2026-11-30"
+  - "Coverage: transportation throughout the United States, Canada and Mexico, international and specialized transportation subject to lane and equipment availability; drayage through major U.S. ports and rail ramps. Source: the client's revisions, items 11 and 15, 2026-11-30"
+  - "Quote requests go to quotes@1stchoicelogistics.us with an automatic acknowledgment to the customer. Source: the client's revisions, item 13, 2026-11-30"
   - "Women-owned, WBENC certified (seal on the current homepage; post 2022-03-01). Source: their old site and the form, 2026-11-23. Current certificate still to be sent"
   - "Owner and CEO/COO Destiny Jimenez. Source: their old site, WBENC post"
   - "Project delivery lanes run: Seattle to New York, Seattle to Aspen, Aspen to Seattle, New York to Aspen, Seattle to Los Angeles, Seattle to San Francisco, Seattle to Yellowstone, Seattle to Austin, Seattle to Palm Beach. Source: the form, question 2, 2026-11-23"
@@ -25,8 +31,8 @@ proof:
   - "Quote, Justin Bain, Distribution Manager, Butter London. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Leon Roswess, Station Manager, Service by Air. Source: old About page. unverified: permission to keep it not yet given"
   - "Quote, Rob Mccord, Shipping Manager, Keep Rockin'. Source: old About page. unverified: permission to keep it not yet given"
-  - "98.5% on-time delivery performance, well above the industry average. Source: the business's own statement, Our Values on their old About page (https://www.1stchoicelogistics.us/, harvested 2026-11-12, source/content.md), and sent again verbatim by the operator for the About page on 2026-11-23. Shown in its own words in the About values section only"
-  - "More than 50 years of combined experience in the logistics management industry. Source: the business's own statement, Our Values on their old About page (harvested 2026-11-12, source/content.md), and sent again verbatim by the operator on 2026-11-23. Shown in its own words in the About values section only"
+  - "unverified: on-time delivery and combined experience. The old About page said 98.5% on-time and more than 50 years; the client's revisions of 2026-11-30 list 99% on-time, above-industry-average performance and 40+ years of combined experience as claims to verify before publishing, with no answer yet. None of them is shown on the site until she confirms one figure for each"
+  - "Google listing for the review links: https://www.google.com/maps/place/FCL+LLC+dba+1st+Choice+Logistics/@36.0084149,-115.1112394,17z, read 2026-11-26. The client asked on 2026-11-30 for Google reviews to link to their original source; Darwin Paz and Kristin Mayeshiba are featured on the home page"
 vibe: [premium, big photographs, big type, little text, trustworthy]
 references: []
 client_reference:
@@ -54,7 +60,7 @@ assets:
   ai_generation: "yes (rule 8 default, not objected to): illustrative equipment and road imagery with no logos and no text, flagged as placeholders"
 must_not_change:
   - "702-946-3700 as the one phone number, tappable everywhere"
-  - "Get a Free Quote as the label customers already know"
+  - "Request a Freight Quote as the one label for the quote action (the client renamed it from Get a Free Quote on 2026-11-30)"
   - "The truck size guide PDF customers already download (credit application, bill of lading and claim form removed at the operator's request, 2026-11-26)"
   - "Terms and conditions page"
   - "Every old address redirected: /logistics-get-a-free-quote, /logistics-contact-us, /logistics-set-an-appointment, /logistics-services, /logistics-divisions, /logistics-expedited, /logistics-full-truckload, /logistics-heavy-haul, /logistics-less-than-truckload-ltl, /logistics-intermodal, /logistics-trade-shows, /logistics-contact-us/documents, /industries, /privacy-notice, /terms-and-conditions, /logistics-photo-gallery, /logistics-in-south-san-francisco-california, /logistics-blog and every post"
@@ -68,6 +74,9 @@ constraints:
   - "Freight broker wording throughout: we arrange, we match, our carrier network; never our trucks, our drivers or our fleet"
   - "No number that does not trace to proof: the 98.5% and the 50 years are the business's own statements (proof), shown as their words in the About values section, never as counters elsewhere"
   - "No names of the 3PLs or forwarders they work behind, and no share of customers who are 3PLs"
+  - "Client, 2026-11-30, avoid language that: assumes customers already understand transportation; suggests we are selective about the customers we work with; makes the company sound limited; overemphasizes that we do not own trucks; focuses on pricing over service; makes guarantees about circumstances outside our control"
+  - "Client, 2026-11-30: no guarantee that intermodal is cheaper than trucking or that demurrage, detention or storage charges are prevented; specialized chassis and equipment subject to availability, legal weight limits and permits; loading, unloading, packaging, blanket wrapping and photography are arranged and confirmed per shipment, never implied as included; live quotes are not 'backed by a truck': equipment and pricing are subject to availability and confirmation at booking"
+  - "Client, 2026-11-30: SmartWay and TIA stay removed; woman-owned (not women-owned) and WBENC are part of the identity but never the lead reason to choose them"
 experience_level: 3
 range: premium-minimal
 launch_date: ""
@@ -138,6 +147,40 @@ check:
 ---
 
 # Brief: 1st Choice Logistics
+
+## Revisions of 2026-11-30 (the client, after seeing the site)
+
+She kept the foundation and changed the messaging, the positioning and the
+presentation. Recorded here because the client decides (CLAUDE.md,
+Precedence), and it supersedes the positioning, promise, audience and action
+label below where they differ:
+
+- Positioning: an experienced, professional, relationship-driven boutique
+  freight brokerage; 3PLs and forwarders and direct shippers in equal measure;
+  millwork a specialty, not the limit. Tone: professional but approachable,
+  confident without overpromising.
+- Primary action renamed **Request a Freight Quote**; hero adds Explore Our
+  Services. The motto "Freight is the service. Peace of mind is the product."
+  is shown throughout (hero, footer).
+- New page **direct-shippers** (`/direct-shippers/`), as deep as the 3PL page.
+- Navigation: a Services menu (seven services), a Who We Serve menu (3PLs,
+  direct shippers, millwork, manufacturing, construction, retail, trade
+  shows; the three without a page anchor into `/industries/` until industry
+  pages are added), About Us, Resources (the documents page), Contact.
+- Home order: hero, why choose us with the response targets, who we serve,
+  services, millwork and project deliveries, testimonials, credentials,
+  request a quote. The Seattle lanes left the home page.
+- About rewritten (her text), five new core values, a founder message from
+  Destiny Jimenez (photograph to follow), the response targets.
+- Quote form: contact and shipment fields as she listed them, pieces with
+  their own dimensions, conditional intermodal and drayage fields,
+  attachments, an acknowledgment email, duplicate and spam protection, to
+  quotes@1stchoicelogistics.us.
+- Credentials: WBENC number, established 2012, qualified motor carriers. The
+  on-time and experience figures are held back until she confirms them.
+- Open with the client: permission for the three older testimonials (Rob
+  Mccord, Justin Bain, Leon Roswess), the founder photograph, real shipment
+  photographs and case studies, Google Analytics and Search Console access.
 
 ## Positioning
 
@@ -220,6 +263,7 @@ high end job sites; the right equipment arranged for any size of load.
 | intermodal | Intermodal | Same |
 | trade-shows | Trade shows | Same |
 | partners | For 3PLs and forwarders | How they work behind a reseller's brand, communication and tracking, credit and paperwork; no share, no partner names |
+| direct-shippers | Direct shippers, as deep as the 3PL page (client, 2026-11-30) | Her opening, the eight capabilities, the eight industries, both experienced managers and businesses without a shipping department |
 | industries | Replace the hijacked page with the trades they serve | Millwork and fixtures, trade shows, the rest from the projects they send |
 | about | Destiny, a women-owned company, why customers stay | Her story, the three testimonials once permitted, WBENC only |
 | documents | Keep the PDFs customers already use | Truck size guide only (the other three removed 2026-11-26, operator's request) |

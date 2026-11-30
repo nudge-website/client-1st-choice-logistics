@@ -1,44 +1,47 @@
-# Trade shows. Service page shape. The direction plans a generated image of
-# exhibit crates at a loading dock for the head; it has not been made yet, so
-# the head runs without one until build generates it (rule 8). The quote
-# section names its review by file: reviews/leon-roswess.yaml (permission
-# pending, brief.proof).
-title: "Trade Show and Exhibit Freight | 1st Choice Logistics"
-description: "Exhibit freight to the show floor in your delivery slot and home
-  again after, arranged by a freight broker in Henderson, Nevada. Get a free
-  quote."
+# Trade shows and events. Service page shape: head, detail, quote, needs,
+# related, close. The head runs without an image until one is made or sent
+# (rule 8). The quote section names its review by file:
+# reviews/leon-roswess.yaml (permission pending, brief.proof). Renamed Trade
+# Shows & Events and rewritten 2026-11-30 in the client's voice (change
+# request items 1, 3 and 17).
+title: "Trade Show & Event Freight | 1st Choice Logistics"
+description: "Trade show and exhibit freight delivered to the venue on its
+  schedule and returned after the show, coordinated by a Las Vegas area freight
+  brokerage."
 nav_key: trade-shows
 sections:
   - id: head
     kind: header
-    headline: "Trade show freight"
-    lede: "Exhibits, crates and displays to the venue on its schedule, and back when
-      the show closes."
+    headline: "Trade Shows & Events"
+    lede: "Exhibits, crates and displays delivered to the venue on its schedule,
+      with the return planned before the show closes."
     cta: quote
 
   - id: detail
     kind: timeline
-    headline: "How it works"
+    headline: "How we coordinate show freight"
+    lede: "Show deadlines are set by the venue. We plan every step around them so
+      your team can focus on the event."
     items:
       - {
           title: "The venue's schedule first",
-          body: "Shows give each exhibitor a time to deliver. We plan the pickup back from
-            that slot."
+          body: "Each show assigns exhibitors a delivery window. We plan the pickup
+            backward from that window."
         }
       - {
-          title: "Carriers who know how a venue runs",
+          title: "Carriers experienced with venues",
           body: "Matched from our network for experience with marshalling yards, check in
-            and show floor deliveries."
+            procedures and show floor deliveries."
         }
       - {
-          title: "Return freight booked early",
-          body: "Arranged before the show closes, so your exhibit is not the last thing
-            left on the floor."
+          title: "Return freight planned early",
+          body: "Arranged before the show closes, so your exhibit is ready to move when
+            the floor opens for outbound freight."
         }
       - {
-          title: "Changes on one call",
-          body: "When the booth moves or the date shifts, you tell the person who booked
-            it."
+          title: "One point of contact",
+          body: "When the booth moves or the dates shift, you tell the person who
+            arranged it and we adjust the plan."
         }
 
   - id: quote
@@ -51,13 +54,46 @@ sections:
     items:
       - { title: "Picking up from", body: "Your warehouse or the exhibit house." }
       - { title: "Delivering to", body: "The venue, or its advance warehouse." }
-      - { title: "Ready date", body: "And your delivery slot at the show." }
+      - { title: "Ready date", body: "And your delivery window at the show." }
       - { title: "Freight type", body: "Crates, cases, displays or loose." }
-      - { title: "Weight", body: "Approximate is fine, in pounds." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Weight", body: "An approximate figure is fine, in pounds." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
+
+  - id: related
+    kind: index
+    headline: "Related services"
+    lede: "Show schedules leave little room for delay. These services often travel
+      alongside exhibit freight."
+    items:
+      - {
+          title: "Expedited & Hot Shot",
+          body: "Dedicated Sprinter van and straight truck options for last-minute
+            show materials.",
+          href: "/expedited/",
+          icon: "ph:lightning"
+        }
+      - {
+          title: "LTL & Partials",
+          body: "Smaller exhibit shipments that do not need a full trailer.",
+          href: "/ltl/",
+          icon: "ph:package"
+        }
+      - {
+          title: "Full Truckload",
+          body: "Dedicated capacity for large exhibits and displays.",
+          href: "/full-truckload/",
+          icon: "ph:truck-trailer"
+        }
+      - {
+          title: "Direct Shippers",
+          body: "How we support exhibitors and businesses shipping their own freight.",
+          href: "/direct-shippers/",
+          icon: "ph:buildings"
+        }
 
   - id: close
     kind: band
-    headline: "Get a trade show freight quote"
-    lede: "A person comes back to you with a price, or call {site.phone}."
+    headline: "Plan your show freight"
+    lede: "Share the venue, your delivery window and the freight, and we will
+      coordinate the move in and out, or call {site.phone}."
     cta: quote

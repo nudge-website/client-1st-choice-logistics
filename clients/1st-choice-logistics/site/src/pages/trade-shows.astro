@@ -6,6 +6,7 @@ import Head from "../components/sections/trade-shows-head.astro";
 import Detail from "../components/sections/trade-shows-detail.astro";
 import Quote from "../components/sections/trade-shows-quote.astro";
 import Needs from "../components/sections/trade-shows-needs.astro";
+import Related from "../components/sections/trade-shows-related.astro";
 import Close from "../components/sections/trade-shows-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -16,5 +17,6 @@ const s = byId((await getEntry("pages", "trade-shows"))!.data);
   <Detail site={site} s={s["detail"]} />
   <Quote site={site} s={s["quote"]} />
   <Needs site={site} s={s["needs"]} />
+  <Related site={site} s={s["related"]} />
   <Close site={site} s={s["close"]} />
 </Base>

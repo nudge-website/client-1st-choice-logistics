@@ -1,0 +1,121 @@
+---
+/**
+ * millwork.capabilities. Her twelve transportation capabilities (2026-11-30,
+ * item 12) as equal cells on hairlines, four by three on a laptop, three by
+ * four on a tablet, two across on a phone, each with its icon and, where a
+ * service page covers it, a link there. Under the grid, her instruction set as
+ * a plain notice: packaging, blanket wrapping, photography, loading and
+ * unloading are arranged and confirmed per shipment, never included by default.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="mc" aria-labelledby="mc-h">
+  <div class="wrap">
+    <div class="mc__head">
+      <div data-reveal>
+        <h2 id="mc-h" class="mc__h">{fact(site, s.headline)}</h2>
+      </div>
+      {s.lede && <p class="mc__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="mc__grid">
+      {s.items.map((it, i) => (
+        <li class="mc__cell" data-reveal style={`--i: ${i % 4}`}>
+          {it.icon && <span class="mc__ic" aria-hidden="true"><Icon name={it.icon} /></span>}
+          {it.href ? (
+            <a href={it.href} class="mc__t mc__t--link">
+              <span>{fact(site, it.title)}</span>
+              <Icon name="ph:arrow-right" aria-hidden="true" />
+            </a>
+          ) : (
+            <h3 class="mc__t">{fact(site, it.title)}</h3>
+          )}
+        </li>
+      ))}
+    </ul>
+    {s.fine && (
+      <p class="mc__fine" data-reveal>
+        <Icon name="ph:info" aria-hidden="true" />
+        <span>{fact(site, s.fine)}</span>
+      </p>
+    )}
+  </div>
+</section>
+
+<style>
+  .mc { padding-block: var(--section-y); background: var(--color-background); }
+  .mc__head { display: grid; gap: 1rem; margin-bottom: var(--space-xl); }
+  .mc__h { font-size: var(--text-display); color: var(--color-primary); max-width: 18ch; }
+  .mc__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .mc__grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--color-border);
+    border: 1px solid var(--color-border);
+  }
+  .mc__cell {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+    padding: clamp(1.25rem, 2.5vw, 1.75rem);
+    background: var(--color-card);
+  }
+  .mc__cell::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 3px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    transition: transform 600ms var(--ease-out);
+  }
+  .mc__cell:hover::before, .mc__cell:focus-within::before { transform: scaleX(1); }
+  .mc__ic { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent); }
+  .mc__ic svg { width: 60%; height: 60%; }
+  .mc__t { font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; color: var(--color-primary); margin: 0; }
+  .mc__t--link { display: inline-flex; align-items: flex-start; gap: 0.5rem; text-decoration: none; min-height: 44px; }
+  .mc__t--link::after { content: ""; position: absolute; inset: 0; }
+  .mc__t--link svg { width: 1.125rem; height: 1.125rem; flex: none; margin-top: 0.15rem; color: var(--color-accent); transition: transform 200ms var(--ease-out); }
+  .mc__cell:hover .mc__t--link svg { transform: translateX(4px); }
+  .mc__fine {
+    display: grid;
+    grid-template-columns: 1.375rem minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: start;
+    margin-top: var(--space-lg);
+    padding: 1.125rem 1.25rem;
+    max-width: 52rem;
+    border-left: 3px solid var(--color-accent);
+    background: var(--color-card);
+    color: var(--color-secondary);
+    font-size: var(--text-small);
+  }
+  .mc__fine svg { width: 1.375rem; height: 1.375rem; color: var(--color-accent); margin-top: 0.05rem; }
+  @media (min-width: 720px) {
+    .mc__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (min-width: 900px) {
+    .mc__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+  }
+  @media (min-width: 1100px) {
+    .mc__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mc__cell::before { transition: none; }
+  }
+</style>

@@ -6,8 +6,14 @@
  * its lede now share one left edge, and the three supporting lines are three
  * blocks on a route, each with its symbol, joined by a line that draws across
  * as the section comes into view (clip-path only, never filter).
+ *
+ * 2026-11-30, the client's revisions: now "Why Choose 1st Choice Logistics",
+ * with a lede and, beneath the three reasons, her response targets ("Your
+ * Time Matters to Us", ui/Commitments.astro), which she asked to see
+ * prominently on the home page.
  */
 import { Icon } from "astro-icon/components";
+import Commitments from "../ui/Commitments.astro";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
@@ -20,6 +26,7 @@ const { site, s } = Astro.props;
 <section class="how" aria-labelledby="how-h">
   <div class="wrap">
     <h2 id="how-h" class="how__h" data-reveal>{fact(site, s.headline)}</h2>
+    {s.lede && <p class="how__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
     <ol class="how__route" data-reveal style="--i: 1">
       {s.items.map((it, i) => (
         <li class="how__step" style={`--n: ${i}`}>
@@ -34,6 +41,9 @@ const { site, s } = Astro.props;
     {s.body.length > 0 && (
       <div class="how__side">{s.body.map((p) => <p>{fact(site, p)}</p>)}</div>
     )}
+    <div class="how__commit">
+      <Commitments site={site} />
+    </div>
     {s.link && (
       <a href={s.link.href} class="how__link">
         <span>{s.link.label}</span>
@@ -53,6 +63,8 @@ const { site, s } = Astro.props;
     max-width: 28ch;
     color: var(--color-primary);
   }
+  .how__lede { margin-top: 1rem; font-size: 1.125rem; color: var(--color-secondary); max-width: 52ch; }
+  .how__commit { margin: var(--space-2xl) auto 0; max-width: 56rem; }
   .how__route {
     position: relative;
     list-style: none;

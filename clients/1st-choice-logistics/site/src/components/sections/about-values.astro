@@ -1,14 +1,12 @@
 ---
 /**
- * about.values. Their own five values, from the old About page, at the
- * operator's request (2026-11-23). A dark band so it reads as the page's
- * centre of gravity: an icon and a numbered index on every value, the two
- * figures the business states (brief.proof) set large in the display face,
- * and their own road photograph behind the widest tile, under a scrim so the
- * words hold their contrast. Bento of five on a six column grid, in the
- * order the client wrote them: 4+2, 6, 2+4.
+ * about.values. Her five core values, in her order and words (2026-11-30,
+ * item 5), on the dark band so it reads as the page's centre of gravity. Each
+ * card carries its number as written (`label`, "01" to "05"), an icon and the
+ * value. The on-time figure and the years of experience that stood here are withdrawn while she
+ * verifies them (item 14). Rows fill with equal cards: three across, then two
+ * across, on a six column grid; on a tablet two across, the fifth full width.
  */
-import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
@@ -18,7 +16,6 @@ interface Props {
   s: CollectionEntry<"pages">["data"]["sections"][number];
 }
 const { site, s } = Astro.props;
-const pad = (n: number) => String(n + 1).padStart(2, "0");
 ---
 <section class="vl" aria-labelledby="vl-h">
   <div class="wrap">
@@ -29,25 +26,16 @@ const pad = (n: number) => String(n + 1).padStart(2, "0");
     </header>
 
     <ul class="vl__grid">
-      {s.items.map((it, i) => {
-        const wide = i === 2 && s.image;
-        return (
-          <li class:list={["vl__item", `vl__item--${i + 1}`, { "vl__item--photo": wide, "vl__item--stat": it.label }]} data-reveal style={`--i: ${i}`}>
-            {wide && (
-              <Image class="vl__img" src={s.image!.src} alt={fact(site, s.image!.alt)} widths={[800, 1400, 2000]} sizes="(min-width: 1200px) 1200px, 100vw" loading="lazy" />
-            )}
-            <div class="vl__in">
-              <div class="vl__meta">
-                {it.icon && <span class="vl__icon"><Icon name={it.icon} aria-hidden="true" /></span>}
-                <span class="vl__num" aria-hidden="true">{pad(i)}</span>
-              </div>
-              {it.label && <p class="vl__stat">{fact(site, it.label)}</p>}
-              <h3 class="vl__t">{fact(site, it.title!)}</h3>
-              {it.body && <p class="vl__b">{fact(site, it.body)}</p>}
-            </div>
-          </li>
-        );
-      })}
+      {s.items.map((it, i) => (
+        <li class="vl__item" data-reveal style={`--i: ${i}`}>
+          <div class="vl__meta">
+            {it.label && <span class="vl__num">{fact(site, it.label)}</span>}
+            {it.icon && <span class="vl__icon" aria-hidden="true"><Icon name={it.icon} /></span>}
+          </div>
+          <h3 class="vl__t">{fact(site, it.title)}</h3>
+          {it.body && <p class="vl__b">{fact(site, it.body)}</p>}
+        </li>
+      ))}
     </ul>
   </div>
 </section>
@@ -100,7 +88,9 @@ const pad = (n: number) => String(n + 1).padStart(2, "0");
   }
   .vl__item {
     position: relative;
-    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
     border-radius: 1.25rem;
     background: rgb(255 255 255 / 0.05);
     border: 1px solid rgb(255 255 255 / 0.1);
@@ -119,14 +109,15 @@ const pad = (n: number) => String(n + 1).padStart(2, "0");
     transition: transform 0.5s ease;
   }
   .vl__item:hover::after { transform: scaleX(1); }
-  .vl__in {
-    position: relative;
-    height: 100%;
-    padding: clamp(1.5rem, 3vw, 2.5rem);
-    display: flex;
-    flex-direction: column;
-  }
   .vl__meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-lg); }
+  .vl__num {
+    font-family: var(--font-display);
+    font-size: var(--text-statement);
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--color-accent-on-dark);
+  }
   .vl__icon {
     display: grid;
     place-items: center;
@@ -137,56 +128,17 @@ const pad = (n: number) => String(n + 1).padStart(2, "0");
     color: var(--color-accent-on-dark);
     font-size: 1.6rem;
   }
-  .vl__num {
-    font-family: var(--font-display);
-    font-size: var(--text-small);
-    letter-spacing: 0.1em;
-    color: rgb(255 255 255 / 0.45);
-  }
-  .vl__stat {
-    font-family: var(--font-display);
-    font-size: clamp(3.5rem, 7.5vw, 6.5rem);
-    font-weight: 700;
-    line-height: 0.9;
-    letter-spacing: -0.04em;
-    color: var(--color-accent-on-dark);
-    margin-bottom: var(--space-md);
-  }
-  .vl__t { font-size: var(--text-title); letter-spacing: -0.015em; }
-  .vl__b { margin-top: 0.75rem; color: rgb(255 255 255 / 0.74); max-width: 52ch; }
-  .vl__item--stat .vl__in { justify-content: flex-start; }
+  .vl__t { font-size: var(--text-title); letter-spacing: -0.015em; line-height: 1.2; }
+  .vl__b { margin-top: 0.75rem; color: rgb(255 255 255 / 0.76); max-width: 52ch; }
 
-  .vl__item--photo { min-height: 26rem; }
-  .vl__img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -2;
+  @media (min-width: 640px) and (max-width: 999px) {
+    .vl__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .vl__item:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
-  .vl__item--photo::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(90deg, rgb(12 10 9 / 0.92) 0%, rgb(12 10 9 / 0.78) 45%, rgb(12 10 9 / 0.25) 100%);
-  }
-  .vl__item--photo .vl__in { justify-content: flex-end; }
-  .vl__item--photo .vl__t { font-size: var(--text-statement); }
-  .vl__item--photo .vl__b { color: rgb(255 255 255 / 0.86); }
-
-  @media (max-width: 799px) {
-    .vl__item--photo::before { background: linear-gradient(0deg, rgb(12 10 9 / 0.94) 0%, rgb(12 10 9 / 0.8) 60%, rgb(12 10 9 / 0.35) 100%); }
-  }
-  @media (min-width: 800px) {
-    .vl__grid { grid-template-columns: repeat(6, 1fr); gap: 1.25rem; }
-    .vl__item--1 { grid-column: span 4; }
-    .vl__item--2 { grid-column: span 2; }
-    .vl__item--3 { grid-column: span 6; }
-    .vl__item--4 { grid-column: span 2; }
-    .vl__item--5 { grid-column: span 4; }
-    .vl__item--photo .vl__in { max-width: 44rem; }
+  @media (min-width: 1000px) {
+    .vl__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem; }
+    .vl__item { grid-column: span 2; }
+    .vl__item:nth-child(4), .vl__item:nth-child(5) { grid-column: span 3; }
   }
   @media (prefers-reduced-motion: reduce) {
     .vl__item, .vl__item::after { transition: none; }

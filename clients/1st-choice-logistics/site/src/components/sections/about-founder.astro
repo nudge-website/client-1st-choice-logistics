@@ -1,0 +1,103 @@
+---
+/**
+ * about.founder. "A Message From Our Founder" (2026-11-30, item 8), set as a
+ * letter: a large accent quotation mark, the first paragraph in the display
+ * face at quote size, the rest at reading size, and a signature line (name,
+ * then title) under a short accent rule. The section heading is small, over
+ * the letter, so the words lead.
+ *
+ * Her professional photograph arrives later. When the section carries
+ * `image` a portrait column stands beside the letter; without one the letter
+ * is centred on its own and complete, with nothing standing in for it.
+ */
+import { Image } from "astro:assets";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+const [first, ...rest] = s.body;
+---
+<section class:list={["af", { "af--portrait": !!s.image }]} aria-labelledby="af-h">
+  <div class="wrap af__grid">
+    {s.image && (
+      <figure class="af__portrait" data-reveal>
+        <Image src={s.image.src} alt={fact(site, s.image.alt)} widths={[400, 640, 900]} sizes="(min-width: 900px) 30vw, 80vw" loading="lazy" class="af__img" />
+      </figure>
+    )}
+    <div class="af__letter">
+      <h2 id="af-h" class="af__h" data-reveal>{fact(site, s.headline ?? s.eyebrow)}</h2>
+      <div class="af__words" data-reveal style="--i: 1">
+        <span class="af__mark" aria-hidden="true"></span>
+        {first && <p class="af__first">{fact(site, first)}</p>}
+        {rest.map((p) => <p class="af__p">{fact(site, p)}</p>)}
+      </div>
+      {(s.label || s.note) && (
+        <p class="af__sig" data-reveal style="--i: 2">
+          {s.label && <span class="af__name">{fact(site, s.label)}</span>}
+          {s.note && <span class="af__role">{fact(site, s.note)}</span>}
+        </p>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .af { padding-block: var(--section-y); background: var(--color-card); }
+  .af__grid { display: grid; gap: var(--space-xl); }
+  .af:not(.af--portrait) .af__letter { max-width: 50rem; margin-inline: auto; }
+  .af__h {
+    font-size: var(--text-small);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .af__h::before { content: ""; width: 2.5rem; height: 2px; background: currentColor; }
+  .af__words { position: relative; margin-top: var(--space-lg); display: grid; gap: 1.25rem; }
+  .af__mark {
+    display: block;
+    height: 2.75rem;
+    overflow: hidden;
+  }
+  .af__mark::before {
+    content: "\201C";
+    display: block;
+    font-family: var(--font-display);
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 0.85;
+    color: var(--color-accent);
+  }
+  .af__first {
+    font-family: var(--font-display);
+    font-size: var(--text-statement);
+    font-weight: 550;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--color-primary);
+    max-width: 26ch;
+  }
+  .af__p {
+    font-size: 1.1875rem;
+    line-height: 1.65;
+    color: var(--color-secondary);
+    max-width: 60ch;
+  }
+  .af__sig { margin-top: var(--space-lg); display: grid; gap: 0.25rem; }
+  .af__sig::before { content: ""; display: block; width: 3.5rem; height: 3px; margin-bottom: 1rem; border-radius: 2px; background: var(--color-accent); }
+  .af__name { font-family: var(--font-display); font-size: var(--text-title); font-weight: 600; letter-spacing: -0.015em; color: var(--color-primary); }
+  .af__role { font-size: var(--text-small); color: var(--color-muted-foreground); }
+  .af__portrait { margin: 0; overflow: hidden; border-radius: var(--radius-lg); max-width: 26rem; }
+  .af__img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+  @media (min-width: 900px) {
+    .af--portrait .af__grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: clamp(3rem, 6vw, 6rem); align-items: start; }
+    .af__portrait { position: sticky; top: 7rem; max-width: none; }
+  }
+</style>

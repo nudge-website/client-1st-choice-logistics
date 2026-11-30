@@ -3,6 +3,11 @@
  * quote.reach. The contact half of the page: the number set huge on the dark
  * field so it reads at arm's length, then the email and the one address in
  * Henderson, and the third customer quote.
+ *
+ * 2026-11-30, the client's revisions (her item 13: "make our direct email and
+ * telephone contact options easily accessible"): the section is #contact, the
+ * nav's Contact link, and the email sits under the number as a link of its
+ * own size rather than a line in the side column.
  */
 import { Icon } from "astro-icon/components";
 import { getCollection } from "astro:content";
@@ -18,7 +23,7 @@ const call = action(site, s.cta ?? "call");
 const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
 const review = reviews[1]?.data;
 ---
-<section class="rc" aria-labelledby="rc-h">
+<section class="rc" id="contact" aria-labelledby="rc-h">
   <div class="wrap rc__grid">
     <div class="rc__main" data-reveal>
       <h2 id="rc-h" class="rc__h">{fact(site, s.headline)}</h2>
@@ -27,14 +32,14 @@ const review = reviews[1]?.data;
         <Icon name="ph:phone" aria-hidden="true" />
         <span>{call.label}</span>
       </a>
-    </div>
-    <div class="rc__side" data-reveal style="--i: 2">
       {site.email && (
-        <a href={`mailto:${site.email}`} class="rc__line">
+        <a href={`mailto:${site.email}`} class="rc__mail">
           <Icon name="ph:envelope-simple" aria-hidden="true" />
           <span>{site.email}</span>
         </a>
       )}
+    </div>
+    <div class="rc__side" data-reveal style="--i: 2">
       {site.address && (
         <p class="rc__line">
           <Icon name="ph:map-pin" aria-hidden="true" />
@@ -52,7 +57,23 @@ const review = reviews[1]?.data;
 </section>
 
 <style>
-  .rc { background: var(--color-primary); color: #fff; padding-block: var(--section-y); }
+  .rc { background: var(--color-primary); color: #fff; padding-block: var(--section-y); scroll-margin-top: var(--rail-h); }
+  .rc__main { display: grid; justify-items: start; }
+  .rc__mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px;
+    margin-top: var(--space-md);
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .rc__mail svg { width: 1.25em; height: 1.25em; color: var(--color-accent-on-dark); flex: none; }
+  .rc__mail:hover span { color: var(--color-accent-on-dark); text-decoration: underline; text-underline-offset: 4px; }
   .rc__grid { display: grid; gap: var(--space-2xl); }
   .rc__h { font-size: var(--text-display); }
   .rc__p { margin-top: 1rem; color: #e7e5e4; max-width: 40ch; }

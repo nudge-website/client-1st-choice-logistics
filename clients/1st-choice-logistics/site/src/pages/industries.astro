@@ -3,7 +3,13 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/industries-head.astro";
-import List from "../components/sections/industries-list.astro";
+import Audiences from "../components/sections/industries-audiences.astro";
+import Manufacturing from "../components/sections/industries-manufacturing.astro";
+import Construction from "../components/sections/industries-construction.astro";
+import Retail from "../components/sections/industries-retail.astro";
+import Millwork from "../components/sections/industries-millwork.astro";
+import TradeShows from "../components/sections/industries-trade-shows.astro";
+import Coverage from "../components/sections/industries-coverage.astro";
 import Lanes from "../components/sections/industries-lanes.astro";
 import Close from "../components/sections/industries-close.astro";
 
@@ -11,8 +17,14 @@ const site = (await getEntry("site", "site"))!.data;
 const s = byId((await getEntry("pages", "industries"))!.data);
 ---
 <Base page="industries">
-  <Head site={site} s={s["head"]} />
-  <List site={site} s={s["list"]} />
-  <Lanes site={site} s={s["lanes"]} />
-  <Close site={site} s={s["close"]} />
+  <Head site={site} s={s.head} />
+  <Audiences site={site} s={s.audiences} />
+  <Manufacturing site={site} s={s.manufacturing} />
+  <Construction site={site} s={s.construction} />
+  <Retail site={site} s={s.retail} />
+  <Millwork site={site} s={s.millwork} />
+  <TradeShows site={site} s={s["trade-shows"]} />
+  <Coverage site={site} s={s.coverage} />
+  <Lanes site={site} s={s.lanes} />
+  <Close site={site} s={s.close} />
 </Base>

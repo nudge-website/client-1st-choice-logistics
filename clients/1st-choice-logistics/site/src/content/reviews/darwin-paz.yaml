@@ -4,4 +4,9 @@
 name: "Darwin Paz, Google review"
 quote: "1st Choice has been running hot shots for me for years. Destiny and Richard are phenomenal. They get back quotes quickly and ensure the loads go smoothly and communicate if there are any issues. Not much more you could ask for. On top of that, they are really good people."
 source: "Google review, FCL LLC dba 1st Choice Logistics listing, read 2026-11-26"
+url: "https://www.google.com/maps/place/FCL+LLC+dba+1st+Choice+Logistics/@36.0084149,-115.1112394,17z/data=!3m1!4b1!4m6!3m5!1s0x808f79851651cc3f:0x5073e571c1f5d34!8m2!3d36.0084149!4d-115.1112394!16s%2Fg%2F11h1dp2fx3"
 order: 1
+# Featured on the home page, 2026-11-30 (the client: "two or three of the
+# strongest testimonials on the homepage", "link Google reviews to their
+# original source").
+home: true

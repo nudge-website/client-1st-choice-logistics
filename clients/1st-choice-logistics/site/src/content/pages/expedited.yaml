@@ -1,51 +1,56 @@
 # Expedited and hot shot. Service page shape: head, detail, equipment, needs,
-# close. "Available 24/7", "same day" and "guaranteed" from the old page are
-# unconfirmed (facts.md, unticked), so none of them is used; the lead time is
-# a bracketed slot until the client gives one.
-title: "Expedited and Hot Shot Freight | 1st Choice Logistics"
-description: "Time sensitive and hot shot loads arranged from Henderson, Nevada,
-  with one person keeping you told where your freight is. Get a free quote."
+# related, close. Rewritten 2026-11-30 in the client's voice (change request
+# items 1 and 17): professional, customer-focused, no promise about what is
+# outside our control. "Available 24/7", "same day" and "guaranteed" from the
+# old page are unconfirmed (facts.md, unticked), so none of them is used.
+# The vehicles are the ones already listed here, the cargo van named as the
+# Sprinter van the photograph shows.
+title: "Expedited & Hot Shot Transportation | 1st Choice Logistics"
+description: "Expedited freight transportation by dedicated Sprinter van,
+  straight truck and hot shot flatbed, coordinated by a Las Vegas area freight
+  brokerage."
 nav_key: expedited
 sections:
   - id: head
     kind: image-first
-    headline: "Expedited and hot shot freight"
-    lede: "We match a time sensitive load with a carrier from our network and keep
-      you told where it is."
+    headline: "Expedited & Hot Shot"
+    lede: "Time-critical freight matched with the right vehicle and a qualified
+      carrier, with proactive updates until it is delivered."
     cta: quote
     image:
       src: ../../assets/sprinter-grass-crop1.jpg
-      alt: "A white cargo van on an open highway on a clear day."
+      alt: "A white Sprinter cargo van traveling an open highway on a clear day."
 
   - id: detail
     kind: timeline
-    headline: "How it works"
-    lede: "Urgent freight goes wrong in the gaps between people. There is one person
-      on yours."
+    headline: "How we handle urgent freight"
+    lede: "When a deadline is tight, clear communication matters as much as the
+      truck. One experienced team stays with your shipment from the first call."
     items:
       - {
-          title: "You call or text",
-          body: "Tell us where it is, where it has to be and by when. If it is urgent,
-            call {site.phone} and talk it through."
+          title: "Tell us what is at stake",
+          body: "Where the freight is, where it needs to be and by when. For an urgent
+            move, call {site.phone} and we will work through it with you."
         }
       - {
-          title: "We match the vehicle and the carrier",
-          body: "The smallest vehicle that carries it safely, from a carrier in our
-            network who can make the time."
+          title: "The right vehicle and carrier",
+          body: "We match the shipment to the vehicle that carries it safely, from a
+            dedicated Sprinter van to a hot shot flatbed, and a vetted carrier
+            positioned to meet the timeline."
         }
       - {
-          title: "You know where it is",
-          body: "Tracking links arrive by email as it moves, and the person who booked it
-            answers if the plan changes."
+          title: "Proactive updates throughout",
+          body: "Tracking links by email as the shipment moves, and the person who
+            arranged it keeps you informed if anything changes on the road."
         }
 
   - id: equipment
     kind: strip
     headline: "Vehicle types"
     items:
-      - { title: "Cargo van", body: "Small, urgent loads" }
-      - { title: "Straight truck", body: "Pallets that fill a van" }
-      - { title: "Hot shot flatbed", body: "Open deck, fast" }
+      - { title: "Sprinter van", body: "Dedicated, for smaller urgent loads" }
+      - { title: "Straight truck", body: "Pallets that outgrow a van" }
+      - { title: "Hot shot flatbed", body: "Open deck, time-critical" }
       - { title: "Dry van", body: "48 or 53 foot" }
 
   - id: needs
@@ -54,13 +59,45 @@ sections:
     items:
       - { title: "Picking up from", body: "City and state, or a ZIP code." }
       - { title: "Delivering to", body: "City and state, or the full address." }
-      - { title: "Ready date", body: "And the time it has to arrive by." }
+      - { title: "Ready date", body: "And the time it needs to arrive." }
       - { title: "Freight type", body: "What it is, and how it is packed." }
-      - { title: "Weight", body: "Approximate is fine, in pounds." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Weight", body: "An approximate figure is fine, in pounds." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
+
+  - id: related
+    kind: index
+    headline: "Related services"
+    lede: "Expedited freight often sits alongside other shipments. We coordinate
+      them together."
+    items:
+      - {
+          title: "Full Truckload",
+          body: "Dedicated 48 or 53 foot capacity when the load fills a trailer.",
+          href: "/full-truckload/",
+          icon: "ph:truck-trailer"
+        }
+      - {
+          title: "Flatbed & Heavy Haul",
+          body: "Open deck and oversize shipments, planned around the load.",
+          href: "/flatbed-heavy-haul/",
+          icon: "ph:crane"
+        }
+      - {
+          title: "Trade Shows & Events",
+          body: "Exhibits delivered to the venue on its schedule.",
+          href: "/trade-shows/",
+          icon: "ph:presentation-chart"
+        }
+      - {
+          title: "3PLs & Freight Forwarders",
+          body: "Time-critical capacity for your customers, handled with care.",
+          href: "/partners/",
+          icon: "ph:handshake"
+        }
 
   - id: close
     kind: band
-    headline: "Get an expedited freight quote"
-    lede: "Send the details for a price, or call {site.phone} and a person picks up."
+    headline: "Request expedited transportation"
+    lede: "Share the details and we will recommend the right vehicle for your
+      timeline, or call {site.phone} to speak with our team."
     cta: quote

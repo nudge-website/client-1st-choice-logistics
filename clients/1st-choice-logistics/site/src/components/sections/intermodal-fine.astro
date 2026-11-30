@@ -1,0 +1,78 @@
+---
+/**
+ * intermodal.fine. The client's wording considerations (change request item
+ * 11, 2026-11-30), phrased for a visitor: intermodal is not always cheaper
+ * than trucking, demurrage, detention and storage can still apply, chassis
+ * and equipment depend on availability, weight limits and permits, loading
+ * and unloading are confirmed per shipment. Two columns of notes on
+ * hairlines with an info mark each, then the coverage line.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="if" aria-labelledby="intermodal-fine-h">
+  <div class="wrap">
+    <div class="if__head">
+      <h2 id="intermodal-fine-h" class="if__h" data-reveal>{fact(site, s.headline)}</h2>
+      {s.lede && <p class="if__lede" data-reveal style="--i: 1">{fact(site, s.lede)}</p>}
+    </div>
+    <ul class="if__list">
+      {s.items.map((it, i) => (
+        <li class="if__item" data-reveal style={`--i: ${i % 2}`}>
+          <span class="if__ic" aria-hidden="true"><Icon name="ph:info" /></span>
+          <div>
+            <h3 class="if__t">{fact(site, it.title)}</h3>
+            {it.body && <p class="if__b">{fact(site, it.body)}</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
+    {s.note && <p class="if__note" data-reveal>{fact(site, s.note)}</p>}
+  </div>
+</section>
+
+<style>
+  .if { padding-block: var(--section-y); background: var(--color-background); }
+  .if__head { display: grid; gap: 1rem; }
+  .if__h { font-size: var(--text-display); color: var(--color-primary); max-width: 16ch; }
+  .if__lede { font-size: 1.125rem; color: var(--color-secondary); max-width: 44ch; }
+  .if__list {
+    list-style: none;
+    margin: var(--space-xl) 0 0;
+    padding: 0;
+    display: grid;
+    border-top: 1px solid var(--color-foreground);
+  }
+  .if__item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+    padding-block: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .if__ic {
+    display: inline-grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-lg);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+  }
+  .if__ic svg { width: 60%; height: 60%; }
+  .if__t { font-size: var(--text-title); color: var(--color-primary); letter-spacing: -0.015em; line-height: 1.2; }
+  .if__b { margin-top: 0.5rem; color: var(--color-muted-foreground); max-width: 52ch; }
+  .if__note { margin-top: var(--space-lg); color: var(--color-secondary); max-width: 60ch; font-size: var(--text-small); }
+  @media (min-width: 900px) {
+    .if__head { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; }
+    .if__list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+  }
+</style>

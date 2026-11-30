@@ -36,7 +36,8 @@ const { site, s } = Astro.props;
 </section>
 
 <style>
-  .mw { padding-block: var(--section-y); background: var(--color-background); overflow: hidden; }
+  /* White since 2026-11-30: the services index above it is stone now. */
+  .mw { padding-block: var(--section-y); background: var(--color-card); overflow: hidden; }
   .mw__grid { display: grid; gap: var(--space-xl); align-items: center; }
   .mw__frame { position: relative; }
   .mw__frame::before {

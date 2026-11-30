@@ -1,0 +1,87 @@
+---
+/**
+ * partners.primary. Her ask (2026-11-30, item 9): customers can use us as a
+ * primary transportation partner, not just as a backup option. One of the two
+ * dark fields on the page (the close is the other): the eyebrow and the
+ * statement large on the left, the paragraphs beside it under an accent
+ * rule, and the quiet link to the sibling audience page, direct shippers.
+ */
+import { Icon } from "astro-icon/components";
+import { fact } from "../../lib/content";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<section class="ppr" aria-labelledby="ppr-h">
+  <div class="wrap ppr__grid">
+    <div class="ppr__lead">
+      {s.eyebrow && <p class="ppr__eye" data-reveal>{fact(site, s.eyebrow)}</p>}
+      <h2 id="ppr-h" class="ppr__h" data-reveal>{fact(site, s.headline)}</h2>
+    </div>
+    <div class="ppr__side" data-reveal style="--i: 1">
+      {s.body.map((p) => <p class="ppr__p">{fact(site, p)}</p>)}
+      {s.link && (
+        <a href={s.link.href} class="ppr__link">
+          <span>{fact(site, s.link.label)}</span>
+          <Icon name="ph:arrow-right" aria-hidden="true" />
+        </a>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ppr {
+    position: relative;
+    overflow: hidden;
+    padding-block: var(--section-y);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+  .ppr::before {
+    content: "";
+    position: absolute;
+    inset: auto auto -30% -10%;
+    width: 55vw;
+    aspect-ratio: 1;
+    background: radial-gradient(circle, color-mix(in srgb, var(--color-accent-on-dark) 16%, transparent), transparent 65%);
+    pointer-events: none;
+  }
+  .ppr__grid { position: relative; display: grid; gap: var(--space-xl); align-items: start; }
+  .ppr__eye {
+    font-size: var(--text-small);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent-on-dark);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .ppr__eye::before { content: ""; width: 2.5rem; height: 2px; background: currentColor; }
+  .ppr__h { margin-top: var(--space-md); font-size: var(--text-display); line-height: 1.04; max-width: 16ch; }
+  .ppr__side { display: grid; gap: 1.25rem; padding-top: 1.5rem; border-top: 3px solid var(--color-accent-on-dark); }
+  .ppr__p { font-size: 1.125rem; color: rgb(255 255 255 / 0.8); max-width: 48ch; }
+  .ppr__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    justify-self: start;
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent-on-dark);
+    text-underline-offset: 0.25em;
+  }
+  .ppr__link svg { width: 1.25rem; height: 1.25rem; flex: none; color: var(--color-accent-on-dark); transition: transform 200ms var(--ease-out); }
+  .ppr__link:hover svg { transform: translateX(4px); }
+  @media (min-width: 900px) {
+    .ppr__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); align-items: end; }
+  }
+</style>

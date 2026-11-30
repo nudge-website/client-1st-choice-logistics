@@ -1,6 +1,13 @@
 ---
-/** partners.head. Shared shape: src/components/ui/PageHead.astro. */
-import PageHead from "../ui/PageHead.astro";
+/**
+ * partners.head. The client's recommended opening (2026-11-30, item 9): the
+ * headline, the subhead line, two paragraphs and both actions. The about
+ * head's shape (PageHead prints one lede only): heading large and left on the
+ * stone field, the subhead in the accent, the paragraphs and actions beside
+ * it, then the route drawing that closes every depth page's head.
+ */
+import Action from "../ui/Action.astro";
+import { fact } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -8,5 +15,98 @@ interface Props {
   s: CollectionEntry<"pages">["data"]["sections"][number];
 }
 const { site, s } = Astro.props;
+const lane = "M24 44 C 210 30 300 86 470 74 S 700 24 860 36 S 1060 78 1176 60";
 ---
-<PageHead site={site} s={s} id="partners-head" />
+<section class="pth" aria-labelledby="partners-head-h" data-hero>
+  <div class="wrap pth__top">
+    <div class="pth__lead">
+      <h1 id="partners-head-h" class="pth__h">{fact(site, s.headline)}</h1>
+      {s.subhead && <p class="pth__sub">{fact(site, s.subhead)}</p>}
+    </div>
+    <div class="pth__side">
+      {s.body.map((p) => <p class="pth__p">{fact(site, p)}</p>)}
+      {s.cta && (
+        <div class="pth__acts">
+          <Action site={site} name={s.cta} size="lg" />
+          <Action site={site} name="call" variant="ghost" size="lg" />
+        </div>
+      )}
+    </div>
+  </div>
+  <div class="wrap pth__route" aria-hidden="true">
+    <svg class="pth__svg" viewBox="0 0 1200 110" preserveAspectRatio="xMidYMid meet" focusable="false">
+      <path d={lane} class="pth__lane" />
+      <g class="pth__drawn"><path d={lane} class="pth__line" /></g>
+      <circle cx="470" cy="74" r="4" class="pth__way" />
+      <circle cx="860" cy="36" r="4" class="pth__way" />
+      <g class="pth__origin"><circle cx="24" cy="44" r="7" /><circle cx="24" cy="44" r="2.5" class="pth__dot" /></g>
+      <g class="pth__dest" transform="translate(1176 60)">
+        <rect x="-7" y="-7" width="14" height="14" transform="rotate(45)" />
+      </g>
+      <g class="pth__truck">
+        <g transform="translate(0 -3)">
+          <rect x="-26" y="-20" width="31" height="16" rx="1.5" class="pth__trailer" />
+          <rect x="-22" y="-14" width="22" height="2" class="pth__stripe" />
+          <path d="M7 -4 V-15 H16 L22 -9 V-4 Z" class="pth__cab" />
+          <circle cx="-19" cy="-3" r="3.5" class="pth__wheel" />
+          <circle cx="-10" cy="-3" r="3.5" class="pth__wheel" />
+          <circle cx="15" cy="-3" r="3.5" class="pth__wheel" />
+        </g>
+        <animateMotion class="pth__motion" dur="2.95s" begin="0s" fill="freeze" rotate="auto" calcMode="spline" keyTimes="0;0.12;1" keyPoints="0;0;1" keySplines="0 0 1 1;0.45 0 0.25 1" path={lane} />
+      </g>
+    </svg>
+  </div>
+</section>
+
+<script>
+  // Reduced motion: no drive. The truck is parked at the destination instead.
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll<SVGElement>(".pth__motion").forEach((m) => {
+      const truck = m.parentElement;
+      m.remove();
+      truck?.setAttribute("transform", "translate(1176 60)");
+    });
+  }
+</script>
+
+<style>
+  .pth { background: var(--color-background); padding-top: clamp(2rem, 5vw, 4.5rem); border-bottom: 1px solid var(--color-border); }
+  .pth__top { display: grid; gap: var(--space-md); padding-bottom: clamp(0.75rem, 2vw, 1.5rem); }
+  .pth__h { font-size: var(--text-hero); letter-spacing: -0.035em; line-height: 1; color: var(--color-primary); max-width: 14ch; }
+  .pth__sub {
+    margin-top: 1rem;
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 550;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: var(--color-accent);
+    max-width: 30ch;
+  }
+  .pth__side { display: grid; gap: 0.875rem; }
+  .pth__p { color: var(--color-secondary); max-width: 46ch; }
+  .pth__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+  .pth__route { padding-bottom: clamp(0.75rem, 2vw, 1.5rem); }
+  .pth__svg { display: block; width: 100%; height: auto; min-height: 2.5rem; overflow: visible; }
+  .pth__lane { fill: none; stroke: var(--color-border); stroke-width: 2; stroke-dasharray: 2 9; stroke-linecap: round; }
+  .pth__line { fill: none; stroke: var(--color-accent); stroke-width: 2.5; stroke-linecap: round; }
+  .pth__way { fill: var(--color-background); stroke: var(--color-accent); stroke-width: 2; }
+  .pth__origin circle { fill: var(--color-background); stroke: var(--color-primary); stroke-width: 2; }
+  .pth__origin .pth__dot { fill: var(--color-primary); stroke: none; }
+  .pth__dest rect { fill: var(--color-accent); }
+  .pth__trailer { fill: var(--color-primary); }
+  .pth__stripe { fill: var(--color-accent-on-dark); }
+  .pth__cab { fill: var(--color-accent); }
+  .pth__wheel { fill: var(--color-foreground); stroke: var(--color-background); stroke-width: 1.5; }
+  @media (max-width: 559px) {
+    .pth__acts { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .pth__acts :global(.act) { width: 100%; }
+  }
+  @media (min-width: 900px) {
+    .pth__top { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; gap: clamp(2rem, 5vw, 5rem); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .pth__drawn { animation: pth-draw 2600ms cubic-bezier(0.45, 0, 0.25, 1) 350ms both; }
+    @keyframes pth-draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  }
+</style>

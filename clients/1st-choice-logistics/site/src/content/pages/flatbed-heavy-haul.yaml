@@ -1,17 +1,18 @@
-# Flatbed and heavy haul. Service page shape. Equipment from the old Heavy
-# Haul page (brief.proof). How permits and escorts are handled, and the lead
-# time, are bracketed until the client confirms them.
-title: "Flatbed and Heavy Haul Freight | 1st Choice Logistics"
-description: "Flatbed, step deck, oversize, partial flatbed and Conestoga loads,
-  arranged by a women-owned freight broker in Henderson, Nevada. Get a free
-  quote."
+# Flatbed and heavy haul. Service page shape: head, detail, equipment, needs,
+# related, close. Equipment from the old Heavy Haul page (brief.proof).
+# Rewritten 2026-11-30 in the client's voice (change request items 1 and 17):
+# permits and specialized equipment described as subject to availability and
+# requirements, never promised.
+title: "Flatbed & Heavy Haul Freight | 1st Choice Logistics"
+description: "Flatbed, step deck, Conestoga and oversize freight, coordinated
+  through vetted carriers by a woman-owned freight brokerage near Las Vegas."
 nav_key: flatbed-heavy-haul
 sections:
   - id: head
     kind: image-first
-    headline: "Flatbed and heavy haul freight"
-    lede: "Flatbed, step deck, oversize, partial flatbed and Conestoga, arranged
-      through our carrier network."
+    headline: "Flatbed & Heavy Haul"
+    lede: "Flatbed, step deck, Conestoga and oversize shipments, planned around
+      the dimensions and requirements of every load."
     cta: quote
     image:
       src: ../../assets/flatbed-desert.jpg
@@ -21,22 +22,25 @@ sections:
 
   - id: detail
     kind: timeline
-    headline: "How oversize loads work"
+    headline: "How we plan open deck and oversize loads"
+    lede: "Open deck freight depends on getting the details right before anything
+      moves. We plan each load with you from the start."
     items:
       - {
           title: "Dimensions first",
-          body: "Length, width, height and weight decide the deck, the route and whether
-            the load needs permits."
+          body: "Length, width, height and weight determine the deck, the route and
+            whether the load requires permits or escorts."
         }
       - {
-          title: "The deck matched to the load",
-          body: "A carrier from our network who runs the equipment it needs, and knows how
-            to secure it."
+          title: "Equipment matched to the load",
+          body: "A qualified carrier from our network with the right deck and the
+            experience to secure your freight. Specialized equipment is subject to
+            availability and permit requirements."
         }
       - {
-          title: "Tracked to delivery",
-          body: "Tracking links by email, and the person who planned it on the phone if
-            anything changes."
+          title: "Communication to delivery",
+          body: "Tracking links by email, and the person who planned the move keeps you
+            informed if anything changes."
         }
 
   - id: equipment
@@ -57,13 +61,44 @@ sections:
       - { title: "Delivering to", body: "City and state, or the site address." }
       - { title: "Ready date", body: "The first day it can be picked up." }
       - { title: "Freight type", body: "What it is, and how it is loaded." }
-      - { title: "Weight", body: "Approximate is fine, in pounds." }
+      - { title: "Weight", body: "An approximate figure is fine, in pounds." }
       - { title: "Dimensions", body: "Length, width and height of the largest piece." }
-      - { title: "Phone", body: "We call or text back on it." }
+      - { title: "Phone", body: "So the person handling your shipment can reach you." }
+
+  - id: related
+    kind: index
+    headline: "Related services"
+    lede: "Open deck freight is often part of a larger project. We coordinate the
+      rest of it too."
+    items:
+      - {
+          title: "Project & Job-Site Deliveries",
+          body: "Architectural products delivered to the site on the day it is ready.",
+          href: "/millwork/",
+          icon: "ph:hammer"
+        }
+      - {
+          title: "Full Truckload",
+          body: "Dedicated 48 or 53 foot capacity for enclosed freight.",
+          href: "/full-truckload/",
+          icon: "ph:truck-trailer"
+        }
+      - {
+          title: "Expedited & Hot Shot",
+          body: "Hot shot flatbed and other time-critical options.",
+          href: "/expedited/",
+          icon: "ph:lightning"
+        }
+      - {
+          title: "Direct Shippers",
+          body: "How we support manufacturers, contractors and fabricators.",
+          href: "/direct-shippers/",
+          icon: "ph:buildings"
+        }
 
   - id: close
     kind: band
-    headline: "Get a flatbed or heavy haul quote"
-    lede: "A person comes back to you with a price, or call {site.phone} and talk it
-      through."
+    headline: "Plan your flatbed or heavy haul shipment"
+    lede: "Share the dimensions and the timeline and we will plan the move with
+      you, or call {site.phone} to talk it through."
     cta: quote

@@ -1,13 +1,33 @@
 ---
 /**
- * quote.form. The one quote form (website check: origin, destination, ready
- * date, freight type and a phone number; the brief adds weight). Visible
- * labels above every field, helper text beneath each label, fields in pairs
- * on subgrid so labels, helpers and inputs line up whatever the copy does.
- * Posts to /api/quote/ (src/lib/forms.ts), which saves the lead and emails it.
+ * quote.form. The one quote form. Visible labels above every field, helper
+ * text beneath each label, fields in pairs on subgrid so labels, helpers and
+ * inputs line up whatever the copy does; one column on a phone. Posts to
+ * /api/quote/ (src/lib/forms.ts), which saves the request and emails it.
+ *
+ * 2026-11-30, the client's revisions (her item 13), keeping it easy to finish:
+ *
+ *   - two groups in her order, Contact information and Shipment information,
+ *     with her required fields; telephone is optional now
+ *   - "Service needed" decides what else is asked: Intermodal & Drayage opens
+ *     the container details, and International drayage inside it opens the
+ *     port, steamship and Last Free Day questions. A closed group is hidden
+ *     and disabled, so it is neither required nor sent. With no script every
+ *     group shows and nothing in them is required (progressive enhancement:
+ *     the hiding is under html.js, which Base sets)
+ *   - pieces with their own dimensions, a row per piece size, with Add and
+ *     Remove; posted as repeated names and joined into lines by the server
+ *   - attachments, at most 5 files and 4MB together (Vercel refuses a request
+ *     over 4.5MB); over that the field says so and asks for an email instead
+ *   - an error line per field from its yaml `error`, shown on a send that is
+ *     missing something and kept current as they fix it, the first one
+ *     focused, with a summary line at the top of the form
+ *   - no double sends (the button is off while sending and after it worked,
+ *     and a token per page load lets the server drop a repeat), the honeypot,
+ *     and a time trap (src/lib/forms-client.ts)
  *
  * The lane board's links arrive here as ?origin=&destination= and the script
- * fills those two fields, so the visitor starts at the ready date.
+ * fills those two fields, so the visitor starts further down.
  */
 import { fact, action } from "../../lib/content";
 import type { CollectionEntry } from "astro:content";
@@ -18,82 +38,457 @@ interface Props {
 }
 const { site, s } = Astro.props;
 const f = Object.fromEntries(s.items.map((it) => [it.label ?? "", it]));
-const required = new Set(["origin", "destination", "ready", "freight", "phone"]);
+const word = (k: string) => fact(site, f[k]?.title);
+const group = (id: string) => s.groups.find((g) => g.id === id);
 const submit = action(site, s.cta ?? "quote");
-const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = [
-  [{ name: "origin", type: "text", auto: "off" }, { name: "destination", type: "text", auto: "off" }],
-  [{ name: "ready", type: "date" }, { name: "freight", type: "select" }],
-  // Container size, operator 2026-11-26: optional, its choices from the item's options.
-  [{ name: "container", type: "select" }, { name: "weight", type: "text", auto: "off" }],
-  [{ name: "phone", type: "tel", auto: "tel" }, { name: "email", type: "email", auto: "email" }],
-  [{ name: "name", type: "text", auto: "name" }, { name: "company", type: "text", auto: "organization" }],
-  [{ name: "message", type: "textarea", wide: true }],
+const call = action(site, "call");
+const opts = (k: string) => f[k]?.options ?? [];
+const intermodal = opts("service").find((o) => /intermodal/i.test(o)) ?? "";
+const international = opts("im_type").find((o) => /international/i.test(o)) ?? "";
+const MAX_FILES = 5;
+const MAX_BYTES = 4 * 1024 * 1024;
+const ACCEPT = ".pdf,.jpg,.jpeg,.png,.heic,.doc,.docx,.xls,.xlsx,.csv";
+
+type Field = {
+  name: string;
+  type: "text" | "email" | "tel" | "date" | "select" | "radio" | "textarea" | "file";
+  auto?: string;
+  wide?: boolean;
+  req?: boolean; // always required (the script lifts it from total weight for a container)
+  cond?: boolean; // required only while its group is open, so never without script
+  numeric?: boolean;
+  max: number;
+};
+type FieldSet = { id: string; when?: "intermodal" | "international"; fields: Field[] };
+const sets: FieldSet[] = [
+  {
+    id: "contact",
+    fields: [
+      { name: "company", type: "text", auto: "organization", req: true, max: 200 },
+      { name: "name", type: "text", auto: "name", req: true, max: 200 },
+      { name: "email", type: "email", auto: "email", req: true, max: 254 },
+      { name: "phone", type: "tel", auto: "tel", max: 40 },
+    ],
+  },
+  {
+    id: "shipment",
+    fields: [
+      { name: "service", type: "select", req: true, max: 80 },
+      { name: "equipment", type: "select", req: true, max: 80 },
+      { name: "origin", type: "text", auto: "off", req: true, max: 200 },
+      { name: "destination", type: "text", auto: "off", req: true, max: 200 },
+      { name: "pickup", type: "date", req: true, max: 10 },
+      { name: "delivery", type: "date", max: 10 },
+      { name: "commodity", type: "text", auto: "off", req: true, max: 1000 },
+      { name: "weight", type: "text", auto: "off", req: true, numeric: true, max: 60 },
+    ],
+  },
+  {
+    id: "intermodal",
+    when: "intermodal",
+    fields: [
+      { name: "im_type", type: "radio", wide: true, cond: true, max: 80 },
+      { name: "container", type: "select", cond: true, max: 20 },
+      { name: "cargo_weight", type: "text", auto: "off", cond: true, numeric: true, max: 60 },
+      { name: "available", type: "date", max: 10 },
+      { name: "chassis", type: "text", auto: "off", max: 500 },
+    ],
+  },
+  {
+    id: "international",
+    when: "international",
+    fields: [
+      { name: "direction", type: "radio", wide: true, cond: true, max: 20 },
+      { name: "port", type: "text", auto: "off", max: 200 },
+      { name: "lfd", type: "date", max: 10 },
+      { name: "container_no", type: "text", auto: "off", max: 40 },
+      { name: "steamship", type: "text", auto: "off", max: 120 },
+      { name: "return_notes", type: "textarea", wide: true, max: 1000 },
+    ],
+  },
 ];
+const extra: Field[] = [
+  { name: "message", type: "textarea", wide: true, max: 5000 },
+  { name: "files", type: "file", wide: true, max: 0 },
+];
+const pieceCells: { key: string; name: string; step: string; min: string; mode: "numeric" | "decimal" }[] = [
+  { key: "qty", name: "piece_qty", step: "1", min: "1", mode: "numeric" },
+  { key: "length", name: "piece_length", step: "any", min: "0", mode: "decimal" },
+  { key: "width", name: "piece_width", step: "any", min: "0", mode: "decimal" },
+  { key: "height", name: "piece_height", step: "any", min: "0", mode: "decimal" },
+  { key: "weight", name: "piece_weight", step: "any", min: "0", mode: "decimal" },
+];
+// The groups in order: the two of hers, the two that open, pieces (its own
+// markup), then instructions and attachments.
+const allSets: FieldSet[] = [...sets, { id: "pieces", fields: [] }, { id: "extra", fields: extra }];
 ---
 <section class="qf" aria-labelledby="qf-h" id="form">
   <div class="wrap">
-    <form class="qf__form" method="post" action="/api/quote/" data-status="form" novalidate={false}>
-      <h2 id="qf-h" class="qf__label">{fact(site, s.label)}</h2>
+    <form
+      class="qf__form"
+      method="post"
+      action="/api/quote/"
+      enctype="multipart/form-data"
+      data-status="form"
+      data-once
+      data-intermodal={intermodal}
+      data-international={international}
+      data-max-files={MAX_FILES}
+      data-max-bytes={MAX_BYTES}
+    >
+      <div class="qf__head">
+        <h2 id="qf-h" class="qf__label">{fact(site, s.label)}</h2>
+        {s.lede && <p class="qf__lede">{fact(site, s.lede)}</p>}
+        <p class="qf__direct">
+          <a href={call.target} class="qf__link">{call.label}</a>
+          {s.links.map((l) => <a href={l.href} class="qf__link">{fact(site, l.label)}</a>)}
+        </p>
+      </div>
+      <p id="form-invalid" class="qf__status qf__status--bad" role="alert" hidden>{fact(site, s.fine)}</p>
       <input type="hidden" name="form" value="form" />
       <input type="hidden" name="page" value="/quote/" />
+      <input type="hidden" name="nudge_once" value="" />
+      <input type="hidden" name="nudge_t" value="" />
       <div class="qf__trap" aria-hidden="true">
         <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
       </div>
-      <div class="qf__grid">
-        {rows.map((row) =>
-          row.map((field) => {
-            const it = f[field.name];
-            const req = required.has(field.name);
-            const hid = `qf-${field.name}-help`;
-            return (
-              <div class:list={["qf__field", { "qf__field--wide": field.wide }]}>
-                <label for={`qf-${field.name}`} class="qf__l">
-                  <span>{it?.title}</span>
-                  {req && <span class="qf__req">Required</span>}
-                </label>
-                <span id={hid} class="qf__help">{it?.body}</span>
-                {field.type === "select" ? (
-                  <select id={`qf-${field.name}`} name={field.name} required={req} aria-describedby={hid} class="qf__in">
-                    <option value="" />
-                    {(it?.options?.length ? it.options : s.list).map((o) => <option value={o}>{o}</option>)}
-                  </select>
-                ) : field.type === "textarea" ? (
-                  <textarea id={`qf-${field.name}`} name={field.name} rows="4" aria-describedby={hid} class="qf__in" />
-                ) : (
-                  <input
-                    id={`qf-${field.name}`}
-                    name={field.name}
-                    type={field.type}
-                    required={req}
-                    autocomplete={field.auto}
-                    inputmode={field.name === "weight" ? "numeric" : undefined}
-                    aria-describedby={hid}
-                    class="qf__in"
-                  />
-                )}
+
+      {allSets.map((set) => {
+        const g = group(set.id);
+        return (
+          <fieldset class="qf__set" id={`qf-set-${set.id}`} data-when={set.when}>
+            <legend class="qf__legend">{fact(site, g?.eyebrow)}</legend>
+            {g?.lede && <p class="qf__setlede">{fact(site, g.lede)}</p>}
+            {set.id === "pieces" ? (
+              <div class="qf__piecewrap">
+                <ol class="qf__pieces" data-pieces>
+                  <li class="qf__piece" data-piece>
+                    <p class="qf__piece-h"><span>{word("_piece")}</span> <span data-n>1</span></p>
+                    <div class="qf__piece-grid">
+                      {pieceCells.map((c) => {
+                        const it = f[c.name];
+                        const id = `qf-p0-${c.key}`;
+                        return (
+                          <div class="qf__cell" data-field>
+                            <label for={id} class="qf__l qf__l--cell">{fact(site, it?.title)}</label>
+                            <input
+                              id={id}
+                              name={c.name}
+                              type="number"
+                              min={c.min}
+                              step={c.step}
+                              inputmode={c.mode}
+                              class="qf__in"
+                            />
+                            {it?.error && <span id={`${id}-err`} class="qf__err" hidden>{fact(site, it.error)}</span>}
+                          </div>
+                        );
+                      })}
+                    </div>
+                    <button type="button" class="qf__remove" data-remove hidden>{word("_remove")}</button>
+                  </li>
+                </ol>
+                <button type="button" class="qf__add" data-add>{word("_add")}</button>
               </div>
-            );
-          }),
-        )}
-      </div>
+            ) : (
+              <div class="qf__grid">
+                {set.fields.map((field) => {
+                  const it = f[field.name];
+                  const id = `qf-${field.name}`;
+                  const hid = `${id}-help`;
+                  const eid = `${id}-err`;
+                  const options = it?.options ?? [];
+                  return (
+                    <div class:list={["qf__field", { "qf__field--wide": field.wide }]} data-field>
+                      {field.type === "radio" ? (
+                        <span id={`${id}-l`} class="qf__l">
+                          <span>{fact(site, it?.title)}</span>
+                          {field.cond && <span class="qf__req qf__js">{word("_required")}</span>}
+                          {field.cond && <span class="qf__req qf__nojs">{word("_optional")}</span>}
+                        </span>
+                      ) : (
+                        <label for={id} class="qf__l">
+                          <span>{fact(site, it?.title)}</span>
+                          {field.req && <span class="qf__req" data-tag="req">{word("_required")}</span>}
+                          {field.req && <span class="qf__req" data-tag="opt" hidden>{word("_optional")}</span>}
+                          {field.cond && <span class="qf__req qf__js">{word("_required")}</span>}
+                          {field.cond && <span class="qf__req qf__nojs">{word("_optional")}</span>}
+                          {!field.req && !field.cond && <span class="qf__req">{word("_optional")}</span>}
+                        </label>
+                      )}
+                      <span id={hid} class="qf__help">{fact(site, it?.body)}</span>
+                      {field.type === "select" ? (
+                        <select
+                          id={id}
+                          name={field.name}
+                          required={field.req}
+                          data-req={field.cond ? "1" : undefined}
+                          aria-describedby={hid}
+                          class="qf__in"
+                        >
+                          <option value="" />
+                          {options.map((o) => <option value={o}>{o}</option>)}
+                        </select>
+                      ) : field.type === "radio" ? (
+                        <div class="qf__radios" role="radiogroup" aria-labelledby={`${id}-l`} aria-describedby={hid}>
+                          {options.map((o, i) => (
+                            <label class="qf__radio">
+                              <input
+                                type="radio"
+                                id={i === 0 ? id : `${id}-${i}`}
+                                name={field.name}
+                                value={o}
+                                required={field.req}
+                                data-req={field.cond ? "1" : undefined}
+                              />
+                              <span>{o}</span>
+                            </label>
+                          ))}
+                        </div>
+                      ) : field.type === "textarea" ? (
+                        <textarea
+                          id={id}
+                          name={field.name}
+                          rows="4"
+                          maxlength={field.max}
+                          aria-describedby={hid}
+                          class="qf__in"
+                        />
+                      ) : field.type === "file" ? (
+                        <input
+                          id={id}
+                          name={field.name}
+                          type="file"
+                          multiple
+                          accept={ACCEPT}
+                          aria-describedby={hid}
+                          class="qf__in qf__file"
+                        />
+                      ) : (
+                        <input
+                          id={id}
+                          name={field.name}
+                          type={field.type}
+                          required={field.req}
+                          data-req={field.cond ? "1" : undefined}
+                          autocomplete={field.auto}
+                          maxlength={field.type === "date" ? undefined : field.max}
+                          pattern={field.type === "email" ? "[^@\\s]+@[^@\\s]+\\.[^@\\s]+" : undefined}
+                          inputmode={field.numeric ? "numeric" : undefined}
+                          aria-describedby={hid}
+                          class="qf__in"
+                        />
+                      )}
+                      {it?.error && <span id={eid} class="qf__err" hidden>{fact(site, it.error)}</span>}
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </fieldset>
+        );
+      })}
+
       <div class="qf__foot">
         <button type="submit" class="qf__submit">{submit.label}</button>
         {s.note && <p class="qf__note">{fact(site, s.note)}</p>}
       </div>
-      <p id="form-sent" class="qf__status qf__status--ok" role="status" hidden>{fact(site, site.forms.sent)}</p>
-      <p id="form-failed" class="qf__status qf__status--bad" role="alert" hidden>{fact(site, site.forms.failed)}</p>
+      <p id="form-sent" class="qf__status qf__status--ok" role="status" tabindex="-1" hidden>{fact(site, site.forms.sent)}</p>
+      <p id="form-failed" class="qf__status qf__status--bad" role="alert" tabindex="-1" hidden>{fact(site, site.forms.failed)}</p>
     </form>
   </div>
 </section>
 
 <script>
   import "../../lib/forms-client";
-  // The lane board hands over a lane; fill it in and leave the rest to them.
-  const q = new URLSearchParams(location.search);
-  for (const k of ["origin", "destination"]) {
-    const v = q.get(k);
-    const el = document.getElementById(`qf-${k}`) as HTMLInputElement | null;
-    if (v && el && !el.value) el.value = v.slice(0, 120);
+
+  type Control = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
+  const form = document.querySelector<HTMLFormElement>("form.qf__form");
+
+  if (form) {
+    // The page shows its own messages; with no script the browser's stand.
+    form.noValidate = true;
+    const summary = document.getElementById("form-invalid");
+    const service = form.querySelector<HTMLSelectElement>("select[name=service]");
+    const weight = form.querySelector<HTMLInputElement>("input[name=weight]");
+    const pickup = form.querySelector<HTMLInputElement>("input[name=pickup]");
+    const delivery = form.querySelector<HTMLInputElement>("input[name=delivery]");
+    const files = form.querySelector<HTMLInputElement>("input[name=files]");
+    const imSet = form.querySelector<HTMLFieldSetElement>('fieldset[data-when="intermodal"]');
+    const intlSet = form.querySelector<HTMLFieldSetElement>('fieldset[data-when="international"]');
+    const intermodal = form.dataset.intermodal || "";
+    const international = form.dataset.international || "";
+    const maxFiles = Number(form.dataset.maxFiles) || 5;
+    const maxBytes = Number(form.dataset.maxBytes) || 4 * 1024 * 1024;
+    let tried = false;
+
+    // The lane board hands over a lane; fill it in and leave the rest to them.
+    const q = new URLSearchParams(location.search);
+    for (const k of ["origin", "destination"]) {
+      const v = q.get(k);
+      const el = document.getElementById(`qf-${k}`) as HTMLInputElement | null;
+      if (v && el && !el.value) el.value = v.slice(0, 120);
+    }
+
+    // ---- which groups are open
+    const open = (set: HTMLFieldSetElement | null, on: boolean) => {
+      if (!set) return;
+      set.hidden = !on;
+      set.disabled = !on; // a disabled fieldset is neither validated nor sent
+      if (on) set.dataset.on = "1";
+      else delete set.dataset.on;
+      set.querySelectorAll<Control>("[data-req]").forEach((el) => { el.required = on; });
+    };
+    const picked = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]:checked`)?.value ?? "";
+    const sync = () => {
+      const im = intermodal !== "" && service?.value === intermodal;
+      open(imSet, im);
+      open(intlSet, im && international !== "" && picked("im_type") === international);
+      if (weight) {
+        // A container's weight is asked as cargo weight in its own group.
+        weight.required = !im;
+        const box = weight.closest("[data-field]");
+        box?.querySelector('[data-tag="req"]')?.toggleAttribute("hidden", im);
+        box?.querySelector('[data-tag="opt"]')?.toggleAttribute("hidden", !im);
+      }
+    };
+
+    // ---- messages
+    const controls = (box: Element) => Array.from(box.querySelectorAll<Control>("input, select, textarea"));
+    const mark = (box: HTMLElement, force?: boolean): boolean => {
+      const els = controls(box);
+      const ok = force ?? els.every((el) => el.disabled || el.checkValidity());
+      const err = box.querySelector<HTMLElement>(".qf__err");
+      if (err) err.hidden = ok;
+      box.classList.toggle("is-invalid", !ok);
+      els.forEach((el) => (ok ? el.removeAttribute("aria-invalid") : el.setAttribute("aria-invalid", "true")));
+      const group = box.querySelector<HTMLElement>("[role=radiogroup]");
+      for (const el of group ? [group] : els) {
+        const ids = (el.getAttribute("aria-describedby") || "").split(/\s+/).filter((x) => x && x !== err?.id);
+        if (!ok && err) ids.push(err.id);
+        if (ids.length) el.setAttribute("aria-describedby", ids.join(" "));
+        else el.removeAttribute("aria-describedby");
+      }
+      return ok;
+    };
+    const boxes = () => Array.from(form.querySelectorAll<HTMLElement>("[data-field]"));
+    const tidySummary = () => {
+      if (summary) summary.hidden = !boxes().some((b) => b.classList.contains("is-invalid"));
+    };
+    const boxOf = (el: EventTarget | null) => (el instanceof Element ? el.closest<HTMLElement>("[data-field]") : null);
+
+    form.addEventListener("nudge:invalid", () => {
+      tried = true;
+      const bad = boxes().filter((b) => !mark(b));
+      tidySummary();
+      const first = bad[0] ? controls(bad[0]).find((el) => !el.disabled && !el.checkValidity()) : undefined;
+      first?.focus();
+    });
+    form.addEventListener("change", (e) => {
+      const name = (e.target as HTMLInputElement).name;
+      if (name === "service" || name === "im_type") sync();
+      if (name === "pickup" && delivery) {
+        delivery.min = pickup?.value || delivery.min;
+        const box = boxOf(delivery);
+        if (tried && box) mark(box);
+      }
+      if (name === "files") checkFiles();
+      if (tried) {
+        const box = boxOf(e.target);
+        if (box) mark(box);
+        // Opening or closing a group changes what is wanted.
+        if (name === "service" || name === "im_type") boxes().forEach((b) => { if (b.classList.contains("is-invalid")) mark(b); });
+        tidySummary();
+      }
+    });
+    form.addEventListener("focusout", (e) => {
+      const box = boxOf(e.target);
+      if (!tried || !box) return;
+      mark(box);
+      tidySummary();
+    });
+    form.addEventListener("input", (e) => {
+      const box = boxOf(e.target);
+      if (box?.classList.contains("is-invalid") && mark(box)) tidySummary();
+    });
+
+    // ---- dates: no pickup in the past, no delivery before the pickup
+    const d = new Date();
+    const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    if (pickup) pickup.min = today;
+    if (delivery) delivery.min = today;
+
+    // ---- attachments: the same limits the server holds
+    const fileMsg = files ? boxOf(files)?.querySelector(".qf__err")?.textContent?.trim() || "invalid" : "";
+    function checkFiles() {
+      if (!files) return;
+      const list = Array.from(files.files ?? []);
+      const total = list.reduce((n, x) => n + x.size, 0);
+      files.setCustomValidity(list.length > maxFiles || total > maxBytes ? fileMsg : "");
+      const box = boxOf(files);
+      if (box) mark(box); // said straight away, not on send: they just chose them
+      tidySummary();
+    }
+
+    // ---- pieces, a row per piece size
+    const list = form.querySelector<HTMLOListElement>("[data-pieces]");
+    const add = form.querySelector<HTMLButtonElement>("[data-add]");
+    const pristine = list?.firstElementChild?.cloneNode(true) as HTMLElement | undefined;
+    const MAX_ROWS = 20;
+    let made = 1;
+    const renumber = () => {
+      list?.querySelectorAll<HTMLElement>("[data-piece]").forEach((row, i) => {
+        const n = row.querySelector("[data-n]");
+        if (n) n.textContent = String(i + 1);
+        const rm = row.querySelector<HTMLButtonElement>("[data-remove]");
+        const h = row.querySelector(".qf__piece-h")?.textContent?.replace(/\s+/g, " ").trim();
+        if (rm) rm.setAttribute("aria-label", `${rm.textContent?.trim()}: ${h}`);
+      });
+      if (add && list) add.hidden = list.children.length >= MAX_ROWS;
+    };
+    add?.addEventListener("click", () => {
+      if (!list || !pristine || list.children.length >= MAX_ROWS) return;
+      const i = made++;
+      const row = pristine.cloneNode(true) as HTMLElement;
+      row.querySelectorAll<HTMLElement>("[id], [for], [aria-describedby]").forEach((el) => {
+        for (const a of ["id", "for", "aria-describedby"]) {
+          const v = el.getAttribute(a);
+          if (v) el.setAttribute(a, v.split("qf-p0-").join(`qf-p${i}-`));
+        }
+      });
+      row.querySelectorAll("input").forEach((el) => { el.value = ""; });
+      row.querySelectorAll<HTMLElement>("[data-field]").forEach((b) => mark(b, true));
+      const rm = row.querySelector<HTMLButtonElement>("[data-remove]");
+      if (rm) rm.hidden = false;
+      list.append(row);
+      renumber();
+      row.querySelector("input")?.focus();
+    });
+    list?.addEventListener("click", (e) => {
+      const rm = e.target instanceof Element ? e.target.closest("[data-remove]") : null;
+      if (!rm) return;
+      rm.closest("[data-piece]")?.remove();
+      renumber();
+      tidySummary();
+      add?.focus();
+    });
+
+    // ---- after a send that worked, forms-client resets the form: start clean
+    form.addEventListener("reset", () => {
+      setTimeout(() => {
+        list?.querySelectorAll("[data-piece]").forEach((row, i) => { if (i > 0) row.remove(); });
+        renumber();
+        files?.setCustomValidity("");
+        tried = false;
+        boxes().forEach((b) => mark(b, true));
+        if (summary) summary.hidden = true;
+        if (delivery) delivery.min = today;
+        sync();
+      }, 0);
+    });
+
+    sync();
+    renumber();
   }
 </script>
 
@@ -105,14 +500,54 @@ const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = 
     border-radius: var(--radius-lg);
     padding: clamp(1.5rem, 4vw, 3.5rem);
   }
-  .qf__label { font-size: var(--text-title); color: var(--color-primary); margin-bottom: var(--space-lg); }
+  .qf__head { display: grid; gap: 0.75rem; margin-bottom: var(--space-lg); }
+  .qf__label { font-size: var(--text-title); color: var(--color-primary); }
+  .qf__lede { font-size: var(--text-small); color: var(--color-muted-foreground); max-width: 60ch; }
+  .qf__direct { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .qf__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+  }
+  .qf__link:hover { color: var(--color-accent); }
   /* The honeypot. Out of the layout and out of the tab order; a bot reading
      the markup still sees and fills it. */
   .qf__trap { display: none; }
+
+  /* A group of fields: its legend, a line on what it is for, then the fields. */
+  .qf__set { margin: 0; padding: var(--space-lg) 0 0; border: 0; border-top: 1px solid var(--color-border); min-width: 0; }
+  .qf__set + .qf__set { margin-top: var(--space-lg); }
+  .qf__set[hidden] { display: none; }
+  /* Closed until the service asks for it, but only when script can open it. */
+  :global(.js) .qf__set[data-when]:not([data-on]) { display: none; }
+  .qf__legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 1.25rem;
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--color-primary);
+  }
+  .qf__setlede { clear: both; margin: -0.5rem 0 1.25rem; font-size: var(--text-small); color: var(--color-muted-foreground); max-width: 60ch; }
+  .qf__grid, .qf__piecewrap { clear: both; }
+
   .qf__grid { display: grid; gap: 1.5rem; }
-  .qf__field { display: grid; gap: 0.375rem; align-content: start; }
+  .qf__field { display: grid; gap: 0.375rem; align-content: start; min-width: 0; }
   .qf__l { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-weight: 600; color: var(--color-primary); }
-  .qf__req { font-size: 0.8125rem; font-weight: 500; color: var(--color-muted-foreground); }
+  .qf__req { font-size: 0.8125rem; font-weight: 500; color: var(--color-muted-foreground); white-space: nowrap; }
+  .qf__js { display: none; }
+  :global(.js) .qf__js { display: inline; }
+  :global(.js) .qf__nojs { display: none; }
   .qf__help { font-size: 0.875rem; color: var(--color-muted-foreground); }
   .qf__in {
     width: 100%;
@@ -133,7 +568,70 @@ const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = 
   .qf__in:focus-visible,
   .qf__in:focus-within,
   .qf__in:focus { outline: 2px solid var(--color-accent); outline-offset: 1px; border-color: var(--color-primary); }
-  .qf__in:user-invalid { border-color: var(--color-destructive); }
+  .qf__in:user-invalid,
+  .is-invalid .qf__in,
+  .is-invalid .qf__radio { border-color: var(--color-destructive); }
+  .is-invalid .qf__in { border-width: 2px; }
+  .qf__err { font-size: 0.875rem; font-weight: 600; color: var(--color-destructive); }
+  .qf__err[hidden] { display: none; }
+
+  .qf__radios { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .qf__radio {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-height: 3rem;
+    padding: 0 1rem;
+    border: 1px solid #a8a29e;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: border-color 200ms ease, box-shadow 200ms ease;
+  }
+  .qf__radio:hover { border-color: var(--color-primary); }
+  .qf__radio:has(input:checked) { border-color: var(--color-primary); box-shadow: inset 0 0 0 1px var(--color-primary); }
+  .qf__radio:has(input:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+  .qf__radio input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--color-primary); }
+
+  .qf__file { padding: 0.625rem 0.75rem; cursor: pointer; }
+  .qf__file::file-selector-button {
+    margin-right: 0.875rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius);
+    background: var(--color-card);
+    color: var(--color-primary);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* Pieces: one row per piece size, five small cells. */
+  .qf__pieces { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+  .qf__piece { display: grid; gap: 0.75rem; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius); }
+  .qf__piece-h { font-weight: 600; color: var(--color-primary); }
+  .qf__piece-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .qf__cell { display: grid; gap: 0.375rem; align-content: start; min-width: 0; }
+  .qf__l--cell { font-size: 0.875rem; }
+  .qf__remove, .qf__add {
+    justify-self: start;
+    min-height: 44px;
+    padding: 0 1.125rem;
+    border-radius: var(--radius);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+  .qf__remove { border: 0; background: transparent; color: var(--color-muted-foreground); text-decoration: underline; text-underline-offset: 4px; padding: 0; }
+  .qf__remove:hover { color: var(--color-destructive); }
+  .qf__add { margin-top: 1.25rem; border: 1px solid var(--color-primary); background: var(--color-card); color: var(--color-primary); }
+  .qf__add:hover { background: var(--color-primary); color: var(--color-on-primary); }
+  /* With no script there is one row and nothing to add it with. */
+  .qf__add { display: none; }
+  :global(.js) .qf__add { display: inline-flex; align-items: center; }
+  /* Last, so a row cap or the first row's Remove wins over the rules above. */
+  .qf__remove[hidden], :global(.js) .qf__add[hidden] { display: none; }
+
   .qf__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: var(--space-xl); }
   .qf__submit {
     min-height: 3.5rem;
@@ -152,17 +650,21 @@ const rows: { name: string; type: string; auto?: string; wide?: boolean }[][] = 
   .qf__submit:disabled { opacity: 0.6; cursor: progress; }
   .qf__note { font-size: 0.875rem; color: var(--color-muted-foreground); }
   .qf__status { margin-top: var(--space-md); padding: 1rem 1.25rem; border-radius: var(--radius); font-weight: 500; }
+  #form-invalid { margin: 0 0 var(--space-lg); }
   .qf__status--ok { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
   .qf__status--bad { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
   .qf__status:target { display: block; }
+  .qf__status:focus { outline: 2px solid var(--color-accent); outline-offset: 2px; }
   @media (min-width: 720px) {
     .qf__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; row-gap: 1.75rem; }
     @supports (grid-template-rows: subgrid) {
-      .qf__grid { grid-auto-rows: auto auto auto; }
-      .qf__field { grid-row: span 3; grid-template-rows: subgrid; gap: 0; }
+      .qf__grid { grid-auto-rows: auto auto auto auto; }
+      .qf__field { grid-row: span 4; grid-template-rows: subgrid; gap: 0; }
       .qf__help { margin-bottom: 0.375rem; }
       .qf__l { margin-bottom: 0.25rem; }
+      .qf__err { margin-top: 0.375rem; }
     }
     .qf__field--wide { grid-column: 1 / -1; }
+    .qf__piece-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   }
 </style>

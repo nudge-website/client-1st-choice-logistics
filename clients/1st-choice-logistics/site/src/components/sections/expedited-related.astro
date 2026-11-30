@@ -1,0 +1,16 @@
+---
+/**
+ * expedited.related. Links to related services and an audience page (change
+ * request item 17, 2026-11-30: internal links between related pages).
+ * Shared shape: src/components/ui/IndexRows.astro, on the stone field.
+ */
+import IndexRows from "../ui/IndexRows.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  site: CollectionEntry<"site">["data"];
+  s: CollectionEntry<"pages">["data"]["sections"][number];
+}
+const { site, s } = Astro.props;
+---
+<IndexRows site={site} s={s} id="expedited-related" tone="stone" />

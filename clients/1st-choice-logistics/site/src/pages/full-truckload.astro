@@ -6,6 +6,7 @@ import Head from "../components/sections/full-truckload-head.astro";
 import Detail from "../components/sections/full-truckload-detail.astro";
 import Equipment from "../components/sections/full-truckload-equipment.astro";
 import Needs from "../components/sections/full-truckload-needs.astro";
+import Related from "../components/sections/full-truckload-related.astro";
 import Close from "../components/sections/full-truckload-close.astro";
 
 const site = (await getEntry("site", "site"))!.data;
@@ -16,5 +17,6 @@ const s = byId((await getEntry("pages", "full-truckload"))!.data);
   <Detail site={site} s={s["detail"]} />
   <Equipment site={site} s={s["equipment"]} />
   <Needs site={site} s={s["needs"]} />
+  <Related site={site} s={s["related"]} />
   <Close site={site} s={s["close"]} />
 </Base>

@@ -62,6 +62,14 @@ const call = site.actions.find((a) => a.key === "call");
     min-width: 0;
   }
   .pbar__a span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  /* 2026-11-30: the quote action is now "Request a Freight Quote", longer
+     than half a 360px phone holds on one line. Below 430px a label may take
+     two lines inside the same 52px bar rather than lose its end to an
+     ellipsis. */
+  @media (max-width: 429px) {
+    .pbar__a { white-space: normal; line-height: 1.15; text-align: center; }
+    .pbar__a span { overflow: visible; text-overflow: clip; }
+  }
   /* The smallest phones (360 to 400px wide): a touch smaller type and tighter
      spacing, so both labels and both symbols fit whole. */
   @media (max-width: 400px) {

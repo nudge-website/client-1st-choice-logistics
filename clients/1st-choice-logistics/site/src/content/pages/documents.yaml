@@ -1,25 +1,27 @@
-# Documents: the truck size guide only. Operator, 2026-11-26: "Documents;
-# Remove all except truck guide." The credit application, bill of lading and
-# loss and damage claim form were taken off the page, with their thumbnails.
-# The truck guide's address on the live site was
+# Resources (route /documents/): the truck size guide only. Operator,
+# 2026-11-26: "Documents; Remove all except truck guide." The credit
+# application, bill of lading and loss and damage claim form were taken off
+# the page, with their thumbnails. Renamed Resources in its words, 2026-11-30,
+# to match the menu. The truck guide's address on the live site was
 # /wp-content/themes/firstchoicel/pdf/FCL-Truck-Guide.pdf.
-title: "Truck Size Guide | 1st Choice Logistics"
-description: "Download the truck size guide from 1st Choice Logistics, Henderson,
-  Nevada: which truck or trailer your freight fits."
+title: "Resources and Truck Size Guide | 1st Choice Logistics"
+description: "Shipping resources from 1st Choice Logistics, a Las Vegas area
+  freight brokerage: the truck size guide, to see which truck or trailer your
+  freight fits."
 nav_key: documents
 sections:
   - id: head
     kind: header
-    headline: "Truck size guide"
-    lede: "Download it to see which truck your freight fits, or call {site.phone}
-      and we will tell you."
+    headline: "Resources"
+    lede: "Helpful tools for planning your shipment, starting with our truck size
+      guide. Questions? Call {site.phone} and our team will help."
 
   - id: files
     kind: documents
     items:
       - {
           title: "Truck size guide",
-          body: "Which truck or trailer your freight fits, with door openings and how many
+          body: "Which truck or trailer fits your freight, with door openings and how many
             pallets each one holds.",
           href: "/documents/FCL-Truck-Guide.pdf",
           label: "Download the truck size guide (PDF)"
@@ -28,11 +30,12 @@ sections:
       - src: ../../assets/1-truck-guide-thumbnail-1200x.jpg
         alt: "The first page of the 1st Choice Logistics truck size guide, showing
           trucks from a sprinter van to a 53 foot tractor trailer."
-    note: "Rates, claims and payment are governed by our terms and conditions."
-    link: { href: "/terms/", label: "Terms and conditions", key: terms }
+    note: "Rates, claims and payment are governed by our Terms and Conditions."
+    link: { href: "/terms/", label: "Terms and Conditions", key: terms }
 
   - id: close
     kind: band
-    headline: "Book a load"
-    lede: "Send the details for a price, or call {site.phone}."
+    headline: "Ready to plan a shipment?"
+    lede: "Share the details and our team will follow up with options and next
+      steps, or call {site.phone}."
     cta: quote

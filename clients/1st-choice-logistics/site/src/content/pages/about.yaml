@@ -1,110 +1,189 @@
-# About: Destiny, a women-owned company, why customers stay. WBENC only (no
-# SmartWay, TIA or minority owned, at the client's request). The 98.5% and the
-# 50 years appear only in the values section, as the business's own words. No portrait until the client sends one; never a
-# stock face. Her story beyond the facts on record is a bracketed slot.
-# The quotes section prints all three reviews (reviews/*.yaml), permission
-# pending (brief.proof).
-title: "About 1st Choice Logistics, a Women-Owned Freight Broker"
-description: "Owned and run by Destiny Jimenez, WBENC certified, in Henderson,
-  Nevada. A freight broker that acts as your shipping department. Get a free
-  quote."
+# About, rewritten in the client's own words (her revisions, 2026-11-30, items
+# 4, 5, 6, 7, 8 and 14). Woman-owned stays, but it no longer leads: the page
+# opens on the human touch, and ownership is one of three blocks under Who We
+# Are and one line of the credentials. The on-time figure and the years of
+# experience are withdrawn while she verifies them (item 14); no other number
+# here but the founding year and the WBENC number. The founder's photograph arrives later: the
+# founder section takes an optional `image` and is complete without one.
+title: "About 1st Choice Logistics | Nevada Freight Brokerage"
+description: "Founded in 2012, 1st Choice Logistics is a Nevada freight brokerage
+  offering reliable transportation, personal accountability and peace of mind."
 nav_key: about
 sections:
   - id: head
     kind: header
-    headline: "A women-owned freight broker"
-    lede: "1st Choice Logistics is owned and run by {facts.owner}, from
-      {site.place}."
+    headline: "Logistics with a Human Touch"
+    subhead: "Reliable transportation. Personal accountability. Peace of mind."
+    body:
+      - "Founded in {facts.established}, 1st Choice Logistics is a woman-owned
+        freight brokerage based in Nevada, providing customized transportation
+        solutions to freight forwarders, 3PLs, manufacturers, and direct
+        shippers."
+      - "We combine industry experience, dependable carrier relationships, and
+        personalized service to simplify transportation and give our customers
+        confidence that their freight is in good hands."
     cta: quote
 
-  - id: story
+  - id: what
     kind: statement
-    headline: "What we do"
+    headline: "What We Do"
     body:
-      - "Our customers are people who know freight. They keep one or two
-        transport vendors, and they stay with the ones who pick up the phone."
-      - "So that is the job. We arrange the carrier, watch the load and answer
-        when you call or text. When the plan changes at the last minute, the
-        change is made on that call."
+      - "At 1st Choice Logistics, we do more than arrange transportation. We act
+        as an extension of your team, managing the details so you can focus on
+        running your business."
+      - "From urgent hot shots and full truckloads to specialized project
+        freight, intermodal, and drayage, we connect customers with
+        transportation solutions tailored to their specific needs."
+      - "Our team prioritizes proactive communication, reliable capacity,
+        transparency, and accountability throughout every shipment. When
+        challenges arise, we focus on solutions, not excuses."
+    image:
+      src: ../../assets/truck-sunset-resized.jpg
+      alt: "A loaded semi truck on the highway at sunset."
 
-  - id: wbenc
-    kind: facts
-    headline: "Who we are"
+  - id: who
+    kind: cards
+    headline: "Who We Are"
     items:
       - {
-          title: "Women-owned, WBENC certified",
-          body: "Certified by the Women's Business Enterprise National Council. Owned and
-            run by {facts.owner}, CEO and COO."
+          title: "A Trusted Transportation Partner",
+          icon: "ph:handshake",
+          body: "Our network of vetted motor carriers allows us to coordinate
+            transportation solutions based on each shipment's equipment, service,
+            and delivery requirements."
         }
       - {
-          title: "A broker, by design",
-          body: "We do not run trucks. We choose the carrier for each load from our
-            network, so the equipment fits the freight."
+          title: "Personalized Service, Nationwide Reach",
+          icon: "ph:globe-hemisphere-west",
+          body: "We combine the flexibility and resources of a nationwide carrier
+            network with the personalized attention of a boutique logistics
+            company. Every customer matters, and every shipment receives the
+            attention it deserves."
         }
       - {
-          title: "Selective, on purpose",
-          body: "We take on the customers we can look after properly, and we keep them by
-            answering when they call."
+          title: "Woman-Owned and Relationship-Driven",
+          icon: "ph:users-three",
+          body: "As a woman-owned freight brokerage, we believe strong business
+            relationships are built on trust, communication, consistency, and
+            accountability."
         }
 
-  # Their own Our Values, from the old About page, put back at the operator's
-  # request on 2026-11-23. The 98.5% and the 50 years are the business's own
-  # statements (brief.proof). An item's label is its figure, shown large.
+  # Her five core values, in her order and her words (item 5). The label is
+  # the value's number, printed as written.
   - id: values
     kind: values
-    eyebrow: "Our values"
-    headline: "What you can count on, every load"
-    lede: "Five commitments we hold ourselves to, from the first call to the
-      delivery."
-    image:
-      src: ../../assets/21716112626u23589i.jpg
-      alt: "A white semi truck on a paved road beside green hills and pine trees."
+    eyebrow: "Our Core Values"
+    headline: "What You Can Count On, Every Shipment"
     items:
       - {
+          label: "01",
           title: "Reliability",
-          icon: "ph:lightning",
-          label: "98.5%",
-          body: "The #1 reason our customers choose us is for reliability. We have a 98.5%
-            on-time delivery performance, well above the industry average."
+          icon: "ph:shield-check",
+          body: "We understand that your reputation depends on our performance. We
+            prioritize dependable transportation, careful planning, and
+            consistent execution to keep your shipments moving."
         }
       - {
-          title: "Integrity",
-          icon: "ph:seal-check",
-          body: "We say what we mean and do what we say. We honor our commitment to our
-            customers."
+          label: "02",
+          title: "Integrity & Transparency",
+          icon: "ph:scales",
+          body: "We believe in honest communication, straightforward pricing, and
+            honoring our commitments. If a challenge arises, we communicate it
+            openly and work toward a solution."
         }
       - {
-          title: "Peace of mind",
+          label: "03",
+          title: "Peace of Mind",
           icon: "ph:user-circle-check",
-          body: "From the first moment working with us to the moment you deliver a
-            shipment to us, you will have peace of mind that everything is taken
-            care of by a quintessential professional. Our reputation speaks for
-            itself in an industry where finding a partner you can trust poses a
-            challenge. With so much at stake, you can rest assured that you're
-            working with the best in the business when you choose 1st Choice
-            Logistics."
+          body: "We take ownership of the transportation details so you don't have
+            to. Our goal is to give you confidence that your shipment is
+            receiving the attention it deserves."
         }
       - {
-          title: "Service",
-          icon: "ph:phone-call",
-          body: "Delivering the best service and communication is an integral part of our
-            customer service commitment to you."
+          label: "04",
+          title: "Proactive Communication",
+          icon: "ph:chat-circle-dots",
+          body: "You shouldn't have to chase your logistics provider for answers. We
+            prioritize responsiveness, timely shipment updates, and clear
+            communication from quote to delivery."
         }
       - {
-          title: "Experience",
-          icon: "ph:truck-trailer",
-          label: "50+ years",
-          body: "We have more than 50 years of combined experience in the logistics
-            management industry."
+          label: "05",
+          title: "Personalized Service",
+          icon: "ph:headset",
+          body: "No two customers or shipments are exactly alike. Our team takes the
+            time to understand your requirements and coordinate transportation
+            solutions that fit your business."
         }
 
+  # The service-level commitments (item 6): every word is site.yaml
+  # `commitments`, printed by ui/Commitments.astro.
+  - id: commit
+    kind: commitments
+
+  # Item 8. `image` is the founder's portrait once she sends it: add
+  #   image: { src: ../../assets/<file>, alt: "Destiny Jimenez, Founder of 1st Choice Logistics." }
+  # and the letter gains a portrait column. Without it the letter stands alone.
+  - id: founder
+    kind: letter
+    eyebrow: "A Message From Our Founder"
+    body:
+      - "I founded 1st Choice Logistics in {facts.established} with a simple
+        belief: transportation should be built on relationships, trust, and
+        accountability."
+      - "I understand how frustrating it can be when communication falls short
+        or when you have to constantly follow up to find out where your
+        shipment is."
+      - "That's why we've built our company around being responsive,
+        transparent, and dependable. We want our customers to feel confident
+        that when they hand us a shipment, they have a partner who genuinely
+        cares about the outcome."
+      - "Our goal isn't just to move your freight. It's to earn your trust and
+        become the logistics partner you can consistently rely on."
+    label: "{facts.owner}"
+    note: "{facts.owner_title}, {site.name}"
+
+  # Item 7: the five quotes as written (src/content/reviews/). A review with a
+  # `url` links to its original, under `label`.
   - id: quotes
     kind: quotes
-    headline: "Customer reviews"
+    headline: "What Our Customers Say"
+    label: "Read on Google"
+
+  # Item 14: the credentials, with the certification number she supplied and
+  # how carriers are chosen.
+  - id: credentials
+    kind: facts
+    headline: "Credentials"
+    items:
+      - {
+          title: "Established {facts.established}",
+          icon: "ph:calendar-check",
+          body: "Founded in Nevada by {facts.owner}, our {facts.owner_title}."
+        }
+      - {
+          title: "Woman-Owned",
+          icon: "ph:users-three",
+          body: "Owned and led by {facts.owner}."
+        }
+      - {
+          title: "WBENC Certified",
+          icon: "ph:certificate",
+          body: "Women's Business Enterprise National Council. National
+            Certification Number {facts.wbenc_number}."
+        }
+      - {
+          title: "Qualified Motor Carriers",
+          icon: "ph:shield-check",
+          body: "We coordinate transportation through qualified motor carriers and
+            prioritize carrier compliance, insurance, safety, and shipment
+            security."
+        }
 
   - id: close
     kind: band
-    headline: "Get a freight quote"
-    lede: "Origin, destination, the day it is ready and what it is. A person comes
-      back to you with a price."
+    headline: "Let's Talk About Your Next Shipment"
+    lede: "Tell us where it is going, when it is ready and what it is. Our team
+      will follow up with pricing and availability, or call {site.phone} to
+      talk with us now."
     cta: quote

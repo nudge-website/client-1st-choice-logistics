@@ -3,8 +3,9 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { byId } from "../lib/content";
 import Head from "../components/sections/partners-head.astro";
-import How from "../components/sections/partners-how.astro";
-import Detail from "../components/sections/partners-detail.astro";
+import Points from "../components/sections/partners-points.astro";
+import Primary from "../components/sections/partners-primary.astro";
+import Commit from "../components/sections/partners-commit.astro";
 import Services from "../components/sections/partners-services.astro";
 import Close from "../components/sections/partners-close.astro";
 
@@ -13,8 +14,9 @@ const s = byId((await getEntry("pages", "partners"))!.data);
 ---
 <Base page="partners">
   <Head site={site} s={s["head"]} />
-  <How site={site} s={s["how"]} />
-  <Detail site={site} s={s["detail"]} />
+  <Points site={site} s={s["points"]} />
+  <Primary site={site} s={s["primary"]} />
+  <Commit site={site} s={s["commit"]} />
   <Services site={site} s={s["services"]} />
   <Close site={site} s={s["close"]} />
 </Base>

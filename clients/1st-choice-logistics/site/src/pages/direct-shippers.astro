@@ -1,0 +1,24 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { byId } from "../lib/content";
+import Head from "../components/sections/direct-shippers-head.astro";
+import Capabilities from "../components/sections/direct-shippers-capabilities.astro";
+import Guidance from "../components/sections/direct-shippers-guidance.astro";
+import Industries from "../components/sections/direct-shippers-industries.astro";
+import Commitments from "../components/sections/direct-shippers-commitments.astro";
+import Partners from "../components/sections/direct-shippers-partners.astro";
+import Close from "../components/sections/direct-shippers-close.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const s = byId((await getEntry("pages", "direct-shippers"))!.data);
+---
+<Base page="direct-shippers">
+  <Head site={site} s={s.head} />
+  <Capabilities site={site} s={s.capabilities} />
+  <Guidance site={site} s={s.guidance} />
+  <Industries site={site} s={s.industries} />
+  <Commitments site={site} s={s.commitments} />
+  <Partners site={site} s={s.partners} />
+  <Close site={site} s={s.close} />
+</Base>

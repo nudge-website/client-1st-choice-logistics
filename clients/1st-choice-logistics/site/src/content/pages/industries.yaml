@@ -1,51 +1,124 @@
-# Industries: replaces the hijacked /industries/ page with the trades they
-# actually serve. Millwork and fixtures and trade shows are evidenced (the
-# form, the old site, the Service by Air quote). Distribution and retail goods
-# rest on the Butter London and Keep Rockin' quotes. Anything further waits
-# for the projects the client sends, as a bracketed row.
-title: "Industries We Move Freight For | 1st Choice Logistics"
-description: "Freight brokerage for millwork and fixtures, trade show exhibits,
-  distribution and 3PL desks. Lanes from Seattle to Aspen, New York, Austin and
-  more."
+# Who We Serve (client's revisions, 2026-11-30, items 2, 3 and 15): the hub
+# behind the nav's Who We Serve menu. 3PLs and freight forwarders and direct
+# shippers first, with equal weight; then one block per industry, each with
+# the anchor the menu links to (#manufacturing, #construction, #retail) or a
+# link to the industry's own page. A block given `link` hands off to that
+# page, so a future industry page replaces its anchor by adding one field.
+# Coverage is hers (item 15). The lanes are examples moved here from the home
+# page so the Seattle lanes no longer read as the limit of where they ship.
+title: "Industries We Serve | 1st Choice Logistics"
+description: "Freight brokerage for 3PLs, freight forwarders and direct shippers
+  in manufacturing, construction, retail, millwork and trade shows across North
+  America."
 nav_key: industries
 sections:
   - id: head
     kind: header
-    headline: "Industries we serve"
-    lede: "People who know their freight and want a broker who knows it too."
+    headline: "Who we serve"
+    lede: "An experienced, relationship driven freight brokerage for 3PLs,
+      freight forwarders and the businesses that ship directly with us."
     cta: quote
 
-  - id: list
-    kind: index
-    headline: "Who we ship for"
+  - id: audiences
+    kind: panels
+    headline: "Equal attention for every customer"
+    lede: "Whether you move freight for your own customers or ship your own
+      products, you get personalized service, reliable transportation and
+      proactive communication."
     items:
-      - {
-          title: "Millwork, cabinetry and fixtures",
-          body: "Finished pieces to high end job sites, scheduled to the day the site is
-            ready.",
-          href: "/millwork/"
-        }
-      - {
-          title: "Trade show exhibits",
-          body: "Crates and displays to the venue in your slot, and home after the show.",
-          href: "/trade-shows/"
-        }
-      - {
-          title: "Distribution and retail goods",
-          body: "Truckload and LTL for shipping and distribution managers who keep one or
-            two vendors and stay with them.",
-          href: "/services/"
-        }
-      - {
-          title: "3PLs and freight forwarders",
-          body: "Loads handed to us behind your brand, with tracking links you can pass
-            on.",
-          href: "/partners/"
-        }
+      - eyebrow: "For logistics partners"
+        title: "3PLs & Freight Forwarders"
+        icon: "ph:users-three"
+        body: "We work quietly behind your brand, keep you informed on every load
+          and never step between you and your customer."
+        list:
+          - "One point of contact on each load"
+          - "Tracking updates you can pass on"
+          - "Clean paperwork and published terms"
+        link: { href: "/partners/", label: "Solutions for 3PLs & Freight Forwarders" }
+      - eyebrow: "For businesses that ship"
+        title: "Direct Shippers"
+        icon: "ph:factory"
+        body: "We act as an extension of your team, with customized freight
+          solutions for regular shipments and occasional projects alike."
+        list:
+          - "Transportation planned around your schedule"
+          - "Guidance for businesses without a shipping department"
+          - "Proactive updates from pickup through delivery"
+        link: { href: "/direct-shippers/", label: "Solutions for Direct Shippers" }
+
+  - id: manufacturing
+    kind: industry
+    headline: "Manufacturing & Fabrication"
+    lede: "Raw materials in, finished goods out. We coordinate inbound and
+      outbound freight for manufacturers and metal fabricators, from recurring
+      production shipments to oversized pieces that need the right trailer."
+    items:
+      - { title: "Recurring production shipments", href: "/full-truckload/", icon: "ph:arrows-clockwise" }
+      - { title: "Metal fabrication and steel on flatbeds", href: "/flatbed-heavy-haul/", icon: "ph:wrench" }
+      - { title: "Machinery and oversized equipment", href: "/flatbed-heavy-haul/", icon: "ph:crane" }
+      - { title: "Partial loads and LTL to customers", href: "/ltl/", icon: "ph:package" }
+      - { title: "Expedited parts when a line is waiting", href: "/expedited/", icon: "ph:lightning" }
+
+  - id: construction
+    kind: industry
+    headline: "Construction & Contractors"
+    lede: "Deliveries that arrive when the site is ready for them. We work around
+      construction schedules, site access and the crew who will receive the
+      load."
+    items:
+      - { title: "Job-site delivery coordination", href: "/millwork/", icon: "ph:hard-hat" }
+      - { title: "Building materials on flatbeds and step decks", href: "/flatbed-heavy-haul/", icon: "ph:truck-trailer" }
+      - { title: "Straight trucks with liftgate for tighter sites", href: "/millwork/", icon: "ph:truck" }
+      - { title: "Time-sensitive deliveries to keep crews working", href: "/expedited/", icon: "ph:clock" }
+
+  - id: retail
+    kind: industry
+    headline: "Retail & Distribution"
+    lede: "Steady freight for shipping and distribution managers, retailers and
+      commercial printers, with one team that knows your lanes and keeps your
+      customers' deliveries on track."
+    items:
+      - { title: "Full truckload to distribution centers", href: "/full-truckload/", icon: "ph:warehouse" }
+      - { title: "LTL and partial shipments to stores", href: "/ltl/", icon: "ph:storefront" }
+      - { title: "Commercial printing and time-sensitive print runs", href: "/expedited/", icon: "ph:stack" }
+      - { title: "Port and rail freight through intermodal and drayage", href: "/intermodal/", icon: "ph:shipping-container" }
+
+  - id: millwork
+    kind: industry
+    headline: "Millwork & Architectural Products"
+    lede: "Custom millwork, casework, cabinetry and architectural products,
+      transported and delivered around construction and installation schedules."
+    items:
+      - { title: "Custom architectural millwork and casework", href: "/millwork/", icon: "ph:door" }
+      - { title: "Architectural metal, panels, doors and windows", href: "/millwork/", icon: "ph:buildings" }
+      - { title: "Dedicated Sprinter vans for smaller, high-value pieces", href: "/expedited/", icon: "ph:van" }
+      - { title: "Coordination with contractors and installers", href: "/millwork/", icon: "ph:handshake" }
+    link: { href: "/millwork/", label: "Millwork & Project Deliveries" }
+
+  - id: trade-shows
+    kind: industry
+    headline: "Trade Shows & Exhibits"
+    lede: "Exhibits, displays and event materials delivered to the venue for your
+      move in, and home again after the show."
+    items:
+      - { title: "Exhibit and display delivery to the venue", href: "/trade-shows/", icon: "ph:presentation-chart" }
+      - { title: "Time-sensitive event freight", href: "/expedited/", icon: "ph:clock-countdown" }
+      - { title: "Return freight after the show", href: "/trade-shows/", icon: "ph:arrows-clockwise" }
+    link: { href: "/trade-shows/", label: "Trade Show Transportation" }
+
+  - id: coverage
+    kind: statement
+    headline: "Transportation throughout {facts.coverage}"
+    lede: "We support transportation services throughout {facts.coverage}.
+      International and specialized transportation is subject to lane and
+      equipment availability."
+    link: { href: "/quote/", label: "Ask about your lane" }
 
   - id: lanes
     kind: board
-    headline: "Routes we have shipped"
+    headline: "A few of the project lanes we have coordinated"
+    lede: "Examples, not limits. Each one opens a quote with the cities filled in."
     items:
       - {
           title: "Seattle to New York",
@@ -81,7 +154,7 @@ sections:
 
   - id: close
     kind: band
-    headline: "Get a freight quote"
+    headline: "Tell us what you are shipping"
     lede: "Origin, destination, the day it is ready and what it is. A person comes
       back to you with a price."
     cta: quote

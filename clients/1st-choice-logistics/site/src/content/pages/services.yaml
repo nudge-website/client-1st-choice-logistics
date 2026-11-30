@@ -1,89 +1,112 @@
-# Services: "can you move this" answered in one place. Carries the old
-# Services and Divisions pages, rewritten as a broker (brief: never our trucks,
-# our drivers or our fleet). Every service links to its page.
-title: "Freight Services, Henderson NV | 1st Choice Logistics"
-description: "Expedited, hot shot, full truckload, flatbed, heavy haul, LTL,
-  intermodal and trade show freight, arranged by a freight broker in Henderson,
-  Nevada."
+# Services: every service in one place, in the order of the Services menu
+# (change request item 3, 2026-11-30), each linking to its page, Project &
+# Job-Site Deliveries to /millwork/. Rewritten in the client's voice (item 1):
+# professional, customer-focused, the value of working with us rather than
+# what we do not own. How we work is said once, in the how section; coverage
+# is the United States, Canada and Mexico, subject to lane and equipment
+# availability (item 15).
+title: "Freight Brokerage Services | 1st Choice Logistics"
+description: "Expedited and hot shot, full truckload, flatbed, LTL, intermodal,
+  drayage, trade show and job-site freight from a Las Vegas area freight
+  brokerage."
 nav_key: services
 sections:
   - id: head
     kind: header
-    headline: "Freight services"
-    lede: "A freight broker: we match your load with a carrier from our network, and
-      stay on it."
+    headline: "Freight brokerage services"
+    lede: "Personalized attention from one team, with the reach of a nationwide
+      carrier network behind every shipment."
     cta: quote
 
   - id: list
     kind: index
-    headline: "What we ship"
-    lede: "If your load does not fit one of these, call and describe it. Most things
-      can be moved."
+    headline: "Transportation services"
+    lede: "Whatever the freight, the deadline or the destination, we plan the
+      move, coordinate the carrier and keep you informed until it is delivered."
     items:
       - {
-          title: "Expedited and hot shot",
-          body: "Time sensitive loads, from a cargo van to a hot shot flatbed, with the
-            whereabouts of your shipment kept current the whole way.",
+          title: "Expedited & Hot Shot",
+          body: "Time-critical freight by dedicated Sprinter van, straight truck or hot
+            shot flatbed, with proactive updates from pickup to delivery.",
           href: "/expedited/",
           icon: "ph:lightning"
         }
       - {
-          title: "Full truckload",
-          body: "A whole 53 foot trailer for your freight, matched from our carrier network
-            to your lane and your date.",
+          title: "Full Truckload",
+          body: "Dedicated 48 or 53 foot capacity for your freight, coordinated around
+            your lane, your schedule and your receiving requirements.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }
       - {
-          title: "Flatbed and heavy haul",
-          body: "Flatbed, step deck, oversize, partial flatbed and Conestoga, for loads
-            that do not go in a box.",
+          title: "Flatbed & Heavy Haul",
+          body: "Flatbed, step deck, Conestoga and oversize shipments, planned around the
+            dimensions, securement and permits each load requires.",
           href: "/flatbed-heavy-haul/",
           icon: "ph:crane"
         }
       - {
-          title: "LTL",
-          body: "Less than a truckload. We issue the bill of lading and arrange pickup and
-            delivery with a partner carrier.",
+          title: "LTL & Partials",
+          body: "Less than truckload and partial truckload shipments, with the bill of
+            lading prepared and pickup and delivery coordinated for you.",
           href: "/ltl/",
           icon: "ph:package"
         }
       - {
-          title: "Intermodal / Drayage",
-          body: "Truck to rail to truck, for long distances when cost matters more than
-            time. Drayage is for port pick up and delivery.",
+          title: "Intermodal & Drayage",
+          body: "Domestic intermodal for qualifying long-distance lanes, and container
+            drayage through major U.S. ports and rail ramps.",
           href: "/intermodal/",
           icon: "ph:train"
         }
       - {
-          title: "Trade shows",
-          body: "Exhibits to the show floor in your delivery slot, and home again when the
-            show closes.",
+          title: "Trade Shows & Events",
+          body: "Exhibits and displays delivered to the venue on its schedule, with the
+            return shipment planned before the show closes.",
           href: "/trade-shows/",
           icon: "ph:presentation-chart"
         }
-    note: "We do not run trucks of our own. We plan the move, choose the carrier,
-      watch the load and answer your calls about it."
+      - {
+          title: "Project & Job-Site Deliveries",
+          body: "Millwork, cabinetry and architectural products delivered to the job site
+            in protected condition, on the day the site is ready.",
+          href: "/millwork/",
+          icon: "ph:hammer"
+        }
 
-  - id: millwork
+  - id: how
     kind: split
-    headline: "Millwork and project delivery"
-    lede: "Cabinetry, panels and fixtures to high end builds, scheduled to the day
-      the site can take them."
-    link: { href: "/millwork/", label: "Millwork and project deliveries" }
-    image:
-      src: ../../assets/millwork-load.jpg
-      alt: "Blanket wrapped walnut cabinetry strapped upright inside an open trailer."
-      caption: "Finished pieces travel wrapped and upright, so they arrive as they
-        left the shop."
-      placeholder: true
-      generated: gemini
+    headline: "How we work"
+    lede: "A boutique freight brokerage that combines personalized attention with
+      the capabilities of a nationwide carrier network."
+    groups:
+      - {
+          id: carriers,
+          headline: "Qualified, vetted carriers",
+          body: [
+            "We coordinate every shipment through a network of qualified, vetted motor
+            carriers, prioritizing compliance, insurance, safety and shipment security."
+          ]
+        }
+      - {
+          id: coverage,
+          headline: "United States, Canada and Mexico",
+          body: [
+            "We support transportation throughout the United States, Canada and Mexico.
+            International and specialized transportation is subject to lane and
+            equipment availability."
+          ]
+        }
+    label: "Who we serve"
+    links:
+      - { href: "/partners/", label: "3PLs & Freight Forwarders" }
+      - { href: "/direct-shippers/", label: "Direct Shippers" }
 
   - id: close
     kind: band
-    headline: "Get a freight quote"
-    lede: "Origin, destination, the day it is ready and what it is. A person comes
-      back to you with a quote."
+    headline: "Tell us what you need to move"
+    lede: "Share the origin, destination, timing and freight details, and the
+      person handling your shipment will follow up with options and next steps."
     cta: quote
     image:
       src: ../../assets/21716112626u23589i.jpg

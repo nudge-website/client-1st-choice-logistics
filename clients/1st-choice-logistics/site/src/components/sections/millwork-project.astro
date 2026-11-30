@@ -14,7 +14,11 @@ interface Props {
 }
 const { site, s } = Astro.props;
 const reviews = (await getCollection("reviews")).sort((a, b) => a.data.order - b.data.order);
-const review = reviews[2]?.data;
+// Since 2026-11-30: the review that speaks to specific equipment and pick up
+// and delivery parameters (order 2), which is what a project delivery is.
+// The client's own shipment photographs and case studies go here as she
+// sends them; none is invented meanwhile.
+const review = (reviews.find((r) => r.data.order === 2) ?? reviews[0])?.data;
 ---
 <section class="pj" aria-labelledby="pj-h" data-placeholder={s.placeholder ? "true" : undefined}>
   <div class="wrap pj__grid">
