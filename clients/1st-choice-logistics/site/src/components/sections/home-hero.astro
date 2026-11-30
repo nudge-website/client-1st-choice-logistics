@@ -263,6 +263,13 @@ const { site, s } = Astro.props;
     .hero__media::after {
       background: linear-gradient(90deg, rgba(0, 0, 0, 0.39) 0%, rgba(0, 0, 0, 0.39) 20%, rgba(0, 0, 0, 0) 55%);
     }
+    /* 2026-11-30, operator: "inc the above and below padding for the home
+       page hero by 20% more". Padding 0.88 to 1.056 of --space-xl (x1.2).
+       The copy is centred in a hero of fixed height, so the hero grows too
+       (0.8 to 0.88 of the first screen), or the extra padding would not show;
+       still inside the first screen. */
+    .hero { min-height: calc((100dvh - var(--rail-h)) * 0.88); max-height: 52rem; }
+    .hero__in { padding-block: calc(var(--space-xl) * 1.056); }
     .hero__copy { position: relative; max-width: calc(52% - 2.5rem); }
     .hero__h { max-width: none; }
   }
@@ -287,7 +294,7 @@ const { site, s } = Astro.props;
      line up with the headline's. */
   @media (max-width: 899px) {
     /* Padding 20% less and the van 10% further left (operator 2026-11-30). */
-    .hero__in { gap: var(--space-lg); padding-block: calc(var(--space-lg) * 0.88) calc(var(--space-xl) * 0.88); } /* 10% more (operator 2026-11-30) */
+    .hero__in { gap: var(--space-lg); padding-block: calc(var(--space-lg) * 1.056) calc(var(--space-xl) * 1.056); } /* 10% more, then 20% more (operator 2026-11-30) */
     .hero__img { object-position: 90% 60%; }
     .hero__acts { margin-top: var(--space-md); }
   }
