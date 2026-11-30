@@ -37,14 +37,13 @@ nav:
     # 2026-11-30, operator: the two menus overlapped (Millwork and Trade Shows
     # opened the same pages from both). Services opens the service pages; Who
     # We Serve opens each industry's block on /industries/, which links on.
+    # 2026-11-30, operator: the menu is the two audiences and one link to the
+    # whole Who We Serve page; the five industry anchors came off the menu
+    # (they stay in the footer's Industries served column and on the page).
     children:
       - { href: "/partners/", label: "3PLs & Freight Forwarders", key: partners }
       - { href: "/direct-shippers/", label: "Direct Shippers", key: direct-shippers }
-      - { href: "/industries/#millwork", label: "Millwork & Architectural Products" }
-      - { href: "/industries/#manufacturing", label: "Manufacturing & Fabrication" }
-      - { href: "/industries/#construction", label: "Construction & Contractors" }
-      - { href: "/industries/#retail", label: "Retail & Distribution" }
-      - { href: "/industries/#trade-shows", label: "Trade Shows & Exhibits" }
+      - { href: "/industries/", label: "All Industries We Serve" }
   - { href: "/about/", label: "About Us", key: about }
   - { href: "/documents/", label: "Resources", key: documents }
   - { href: "/quote/#contact", label: "Contact", key: contact }
