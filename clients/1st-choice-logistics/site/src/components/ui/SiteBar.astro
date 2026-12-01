@@ -31,7 +31,7 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
 <header class="bar">
   <div class="wrap bar__in">
     <a href="/" class="bar__brand">
-      <Image src={logo} alt={site.name} width={128} height={111} loading="eager" class="bar__logo" />
+      <Image src={logo} alt={site.name} width={208} height={181} loading="eager" class="bar__logo" />
     </a>
     <nav class="bar__nav" aria-label="Main">
       <ul class="bar__list">
@@ -147,7 +147,9 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
     min-height: 44px;
     flex: none;
   }
-  .bar__logo { width: auto; height: 3.25rem; }
+  /* 2026-12-01, operator asked for a bigger logo: 3.25rem to 4.5rem (phone
+     2.75rem to 3.75rem), the bar (--rail-h in tokens.css) grown to match. */
+  .bar__logo { width: auto; height: 4.5rem; }
   .bar__nav {
     display: none;
     margin-left: auto;
@@ -366,7 +368,7 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
   .bar__acts { min-width: 0; }
   @media (max-width: 559px) {
     .bar__in { gap: 0.75rem; }
-    .bar__logo { height: 2.75rem; }
+    .bar__logo { height: 3.75rem; }
     .bar__acts :global(.act) { display: none; }
   }
   @media (min-width: 1080px) {
