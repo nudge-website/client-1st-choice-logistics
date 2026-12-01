@@ -1,6 +1,6 @@
 # Security check: 1st-choice-logistics (staging)
 
-Ran 2026-11-30T13:33:19Z against https://1st-choice-logistics-staging.vercel.app. Nothing fails the check.
+Ran 2026-12-01T09:26:24Z against https://1st-choice-logistics-staging.vercel.app. Nothing fails the check.
 
 | Severity | What | Where | Fix |
 |---|---|---|---|

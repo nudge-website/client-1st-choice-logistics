@@ -207,6 +207,24 @@
         "modifications: The dark tint on the hero photo is 30% lighter. The hero line is 30% sho",
         "modifications: The founder portrait is on About. Five sections have 30% less padding, f"
       ]
+    },
+    {
+      "at": "2026-12-01T09:25:10Z",
+      "deployment": "dpl_8LLPQ1VJDx47qpXQroxjBDv5P3n5",
+      "url": "https://1st-choice-logistics-in25az3vv-kushalriqs-projects.vercel.app",
+      "commit": "b8ec71f6b46ef4ad5f0167a8375083a52ff8c4f4",
+      "changes": [
+        "modifications: The logo in the top bar is about 40% bigger on every page, and the bar h"
+      ]
+    },
+    {
+      "at": "2026-12-01T09:26:07Z",
+      "deployment": "dpl_3UNTcVkt1H86ZmuHEQ1zqwLnW22s",
+      "url": "https://1st-choice-logistics-e82vrju1d-kushalriqs-projects.vercel.app",
+      "commit": "ceffccb12d614c53946ba4c82274ba128ba0a63b",
+      "changes": [
+        "Update lockfile: cross-spawn advisory (npm audit fix)"
+      ]
     }
   ]
 }
