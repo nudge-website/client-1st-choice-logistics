@@ -20,10 +20,15 @@ sections:
   - id: collect
     kind: prose
     headline: "What we collect"
+    # 2026-12-07, the client: "Confirm the Privacy Policy reflects the
+    # information collected through the website". Rewritten from the quote
+    # form's own fields (quote.yaml form items) and what the site measures
+    # (src/tracking.json: Google Analytics only; Nudge's own visit counter).
     list:
-      - "What you type into the quote form: where the freight is picked up and delivered, the ready date, the freight type and weight, your phone number, and, if you choose to give them, your name, company, email address and any notes."
+      - "What you send through the quote form: your company name, contact name, email address and, if you give it, your telephone number; the service and equipment you need; the origin, destination, pickup date and any required delivery date; the commodity, weight, piece count and dimensions; for container shipments, the container size and number, steamship line, port or rail ramp, Last Free Day and return instructions; any special instructions; and any files you attach, such as a bill of lading, packing list or photographs."
+      - "An automatic acknowledgment of your request is sent to the email address you give us, and a copy of the request goes to our operations team."
       - "What you tell us when you call, text or email us."
-      - "How the site is used: pages visited, the device and browser, and roughly where the visit came from, counted by Google Analytics and by our hosting provider."
+      - "How the site is used: pages visited, buttons tapped, the device and browser, and roughly where the visit came from, counted by Google Analytics, by our website provider's visit counter (no cookies, and nothing that identifies you) and by our hosting provider."
 
   - id: use
     kind: prose
@@ -49,7 +54,7 @@ sections:
     kind: prose
     headline: "How long we keep it and how we protect it"
     body:
-      - "We keep quote requests and shipment records for as long as we need them to serve you and to meet our legal obligations. Files are stored only in approved systems, and access is limited to the people who need it."
+      - "We keep quote requests, the files attached to them and shipment records for as long as we need them to serve you and to meet our legal obligations. Quote requests are stored in a private store run by our hosting provider, files are stored only in approved systems, and access is limited to the people who need it. The form is protected against automated spam submissions."
 
   - id: rights
     kind: prose

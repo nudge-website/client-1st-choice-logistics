@@ -29,7 +29,7 @@ sections:
 
   - id: intro
     kind: intro
-    headline: "From cost-effective domestic intermodal transportation to
+    headline: "From domestic intermodal transportation to
       time-sensitive international container movements, we coordinate dependable
       capacity, monitor critical deadlines, and provide proactive communication
       throughout the shipment lifecycle."
@@ -40,7 +40,7 @@ sections:
   - id: domestic
     kind: capabilities
     eyebrow: "Domestic Intermodal"
-    headline: "A Cost-Effective Alternative to Long-Haul Trucking"
+    headline: "An Alternative to Long-Haul Trucking for Suitable Lanes"
     lede: "For qualifying long-distance shipments, domestic intermodal
       transportation combines rail efficiency with the flexibility of truck
       delivery."
@@ -93,7 +93,7 @@ sections:
             fits your shipment."
         }
       - {
-          title: "Deadlines watched, charges kept to a minimum",
+          title: "Deadlines watched to manage the risk of charges",
           body: "We monitor Last Free Day and terminal appointments to minimize the risk
             of demurrage, detention and storage charges. These charges can still
             apply when terminals, vessels or rail schedules change outside anyone's

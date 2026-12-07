@@ -47,8 +47,8 @@ sections:
       - {
           title: "Backup and overflow capacity",
           icon: "ph:stack",
-          body: "Extra capacity when your usual carriers are full, so a busy week
-            never means turning a customer away."
+          body: "Additional capacity sourced through our carrier network when your
+            usual carriers are full, to help you keep serving your customers."
         }
       - {
           title: "Fast quote turnaround",

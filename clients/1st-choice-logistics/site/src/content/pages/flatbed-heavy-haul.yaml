@@ -73,7 +73,7 @@ sections:
     items:
       - {
           title: "Project & Job-Site Deliveries",
-          body: "Architectural products delivered to the site on the day it is ready.",
+          body: "Architectural products scheduled around when the site is ready.",
           href: "/millwork/",
           icon: "ph:hammer"
         }

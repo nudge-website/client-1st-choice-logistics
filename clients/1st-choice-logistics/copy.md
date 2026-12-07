@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "1d7d4bc7c14d"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "899d85a374b5"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -23,12 +23,14 @@ tagline: A woman-owned freight brokerage in Henderson, Nevada, coordinating tran
 phone: 702-946-3700
 email: info@1stchoicelogistics.us
 address: 2831 St Rose Pkwy, Suite 200/284, Henderson, NV 89052
-fact owner: Destiny Jimenez
+fact owner: Destiny Jimenez, CTB
 fact owner_title: Founder
 fact certification: WBENC
 fact wbenc_number: 2005128103
 fact established: 2012
 fact coverage: the United States, Canada and Mexico
+fact legal_name: FCL LLC dba 1st Choice Logistics
+fact wbenc_logo_alt: Women Owned. Certified by the Women's Business Enterprise National Council.
 
 ## Page: home
 meta_title: Freight Brokerage for 3PLs & Shippers | 1st Choice
@@ -36,7 +38,7 @@ meta_description: Woman-owned freight brokerage in Henderson, Nevada: expedited,
 
 ### Section 1: hero (image-first)
 headline: Your Freight. Our Commitment.
-subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactive communication, and personalized service.
+subtext: An experienced freight brokerage providing 3PLs, freight forwarders, and direct shippers with dependable capacity, proactive communication, and personalized service throughout the United States and Canada.
 image: sprinter-hero-wide.jpg (placeholder)
 alt: A white Sprinter cargo van on the right of an open highway, with the road and grassland stretching away to the left under a clear sky.
 cta: Request a Freight Quote
@@ -53,7 +55,7 @@ item: Dependable carrier network :: Qualified, vetted motor carriers, selected f
 ### Section 3: serve (split-pair)
 headline: Who We Serve
 lede: Equal care for the partners who move freight for others and the businesses that ship their own.
-item: 3PLs & Freight Forwarders :: Dependable capacity, expedited transportation, and proactive communication that help protect your customer relationships. We act as an extension of your team, providing reliable transportation solutions when you need them most. :: Your customers. Our commitment.
+item: 3PLs & Freight Forwarders :: Dependable capacity, expedited transportation, and proactive communication that help protect your customer relationships. We act as an extension of your team, working to find transportation solutions when you need them most. :: Your customers. Our commitment.
 item: Direct Shippers :: Customized freight solutions for manufacturers, distributors, fabricators, construction companies, and businesses that value reliability and personalized attention. We manage the transportation details so you can focus on running your business. :: Your business. Our support.
 
 ### Section 4: services (index)
@@ -65,7 +67,7 @@ item: Full Truckload :: Dry van capacity on 48 or 53 foot trailers, matched to y
 item: Flatbed & Heavy Haul :: Flatbed, step deck, Conestoga and oversize freight, planned around permits and site access.
 item: LTL & Partials :: Smaller and partial shipments, with the paperwork and appointments handled for you.
 item: Intermodal & Drayage :: Domestic intermodal and international container drayage through major U.S. ports and rail ramps.
-item: Trade Shows & Events :: Exhibits and displays to the venue on schedule, and home again after the show.
+item: Trade Shows & Events :: Exhibits and displays planned around the venue's schedule, and home again after the show.
 item: Project & Job-Site Deliveries :: High-value, custom-built products delivered around construction and installation schedules.
 cta: Request a Freight Quote
 
@@ -139,8 +141,6 @@ body: I understand how frustrating it can be when communication falls short or w
 body: That's why we've built our company around being responsive, transparent, and dependable. We want our customers to feel confident that when they hand us a shipment, they have a partner who genuinely cares about the outcome.
 body: Our goal isn't just to move your freight. It's to earn your trust and become the logistics partner you can consistently rely on.
 label: {facts.owner}
-image: founder-portrait.jpg
-alt: {facts.owner}, {facts.owner_title} of {site.name}, in a studio portrait.
 note: Founder, 1st Choice Logistics
 
 ### Section 8: quotes (quotes)
@@ -149,8 +149,8 @@ label: Read on Google
 
 ### Section 9: credentials (facts)
 headline: Credentials
-item: Established 2012 :: Founded in Nevada by Destiny Jimenez, our Founder.
-item: Woman-Owned :: Owned and led by Destiny Jimenez.
+item: Established 2012 :: Founded in Nevada by Destiny Jimenez, CTB, our Founder.
+item: Woman-Owned :: Owned and led by Destiny Jimenez, CTB.
 item: WBENC Certified :: Women's Business Enterprise National Council. National Certification Number 2005128103.
 item: Qualified Motor Carriers :: We coordinate transportation through qualified motor carriers and prioritize carrier compliance, insurance, safety, and shipment security.
 
@@ -211,7 +211,7 @@ item: Expedited and time-sensitive shipments :: When a deadline moves up, we wor
 item: High-value and specialized freight :: Careful carrier selection and clear handling instructions for freight that is costly, delicate or hard to replace.
 item: Full truckload and partial shipments :: From a full 53' trailer to a partial load, matched to the size of your shipment and your budget. :: Full truckload
 item: Shipment visibility and proactive updates :: Tracking and status updates as the load moves, and a call or email from us before you need to ask.
-item: Project and job-site delivery coordination :: Deliveries timed to when the site is ready, with contacts and receiving details confirmed ahead of arrival. :: Project deliveries
+item: Project and job-site delivery coordination :: Deliveries scheduled around when the site is ready, with contacts and receiving details confirmed ahead of arrival. :: Project deliveries
 item: Support for businesses without a shipping department :: We guide you through what to prepare and what to expect, so shipping never pulls you away from your work.
 
 ### Section 3: guidance (two-column)
@@ -345,7 +345,7 @@ headline: Related services
 lede: Expedited freight often sits alongside other shipments. We coordinate them together.
 item: Full Truckload :: Dedicated 48 or 53 foot capacity when the load fills a trailer.
 item: Flatbed & Heavy Haul :: Open deck and oversize shipments, planned around the load.
-item: Trade Shows & Events :: Exhibits delivered to the venue on its schedule.
+item: Trade Shows & Events :: Exhibits planned around the venue's schedule.
 item: 3PLs & Freight Forwarders :: Time-critical capacity for your customers, handled with care.
 
 ### Section 6: close (band)
@@ -392,7 +392,7 @@ item: Phone :: So the person handling your shipment can reach you.
 ### Section 5: related (index)
 headline: Related services
 lede: Open deck freight is often part of a larger project. We coordinate the rest of it too.
-item: Project & Job-Site Deliveries :: Architectural products delivered to the site on the day it is ready.
+item: Project & Job-Site Deliveries :: Architectural products scheduled around when the site is ready.
 item: Full Truckload :: Dedicated 48 or 53 foot capacity for enclosed freight.
 item: Expedited & Hot Shot :: Hot shot flatbed and other time-critical options.
 item: Direct Shippers :: How we support manufacturers, contractors and fabricators.
@@ -417,7 +417,7 @@ cta: Request a Freight Quote
 headline: How we coordinate your truckload
 lede: You share the shipment once. We take care of the planning, the carrier and the communication.
 item: We learn the shipment :: Origin, destination, ready date, the freight and its weight, and anything either dock needs us to know.
-item: We secure the right carrier :: A qualified, vetted carrier from our network, selected for the lane, the date and the trailer your freight requires.
+item: We source a qualified carrier :: A qualified, vetted carrier from our network, selected for the lane, the date and the trailer your freight requires.
 item: We keep you informed :: Tracking links by email as it moves, and one point of contact who updates you if plans change.
 
 ### Section 3: equipment (strip)
@@ -475,7 +475,7 @@ item: Expedited parts when a line is waiting
 
 ### Section 4: construction (industry)
 headline: Construction & Contractors
-lede: Deliveries that arrive when the site is ready for them. We work around construction schedules, site access and the crew who will receive the load.
+lede: Deliveries planned around when the site is ready for them. We work around construction schedules, site access and the crew who will receive the load.
 item: Job-site delivery coordination
 item: Building materials on flatbeds and step decks
 item: Straight trucks with liftgate for tighter sites
@@ -500,7 +500,7 @@ link: Millwork & Project Deliveries -> /millwork/
 
 ### Section 7: trade-shows (industry)
 headline: Trade Shows & Exhibits
-lede: Exhibits, displays and event materials delivered to the venue for your move in, and home again after the show.
+lede: Exhibits, displays and event materials coordinated to the venue for your move in, and home again after the show.
 item: Exhibit and display delivery to the venue
 item: Time-sensitive event freight
 item: Return freight after the show
@@ -544,11 +544,11 @@ alt: Shipping containers stacked at a port terminal, with a container on a chass
 cta: Request a Freight Quote
 
 ### Section 2: intro (intro)
-headline: From cost-effective domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor critical deadlines, and provide proactive communication throughout the shipment lifecycle.
+headline: From domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor critical deadlines, and provide proactive communication throughout the shipment lifecycle.
 
 ### Section 3: domestic (capabilities)
 eyebrow: Domestic Intermodal
-headline: A Cost-Effective Alternative to Long-Haul Trucking
+headline: An Alternative to Long-Haul Trucking for Suitable Lanes
 lede: For qualifying long-distance shipments, domestic intermodal transportation combines rail efficiency with the flexibility of truck delivery.
 label: Our capabilities include
 - 53' domestic container transportation
@@ -580,7 +580,7 @@ label: Our capabilities include
 headline: Good to know before you book
 lede: We would rather set clear expectations at the start than explain a surprise at the end.
 item: Intermodal is not always less expensive than trucking :: It depends on the lane, the transit time you need and the equipment available. We compare the options with you and recommend the one that fits your shipment.
-item: Deadlines watched, charges kept to a minimum :: We monitor Last Free Day and terminal appointments to minimize the risk of demurrage, detention and storage charges. These charges can still apply when terminals, vessels or rail schedules change outside anyone's control.
+item: Deadlines watched to manage the risk of charges :: We monitor Last Free Day and terminal appointments to minimize the risk of demurrage, detention and storage charges. These charges can still apply when terminals, vessels or rail schedules change outside anyone's control.
 item: Specialized chassis and equipment :: Tri-axle chassis and other specialized equipment are subject to availability, legal weight limits and the permits a move requires.
 item: Loading and unloading :: Loading and unloading are arranged and confirmed for each shipment, so everyone knows who handles the freight at each end before it moves.
 note: Coverage is through major U.S. ports and rail ramps. Ask about a specific terminal and we will confirm it for your shipment.
@@ -633,7 +633,7 @@ headline: Related services
 lede: As shipments grow or deadlines tighten, we coordinate the option that fits.
 item: Full Truckload :: Dedicated 48 or 53 foot capacity when the freight fills a trailer.
 item: Expedited & Hot Shot :: Dedicated Sprinter van and straight truck options for urgent freight.
-item: Trade Shows & Events :: Exhibits and displays delivered to the venue on its schedule.
+item: Trade Shows & Events :: Exhibits and displays planned around the venue's schedule.
 item: Direct Shippers :: How we support businesses that ship their own freight.
 
 ### Section 5: close (band)
@@ -655,7 +655,7 @@ cta: Request a Freight Quote
 ### Section 2: understand (statement)
 headline: We understand what is riding on a custom-built delivery
 body: Custom millwork, casework and architectural products are built for one project and are not easily replaced. We plan every shipment with that in mind, from the equipment to the carrier who moves it.
-body: Deliveries are coordinated around construction and installation schedules, so the pieces arrive when the site, the contractor and the installers are ready for them.
+body: Deliveries are coordinated around construction and installation schedules, so the pieces are scheduled to arrive when the site, the contractor and the installers are ready for them.
 body: Site access, receiving equipment and unloading needs are confirmed before pickup, and you hear from us as the load moves.
 
 ### Section 3: products (tiles)
@@ -738,7 +738,7 @@ eyebrow: Why partner with us
 headline: Support That Protects Your Reputation
 label: Tell us about the shipment and we will come back with options.
 item: Expedited and time-sensitive transportation :: Hot shots and deadline-driven freight, coordinated with the urgency your customer expects.
-item: Backup and overflow capacity :: Extra capacity when your usual carriers are full, so a busy week never means turning a customer away.
+item: Backup and overflow capacity :: Additional capacity sourced through our carrier network when your usual carriers are full, to help you keep serving your customers.
 item: Fast quote turnaround :: Pricing and availability back to you quickly, so you can answer your customer while the request is still fresh.
 item: Vetted carrier network :: Your freight moves with qualified motor carriers, checked for compliance, insurance and safety.
 item: Protection of customer relationships :: Your customer stays yours. We work behind your brand and speak with them only when you ask us to.
@@ -789,9 +789,10 @@ body: This notice explains what information FCL LLC dba 1st Choice Logistics ("1
 
 ### Section 3: collect (prose)
 headline: What we collect
-- What you type into the quote form: where the freight is picked up and delivered, the ready date, the freight type and weight, your phone number, and, if you choose to give them, your name, company, email address and any notes.
+- What you send through the quote form: your company name, contact name, email address and, if you give it, your telephone number; the service and equipment you need; the origin, destination, pickup date and any required delivery date; the commodity, weight, piece count and dimensions; for container shipments, the container size and number, steamship line, port or rail ramp, Last Free Day and return instructions; any special instructions; and any files you attach, such as a bill of lading, packing list or photographs.
+- An automatic acknowledgment of your request is sent to the email address you give us, and a copy of the request goes to our operations team.
 - What you tell us when you call, text or email us.
-- How the site is used: pages visited, the device and browser, and roughly where the visit came from, counted by Google Analytics and by our hosting provider.
+- How the site is used: pages visited, buttons tapped, the device and browser, and roughly where the visit came from, counted by Google Analytics, by our website provider's visit counter (no cookies, and nothing that identifies you) and by our hosting provider.
 
 ### Section 4: use (prose)
 headline: How we use it
@@ -811,7 +812,7 @@ link: Do not sell or share my personal information -> /do-not-sell/
 
 ### Section 6: keep (prose)
 headline: How long we keep it and how we protect it
-body: We keep quote requests and shipment records for as long as we need them to serve you and to meet our legal obligations. Files are stored only in approved systems, and access is limited to the people who need it.
+body: We keep quote requests, the files attached to them and shipment records for as long as we need them to serve you and to meet our legal obligations. Quote requests are stored in a private store run by our hosting provider, files are stored only in approved systems, and access is limited to the people who need it. The form is protected against automated spam submissions.
 
 ### Section 7: rights (prose)
 headline: Your choices
@@ -880,7 +881,7 @@ item: We come back with pricing :: Pricing and availability by email or phone. E
 
 ### Section 4: reach (contact)
 headline: Talk to our team directly
-body: Call and you get a person, or email us any time. Last minute changes are handled the same way.
+body: Call and you reach a person during staffed hours, or email us any time. Last minute changes are handled the same way.
 cta: Call 702-946-3700
 
 ## Page: services
@@ -894,14 +895,14 @@ cta: Request a Freight Quote
 
 ### Section 2: list (index)
 headline: Transportation services
-lede: Whatever the freight, the deadline or the destination, we plan the move, coordinate the carrier and keep you informed until it is delivered.
+lede: Tell us the freight, the timeline and the destination. We plan the move, work to secure a qualified carrier and keep you informed until it is delivered.
 item: Expedited & Hot Shot :: Time-critical freight by dedicated Sprinter van, straight truck or hot shot flatbed, with proactive updates from pickup to delivery.
 item: Full Truckload :: Dedicated 48 or 53 foot capacity for your freight, coordinated around your lane, your schedule and your receiving requirements.
 item: Flatbed & Heavy Haul :: Flatbed, step deck, Conestoga and oversize shipments, planned around the dimensions, securement and permits each load requires.
 item: LTL & Partials :: Less than truckload and partial truckload shipments, with the bill of lading prepared and pickup and delivery coordinated for you.
 item: Intermodal & Drayage :: Domestic intermodal for qualifying long-distance lanes, and container drayage through major U.S. ports and rail ramps.
-item: Trade Shows & Events :: Exhibits and displays delivered to the venue on its schedule, with the return shipment planned before the show closes.
-item: Project & Job-Site Deliveries :: Millwork, cabinetry and architectural products delivered to the job site in protected condition, on the day the site is ready.
+item: Trade Shows & Events :: Exhibits and displays planned around the venue's delivery window, with the return shipment arranged before the show closes.
+item: Project & Job-Site Deliveries :: Millwork, cabinetry and architectural products, handled with care and scheduled around when the job site is ready.
 
 ### Section 3: how (split)
 headline: How we work
@@ -942,11 +943,11 @@ body: Changes to Terms & Conditions: FCL LLC dba 1st Choice Logistics reserves t
 
 ## Page: trade-shows
 meta_title: Trade Show & Event Freight | 1st Choice Logistics
-meta_description: Trade show and exhibit freight delivered to the venue on its schedule and returned after the show, coordinated by a Las Vegas area freight brokerage.
+meta_description: Trade show and exhibit freight planned around the venue's schedule and returned after the show, coordinated by a Las Vegas area freight brokerage.
 
 ### Section 1: head (image-first)
 headline: Trade Shows & Events
-subtext: Exhibits, crates and displays delivered to the venue on its schedule, with the return planned before the show closes.
+subtext: Exhibits, crates and displays planned around the venue's delivery window, with the return arranged before the show closes.
 image: trade-show-load-in.jpg (placeholder)
 alt: Exhibit crates and blanket wrapped display panels unloaded into an empty exhibit hall.
 cta: Request a Freight Quote

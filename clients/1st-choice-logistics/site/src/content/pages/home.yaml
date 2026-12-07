@@ -15,9 +15,11 @@ sections:
     kind: image-first
     headline: "Your Freight. Our Commitment."
     subhead: "Reliable transportation solutions backed by real people who care."
-    lede: "From expedited shipments to specialized project deliveries, we provide
-      freight forwarders, 3PLs, and direct shippers with dependable capacity,
-      proactive communication, and personalized service."
+    # 2026-12-07, the client's wording, to name them as an experienced
+    # freight brokerage.
+    lede: "An experienced freight brokerage providing 3PLs, freight forwarders,
+      and direct shippers with dependable capacity, proactive communication,
+      and personalized service throughout the United States and Canada."
     note: "Freight is the service. Peace of mind is the product."
     cta: quote
     link: { href: "/services/", label: "Explore Our Services" }
@@ -63,7 +65,7 @@ sections:
         label: "Your customers. Our commitment."
         body: "Dependable capacity, expedited transportation, and proactive
           communication that help protect your customer relationships. We act as
-          an extension of your team, providing reliable transportation solutions
+          an extension of your team, working to find transportation solutions
           when you need them most."
         link: { href: "/partners/", label: "Solutions for 3PLs & Freight Forwarders" }
         image:
@@ -132,8 +134,8 @@ sections:
         }
       - {
           title: "Trade Shows & Events",
-          body: "Exhibits and displays to the venue on schedule, and home again after the
-            show.",
+          body: "Exhibits and displays planned around the venue's schedule, and home
+            again after the show.",
           href: "/trade-shows/",
           icon: "ph:presentation-chart"
         }

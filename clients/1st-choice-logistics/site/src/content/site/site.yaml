@@ -104,7 +104,9 @@ footer:
   social:
     - { href: "https://www.linkedin.com/company/1st-choice-logistics-llc", label: "LinkedIn" }
     - { href: "https://www.facebook.com/1stchoicelogistics/", label: "Facebook" }
-  fine: "Woman-owned business. WBENC National Certification Number {facts.wbenc_number}. Established {facts.established}. FCL LLC dba 1st Choice Logistics."
+  # 2026-12-07, the client: "At the bottom, have read: Established 2012 FCL
+  # LLC dba 1st Choice Logistics", so the line leads with it.
+  fine: "Established {facts.established}. {facts.legal_name}. Woman-owned business. WBENC National Certification Number {facts.wbenc_number}."
 forms:
   sent: "Thank you for choosing 1st Choice Logistics. Our team has received your quote request and will review your shipment requirements. We look forward to assisting you."
   failed: "That did not send. Please call 702-946-3700 or email info@1stchoicelogistics.us and we will take the details from there."
@@ -112,9 +114,13 @@ voice:
   tone: "professional but approachable; confident without overpromising; customer focused, relationship driven, experienced"
   reading_level: "business professional; never assumes the reader knows transportation"
 facts:
-  owner: "Destiny Jimenez"
+  # 2026-12-07, the client: "For my name, add CTB: Destiny Jimenez, CTB".
+  owner: "Destiny Jimenez, CTB"
   owner_title: "Founder"
   certification: "WBENC"
   wbenc_number: "2005128103"
   established: "2012"
   coverage: "the United States, Canada and Mexico"
+  legal_name: "FCL LLC dba 1st Choice Logistics"
+  # The official WBENC mark she sent (catalogue id wbenc-women-owned).
+  wbenc_logo_alt: "Women Owned. Certified by the Women's Business Enterprise National Council."

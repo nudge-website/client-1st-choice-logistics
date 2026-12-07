@@ -279,8 +279,20 @@ const { site, s } = Astro.props;
     .hero__copy { position: relative; max-width: calc(52% - 2.5rem); }
     .hero__h { max-width: none; }
   }
+  /* 2026-12-07, the client: "Please ensure our tagline is visually
+     prominent, as I would like this to become a recognizable part of our
+     brand." The motto moves up from a reading size to the title style (the
+     subhead's size, one of the seven), set bold in the accent on a heavier
+     rule, so it reads as the brand line rather than a footnote. */
+  .hero__note {
+    font-size: var(--text-title);
+    font-weight: 650;
+    border-left-width: 4px;
+    padding-left: 1.125rem;
+    max-width: 30ch;
+  }
   /* The motto on one line where the column is wide enough (operator, same day). */
-  @media (min-width: 1100px) {
+  @media (min-width: 1440px) {
     .hero__note { max-width: none; white-space: nowrap; }
   }
 

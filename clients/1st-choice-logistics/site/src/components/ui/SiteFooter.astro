@@ -7,8 +7,17 @@
  * Terms and Conditions and Privacy Policy links in the base line.
  * Every word is from site.yaml.
  */
+import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import { fact } from "../../lib/content";
+// 2026-12-07, the client: "increase the footer logo size", "include the
+// official WBENC logo", and her legal name at the bottom. Their logo (the
+// trimmed file, as the bar) replaces the typed name, on a white plate because
+// the file has a white ground; the WBENC Women Owned mark she sent sits on a
+// plate beside it. The base line leads with "Established 2012. FCL LLC dba
+// 1st Choice Logistics." (site.yaml footer.fine).
+import logo from "../../assets/fcl-logo-trimmed.jpg";
+import wbenc from "../../assets/wbenc-women-owned.jpg";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -21,7 +30,16 @@ const year = new Date().getFullYear();
 <footer class="foot">
   <div class="wrap foot__grid">
     <div class="foot__lead">
-      <p class="foot__name">{site.name}</p>
+      <div class="foot__marks">
+        <a href="/" class="foot__plate foot__plate--logo">
+          <Image src={logo} alt={site.name} width={180} height={154} densities={[1, 2]} loading="lazy" class="foot__logo" />
+        </a>
+        {site.facts.wbenc_logo_alt && (
+          <span class="foot__plate foot__plate--wbenc">
+            <Image src={wbenc} alt={fact(site, site.facts.wbenc_logo_alt)} width={225} height={126} loading="lazy" class="foot__wbenc" />
+          </span>
+        )}
+      </div>
       {site.motto && <p class="foot__motto">{fact(site, site.motto)}</p>}
       <p class="foot__line">{fact(site, site.footer.line)}</p>
       <div class="foot__reach">
@@ -81,12 +99,19 @@ const year = new Date().getFullYear();
     display: grid;
     gap: var(--space-xl) var(--space-lg);
   }
-  .foot__name {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 1.5rem;
-    letter-spacing: -0.02em;
-    color: #fff;
+  .foot__marks { display: flex; flex-wrap: wrap; align-items: stretch; gap: 1rem; }
+  .foot__plate {
+    display: grid;
+    place-items: center;
+    padding: 0.75rem 1rem;
+    background: #fff;
+    border-radius: var(--radius-lg);
+  }
+  .foot__logo { display: block; width: auto; height: 6.5rem; }
+  .foot__wbenc { display: block; width: auto; height: 4.25rem; }
+  @media (min-width: 1080px) {
+    .foot__logo { height: 8rem; }
+    .foot__wbenc { height: 5rem; }
   }
   .foot__motto {
     margin-top: 0.75rem;

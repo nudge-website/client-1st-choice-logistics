@@ -81,7 +81,7 @@ sections:
         }
       - {
           title: "Project and job-site delivery coordination",
-          body: "Deliveries timed to when the site is ready, with contacts and receiving
+          body: "Deliveries scheduled around when the site is ready, with contacts and receiving
             details confirmed ahead of arrival.",
           icon: "ph:hard-hat",
           href: "/millwork/",

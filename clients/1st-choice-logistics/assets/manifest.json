@@ -5870,6 +5870,76 @@
         "sha256": "36a5fecf67cff3c536361fde2f68394948748ecc3c8c46fd6de222abebe0d34b",
         "made": "2026-11-30"
       }
+    },
+    {
+      "id": "wbenc-women-owned",
+      "file": "assets/dropped/photos/wbenc-women-owned.jpg",
+      "kind": "image",
+      "origin": "brand",
+      "source": "assets/dropped/photos/wbenc-women-owned.jpg",
+      "sha256": "2c4232d6ba6940fdec4e913740ce145ce55bc52b57200ddef6c11ea611c6a890",
+      "bytes": 11446,
+      "format": "jpg",
+      "w": 225,
+      "h": 126,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "women owned",
+          "confidence": 0.99
+        },
+        {
+          "tag": "certification",
+          "confidence": 0.98
+        },
+        {
+          "tag": "wbenc",
+          "confidence": 0.95
+        },
+        {
+          "tag": "badge",
+          "confidence": 0.92
+        },
+        {
+          "tag": "trust signal",
+          "confidence": 0.88
+        },
+        {
+          "tag": "footer",
+          "confidence": 0.82
+        },
+        {
+          "tag": "about",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "The official Women Owned certification logo from the Womens Business Enterprise National Council displayed on a plain white background.",
+      "alt_hint": "Women Owned logo certified by the Womens Business Enterprise National Council",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-12-07T07:16:47.714Z",
+      "placeholder": false,
+      "added": "2026-12-07",
+      "notes": "",
+      "web": {
+        "file": "assets/web/wbenc-women-owned.jpg",
+        "bytes": 7855,
+        "w": 225,
+        "h": 126,
+        "format": "jpg",
+        "ssim": 0.9916,
+        "sha256": "52cf864a3f1b53cd16a20bd00d7f6d69d4dafe0648803308e805e5974a225c9a",
+        "made": "2026-12-07"
+      }
     }
   ]
 }

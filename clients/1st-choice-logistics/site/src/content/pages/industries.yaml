@@ -63,7 +63,7 @@ sections:
   - id: construction
     kind: industry
     headline: "Construction & Contractors"
-    lede: "Deliveries that arrive when the site is ready for them. We work around
+    lede: "Deliveries planned around when the site is ready for them. We work around
       construction schedules, site access and the crew who will receive the
       load."
     items:
@@ -99,7 +99,7 @@ sections:
   - id: trade-shows
     kind: industry
     headline: "Trade Shows & Exhibits"
-    lede: "Exhibits, displays and event materials delivered to the venue for your
+    lede: "Exhibits, displays and event materials coordinated to the venue for your
       move in, and home again after the show."
     items:
       - { title: "Exhibit and display delivery to the venue", href: "/trade-shows/", icon: "ph:presentation-chart" }

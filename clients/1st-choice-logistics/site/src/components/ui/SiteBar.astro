@@ -16,7 +16,11 @@
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import Action from "./Action.astro";
-import logo from "../../assets/cropped-237859-fcl-logo-ol-no-address-no-bleed-2-2-page-001-.jpg";
+// 2026-12-07, the client: "check for unnecessary white space around the
+// logo". The harvested file carried a white margin of about 13% of its width
+// and height; fcl-logo-trimmed.jpg is the same image trimmed to the mark
+// (sharp trim, 6px kept), proportions and pixels unchanged.
+import logo from "../../assets/fcl-logo-trimmed.jpg";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
@@ -31,7 +35,7 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
 <header class="bar">
   <div class="wrap bar__in">
     <a href="/" class="bar__brand">
-      <Image src={logo} alt={site.name} width={208} height={181} loading="eager" class="bar__logo" />
+      <Image src={logo} alt={site.name} width={234} height={200} densities={[1, 2]} loading="eager" class="bar__logo" />
     </a>
     <nav class="bar__nav" aria-label="Main">
       <ul class="bar__list">
@@ -150,6 +154,13 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
   /* 2026-12-01, operator asked for a bigger logo: 3.25rem to 4.5rem (phone
      2.75rem to 3.75rem), the bar (--rail-h in tokens.css) grown to match. */
   .bar__logo { width: auto; height: 4.5rem; }
+  /* 2026-12-07, the client: a stronger brand on a desktop, a smaller one on a
+     phone, sized by screen. With the white margin trimmed off the file the
+     mark itself is drawn larger at every size, inside the same bar height:
+     phone 3.75rem (the mark about 15% larger than before), tablet 4.25rem,
+     desktop from 1080px 5.125rem (the mark about 30% larger). */
+  @media (min-width: 560px) { .bar__logo { height: 4.25rem; } }
+  @media (min-width: 1080px) { .bar__logo { height: 5.125rem; } }
   .bar__nav {
     display: none;
     margin-left: auto;

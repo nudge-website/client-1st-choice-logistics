@@ -5,7 +5,7 @@
 # Shows & Events and rewritten 2026-11-30 in the client's voice (change
 # request items 1, 3 and 17).
 title: "Trade Show & Event Freight | 1st Choice Logistics"
-description: "Trade show and exhibit freight delivered to the venue on its
+description: "Trade show and exhibit freight planned around the venue's
   schedule and returned after the show, coordinated by a Las Vegas area freight
   brokerage."
 nav_key: trade-shows
@@ -13,8 +13,8 @@ sections:
   - id: head
     kind: image-first
     headline: "Trade Shows & Events"
-    lede: "Exhibits, crates and displays delivered to the venue on its schedule,
-      with the return planned before the show closes."
+    lede: "Exhibits, crates and displays planned around the venue's delivery
+      window, with the return arranged before the show closes."
     cta: quote
     # Generated 2026-11-30 (operator: every service page opens on a photograph
     # like millwork; generate one where there is none). Rule 8: replace with

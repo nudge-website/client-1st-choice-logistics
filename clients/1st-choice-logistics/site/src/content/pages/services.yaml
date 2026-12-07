@@ -21,8 +21,14 @@ sections:
   - id: list
     kind: index
     headline: "Transportation services"
-    lede: "Whatever the freight, the deadline or the destination, we plan the
-      move, coordinate the carrier and keep you informed until it is delivered."
+    # 2026-12-07, the client's item 4: confidence without guaranteeing
+    # outcomes outside their control. Wording that read as a promise of
+    # capacity or delivery dates is softened on every page (this file and
+    # home, partners, trade-shows, ltl, expedited, flatbed-heavy-haul,
+    # industries, millwork, direct-shippers, intermodal, full-truckload, quote).
+    lede: "Tell us the freight, the timeline and the destination. We plan the
+      move, work to secure a qualified carrier and keep you informed until it
+      is delivered."
     items:
       - {
           title: "Expedited & Hot Shot",
@@ -61,15 +67,15 @@ sections:
         }
       - {
           title: "Trade Shows & Events",
-          body: "Exhibits and displays delivered to the venue on its schedule, with the
-            return shipment planned before the show closes.",
+          body: "Exhibits and displays planned around the venue's delivery window, with
+            the return shipment arranged before the show closes.",
           href: "/trade-shows/",
           icon: "ph:presentation-chart"
         }
       - {
           title: "Project & Job-Site Deliveries",
-          body: "Millwork, cabinetry and architectural products delivered to the job site
-            in protected condition, on the day the site is ready.",
+          body: "Millwork, cabinetry and architectural products, handled with care and
+            scheduled around when the job site is ready.",
           href: "/millwork/",
           icon: "ph:hammer"
         }

@@ -84,7 +84,7 @@ sections:
         }
       - {
           title: "Trade Shows & Events",
-          body: "Exhibits delivered to the venue on its schedule.",
+          body: "Exhibits planned around the venue's schedule.",
           href: "/trade-shows/",
           icon: "ph:presentation-chart"
         }
