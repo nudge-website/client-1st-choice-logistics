@@ -27,7 +27,8 @@
       "check": "tap-target",
       "message": "1 interactive targets < 44×44px on mobile.",
       "viewports": [
-        "mobile-360"
+        "mobile-360",
+        "mobile-390"
       ]
     }
   ]

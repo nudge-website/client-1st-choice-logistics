@@ -12,7 +12,7 @@ Viewports: 360 / 390 / 768 / 1024 / 1440 / 1920 px  ·  Heuristic pass (pair wit
 
 ## MEDIUM
 - **tap-target** — 1 interactive targets < 44×44px on mobile.  
-  ↳ seen at: mobile-360
+  ↳ seen at: mobile-360, mobile-390
 
 ## Screenshots
 

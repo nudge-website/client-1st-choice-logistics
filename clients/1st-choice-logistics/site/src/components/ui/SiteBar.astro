@@ -329,19 +329,24 @@ const isOn = (l: { key?: string; children?: { key?: string }[] }) =>
   /* 2026-11-30, operator: "highlight the 'All industries we serve' text and
      put an arrow beside it". A menu's link back to its own hub page (same
      href as the menu label, so the data decides it, no flag) is set apart:
-     accent text, a tinted ground, an arrow that nudges right on hover. */
+     accent text, a tinted ground, an arrow that nudges right on hover.
+     2026-12-07, verify: the plain accent (#a16207) on its own 10% tint
+     measured 4.33:1, under the 4.5:1 minimum for 15-16px bold text. The
+     text is the accent darkened 30% (about #714505): about 7:1 at rest and
+     6.5:1 on the 18% hover tint. Same hue, same tint, same bold. */
   .dd__hubli { margin-top: 0.375rem; padding-top: 0.375rem; border-top: 1px solid var(--color-border); }
   .dd__panel a.dd__hub,
   .bar__gkids a.bar__hub {
+    --hub-ink: color-mix(in srgb, var(--color-accent) 70%, black);
     gap: 0.5rem;
     font-weight: 700;
-    color: var(--color-accent);
+    color: var(--hub-ink);
     background: color-mix(in srgb, var(--color-accent) 10%, transparent);
     border-radius: var(--radius);
   }
   .bar__gkids a.bar__hub { padding: 0 0.75rem; justify-self: start; }
   .dd__panel a.dd__hub:hover, .dd__panel a.dd__hub:focus-visible,
-  .bar__gkids a.bar__hub:hover { background: color-mix(in srgb, var(--color-accent) 18%, transparent); color: var(--color-accent); }
+  .bar__gkids a.bar__hub:hover { background: color-mix(in srgb, var(--color-accent) 18%, transparent); color: var(--hub-ink); }
   .hub__arrow { width: 1rem; height: 1rem; flex: none; transition: transform 200ms var(--ease-out); }
   .dd__hub:hover .hub__arrow, .dd__hub:focus-visible .hub__arrow, .bar__hub:hover .hub__arrow { transform: translateX(3px); }
   @media (max-width: 1079px) {

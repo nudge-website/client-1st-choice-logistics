@@ -2,7 +2,7 @@
 
 Served `clients/1st-choice-logistics/site/.vercel/output/static` · viewports 360 / 390 / 768 / 1024 / 1440 / 1920 px
 
-**Totals:** 0 high · 14 medium · 241 low · 0 console errors
+**Totals:** 0 high · 15 medium · 241 low · 0 console errors
 
 | Route | High | Medium | Low | Console | Report |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Served `clients/1st-choice-logistics/site/.vercel/output/static` · viewports 36
 | /privacy/ | 0 | 0 | 6 | 0 | reports/verify/privacy/report.md |
 | /millwork/ | 0 | 2 | 7 | 0 | reports/verify/millwork/report.md |
 | /partners/ | 0 | 1 | 8 | 0 | reports/verify/partners/report.md |
-| /services/ | 0 | 0 | 6 | 0 | reports/verify/services/report.md |
+| /services/ | 0 | 1 | 6 | 0 | reports/verify/services/report.md |
 | /documents/ | 0 | 0 | 6 | 0 | reports/verify/documents/report.md |
 | /expedited/ | 0 | 1 | 8 | 0 | reports/verify/expedited/report.md |
 | /industries/ | 0 | 0 | 6 | 0 | reports/verify/industries/report.md |

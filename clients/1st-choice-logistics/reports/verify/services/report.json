@@ -21,6 +21,14 @@
         "desktop-1440",
         "wide-1920"
       ]
+    },
+    {
+      "severity": "medium",
+      "check": "tap-target",
+      "message": "1 interactive targets < 44×44px on mobile.",
+      "viewports": [
+        "mobile-390"
+      ]
     }
   ]
 }
