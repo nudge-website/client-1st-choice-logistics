@@ -1,5 +1,5 @@
 {
-  "commit": "ceffccb12d614c53946ba4c82274ba128ba0a63b",
+  "commit": "02f57ac1a55c04d2f86a1bac6febe811783a2fc0",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,37 @@
     "automaticAliases": [
       "1st-choice-logistics-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1796117146037,
-    "buildingAt": 1796117147233,
+    "bootedAt": 1796628823772,
+    "buildingAt": 1796628824828,
     "buildSkipped": false,
-    "createdAt": 1796117146037,
+    "createdAt": 1796628823772,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
+      "type": "user",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1796117147233,
-      "timeToReady": 18425
+      "startTime": 1796628824828,
+      "timeToReady": 19322
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "ceffccb12d614c53946ba4c82274ba128ba0a63b",
+      "sha": "02f57ac1a55c04d2f86a1bac6febe811783a2fc0",
       "repoId": 1448106579
     },
-    "id": "dpl_3UNTcVkt1H86ZmuHEQ1zqwLnW22s",
-    "initReadyAt": 1796117165658,
+    "id": "dpl_2SVx8CH6zhDLLhAv6Ti45EojdNWq",
+    "initReadyAt": 1796628844150,
     "name": "1st-choice-logistics",
     "meta": {
-      "githubCommitAuthorName": "Nudge studio server",
+      "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "Update lockfile: cross-spawn advisory (npm audit fix)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+      "githubCommitMessage": "modifications: Headshot removed from About; her name reads 'Destiny Jimenez, CTB'; the  (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-1st-choice-logistics",
-      "githubCommitSha": "ceffccb12d614c53946ba4c82274ba128ba0a63b",
+      "githubCommitSha": "02f57ac1a55c04d2f86a1bac6febe811783a2fc0",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-1st-choice-logistics",
@@ -60,7 +61,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1796117165658,
+    "ready": 1796628844150,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -74,7 +75,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "1st-choice-logistics-e82vrju1d-kushalriqs-projects.vercel.app",
+    "url": "1st-choice-logistics-1fdu791zf-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -86,27 +87,27 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "1st-choice-logistics",
       "project_id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
-      "deployment_id": "dpl_3UNTcVkt1H86ZmuHEQ1zqwLnW22s",
+      "deployment_id": "dpl_2SVx8CH6zhDLLhAv6Ti45EojdNWq",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_rnm1br8qe",
-        "createdAt": 1796117143374,
+        "id": "bld_o8319ojif",
+        "createdAt": 1796628821736,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1796117143374,
+        "readyStateAt": 1796628821736,
         "output": [
           {
-            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-22345eb50a83fc8ed08f569ca396449d8e__",
-            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-22345eb50a83fc8ed08f569ca396449d8e"
+            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-495d85f216f9813eb6efc95313696d38ed__",
+            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-495d85f216f9813eb6efc95313696d38ed"
           }
         ]
       }
     ],
-    "aliasAssignedAt": 1796117165861,
+    "aliasAssignedAt": 1796628844367,
     "build": {
       "env": [
         "CI",
@@ -149,6 +150,7 @@
         "VERCEL_ENABLE_REGIONALIZED_ISR",
         "VERCEL_COMPRESSED_ISR_BILLING",
         "VERCEL_ENABLE_PATH_LOOKUP_BLOOM_FILTER",
+        "VERCEL_ENABLE_DEPLOY_TELEMETRY",
         "VERCEL_DEPLOYMENT_USE_REDIS_PUB_SUB_FOR_ALIAS_EVENT",
         "NEXT_ENABLE_ADAPTER",
         "VERCEL_BYPASS_API_ROUTES",
@@ -163,7 +165,6 @@
         "VERCEL_ENABLE_FUNCTION_CONFIGS_WORKER",
         "VERCEL_USE_HASHED_ISR_CACHE_KEY",
         "VERCEL_ENABLE_STAGED_BUILD_CONTAINER_ROLLOUT",
-        "VERCEL_ENABLE_14_CORE_DEPLOYMENTS",
         "VERCEL_ENABLE_INTERNAL_MIDDLEWARE_CACHE",
         "VERCEL_ENABLE_FUNCTION_ENV_DOCUMENT_WRITE",
         "VERCEL_EVAL_LAMBDA_GROUPING_RATIO",
@@ -183,6 +184,7 @@
         "VERCEL_ENABLE_BLOCKED_PACKAGE_ENFORCEMENT",
         "VERCEL_ENABLE_MALWARE_MANIFEST",
         "VERCEL_ENABLE_OSV_SHADOW_RULES",
+        "VERCEL_ENABLE_OSV_ENFORCEMENT",
         "VERCEL_EXPERIMENTAL_BUILD_CONCURRENCY",
         "VERCEL_BUILDAH_STORE_CACHE",
         "VERCEL_ENABLE_GIT_PERFORMANCE_CONFIGURATION",
@@ -197,7 +199,6 @@
         "VERCEL_EDGE_FUNCTIONS_WITH_NODEJS_24",
         "VERCEL_EDGE_ON_SERVERLESS_NODE",
         "VERCEL_EDGE_MIDDLEWARE_WITH_NODEJS_24",
-        "VERCEL_ENABLE_BASIC_BUILD_MACHINES_ROUTING",
         "VERCEL_ENABLE_DIRECT_BUILD_EXECUTION",
         "VERCEL_ENABLE_PARALLEL_CACHE_DOWNLOAD",
         "VERCEL_ENABLE_UNCOMPRESSED_LAMBDA_SIZE_CHECK",
@@ -297,7 +298,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/3UNTcVkt1H86ZmuHEQ1zqwLnW22s",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/2SVx8CH6zhDLLhAv6Ti45EojdNWq",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",

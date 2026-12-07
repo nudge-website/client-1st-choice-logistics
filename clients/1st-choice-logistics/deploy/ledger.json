@@ -228,9 +228,9 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "alias": "1st-choice-logistics-staging.vercel.app",
-        "deployment": "dpl_3UNTcVkt1H86ZmuHEQ1zqwLnW22s",
-        "hashed": "https://1st-choice-logistics-e82vrju1d-kushalriqs-projects.vercel.app",
-        "commit": "ceffccb12d614c53946ba4c82274ba128ba0a63b",
+        "deployment": "dpl_2SVx8CH6zhDLLhAv6Ti45EojdNWq",
+        "hashed": "https://1st-choice-logistics-1fdu791zf-kushalriqs-projects.vercel.app",
+        "commit": "02f57ac1a55c04d2f86a1bac6febe811783a2fc0",
         "state": "READY",
         "target": "staging"
       },
@@ -287,7 +287,7 @@
       "id": "security",
       "title": "Check nothing leaks and the site is safe to publish",
       "owner": "agent",
-      "state": "done",
+      "state": "failed",
       "needs": [
         "staging-deploy"
       ],
@@ -299,17 +299,17 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "mode": "staging",
-        "failing": 0,
+        "failing": 1,
         "advisories": 0
       },
       "evidence": "reports/deploy/security-staging.json",
-      "note": null
+      "note": "1 problem(s), first: 1 production dependency has a known high or critical vulnerability: tar (high), and this site has server routes that run them. The rest are defects in the site, which go back to build. The whole list is in reports/deploy/security-staging.md"
     },
     {
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "ready",
+      "state": "blocked",
       "needs": [
         "staging-smoke",
         "security"
@@ -326,7 +326,10 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": null,
+      "waiting_on": [
+        "security"
+      ]
     },
     {
       "id": "production-deploy",
@@ -349,6 +352,7 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
+        "security",
         "client-approval"
       ]
     },
@@ -475,5 +479,5 @@
       ]
     }
   ],
-  "updated": "2026-12-01T09:26:27Z"
+  "updated": "2026-12-07T07:34:11Z"
 }
