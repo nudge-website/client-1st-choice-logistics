@@ -270,7 +270,7 @@ high end job sites; the right equipment arranged for any size of load.
 | quote | Get a Free Quote and contact, one page | The one form (origin, destination, ready date, freight type, weight, phone), 702-946-3700, info@1stchoicelogistics.us, Henderson address |
 | blog | The 20 posts kept as a dated archive | Dates shown, no homepage box; TIA and SmartWay posts dropped and redirected |
 | terms | Terms and conditions, required by the client | Their current text |
-| privacy | Required; currently hijacked | Their privacy text, restored |
+| privacy | Required; currently hijacked | Their privacy text, restored (2026-12-07: their own Privacy Notice, Last Updated August 6, 2026, pasted by the operator and published word for word) |
 | do-not-sell | Required | Their current text |
 
 Dropped: Photo Gallery (F-06, until real photographs exist), the South San

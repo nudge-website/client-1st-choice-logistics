@@ -6,10 +6,18 @@ import Head from "../components/sections/privacy-head.astro";
 import Body from "../components/sections/privacy-body.astro";
 import Collect from "../components/sections/privacy-collect.astro";
 import Use from "../components/sections/privacy-use.astro";
+import Cookies from "../components/sections/privacy-cookies.astro";
 import Share from "../components/sections/privacy-share.astro";
+import Transfers from "../components/sections/privacy-transfers.astro";
+import Security from "../components/sections/privacy-security.astro";
+import Sensitive from "../components/sections/privacy-sensitive.astro";
 import Keep from "../components/sections/privacy-keep.astro";
 import Rights from "../components/sections/privacy-rights.astro";
+import California from "../components/sections/privacy-california.astro";
+import Children from "../components/sections/privacy-children.astro";
+import Breach from "../components/sections/privacy-breach.astro";
 import Updates from "../components/sections/privacy-updates.astro";
+import Contact from "../components/sections/privacy-contact.astro";
 
 const site = (await getEntry("site", "site"))!.data;
 const s = byId((await getEntry("pages", "privacy"))!.data);
@@ -19,8 +27,16 @@ const s = byId((await getEntry("pages", "privacy"))!.data);
   <Body site={site} s={s["body"]} />
   <Collect site={site} s={s["collect"]} />
   <Use site={site} s={s["use"]} />
+  <Cookies site={site} s={s["cookies"]} />
   <Share site={site} s={s["share"]} />
+  <Transfers site={site} s={s["transfers"]} />
+  <Security site={site} s={s["security"]} />
+  <Sensitive site={site} s={s["sensitive"]} />
   <Keep site={site} s={s["keep"]} />
   <Rights site={site} s={s["rights"]} />
+  <California site={site} s={s["california"]} />
+  <Children site={site} s={s["children"]} />
+  <Breach site={site} s={s["breach"]} />
   <Updates site={site} s={s["updates"]} />
+  <Contact site={site} s={s["contact"]} />
 </Base>

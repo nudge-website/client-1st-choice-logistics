@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "899d85a374b5"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "2f9edf06ddc2"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -779,49 +779,90 @@ cta: Request a Freight Quote
 
 ## Page: privacy
 meta_title: Privacy Notice | 1st Choice Logistics
-meta_description: How 1st Choice Logistics collects, uses and protects the information you send through this website, and how to reach us about it.
+meta_description: How 1st Choice Logistics collects, uses, shares and protects your personal information, and the rights you have over it.
 
 ### Section 1: head (header)
 headline: Privacy Notice
+subtext: Last Updated: August 6, 2026
 
 ### Section 2: body (prose)
-body: This notice explains what information FCL LLC dba 1st Choice Logistics ("1st Choice Logistics", "we") collects through this website, what we do with it, and the choices you have.
+body: This Privacy Notice explains how we collect, use, share, and protect your personal information when you visit our website, use our services, or interact with us. We are committed to protecting your privacy in accordance with applicable privacy laws and international privacy standards.
+body: By using this website or our services, you consent to the collection and use of your information as described in this Privacy Notice.
 
 ### Section 3: collect (prose)
-headline: What we collect
-- What you send through the quote form: your company name, contact name, email address and, if you give it, your telephone number; the service and equipment you need; the origin, destination, pickup date and any required delivery date; the commodity, weight, piece count and dimensions; for container shipments, the container size and number, steamship line, port or rail ramp, Last Free Day and return instructions; any special instructions; and any files you attach, such as a bill of lading, packing list or photographs.
-- An automatic acknowledgment of your request is sent to the email address you give us, and a copy of the request goes to our operations team.
-- What you tell us when you call, text or email us.
-- How the site is used: pages visited, buttons tapped, the device and browser, and roughly where the visit came from, counted by Google Analytics, by our website provider's visit counter (no cookies, and nothing that identifies you) and by our hosting provider.
+headline: 1. Information We Collect
+lede: We may collect different types of information depending on how you interact with our website and services:
 
 ### Section 4: use (prose)
-headline: How we use it
-- To price and arrange the shipment you asked about, and to contact you about it by phone, text or email.
-- To share the shipment details a carrier needs to move your freight, and nothing more.
-- To understand which pages help people get a quote, so we can improve the site.
-- To meet legal, tax and accounting requirements.
-note: We do not sell your personal information.
+headline: 2. How We Use Your Information
 
-### Section 5: share (prose)
-headline: Who we share it with
-- Carriers in our network, for the shipments you book with us.
-- Service providers who run this website, its form and its analytics for us, under confidentiality and security obligations.
-- Authorities, when the law requires it.
-- A buyer or successor, if the business is sold or merged.
+### Section 5: cookies (prose)
+headline: 3. Cookies and Tracking Technologies
+lede: We use cookies and similar technologies to enhance your website experience and analyze usage patterns.
 link: Do not sell or share my personal information -> /do-not-sell/
 
-### Section 6: keep (prose)
-headline: How long we keep it and how we protect it
-body: We keep quote requests, the files attached to them and shipment records for as long as we need them to serve you and to meet our legal obligations. Quote requests are stored in a private store run by our hosting provider, files are stored only in approved systems, and access is limited to the people who need it. The form is protected against automated spam submissions.
+### Section 6: share (prose)
+headline: 4. Sharing Your Information
+lede: We do not sell or rent your personal information. However, we may share your information in the following circumstances:
 
-### Section 7: rights (prose)
-headline: Your choices
-body: You can ask what information we hold about you, ask us to correct it, or ask us to delete it where the law allows. California residents have further rights, explained on our Do Not Sell or Share page.
-body: To make a request, email info@1stchoicelogistics.us or call 702-946-3700. Include your full name and the contact details you used with us.
+### Section 7: transfers (prose)
+headline: 5. International Data Transfers
+body: Your information may be processed and stored in countries outside your own, including the Philippines and other countries where our service providers operate. These countries may have different data protection standards.
+body: When we transfer information internationally, we implement safeguards such as encryption, access controls, and contractual protections with our service providers to ensure data is protected in line with applicable privacy laws.
 
-### Section 8: updates (prose)
-headline: Changes to this notice
-body: If we change how we handle personal information, we will update this page.
+### Section 8: security (prose)
+headline: 6. Data Security
+lede: We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, disclosure, alteration, or destruction.
+note: Important: While we implement strong security measures, no internet transmission is completely secure. Please exercise caution when submitting personal information online.
+
+### Section 9: sensitive (prose)
+headline: 7. Sensitive Personal Information
+lede: In some cases, we may collect sensitive personal information to fulfill specific services. This may include health-related data, such as allergies, symptoms, or other relevant medical information, when necessary to fulfill your request or provide specific services.
+
+### Section 10: keep (prose)
+headline: 8. Data Retention
+lede: We retain personal information only as long as necessary for the purposes described in this Privacy Notice or as required by applicable law.
+
+### Section 11: rights (prose)
+headline: 9. Your Rights
+lede: Depending on your location and applicable law, you may have the following rights regarding your personal information:
+
+### Section 12: california (prose)
+headline: 10. California Privacy Rights (CPRA)
+lede: If you are a California resident, you have additional rights under the California Consumer Privacy Rights Act (CPRA), including the right to:
+body: We do not sell or rent your personal information in exchange for money. However, we may share identifiers (such as IP addresses or cookies) with analytics and advertising partners, which may be considered “sharing” under CPRA.
+body: To exercise your CPRA rights, including opting out of data sharing, please contact us using the “Do Not Sell/Share My Personal Information” link available on our website. We will not discriminate against you for exercising your privacy rights.
+- Know: Request information about the categories and specific pieces of personal information we have collected about you
+- Delete: Request deletion of your personal information, subject to legal exceptions
+- Correct: Request correction of inaccurate personal information
+- Opt-Out: Opt out of the “sale” or “sharing” of your personal information for cross-context behavioral advertising
+link: Do not sell or share my personal information -> /do-not-sell/
+
+### Section 13: children (prose)
+headline: 11. Children’s Privacy
+body: Our website and services are generally not intended for children under the age of 13, and we do not knowingly collect personal information from children under 13 without parental consent.
+body: If our services are specifically designed for children or families (such as pediatric care, educational programs, or family services), we may process limited personal information from minors when necessary to fulfill specific service requests such as appointment scheduling, enrollment, or consultations. In such cases, verifiable consent from a parent or legal guardian will be required, appropriate safeguards will be applied, and parents will be able to access or request deletion of their child’s information. These practices are carried out in compliance with applicable children’s privacy laws, including the U.S. Children’s Online Privacy Protection Act (COPPA).
+body: For websites or services clearly intended for adults (18+ services), individuals under 18 should not submit personal information.
+body: If we become aware that we have collected personal information from a child without required consent, we will take appropriate steps to delete the information promptly.
+
+### Section 14: breach (prose)
+headline: 12. Data Breach Notification
+lede: In the event of a data breach that is likely to result in a risk to your rights and freedoms, we will:
+body: We are committed to transparency and will provide required notifications in line with applicable legal timelines.
+- Notify affected individuals within the timeframe required by applicable law
+- Report to regulatory authorities as required
+- Take immediate action to contain the breach and prevent further unauthorized access
+- Provide information about what happened, what information was involved, and what steps we are taking
+
+### Section 15: updates (prose)
+headline: 13. Changes to This Privacy Notice
+body: We may update this Privacy Notice from time to time to reflect changes in our data processing practices, new legal requirements or regulatory guidance, technology updates or new services, and business operational changes.
+body: When we make updates, we will post the revised Privacy Notice on this page and update the “Last Updated” at the top of the document.
+body: For significant changes that affect your rights or how we handle your information, we will provide additional notice (such as by email or a website banner) and, where required by law, obtain your consent.
+
+### Section 16: contact (prose)
+headline: 14. Contact Us
+body: If you have any questions, concerns, or requests regarding this Privacy Notice or how your personal information is handled, please contact us using the communication method provided on the website where your data was collected.
 
 ## Page: quote
 meta_title: Request a Freight Quote | 1st Choice Logistics
