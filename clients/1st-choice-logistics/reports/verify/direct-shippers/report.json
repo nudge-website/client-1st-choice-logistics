@@ -1,0 +1,39 @@
+{
+  "target": "http://127.0.0.1:4637/direct-shippers/",
+  "consoleErrors": [],
+  "findings": [
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "23/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "mobile-360",
+        "mobile-390",
+        "tablet-768",
+        "laptop-1024"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "15/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "desktop-1440",
+        "wide-1920"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~22/120 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "mobile-360",
+        "mobile-390",
+        "tablet-768",
+        "laptop-1024",
+        "desktop-1440",
+        "wide-1920"
+      ]
+    }
+  ]
+}

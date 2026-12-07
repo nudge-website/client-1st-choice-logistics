@@ -2,26 +2,12 @@
 
 Viewports: 360 / 390 / 768 / 1024 / 1440 / 1920 px  ·  Heuristic pass (pair with `/design-review` for taste & flows).
 
-**Findings:** 4 high · 4 medium · 0 low
+**Findings:** 2 high · 0 medium · 0 low
 
 ## HIGH
-- **focus-visible** — 12/25 sampled interactive elements show no visible focus indicator.  
-  ↳ seen at: mobile-360
-- **focus-visible** — 11/25 sampled interactive elements show no visible focus indicator.  
-  ↳ seen at: mobile-390, tablet-768
-- **focus-visible** — 6/25 sampled interactive elements show no visible focus indicator.  
-  ↳ seen at: laptop-1024
-- **focus-visible** — 5/25 sampled interactive elements show no visible focus indicator.  
-  ↳ seen at: desktop-1440, wide-1920
-
-## MEDIUM
-- **contrast** — ~27/110 sampled text nodes below WCAG AA contrast (approximate).  
-  ↳ seen at: mobile-360
-- **contrast** — ~27/112 sampled text nodes below WCAG AA contrast (approximate).  
-  ↳ seen at: mobile-390, tablet-768
-- **contrast** — ~27/108 sampled text nodes below WCAG AA contrast (approximate).  
-  ↳ seen at: laptop-1024
-- **contrast** — ~27/109 sampled text nodes below WCAG AA contrast (approximate).  
+- **focus-visible** — 23/25 sampled interactive elements show no visible focus indicator.  
+  ↳ seen at: mobile-360, mobile-390, tablet-768, laptop-1024
+- **focus-visible** — 15/25 sampled interactive elements show no visible focus indicator.  
   ↳ seen at: desktop-1440, wide-1920
 
 ## Screenshots
