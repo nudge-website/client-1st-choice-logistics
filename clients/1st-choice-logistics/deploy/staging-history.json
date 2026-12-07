@@ -243,6 +243,15 @@
       "changes": [
         "site: override tar to 8.x (build-time advisory), audit fix"
       ]
+    },
+    {
+      "at": "2026-12-07T09:09:16Z",
+      "deployment": "dpl_CxiNbxoEuWpcf8rB4D3mqBEigzCS",
+      "url": "https://1st-choice-logistics-704h8q5e1-kushalriqs-projects.vercel.app",
+      "commit": "4b387019d14eadf0d996b35d507730057296bc17",
+      "changes": [
+        "verify: Made the two approved fixes (a darker gold for one menu link, Henderson"
+      ]
     }
   ]
 }
