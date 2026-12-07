@@ -1,5 +1,5 @@
 {
-  "commit": "4b387019d14eadf0d996b35d507730057296bc17",
+  "commit": "d3113ac315700cc49507a9c12c1549946c6cf3dd",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,10 +10,10 @@
     "automaticAliases": [
       "1st-choice-logistics-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1796634534536,
-    "buildingAt": 1796634535614,
+    "bootedAt": 1796639107839,
+    "buildingAt": 1796639108870,
     "buildSkipped": false,
-    "createdAt": 1796634534536,
+    "createdAt": 1796639107839,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "type": "user",
@@ -21,26 +21,26 @@
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1796634535614,
-      "timeToReady": 17680
+      "startTime": 1796639108870,
+      "timeToReady": 23894
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "1d9d4c0c3fdd2fdbaa808826631828f2adb480d4",
+      "sha": "d3113ac315700cc49507a9c12c1549946c6cf3dd",
       "repoId": 1448106579
     },
-    "id": "dpl_CxiNbxoEuWpcf8rB4D3mqBEigzCS",
-    "initReadyAt": 1796634553294,
+    "id": "dpl_3LkHvEVvKrwuyzMXs9qQ1YytiaSF",
+    "initReadyAt": 1796639132764,
     "name": "1st-choice-logistics",
     "meta": {
       "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "verify: Made the two approved fixes (a darker gold for one menu link, Henderson  (studio server, kushal)",
+      "githubCommitMessage": "modifications: The bottom line of the footer now reads exactly \"Established 2012 FCL LL (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-1st-choice-logistics",
-      "githubCommitSha": "1d9d4c0c3fdd2fdbaa808826631828f2adb480d4",
+      "githubCommitSha": "d3113ac315700cc49507a9c12c1549946c6cf3dd",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-1st-choice-logistics",
@@ -61,7 +61,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1796634553294,
+    "ready": 1796639132764,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -75,7 +75,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "1st-choice-logistics-704h8q5e1-kushalriqs-projects.vercel.app",
+    "url": "1st-choice-logistics-jw04f8lo6-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -87,27 +87,27 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "1st-choice-logistics",
       "project_id": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
-      "deployment_id": "dpl_CxiNbxoEuWpcf8rB4D3mqBEigzCS",
+      "deployment_id": "dpl_3LkHvEVvKrwuyzMXs9qQ1YytiaSF",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_rfisgwa2d",
-        "createdAt": 1796634532459,
+        "id": "bld_eut07qmiv",
+        "createdAt": 1796639105682,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1796634532459,
+        "readyStateAt": 1796639105682,
         "output": [
           {
-            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-f7538ba8071693d17ab797ad1feb97e3d2__",
-            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-f7538ba8071693d17ab797ad1feb97e3d2"
+            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-19904efa806e65e3ce04ebc0f90dab3eb6__",
+            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-19904efa806e65e3ce04ebc0f90dab3eb6"
           }
         ]
       }
     ],
-    "aliasAssignedAt": 1796634553495,
+    "aliasAssignedAt": 1796639132963,
     "build": {
       "env": [
         "CI",
@@ -298,7 +298,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/CxiNbxoEuWpcf8rB4D3mqBEigzCS",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/1st-choice-logistics/3LkHvEVvKrwuyzMXs9qQ1YytiaSF",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",

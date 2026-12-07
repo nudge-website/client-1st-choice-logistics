@@ -252,6 +252,16 @@
       "changes": [
         "verify: Made the two approved fixes (a darker gold for one menu link, Henderson"
       ]
+    },
+    {
+      "at": "2026-12-07T10:25:33Z",
+      "deployment": "dpl_3LkHvEVvKrwuyzMXs9qQ1YytiaSF",
+      "url": "https://1st-choice-logistics-jw04f8lo6-kushalriqs-projects.vercel.app",
+      "commit": "d3113ac315700cc49507a9c12c1549946c6cf3dd",
+      "changes": [
+        "modifications: The bottom line of the footer now reads exactly \"Established 2012 FCL LL",
+        "modifications: The Privacy Notice page (footer link) now shows the client's own notice"
+      ]
     }
   ]
 }
