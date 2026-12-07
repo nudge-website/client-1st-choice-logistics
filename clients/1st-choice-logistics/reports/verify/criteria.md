@@ -5,7 +5,7 @@
 #
 # Mark every line. A tick needs "evidence: <what proves it>".
 # Anything unmet needs "deferred: <reason>". Both are gated.
-# Answered at verify, 2026-12-07, against the local build staged that morning, after the client's revisions of 2026-11-30 (brief.md, "Revisions of 2026-11-30"). Paths are under clients/1st-choice-logistics/.
+# Answered at verify, 2026-12-07, against the local build staged that morning, after the client's revisions of 2026-11-30 (brief.md, "Revisions of 2026-11-30"). Paths are under clients/1st-choice-logistics/. Re-checked after the two fixes of the same day.
 
 ## Fix: what they were told the new site would do
 
@@ -47,7 +47,7 @@
       was: Your homepage has two main heading tags and both are empty
 - [x] Titles that name the service and the place, such as "Hot Shot and Expedited Freight, Henderson NV | 1st Choice Logistics". evidence: one title per route naming the service, e.g. "Expedited & Hot Shot Transportation | 1st Choice Logistics", "Freight Solutions for Direct Shippers | 1st Choice Logistics" (built HTML). The place is in the description and structured data rather than every title since the 2026-11-30 rewrite
       was: The homepage title Google shows is "Logistics | 1st Choice Logistics"
-- [ ] One location everywhere, Henderson, with the old addresses redirected so nothing that links to them breaks. deferred: being fixed, reports/verify/review.md High 2. Henderson is the only address in the footer and structured data, and site/vercel.json carries 80 permanent redirects; but three archived posts still say "logistics in South San Francisco, California" (blog the-best-practices-to-prevent-cargo-damage, how-logistics-can-benefit-supply-chains, marketing-your-logistics-business-online)
+- [x] One location everywhere, Henderson, with the old addresses redirected so nothing that links to them breaks. evidence: 0 of the 37 built pages carry "South San Francisco" (built HTML, 2026-12-07, after the three archived posts were corrected to "Henderson, Nevada", reports/verify/review.md Fixed 2); Henderson is the address in the footer and structured data on every route; site/vercel.json carries 80 permanent redirects from the old addresses, each destination built
       was: Your About page address and your Photo Gallery title still say South San Francisco
 - [ ] Either a short piece every month on the freight you actually move, or the dates and the homepage box taken off until there is. deferred: the client decides. The homepage box is gone (reports/verify/home/screenshots/desktop-1440.png); the archive keeps its dates under "These articles are kept as an archive and are not updated" (reports/verify/blog/screenshots/mobile-390.png), per the report's R-05 "[YOU] Decide whether to publish monthly" and brief.md blog row
       was: The blog has 20 posts and the newest is from August 2022
@@ -63,7 +63,7 @@
 
 - [x] A visible label above every field. evidence: every field on /quote/ has a visible label and hint above it (reports/verify/quote/screenshots/desktop-1440.png, mobile-390.png); the homepage no longer carries a form
       was: 4 of the 5 form fields on the homepage have no label a screen reader can announce
-- [ ] Tap targets at least a fingertip wide and text that passes the contrast minimum. deferred: being fixed, reports/verify/review.md High 1: one menu link, All Industries We Serve, measures 4.33:1. Everything else measured passes (composited contrast walk on /, /about/, /millwork/, /direct-shippers/); 1 or 2 small inline links under 44px on six service pages (review.md Medium)
+- [x] Tap targets at least a fingertip wide and text that passes the contrast minimum. evidence: composited contrast walk on /, /about/, /millwork/, /direct-shippers/ finds no text under the minimum; the one menu link that was, All Industries We Serve, measures 7.25:1 after the fix (reports/verify/review.md Fixed 1); harness tap-target audit 0 high on all 37 routes, with 1 or 2 small inline links at 360 or 390 on seven service pages kept as Medium (reports/verify/summary.md)
       was: 38 of 47 things you can tap on the homepage are smaller than a fingertip, and 9 text samples are hard to read
 
 ### Repeat Customers & Follow-up (worth 5 of 100)
