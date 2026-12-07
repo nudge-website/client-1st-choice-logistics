@@ -262,6 +262,15 @@
         "modifications: The bottom line of the footer now reads exactly \"Established 2012 FCL LL",
         "modifications: The Privacy Notice page (footer link) now shows the client's own notice"
       ]
+    },
+    {
+      "at": "2026-12-07T12:48:38Z",
+      "deployment": "dpl_13Rs6XvmzpdEGXEfHmh3DiRWnRUF",
+      "url": "https://1st-choice-logistics-iqtsoc46h-kushalriqs-projects.vercel.app",
+      "commit": "e1d0e06d250759f1c64f8df3da03a03b6b86ee2d",
+      "changes": [
+        "modifications: 48 foot is gone from the whole site: the Full Truckload trailer list now"
+      ]
     }
   ]
 }
