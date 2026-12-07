@@ -2,7 +2,7 @@
   "client": "1st Choice Logistics",
   "slug": "1st-choice-logistics",
   "created": "2026-11-06",
-  "current": "modifications",
+  "current": "verify",
   "stages": {
     "start": {
       "status": "done",
@@ -18,15 +18,15 @@
     },
     "build": {
       "status": "done",
-      "completed": "2026-11-23T09:10:49"
+      "completed": "2026-12-07T07:36:53"
     },
     "lint": {
       "status": "done",
-      "completed": "2026-11-23T09:12:34"
+      "completed": "2026-12-07T07:36:53"
     },
     "verify": {
-      "status": "done",
-      "completed": "2026-11-23T09:36:11"
+      "status": "pending",
+      "completed": null
     },
     "modifications": {
       "status": "pending",
@@ -41,5 +41,5 @@
       "completed": null
     }
   },
-  "updated": "2026-11-23T09:36:11"
+  "updated": "2026-12-07T07:36:53"
 }

@@ -11,19 +11,19 @@
       "id": "subtext-length",
       "severity": "warn",
       "file": "copy.md",
-      "line": 39,
+      "line": 41,
       "message": "hero subtext over 20 words",
       "source": "taste \u00a714",
-      "excerpt": "subtext: From expedited shipments to specialized project deliveries, we provide freight forwarders, 3PLs, and direct shippers with dependable capacity, proactiv"
+      "excerpt": "subtext: An experienced freight brokerage providing 3PLs, freight forwarders, and direct shippers with dependable capacity, proactive communication, and persona"
     },
     {
       "id": "headline-length",
       "severity": "warn",
       "file": "copy.md",
       "line": 547,
-      "message": "headline is 25 words; 6-12 carries best",
+      "message": "headline is 24 words; 6-12 carries best",
       "source": "ogilvy",
-      "excerpt": "headline: From cost-effective domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor"
+      "excerpt": "headline: From domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor critical deadl"
     },
     {
       "id": "video-preload",

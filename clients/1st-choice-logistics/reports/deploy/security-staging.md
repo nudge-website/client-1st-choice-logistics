@@ -1,10 +1,10 @@
 # Security check: 1st-choice-logistics (staging)
 
-Ran 2026-12-07T07:34:08Z against https://1st-choice-logistics-staging.vercel.app. 1 finding(s) fail the check.
+Ran 2026-12-07T07:37:43Z against https://1st-choice-logistics-staging.vercel.app. Nothing fails the check.
 
 | Severity | What | Where | Fix |
 |---|---|---|---|
-| high | 1 production dependency has a known high or critical vulnerability: tar (high), and this site has server routes that run them | site/package-lock.json | npm audit fix in site/ within the same majors, commit the lockfile (back to build) |
+| | nothing found | | |
 
 ## Headers the live site sends
 

@@ -234,6 +234,15 @@
       "changes": [
         "modifications: Headshot removed from About; her name reads 'Destiny Jimenez, CTB'; the"
       ]
+    },
+    {
+      "at": "2026-12-07T07:37:24Z",
+      "deployment": "dpl_HNwNFDG7YtNN1fUr8CnCpBFnB3Ef",
+      "url": "https://1st-choice-logistics-33q2as5be-kushalriqs-projects.vercel.app",
+      "commit": "6df200a72aa1e5b4e895338bf625cbd627e41e9a",
+      "changes": [
+        "site: override tar to 8.x (build-time advisory), audit fix"
+      ]
     }
   ]
 }
