@@ -71,7 +71,7 @@ sections:
     items:
       - {
           title: "Full Truckload",
-          body: "Dedicated 48 or 53 foot capacity when the freight fills a trailer.",
+          body: "Dedicated 53 foot capacity when the freight fills a trailer.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }

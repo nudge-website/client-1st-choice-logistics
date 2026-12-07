@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-rendered_from: "2103ed4ed96c"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "f43ca3792096"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "quote", label: "Request a Freight Quote", target: "/quote/", intent: "price a load", primary: true }
   - { key: "call", label: "Call 702-946-3700", target: "tel:+17029463700", intent: "talk to a person now", primary: false }
@@ -63,7 +63,7 @@ headline: Our Transportation Services
 lede: The right equipment and the right carrier for each shipment, coordinated across the United States, Canada and Mexico.
 label: Ready to move your freight?
 item: Expedited & Hot Shot :: Time-sensitive freight by Sprinter van, straight truck or hot shot, with updates as it moves.
-item: Full Truckload :: Dry van capacity on 48 or 53 foot trailers, matched to your schedule.
+item: Full Truckload :: Dry van capacity on 53 foot trailers, matched to your schedule.
 item: Flatbed & Heavy Haul :: Flatbed, step deck, Conestoga and oversize freight, planned around permits and site access.
 item: LTL & Partials :: Smaller and partial shipments, with the paperwork and appointments handled for you.
 item: Intermodal & Drayage :: Domestic intermodal and international container drayage through major U.S. ports and rail ramps.
@@ -329,7 +329,7 @@ headline: Vehicle types
 item: Sprinter van :: Dedicated, for smaller urgent loads
 item: Straight truck :: Pallets that outgrow a van
 item: Hot shot flatbed :: Open deck, time-critical
-item: Dry van :: 48 or 53 foot
+item: Dry van :: 53 foot
 
 ### Section 4: needs (list-columns)
 headline: What we need for a quote
@@ -343,7 +343,7 @@ item: Phone :: So the person handling your shipment can reach you.
 ### Section 5: related (index)
 headline: Related services
 lede: Expedited freight often sits alongside other shipments. We coordinate them together.
-item: Full Truckload :: Dedicated 48 or 53 foot capacity when the load fills a trailer.
+item: Full Truckload :: Dedicated 53 foot capacity when the load fills a trailer.
 item: Flatbed & Heavy Haul :: Open deck and oversize shipments, planned around the load.
 item: Trade Shows & Events :: Exhibits planned around the venue's schedule.
 item: 3PLs & Freight Forwarders :: Time-critical capacity for your customers, handled with care.
@@ -393,7 +393,7 @@ item: Phone :: So the person handling your shipment can reach you.
 headline: Related services
 lede: Open deck freight is often part of a larger project. We coordinate the rest of it too.
 item: Project & Job-Site Deliveries :: Architectural products scheduled around when the site is ready.
-item: Full Truckload :: Dedicated 48 or 53 foot capacity for enclosed freight.
+item: Full Truckload :: Dedicated 53 foot capacity for enclosed freight.
 item: Expedited & Hot Shot :: Hot shot flatbed and other time-critical options.
 item: Direct Shippers :: How we support manufacturers, contractors and fabricators.
 
@@ -403,8 +403,8 @@ lede: Share the dimensions and the timeline and we will plan the move with you, 
 cta: Request a Freight Quote
 
 ## Page: full-truckload
-meta_title: Full Truckload Freight, 48 or 53 Foot | 1st Choice Logistics
-meta_description: Full truckload freight on 48 or 53 foot trailers, coordinated through a nationwide network of vetted carriers by a Las Vegas area freight brokerage.
+meta_title: Full Truckload Freight, 53 Foot | 1st Choice Logistics
+meta_description: Full truckload freight on 53 foot trailers, coordinated through a nationwide network of vetted carriers by a Las Vegas area freight brokerage.
 
 ### Section 1: head (image-first)
 headline: Full Truckload
@@ -422,7 +422,6 @@ item: We keep you informed :: Tracking links by email as it moves, and one point
 
 ### Section 3: equipment (strip)
 headline: Trailer types
-item: Dry van :: 48 foot
 item: Dry van :: 53 foot
 item: Flatbed :: For freight that loads from the side or top
 item: Conestoga :: Flatbed loading, covered
@@ -631,7 +630,7 @@ item: Phone :: So the person handling your shipment can reach you.
 ### Section 4: related (index)
 headline: Related services
 lede: As shipments grow or deadlines tighten, we coordinate the option that fits.
-item: Full Truckload :: Dedicated 48 or 53 foot capacity when the freight fills a trailer.
+item: Full Truckload :: Dedicated 53 foot capacity when the freight fills a trailer.
 item: Expedited & Hot Shot :: Dedicated Sprinter van and straight truck options for urgent freight.
 item: Trade Shows & Events :: Exhibits and displays planned around the venue's schedule.
 item: Direct Shippers :: How we support businesses that ship their own freight.
@@ -938,7 +937,7 @@ cta: Request a Freight Quote
 headline: Transportation services
 lede: Tell us the freight, the timeline and the destination. We plan the move, work to secure a qualified carrier and keep you informed until it is delivered.
 item: Expedited & Hot Shot :: Time-critical freight by dedicated Sprinter van, straight truck or hot shot flatbed, with proactive updates from pickup to delivery.
-item: Full Truckload :: Dedicated 48 or 53 foot capacity for your freight, coordinated around your lane, your schedule and your receiving requirements.
+item: Full Truckload :: Dedicated 53 foot capacity for your freight, coordinated around your lane, your schedule and your receiving requirements.
 item: Flatbed & Heavy Haul :: Flatbed, step deck, Conestoga and oversize shipments, planned around the dimensions, securement and permits each load requires.
 item: LTL & Partials :: Less than truckload and partial truckload shipments, with the bill of lading prepared and pickup and delivery coordinated for you.
 item: Intermodal & Drayage :: Domestic intermodal for qualifying long-distance lanes, and container drayage through major U.S. ports and rail ramps.

@@ -51,7 +51,7 @@ sections:
       - { title: "Sprinter van", body: "Dedicated, for smaller urgent loads" }
       - { title: "Straight truck", body: "Pallets that outgrow a van" }
       - { title: "Hot shot flatbed", body: "Open deck, time-critical" }
-      - { title: "Dry van", body: "48 or 53 foot" }
+      - { title: "Dry van", body: "53 foot" }
 
   - id: needs
     kind: list-columns
@@ -72,7 +72,7 @@ sections:
     items:
       - {
           title: "Full Truckload",
-          body: "Dedicated 48 or 53 foot capacity when the load fills a trailer.",
+          body: "Dedicated 53 foot capacity when the load fills a trailer.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }

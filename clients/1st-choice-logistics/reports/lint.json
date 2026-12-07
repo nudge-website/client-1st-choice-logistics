@@ -20,7 +20,7 @@
       "id": "headline-length",
       "severity": "warn",
       "file": "copy.md",
-      "line": 547,
+      "line": 546,
       "message": "headline is 24 words; 6-12 carries best",
       "source": "ogilvy",
       "excerpt": "headline: From domestic intermodal transportation to time-sensitive international container movements, we coordinate dependable capacity, monitor critical deadl"

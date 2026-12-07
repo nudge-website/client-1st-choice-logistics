@@ -79,7 +79,7 @@ sections:
         }
       - {
           title: "Full Truckload",
-          body: "Dedicated 48 or 53 foot capacity for enclosed freight.",
+          body: "Dedicated 53 foot capacity for enclosed freight.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }

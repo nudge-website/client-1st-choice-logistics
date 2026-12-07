@@ -39,7 +39,7 @@ sections:
         }
       - {
           title: "Full Truckload",
-          body: "Dedicated 48 or 53 foot capacity for your freight, coordinated around
+          body: "Dedicated 53 foot capacity for your freight, coordinated around
             your lane, your schedule and your receiving requirements.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"

@@ -2,8 +2,8 @@
 # close. Rewritten 2026-11-30 in the client's voice (change request items 1
 # and 17): service-led rather than price-led. "Within one hour of request"
 # from the old page is unconfirmed (facts.md, unticked) and is not used.
-title: "Full Truckload Freight, 48 or 53 Foot | 1st Choice Logistics"
-description: "Full truckload freight on 48 or 53 foot trailers, coordinated
+title: "Full Truckload Freight, 53 Foot | 1st Choice Logistics"
+description: "Full truckload freight on 53 foot trailers, coordinated
   through a nationwide network of vetted carriers by a Las Vegas area freight
   brokerage."
 nav_key: full-truckload
@@ -44,7 +44,6 @@ sections:
     kind: strip
     headline: "Trailer types"
     items:
-      - { title: "Dry van", body: "48 foot" }
       - { title: "Dry van", body: "53 foot" }
       - { title: "Flatbed", body: "For freight that loads from the side or top" }
       - { title: "Conestoga", body: "Flatbed loading, covered" }

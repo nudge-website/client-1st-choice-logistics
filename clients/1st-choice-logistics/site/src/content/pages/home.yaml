@@ -107,7 +107,7 @@ sections:
         }
       - {
           title: "Full Truckload",
-          body: "Dry van capacity on 48 or 53 foot trailers, matched to your schedule.",
+          body: "Dry van capacity on 53 foot trailers, matched to your schedule.",
           href: "/full-truckload/",
           icon: "ph:truck-trailer"
         }
