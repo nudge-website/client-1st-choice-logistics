@@ -105,8 +105,10 @@ footer:
     - { href: "https://www.linkedin.com/company/1st-choice-logistics-llc", label: "LinkedIn" }
     - { href: "https://www.facebook.com/1stchoicelogistics/", label: "Facebook" }
   # 2026-12-07, the client: "At the bottom, have read: Established 2012 FCL
-  # LLC dba 1st Choice Logistics", so the line leads with it.
-  fine: "Established {facts.established}. {facts.legal_name}. Woman-owned business. WBENC National Certification Number {facts.wbenc_number}."
+  # LLC dba 1st Choice Logistics". Later the same day the operator asked for
+  # exactly that line in place of the longer one (woman-owned and the WBENC
+  # number stay on the home trust and about credentials sections).
+  fine: "Established {facts.established} {facts.legal_name}"
 forms:
   sent: "Thank you for choosing 1st Choice Logistics. Our team has received your quote request and will review your shipment requirements. We look forward to assisting you."
   failed: "That did not send. Please call 702-946-3700 or email info@1stchoicelogistics.us and we will take the details from there."
