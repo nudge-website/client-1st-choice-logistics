@@ -271,6 +271,15 @@
       "changes": [
         "modifications: 48 foot is gone from the whole site: the Full Truckload trailer list now"
       ]
+    },
+    {
+      "at": "2026-12-08T08:40:33Z",
+      "deployment": "dpl_CbzKZsqzHhDCFFzHS6cL1uxK9nDo",
+      "url": "https://1st-choice-logistics-cfyvp6sft-kushalriqs-projects.vercel.app",
+      "commit": "6533fef80b9db7d754a07b2dcd286691133cc867",
+      "changes": [
+        "integrations: Website form leads into a Google Sheet, make-sheet step 1 ticked"
+      ]
     }
   ]
 }
