@@ -150,15 +150,19 @@
         "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
         "Mark done, or write what went wrong"
       ],
-      "ticked": [],
+      "ticked": [
+        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row"
+      ],
       "expects": "confirm",
       "state": "ready",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": null,
+      "ticked_by": "kushal",
+      "ticked_at": "2026-12-08T08:44:55Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:36:06Z"
+  "updated": "2026-12-08T08:44:55Z"
 }
