@@ -4749,6 +4749,54 @@
       "text": "Saved 1 file(s) to the client repository (3fce2bb).",
       "run": null,
       "kind": "commit"
+    },
+    {
+      "id": "1bf777f46209",
+      "at": "2026-12-08T09:45:20Z",
+      "from": "system",
+      "text": "Saved 5 unsaved file(s) to the client repository before running (6ecfd77).",
+      "run": "bc7c5672c0c5",
+      "kind": "commit"
+    },
+    {
+      "id": "3d6151b2d217",
+      "at": "2026-12-08T09:45:21Z",
+      "from": "system",
+      "text": "Pulled the client repository (fast-forward).",
+      "run": "bc7c5672c0c5",
+      "kind": "git"
+    },
+    {
+      "id": "a3ff443fa3ce",
+      "at": "2026-12-08T09:45:21Z",
+      "from": "system",
+      "text": "Running deploy.",
+      "run": "bc7c5672c0c5"
+    },
+    {
+      "id": "c2cd9a58683d",
+      "at": "2026-12-08T09:45:41Z",
+      "from": "agent",
+      "text": "The ledger was already complete, so no tasks needed running. I corrected the stale deploy report to show dns and domain-live as done, and the deploy gate passes.",
+      "run": "bc7c5672c0c5",
+      "stage": "deploy",
+      "status": "READY"
+    },
+    {
+      "id": "483ba8a544d0",
+      "at": "2026-12-08T09:45:41Z",
+      "from": "system",
+      "text": "Gate passed for deploy.",
+      "run": "bc7c5672c0c5",
+      "kind": "gate-pass"
+    },
+    {
+      "id": "0e06d1cee8b6",
+      "at": "2026-12-08T09:45:41Z",
+      "from": "system",
+      "text": "ADVANCED   1st-choice-logistics / deploy -> current: deliver\nCHECKPOINT: a person does the handful of things no credential covers, as cards on the board's Go live tab before continuing",
+      "run": "bc7c5672c0c5",
+      "kind": "advance"
     }
   ],
   "asks": [
@@ -8683,18 +8731,28 @@
     {
       "id": "bc7c5672c0c5",
       "stage": "deploy",
-      "sessionId": null,
+      "sessionId": "309eb8b8-4771-4d4e-a655-61f4cf9f47c4",
       "resumedFrom": null,
       "trigger": "scheduler",
       "by": "scheduler",
       "started": "2026-12-08T09:45:19Z",
-      "finished": null,
-      "status": "running",
-      "result": null,
-      "cost": null,
-      "turns": null,
-      "durationMs": null,
-      "error": null
+      "finished": "2026-12-08T09:45:41Z",
+      "status": "done",
+      "result": {
+        "status": "READY",
+        "question": "",
+        "summary": "The ledger was already complete, so no tasks needed running. I corrected the stale deploy report to show dns and domain-live as done, and the deploy gate passes.",
+        "artifacts": [
+          "clients/1st-choice-logistics/deploy/ledger.json",
+          "clients/1st-choice-logistics/reports/deploy/report.md"
+        ],
+        "parsedBy": "json"
+      },
+      "cost": 0.1417164,
+      "turns": 11,
+      "durationMs": 19337,
+      "error": null,
+      "model": "claude-sonnet-5-5"
     }
   ]
 }
