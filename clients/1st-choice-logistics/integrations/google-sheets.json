@@ -96,17 +96,26 @@
           "key": "LEADS_SHEET_URL",
           "label": "the Web app URL (ends in /exec)",
           "scope": "client",
-          "held": false
+          "held": true
         }
       ],
       "expects": "confirm",
-      "state": "ready",
+      "state": "done",
       "paste": null,
       "value": null,
-      "evidence": null,
+      "evidence": "LEADS_SHEET_URL held (client), handed over on the board",
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:33:44Z"
+      "ticked_at": "2026-12-08T08:33:44Z",
+      "provided": {
+        "LEADS_SHEET_URL": {
+          "by": "kushal",
+          "at": "2026-12-08T08:34:04Z",
+          "scope": "client"
+        }
+      },
+      "answered_by": "kushal",
+      "answered": "2026-12-08T08:34:04Z"
     },
     {
       "id": "connect-site",
@@ -120,14 +129,11 @@
       "steps": [],
       "ticked": [],
       "expects": null,
-      "state": "blocked",
+      "state": "ready",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "make-sheet"
-      ]
+      "note": null
     },
     {
       "id": "test-send",
@@ -157,6 +163,6 @@
       ]
     }
   ],
-  "status": "needs-you",
-  "updated": "2026-12-08T08:33:44Z"
+  "status": "agent",
+  "updated": "2026-12-08T08:34:04Z"
 }
