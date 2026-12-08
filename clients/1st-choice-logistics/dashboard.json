@@ -9,11 +9,43 @@
       "at": "2026-11-23T04:39:03Z",
       "by": "kushal",
       "note": "the form came back"
+    },
+    "client_previewed": {
+      "done": true,
+      "at": "2026-12-08T09:00:11Z",
+      "by": "kushal",
+      "note": "the staged site was approved"
+    },
+    "client_signed_off": {
+      "done": true,
+      "at": "2026-12-08T09:00:11Z",
+      "by": "kushal",
+      "note": "approved the finished site"
     }
   },
   "stages": {},
   "notes": [],
   "log": [
+    {
+      "at": "2026-12-08T09:00:11Z",
+      "by": "kushal",
+      "event": "checkpoint.client_signed_off",
+      "payload": {
+        "done": true,
+        "note": "approved the finished site",
+        "files": []
+      }
+    },
+    {
+      "at": "2026-12-08T09:00:11Z",
+      "by": "kushal",
+      "event": "checkpoint.client_previewed",
+      "payload": {
+        "done": true,
+        "note": "the staged site was approved",
+        "files": []
+      }
+    },
     {
       "at": "2026-11-23T04:39:03Z",
       "by": "kushal",

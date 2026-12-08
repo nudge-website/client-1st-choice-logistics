@@ -310,7 +310,7 @@
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "ready",
+      "state": "done",
       "needs": [
         "staging-smoke",
         "security"
@@ -324,8 +324,8 @@
         "When they are happy, record that here and the site goes live."
       ],
       "expects": "approval",
-      "paste": null,
-      "value": null,
+      "paste": "Approved, recorded by kushal.",
+      "value": "Approved, recorded by kushal.",
       "evidence": null,
       "note": null
     },
@@ -333,7 +333,7 @@
       "id": "production-deploy",
       "title": "Deploy to production",
       "owner": "agent",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "vercel-project",
         "deploy-check",
@@ -348,10 +348,7 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "client-approval"
-      ]
+      "note": null
     },
     {
       "id": "smoke",
@@ -476,5 +473,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T08:49:54Z"
+  "updated": "2026-12-08T09:00:11Z"
 }

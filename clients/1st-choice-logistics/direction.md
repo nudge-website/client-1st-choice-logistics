@@ -1,6 +1,6 @@
 ---
 slug: "1st-choice-logistics"
-signed_off_on: ""
+signed_off_on: "2026-12-08"
 name: "The open road, one call away"
 read: "Big photographs of the road and the load, big plain type, very few words: a broker who answers, for shipping and project managers who already know freight."
 design_read: "Reading this as: a referral check site for seasoned shipping and millwork project managers, with a calm premium language, leaning toward editorial minimalism with full bleed photography."
