@@ -153,7 +153,8 @@
       "ticked": [
         "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row",
         "Open https://1st-choice-logistics-staging.vercel.app/quote/",
-        "Fill in every required field with made up shipment details and your own email address, then send it"
+        "Fill in every required field with made up shipment details and your own email address, then send it",
+        "Check the thank you line appears on the page"
       ],
       "expects": "confirm",
       "state": "ready",
@@ -162,9 +163,9 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:45:01Z"
+      "ticked_at": "2026-12-08T08:45:13Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:45:01Z"
+  "updated": "2026-12-08T08:45:13Z"
 }
