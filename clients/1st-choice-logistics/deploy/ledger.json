@@ -507,7 +507,8 @@
         "Delete every A, AAAA and CNAME record whose host is `www` or `@` (today it points at 192.124.249.157, 1stchoicelogistics.us., a parking page or the old site). Leave every other record alone, MX and TXT above all: they are the email.",
         "Add a **CNAME** record. Host: `www`. Value: `955fce9a42c11436.vercel-dns-016.com`. TTL: leave the default.",
         "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.1.1`. TTL: leave the default.",
-        "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.16.1`. TTL: leave the default."
+        "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.16.1`. TTL: leave the default.",
+        "Check the list now shows exactly those 3 records for `www` and `@`, and nothing else for them."
       ],
       "ticked_by": "kushal"
     },
@@ -554,5 +555,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:42:34Z"
+  "updated": "2026-12-08T09:42:36Z"
 }
