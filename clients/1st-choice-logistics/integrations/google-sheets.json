@@ -1,0 +1,153 @@
+{
+  "id": "google-sheets",
+  "name": "Website form leads into a Google Sheet",
+  "slug": "1st-choice-logistics",
+  "playbook": "references/integrations/google-sheets.md",
+  "added": "2026-12-08T08:23:31Z",
+  "added_by": "kushal",
+  "summary": "The website's quote form also writes every request as a row in a Google Sheet that Nudge makes and shares with the client, beside the email to quotes@1stchoicelogistics.us and the copy in the site's lead store. The sheet is fed by a small Google Apps Script web app; its address is the only thing the site holds",
+  "flows": [
+    {
+      "from": "Quote form",
+      "page": "/quote/",
+      "fields": [
+        "company",
+        "name",
+        "email",
+        "phone",
+        "service",
+        "equipment",
+        "origin",
+        "destination",
+        "pickup",
+        "delivery",
+        "commodity",
+        "weight",
+        "im_type",
+        "container",
+        "cargo_weight",
+        "available",
+        "chassis",
+        "direction",
+        "port",
+        "container_no",
+        "steamship",
+        "lfd",
+        "return_notes",
+        "pieces",
+        "message",
+        "files"
+      ],
+      "today": "posts to /api/quote/ (src/lib/forms.ts): saved to the lead store, then emailed through Resend to site.forms_to (quotes@1stchoicelogistics.us)",
+      "to": "the same, plus a row on the Leads tab of the Google Sheet: Received, then one column per question under the form's own titles, attachments by file name, the page and where the visitor came from. A request from the staging link goes on the Test leads tab",
+      "unsure": "nothing on the site's side; the sheet and its web app address are made by the operator",
+      "seen": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "site-sends",
+      "title": "The quote form sends every request to the Google Sheet as well as the email",
+      "owner": "agent",
+      "needs": [],
+      "after": "build",
+      "why": "forms.ts writes the row at the same time as the email whenever LEADS_SHEET_URL is set, and never instead of it: the sheet being down costs the row, not the lead",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "site/src/lib/forms.ts toSheet(): every form posts its row to LEADS_SHEET_URL beside the Resend email, awaited before answering; LEADS_SHEET_URL listed in site/.env.example; integrations/google-sheets-script.txt is the sheet script (run in Node against a stand in spreadsheet 2026-12-08: Leads and Test leads tabs, new labels as new columns, text kept as text, a non lead refused). Built on the host 2026-12-08; lint 0 errors",
+      "note": null
+    },
+    {
+      "id": "make-sheet",
+      "title": "Make the Google Sheet and hand the agent its address",
+      "owner": "operator",
+      "needs": [],
+      "why": "The sheet lives in a Google account and nothing the studio holds can make one there, so this is the one part done by hand. About five minutes, once",
+      "steps": [
+        "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open",
+        "Open https://sheets.new, signed in to the Google account that should own the sheet. A blank spreadsheet opens",
+        "Click **Untitled spreadsheet** at the top left and name it `1st Choice Logistics website quotes`",
+        "Click **Extensions**, then **Apps Script**. A code editor opens in a new tab. Click **Untitled project** at the top and name it `Website quotes`",
+        "In the editor, select everything and delete it. Copy all of the script from step 1, paste it in, and press Cmd+S to save",
+        "Click **Deploy** at the top right, then **New deployment**. Click the cog beside Select type and choose **Web app**",
+        "Set Execute as to **Me** and Who has access to **Anyone** (not \"Anyone with Google account\"). Click **Deploy**",
+        "Click **Authorize access** and pick the same Google account. If Google says it has not verified the app, click **Advanced**, then **Go to Website quotes**, then **Allow**",
+        "Copy the **Web app URL** (it ends in /exec), paste it in the box below and press Hand it over",
+        "Share the sheet with the client from its **Share** button whenever you are ready. Quotes arrive in it either way"
+      ],
+      "ticked": [
+        "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open"
+      ],
+      "provides": [
+        {
+          "key": "LEADS_SHEET_URL",
+          "label": "the Web app URL (ends in /exec)",
+          "scope": "client",
+          "held": false
+        }
+      ],
+      "expects": "confirm",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "ticked_by": "kushal",
+      "ticked_at": "2026-12-08T08:32:56Z"
+    },
+    {
+      "id": "connect-site",
+      "title": "Check the sheet answers, then put its address on the website and stage it again",
+      "owner": "agent",
+      "needs": [
+        "site-sends",
+        "make-sheet"
+      ],
+      "why": "Opening the address must answer {\"ok\":true,\"app\":\"nudge-leads-sheet\"} and one test row must land on the Test leads tab before the site is given it. Then deploy.mjs plan and run: env-vars sets LEADS_SHEET_URL on Vercel and the site is staged again with it",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "blocked",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "make-sheet"
+      ]
+    },
+    {
+      "id": "test-send",
+      "title": "Send one test quote from the staging link and see it arrive in the sheet",
+      "owner": "operator",
+      "needs": [
+        "connect-site"
+      ],
+      "why": "The one real send through the form is the proof that the website, not just the agent's test, reaches the sheet",
+      "steps": [
+        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
+        "Fill in every required field with made up shipment details and your own email address, then send it",
+        "Check the thank you line appears on the page",
+        "Open the sheet: your request is a new row on the **Test leads** tab. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
+        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
+        "Mark done, or write what went wrong"
+      ],
+      "ticked": [],
+      "expects": "confirm",
+      "state": "blocked",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "connect-site"
+      ]
+    }
+  ],
+  "status": "needs-you",
+  "updated": "2026-12-08T08:32:56Z"
+}

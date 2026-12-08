@@ -1,0 +1,91 @@
+/**
+ * 1st Choice Logistics: website quote requests into this Google Sheet.
+ *
+ * Made by Nudge. The website (src/lib/forms.ts) sends every quote request
+ * here as it arrives, beside the email to quotes@. Each one is a row on the
+ * Leads tab, newest at the bottom. A request sent from the staging link is a
+ * test and goes on the Test leads tab instead, so the Leads tab only ever
+ * holds real ones.
+ *
+ * Columns are the form's own questions. A question the form adds later gets
+ * a new column at the end; nothing is ever moved or overwritten, so columns
+ * you add yourself (a status, a note, who followed up) are safe.
+ *
+ * Paste all of this into Extensions > Apps Script, replacing what is there,
+ * then Deploy > New deployment > Web app, Execute as Me, Who has access Anyone.
+ */
+
+const LEADS = 'Leads';
+const TESTS = 'Test leads';
+const RECEIVED = 'Received';
+const TIME_ZONE = 'America/Los_Angeles';
+
+/** One lead from the website: { received, test, columns: [[label, value], ...] }. */
+function doPost(e) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const lead = JSON.parse(e.postData.contents);
+    const columns = ((lead && lead.columns) || []).filter((c) => Array.isArray(c) && c[0]);
+    // Anything that is not a lead from the website adds nothing, not even an empty row.
+    if (!columns.length) return answer({ ok: false, error: 'not a lead' });
+    const book = SpreadsheetApp.getActiveSpreadsheet();
+    const sheet = tab(book, lead.test ? TESTS : LEADS);
+
+    // The heading row: Received first, then every label in the order sent.
+    const width = sheet.getLastColumn();
+    const header = width ? sheet.getRange(1, 1, 1, width).getValues()[0].map(String) : [];
+    let grew = false;
+    for (const label of [RECEIVED, ...columns.map((c) => String(c[0]))]) {
+      if (!header.includes(label)) { header.push(label); grew = true; }
+    }
+    if (grew) {
+      sheet.getRange(1, 1, 1, header.length).setValues([header]).setFontWeight('bold');
+      sheet.setFrozenRows(1);
+    }
+
+    const byLabel = new Map(columns.map((c) => [String(c[0]), c[1]]));
+    const when = lead.received ? new Date(lead.received) : new Date();
+    sheet.appendRow(header.map((h) => (h === RECEIVED ? when : cell(byLabel.get(h)))));
+    const row = sheet.getLastRow();
+    sheet.getRange(row, header.indexOf(RECEIVED) + 1).setNumberFormat('yyyy-mm-dd hh:mm');
+    return answer({ ok: true, tab: sheet.getName(), row: row });
+  } catch (err) {
+    return answer({ ok: false, error: String((err && err.message) || err) });
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/** Opening the address in a browser says what it is, so a wrong link is easy to spot. */
+function doGet() {
+  return answer({ ok: true, app: 'nudge-leads-sheet' });
+}
+
+/** The tab by name, made the first time. A new spreadsheet's empty first tab becomes Leads. */
+function tab(book, name) {
+  const found = book.getSheetByName(name);
+  if (found) return found;
+  book.setSpreadsheetTimeZone(TIME_ZONE);
+  if (name === LEADS) {
+    const blank = book.getSheets().find((s) => s.getName() !== TESTS && s.getLastRow() === 0 && s.getLastColumn() === 0);
+    if (blank) return blank.setName(LEADS);
+    return book.insertSheet(LEADS, 0);
+  }
+  return book.insertSheet(name, book.getSheets().length);
+}
+
+/**
+ * A value as the sheet should keep it. A leading = + - or @ would be read as
+ * a formula, and a leading zero (a ZIP code) would be dropped, so both are
+ * kept as text.
+ */
+function cell(v) {
+  if (v === undefined || v === null) return '';
+  const s = String(v);
+  return /^[=+\-@]/.test(s) || /^0\d/.test(s) ? "'" + s : s;
+}
+
+function answer(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}

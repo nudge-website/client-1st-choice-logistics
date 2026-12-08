@@ -39,6 +39,12 @@
  *   ack           an acknowledgment to the visitor once the lead is in, which
  *                 never fails the request
  *
+ * 2026-12-08, every lead is also a row in a Google Sheet the studio shares
+ * with the client, when the site has one (LEADS_SHEET_URL, the web app
+ * address of the script in integrations/google-sheets-script.txt). Sent at
+ * the same time as the email, never instead of it: the sheet being down
+ * costs the row, not the lead.
+ *
  * And for every form: a submission faster than a person could type (the
  * `nudge_t` milliseconds forms-client.ts sends, under 3 seconds) is told it
  * worked and dropped, like the honeypot. A form posted with no script sends no
@@ -54,6 +60,8 @@
  *   FORMS_FROM             the sender, on the domain verified in Resend
  *   BLOB_READ_WRITE_TOKEN  set by Vercel when the lead store is connected to
  *                          the project (the deploy ledger's lead-store task)
+ *   LEADS_SHEET_URL        the Google Sheet's web app address, handed over on
+ *                          the board's Integrations tab (google-sheets)
  *
  * Read from process.env when a request arrives, never import.meta.env, which
  * Vite would write into the bundle at build time.
@@ -62,8 +70,8 @@
  * no script, a 303 back to the page at #<form>-sent or #<form>-failed, which
  * the form's status lines show with :target. It never returns an error's
  * text: what went wrong is logged on Vercel, and the visitor is told to call.
- * The visitor is told it worked when the lead was saved or emailed, because
- * either way it reached the client.
+ * The visitor is told it worked when the lead was saved, emailed or put in
+ * the sheet, because any one of them reached the client.
  */
 import type { APIContext } from "astro";
 import { getEntry } from "astro:content";
@@ -198,6 +206,34 @@ async function remember(marker: string, key: string): Promise<void> {
   }
 }
 
+/**
+ * The lead as one row of the Google Sheet. The script behind the address
+ * (integrations/google-sheets-script.txt) appends it under the column of the
+ * same label, adds a column for a label it has not seen, and puts a test lead
+ * on its own tab. It answers {"ok":true} once the row is in; anything else,
+ * including Google's sign in page when the web app is not open to anyone, is
+ * a failure. Logged, never thrown.
+ */
+async function toSheet(url: string, row: { received: string; test: boolean; columns: [string, string][] }, key: string): Promise<boolean> {
+  try {
+    // Apps Script answers a POST with a redirect to the result, which fetch
+    // follows as a GET; the row is written before the redirect.
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(row),
+      signal: AbortSignal.timeout(15000),
+    });
+    let ok = false;
+    try { ok = res.ok && (await res.json())?.ok === true; } catch { ok = false; }
+    if (!ok) console.error(`form '${key}': the Google Sheet did not take the lead (${res.status})`);
+    return ok;
+  } catch (e) {
+    console.error(`form '${key}': could not reach the Google Sheet (${(e as Error).name})`);
+    return false;
+  }
+}
+
 async function resend(key: string, payload: Record<string, unknown>, timeout: number): Promise<boolean> {
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -313,6 +349,22 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
     return reply(true);
   };
 
+  const label = (f: string) => spec.labels?.[f] ?? `${f[0].toUpperCase()}${f.slice(1)}`;
+  const came = described(source);
+
+  // The sheet's row, started now so it is written while the email is sent.
+  // Every field is a column whether it was filled in or not, so the first row
+  // lays out all of them and later rows line up under the same headings.
+  const sheetUrl = process.env.LEADS_SHEET_URL;
+  let sheeted: Promise<boolean> = Promise.resolve(false);
+  if (sheetUrl) {
+    const columns: [string, string][] = spec.fields.map((f) => [label(f), values[f] ?? ""]);
+    if (spec.rows && !spec.fields.includes(spec.rows.key)) columns.push([label(spec.rows.key), values[spec.rows.key] ?? ""]);
+    if (spec.files) columns.push([label(spec.files.field), uploads.map((u) => u.name).join(", ")]);
+    columns.push(["Page", page || clean(ctx.request.headers.get("referer"), 200)], ["Came from", came]);
+    sheeted = toSheet(sheetUrl, { received: created, test, columns }, key);
+  }
+
   // site.forms_to when set (the client asked on 2026-11-30 for quote requests
   // to go to quotes@, while info@ stays the address the site shows), else site.email.
   const to = site?.forms_to || site?.email;
@@ -320,16 +372,15 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
   const from = process.env.FORMS_FROM;
   if (!to || !resendKey || !from) {
     console.error(`form '${spec.subject}': not configured (${[!to && "site.forms_to or site.email", !resendKey && "RESEND_API_KEY", !from && "FORMS_FROM"].filter(Boolean).join(", ")})`);
-    return saved ? done() : reply(false, 503);
+    const inSheet = await sheeted;
+    return saved || inSheet ? done() : reply(false, 503);
   }
   const sender = from.includes("<") ? from : `${site?.name ?? "Website"} <${from}>`;
 
-  const label = (f: string) => spec.labels?.[f] ?? `${f[0].toUpperCase()}${f.slice(1)}`;
   const lineFor = (f: string) => (values[f].includes("\n")
     ? `${label(f)}:\n${values[f].split("\n").map((l) => `  ${l}`).join("\n")}`
     : `${label(f)}: ${values[f]}`);
   const who = oneLine(values.name || values.email || "");
-  const came = described(source);
   const text = [
     ...spec.fields.filter((f) => values[f]).map(lineFor),
     ...(uploads.length
@@ -355,7 +406,9 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
   } catch (e) {
     console.error(`form '${spec.subject}': could not reach Resend (${(e as Error).name})`);
   }
-  if (!sent && !saved) return reply(false, 502);
+  // Settled before answering, because Vercel may stop the function once it has.
+  const inSheet = await sheeted;
+  if (!sent && !saved && !inSheet) return reply(false, 502);
 
   // The visitor's acknowledgment. Best effort: the lead is in whatever happens here.
   if (spec.ack && values.email && EMAIL.test(values.email)) {
