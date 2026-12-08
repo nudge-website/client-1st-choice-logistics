@@ -156,7 +156,8 @@
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
         "Open the sheet and click the **Test leads** tab at the bottom (not Leads). Your request is a new row under the agent's own Nudge connection test row. The staging link always writes there; real quotes from the live site go on **Leads**",
-        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment"
+        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
+        "In the box below, write the row number your request is on, or what you saw instead (for example: only the Nudge connection test row is on Test leads)"
       ],
       "expects": "text",
       "state": "failed",
@@ -167,9 +168,9 @@
       "answered_by": "kushal",
       "answered": "2026-12-08T08:49:44Z",
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:59:45Z"
+      "ticked_at": "2026-12-08T08:59:46Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:59:45Z"
+  "updated": "2026-12-08T08:59:46Z"
 }
