@@ -503,7 +503,8 @@
       "evidence": null,
       "note": null,
       "ticked": [
-        "Log in to GoDaddy and open the DNS records for **1stchoicelogistics.us**."
+        "Log in to GoDaddy and open the DNS records for **1stchoicelogistics.us**.",
+        "Delete every A, AAAA and CNAME record whose host is `www` or `@` (today it points at 192.124.249.157, 1stchoicelogistics.us., a parking page or the old site). Leave every other record alone, MX and TXT above all: they are the email."
       ],
       "ticked_by": "kushal"
     },
@@ -550,5 +551,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:42:29Z"
+  "updated": "2026-12-08T09:42:30Z"
 }
