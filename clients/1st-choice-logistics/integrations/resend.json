@@ -5,7 +5,7 @@
   "playbook": "references/integrations/resend.md",
   "added": "2026-11-26T12:48:35Z",
   "added_by": "kushal",
-  "summary": "The quote form on the website emails every request to dj@1stchoicelogistics.us through the studio's Resend account, with the visitor's address as reply-to, after saving it to the site's lead store. info@1stchoicelogistics.us stays the address the site shows",
+  "summary": "The quote form on the website emails every request to quotes@1stchoicelogistics.us and dj@1stchoicelogistics.us (site.forms_to, both since 2026-12-08) through the studio Resend account, with the visitor address as reply-to, after saving it to the site lead store and beside the row in the Google Sheet. info@1stchoicelogistics.us stays the address the site shows",
   "flows": [
     {
       "from": "Quote form",
@@ -24,7 +24,7 @@
         "message"
       ],
       "today": "posts to /api/quote/ (src/lib/forms.ts): saved to the lead store, then emailed through Resend to site.forms_to",
-      "to": "an email to dj@1stchoicelogistics.us (site.forms_to, asked for by the operator on 2026-11-26), subject Quote request, reply-to the visitor's email when given",
+      "to": "an email to quotes@1stchoicelogistics.us and dj@1stchoicelogistics.us (site.forms_to; quotes@ asked for by the client on 2026-11-30, dj@ added beside it on 2026-12-08), subject Quote request, reply-to the visitor email when given",
       "unsure": "that it lands in dj@'s inbox and not spam: test-send",
       "seen": false
     }

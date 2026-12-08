@@ -367,11 +367,13 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
 
   // site.forms_to when set (the client asked on 2026-11-30 for quote requests
   // to go to quotes@, while info@ stays the address the site shows), else site.email.
-  const to = site?.forms_to || site?.email;
+  // One address or a list: since 2026-12-08 quotes@ and dj@ both get every
+  // lead, and a customer's reply to their acknowledgment reaches both.
+  const to = ([] as string[]).concat(site?.forms_to || site?.email || []).map((a) => a.trim()).filter(Boolean);
   const resendKey = process.env.RESEND_API_KEY;
   const from = process.env.FORMS_FROM;
-  if (!to || !resendKey || !from) {
-    console.error(`form '${spec.subject}': not configured (${[!to && "site.forms_to or site.email", !resendKey && "RESEND_API_KEY", !from && "FORMS_FROM"].filter(Boolean).join(", ")})`);
+  if (!to.length || !resendKey || !from) {
+    console.error(`form '${spec.subject}': not configured (${[!to.length && "site.forms_to or site.email", !resendKey && "RESEND_API_KEY", !from && "FORMS_FROM"].filter(Boolean).join(", ")})`);
     const inSheet = await sheeted;
     return saved || inSheet ? done() : reply(false, 503);
   }
@@ -396,7 +398,7 @@ export async function handle(ctx: APIContext, spec: FormSpec): Promise<Response>
   try {
     sent = await resend(resendKey, {
       from: sender,
-      to: [to],
+      to,
       reply_to: values.email || undefined,
       subject: `${test ? "[Test] " : ""}${subject}`.slice(0, 150),
       text,

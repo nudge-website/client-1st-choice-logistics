@@ -11,8 +11,11 @@ tagline: "A woman-owned freight brokerage in Henderson, Nevada, coordinating tra
 phone: "702-946-3700"
 phone_href: "tel:+17029463700"
 email: "info@1stchoicelogistics.us"
-# Quote requests go to the operations inbox the client named, 2026-11-30.
-forms_to: "quotes@1stchoicelogistics.us"
+# Quote requests go to the operations inbox the client named, 2026-11-30,
+# and to dj@ as well, asked for on 2026-12-08: both get every lead.
+forms_to:
+  - "quotes@1stchoicelogistics.us"
+  - "dj@1stchoicelogistics.us"
 address: "2831 St Rose Pkwy, Suite 200/284, Henderson, NV 89052"
 hours: []
 motto: "Freight is the service. Peace of mind is the product."
