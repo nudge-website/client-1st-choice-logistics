@@ -445,12 +445,22 @@
             "type": "CNAME",
             "name": "www",
             "value": "955fce9a42c11436.vercel-dns-016.com"
+          },
+          {
+            "type": "A",
+            "name": "@",
+            "value": "216.150.1.1"
+          },
+          {
+            "type": "A",
+            "name": "@",
+            "value": "216.150.16.1"
           }
         ],
         "current": {
           "nameservers": [
-            "ns34.domaincontrol.com",
-            "ns33.domaincontrol.com"
+            "ns33.domaincontrol.com",
+            "ns34.domaincontrol.com"
           ],
           "a": [
             "192.124.249.157"
@@ -463,6 +473,7 @@
         },
         "redirects": [],
         "removed": [],
+        "apex_redirect": "1stchoicelogistics.us",
         "method": "records-only"
       },
       "evidence": "reports/deploy/custom-domain.json",
@@ -480,15 +491,21 @@
       "then": "The agent checks the domain answers with the new site over https, which usually takes minutes and can take a few hours (it checks again every ten minutes), then runs the security check on the domain.",
       "steps": [
         "Log in to GoDaddy and open the DNS records for **1stchoicelogistics.us**.",
-        "Delete every A, AAAA and CNAME record whose host is `www` (today it points at 192.124.249.157, 1stchoicelogistics.us., a parking page or the old site). Leave every other record alone, MX and TXT above all: they are the email.",
+        "Delete every A, AAAA and CNAME record whose host is `www` or `@` (today it points at 192.124.249.157, 1stchoicelogistics.us., a parking page or the old site). Leave every other record alone, MX and TXT above all: they are the email.",
         "Add a **CNAME** record. Host: `www`. Value: `955fce9a42c11436.vercel-dns-016.com`. TTL: leave the default.",
-        "Check the list now shows exactly that record for `www`, and nothing else for them."
+        "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.1.1`. TTL: leave the default.",
+        "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.16.1`. TTL: leave the default.",
+        "Check the list now shows exactly those 3 records for `www` and `@`, and nothing else for them."
       ],
       "expects": "confirm",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": null,
+      "ticked": [
+        "Log in to GoDaddy and open the DNS records for **1stchoicelogistics.us**."
+      ],
+      "ticked_by": "kushal"
     },
     {
       "id": "domain-live",
@@ -533,5 +550,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:01:45Z"
+  "updated": "2026-12-08T09:42:29Z"
 }

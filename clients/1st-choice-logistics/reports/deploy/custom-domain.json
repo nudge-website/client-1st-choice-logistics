@@ -5,18 +5,17 @@
     "apexName": "1stchoicelogistics.us",
     "projectId": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
     "redirect": null,
-    "redirectStatusCode": null,
     "gitBranch": null,
     "customEnvironmentId": null,
-    "updatedAt": 1796720477185,
+    "updatedAt": 1796721867923,
     "createdAt": 1796720477185,
     "verified": true
   },
   "config": {
     "configuredBy": null,
     "nameservers": [
-      "ns34.domaincontrol.com",
-      "ns33.domaincontrol.com"
+      "ns33.domaincontrol.com",
+      "ns34.domaincontrol.com"
     ],
     "serviceType": "external",
     "cnames": [
@@ -60,12 +59,22 @@
       "type": "CNAME",
       "name": "www",
       "value": "955fce9a42c11436.vercel-dns-016.com"
+    },
+    {
+      "type": "A",
+      "name": "@",
+      "value": "216.150.1.1"
+    },
+    {
+      "type": "A",
+      "name": "@",
+      "value": "216.150.16.1"
     }
   ],
   "current": {
     "nameservers": [
-      "ns34.domaincontrol.com",
-      "ns33.domaincontrol.com"
+      "ns33.domaincontrol.com",
+      "ns34.domaincontrol.com"
     ],
     "a": [
       "192.124.249.157"
