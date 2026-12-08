@@ -40,7 +40,7 @@
       ],
       "today": "posts to /api/quote/ (src/lib/forms.ts): saved to the lead store, then emailed through Resend to site.forms_to (quotes@1stchoicelogistics.us)",
       "to": "the same, plus a row on the Leads tab of the Google Sheet: Received, then one column per question under the form's own titles, attachments by file name, the page and where the visitor came from. A request from the staging link goes on the Test leads tab",
-      "unsure": "nothing on the site's side; the sheet and its web app address are made by the operator",
+      "unsure": "nothing: the sheet answers and took a test row (connect-site); the operator's send from the staging link proves the website reaches it",
       "seen": false
     }
   ],
@@ -99,14 +99,6 @@
           "held": true
         }
       ],
-      "expects": "confirm",
-      "state": "done",
-      "paste": null,
-      "value": null,
-      "evidence": "LEADS_SHEET_URL held (client), handed over on the board",
-      "note": null,
-      "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:33:44Z",
       "provided": {
         "LEADS_SHEET_URL": {
           "by": "kushal",
@@ -114,55 +106,59 @@
           "scope": "client"
         }
       },
+      "expects": "confirm",
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "LEADS_SHEET_URL held (client), handed over on the board",
+      "note": null,
       "answered_by": "kushal",
       "answered": "2026-12-08T08:34:04Z"
     },
     {
       "id": "connect-site",
-      "title": "Check the sheet answers, then put its address on the website and stage it again",
+      "title": "Check the sheet answers and that a test row lands on its Test leads tab",
       "owner": "agent",
       "needs": [
         "site-sends",
         "make-sheet"
       ],
-      "why": "Opening the address must answer {\"ok\":true,\"app\":\"nudge-leads-sheet\"} and one test row must land on the Test leads tab before the site is given it. Then deploy.mjs plan and run: env-vars sets LEADS_SHEET_URL on Vercel and the site is staged again with it",
+      "why": "Opening the address must answer {\"ok\":true,\"app\":\"nudge-leads-sheet\"} and one test row must land on the Test leads tab before the site is given it. Putting the address on Vercel is the next staging run: its env-vars task sees the site reads LEADS_SHEET_URL and sets it",
       "steps": [],
       "ticked": [],
       "expects": null,
-      "state": "ready",
+      "state": "done",
       "paste": null,
       "value": null,
-      "evidence": null,
+      "evidence": "2026-12-08: GET on the web app address answered {\"ok\":true,\"app\":\"nudge-leads-sheet\"}; POST of a test lead answered {\"ok\":true,\"tab\":\"Test leads\",\"row\":2}. Not on Vercel yet: the deploy ledger's env-vars set RESEND_API_KEY, FORMS_FROM and LEADS_KEY only, and the next staging run's plan reopens env-vars for a variable the site reads but never set",
       "note": null
     },
     {
       "id": "test-send",
-      "title": "Send one test quote from the staging link and see it arrive in the sheet",
+      "title": "Stage the site again, then send one test quote from the staging link and see it arrive in the sheet",
       "owner": "operator",
       "needs": [
         "connect-site"
       ],
-      "why": "The one real send through the form is the proof that the website, not just the agent's test, reaches the sheet",
+      "why": "The one real send through the form is the proof that the website, not just the agent's test, reaches the sheet. Staging first is what puts the sheet's address on the website",
       "steps": [
+        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row",
         "Open https://1st-choice-logistics-staging.vercel.app/quote/",
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
-        "Open the sheet: your request is a new row on the **Test leads** tab. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
+        "Open the sheet: your request is a new row on the **Test leads** tab, under the agent's own Nudge connection test row. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
         "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
         "Mark done, or write what went wrong"
       ],
       "ticked": [],
       "expects": "confirm",
-      "state": "blocked",
+      "state": "ready",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "connect-site"
-      ]
+      "note": null
     }
   ],
-  "status": "agent",
-  "updated": "2026-12-08T08:34:04Z"
+  "status": "needs-you",
+  "updated": "2026-12-08T08:36:06Z"
 }
