@@ -85,7 +85,6 @@
         "Click **Untitled spreadsheet** at the top left and name it `1st Choice Logistics website quotes`",
         "Click **Extensions**, then **Apps Script**. A code editor opens in a new tab. Click **Untitled project** at the top and name it `Website quotes`",
         "In the editor, select everything and delete it. Copy all of the script from step 1, paste it in, and press Cmd+S to save",
-        "Click **Deploy** at the top right, then **New deployment**. Click the cog beside Select type and choose **Web app**",
         "Set Execute as to **Me** and Who has access to **Anyone** (not \"Anyone with Google account\"). Click **Deploy**",
         "Click **Authorize access** and pick the same Google account. If Google says it has not verified the app, click **Advanced**, then **Go to Website quotes**, then **Allow**",
         "Copy the **Web app URL** (it ends in /exec), paste it in the box below and press Hand it over"
@@ -105,7 +104,7 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:33:11Z"
+      "ticked_at": "2026-12-08T08:33:12Z"
     },
     {
       "id": "connect-site",
@@ -157,5 +156,5 @@
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:33:11Z"
+  "updated": "2026-12-08T08:33:12Z"
 }
