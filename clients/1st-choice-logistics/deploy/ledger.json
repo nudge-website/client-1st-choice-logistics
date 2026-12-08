@@ -483,7 +483,7 @@
       "id": "dns",
       "title": "Point www.1stchoicelogistics.us at the new site",
       "owner": "operator",
-      "state": "ready",
+      "state": "done",
       "needs": [
         "custom-domain"
       ],
@@ -498,8 +498,8 @@
         "Check the list now shows exactly those 3 records for `www` and `@`, and nothing else for them."
       ],
       "expects": "confirm",
-      "paste": null,
-      "value": null,
+      "paste": "done",
+      "value": "done",
       "evidence": null,
       "note": null,
       "ticked": [
@@ -510,13 +510,15 @@
         "Add an **A** record. Host: `@` (or blank, if the form wants the domain itself left empty). Value: `216.150.16.1`. TTL: leave the default.",
         "Check the list now shows exactly those 3 records for `www` and `@`, and nothing else for them."
       ],
-      "ticked_by": "kushal"
+      "ticked_by": "kushal",
+      "answered_by": "kushal",
+      "answered": "2026-12-08T09:42:38Z"
     },
     {
       "id": "domain-live",
       "title": "Check www.1stchoicelogistics.us serves the new site",
       "owner": "agent",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "dns"
       ],
@@ -527,10 +529,7 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "dns"
-      ]
+      "note": null
     },
     {
       "id": "deployed-mark",
@@ -555,5 +554,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:42:36Z"
+  "updated": "2026-12-08T09:42:38Z"
 }
