@@ -1,0 +1,347 @@
+{
+  "slug": "1st-choice-logistics",
+  "stage": "after",
+  "platform": "nudge",
+  "report_url": "clients/1st-choice-logistics/reports/check/after.html",
+  "site": "1stchoicelogistics.us",
+  "grade": "B",
+  "points": 74,
+  "headline": "A shipper on a phone can ask you for a quote from the first screen of every page, and the page loads in under a third of a second.",
+  "checked": "December 8, 2026",
+  "checked_on": "2026-12-08",
+  "captured": "2026-12-08T09:52:23.712Z",
+  "categories": [
+    {
+      "id": "design",
+      "name": "Website Design",
+      "question": "Does this look like a business worth paying for, on the phone people actually hold?",
+      "weight": 13,
+      "score": 75,
+      "costing": 1,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "performance",
+      "name": "Speed & Performance",
+      "question": "How long does someone wait before they see anything?",
+      "weight": 11,
+      "score": 90,
+      "costing": 0,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "copy",
+      "name": "Website Copy",
+      "question": "Does the writing talk about them, or about you?",
+      "weight": 7,
+      "score": 80,
+      "costing": 1,
+      "working": 2,
+      "unchecked": 0
+    },
+    {
+      "id": "booking",
+      "name": "Booking & User Experience",
+      "question": "Can someone on a phone book you right now, in under 10 seconds?",
+      "weight": 25,
+      "score": 80,
+      "costing": 1,
+      "working": 2,
+      "unchecked": 0
+    },
+    {
+      "id": "seo",
+      "name": "SEO, Local & AI Search",
+      "question": "Can Google and ChatGPT tell what you do and where you are?",
+      "weight": 15,
+      "score": 80,
+      "costing": 1,
+      "working": 2,
+      "unchecked": 0
+    },
+    {
+      "id": "trust",
+      "name": "Reviews, Ratings & Trust",
+      "question": "Does anyone else vouch for you where a customer can see it?",
+      "weight": 11,
+      "score": 70,
+      "costing": 1,
+      "working": 2,
+      "unchecked": 0
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "question": "Can everyone use this site, including on a small screen?",
+      "weight": 4,
+      "score": 80,
+      "costing": 1,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "retention",
+      "name": "Repeat Customers & Follow-up",
+      "question": "What happens to the people who aren't ready to book today?",
+      "weight": 5,
+      "score": 25,
+      "costing": 1,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "tracking",
+      "name": "Tracking & Analytics",
+      "question": "If you spent $500 on ads tomorrow, could you tell if it worked?",
+      "weight": 9,
+      "score": 50,
+      "costing": 1,
+      "working": 1,
+      "unchecked": 0
+    }
+  ],
+  "technical": {
+    "checks": 6,
+    "seconds": 12.3,
+    "requests": 25,
+    "errors": 0,
+    "lcp_ms": 192
+  },
+  "findings": [
+    {
+      "category": "design",
+      "status": "costing",
+      "headline": "On a phone, Explore Our Services sits under the bottom bar in the first screen",
+      "evidence": "At 390 x 844 the Explore Our Services button starts at 784px and the fixed bar (Call 702-946-3700, Request a Freight Quote) starts at 792px and covers it.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A visitor who wants to see the services before asking for a price has to scroll to find the button that takes them there.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A first phone screen where the headline, the opening line and both buttons sit above the bottom bar, with the longer paragraph moved just below."
+    },
+    {
+      "category": "design",
+      "status": "working",
+      "headline": "Your logo, one accent colour and a real van on the road open every page",
+      "evidence": "First phone and laptop screens: the FCL logo top left, a white van on the highway behind \"Your Freight. Our Commitment.\", amber Request a Freight Quote button. Two type families (Schibsted Grotesk, Instrument Sans).",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A freight buyer handing you a load is trusting you with their customer. A site that looks put together on every page is the first sign that the shipment will be too.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "performance",
+      "status": "working",
+      "headline": "The homepage draws in under a third of a second on a phone",
+      "evidence": "Largest element drawn: phone 380, 292 and 284 ms (middle 292); laptop 204, 276 and 268 ms (middle 268). First capture 192 ms phone, 288 ms laptop. 0.7 MB over 15 requests, 0 console errors. Measured from a server, so a best case.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A dispatcher checking a broker between calls does not wait. A page that is there the moment it is tapped keeps them on it.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "copy",
+      "status": "costing",
+      "headline": "\"Your Freight. Our Commitment.\" could open any carrier's website",
+      "evidence": "The headline is \"Your Freight. Our Commitment.\" The specific facts (woman-owned, WBENC certified, in Henderson since 2012) appear further down the page.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "The biggest words on the page are the ones a buyer remembers, and these do not say what makes you the broker to call.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A first screen where one of the specific things (woman-owned and WBENC certified, or the fifteen minute quote) sits beside the headline."
+    },
+    {
+      "category": "copy",
+      "status": "working",
+      "headline": "You put times on your promises: five minutes to acknowledge an email, fifteen for pricing",
+      "evidence": "\"Our goal is to acknowledge customer emails within five minutes during staffed operating hours.\" \"For live shipment requests, our goal is to provide pricing and availability within 15 minutes during staffed quoting hours.\"",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Slow answers are the complaint every shipper has about brokers. A number they can hold you to says more than any adjective.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "copy",
+      "status": "working",
+      "headline": "The first screen says who you work for: 3PLs, freight forwarders and direct shippers",
+      "evidence": "\"An experienced freight brokerage providing 3PLs, freight forwarders, and direct shippers with dependable capacity, proactive communication, and personalized service throughout the United States and Canada.\"",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A forwarder deciding whether you take their kind of business knows in one sentence, before they scroll.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "booking",
+      "status": "costing",
+      "headline": "The quote form runs to about four phone screens",
+      "evidence": "At 390 x 844 the form starts under \"Tell us about your shipment\" at 321px and the next heading, \"What happens after you send it\", is at 3,877px.",
+      "source": "https://www.1stchoicelogistics.us/quote/",
+      "observed": "2026-12-08",
+      "why": "A dispatcher on a phone with a hot load may stop half way through, and a half filled form is not a request you can answer.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A first step a dispatcher can send in under a minute (contact, origin, destination, date, equipment), with the rest of the detail asked for after it."
+    },
+    {
+      "category": "booking",
+      "status": "working",
+      "headline": "Request a Freight Quote and your phone number are one tap away on every page",
+      "evidence": "First phone screen: Request a Freight Quote at 716px (350 x 56, reachable). A bar fixed along the bottom holds Call 702-946-3700 (tel:+17029463700) and Request a Freight Quote, also present on /quote/. Laptop: the button and the number in the top bar.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Someone with a load to move can ask you for a price from wherever they are on the site, without hunting for the page.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "booking",
+      "status": "working",
+      "headline": "The quote form asks for what you need to price a load, in one go",
+      "evidence": "One form: company, contact, email, phone, service, equipment, origin, destination, pickup and delivery dates, commodity, total weight, pieces with dimensions, intermodal and drayage details, special instructions and attachments. Ten fields required.",
+      "source": "https://www.1stchoicelogistics.us/quote/",
+      "observed": "2026-12-08",
+      "why": "A request that arrives with origin, destination, dates and weight can be priced straight away, without a call back to ask.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "seo",
+      "status": "costing",
+      "headline": "The newest article on the site is from 2022",
+      "evidence": "The archive's own description: \"Articles from 1st Choice Logistics, 2020 to 2022\". The newest posts listed are from 2022.",
+      "source": "https://www.1stchoicelogistics.us/blog/",
+      "observed": "2026-12-08",
+      "why": "Search engines and the AI tools buyers now ask lean towards sites that are still being written for. Three years of quiet reads as a business that stopped.",
+      "not_checked_because": null,
+      "fixed_looks_like": "One short article a month answering a question shippers actually ask you, such as what a hot shot costs to set up or what to send for a drayage quote."
+    },
+    {
+      "category": "seo",
+      "status": "working",
+      "headline": "Each page has its own title and description, and business details Google can read",
+      "evidence": "Titles fetched: \"Freight Brokerage for 3PLs & Shippers | 1st Choice\", \"Request a Freight Quote | 1st Choice Logistics\", \"About 1st Choice Logistics | Nevada Freight Brokerage\", \"Full Truckload Freight, 53 Foot | 1st Choice Logistics\". Each has its own description and LocalBusiness structured data. robots.txt names sitemap-index.xml, which returns 200. 1stchoicelogistics.us forwards to www (308).",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A shipper searching for flatbed or drayage near Las Vegas finds the page about exactly that, with your name and town on it.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "seo",
+      "status": "working",
+      "headline": "Every service you run has its own page",
+      "evidence": "Links to /expedited/, /full-truckload/, /flatbed-heavy-haul/, /ltl/, /intermodal/, /trade-shows/ and /millwork/ from the homepage and the menu.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A search for one kind of freight lands on the page for it, which is what both Google and an AI assistant reward.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "trust",
+      "status": "costing",
+      "headline": "Only two reviews show, with no overall rating or count beside them",
+      "evidence": "The What Our Customers Say section holds two quoted Google reviews. No star average or number of reviews appears in the rendered text.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Two quotes can look hand picked. An overall rating and a count tell the buyer the two are typical.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Your Google rating and the number of reviews beside the two quotes, and a few more reviews asked for from regular customers."
+    },
+    {
+      "category": "trust",
+      "status": "working",
+      "headline": "Two Google reviews are quoted in full, with names and a link to Google",
+      "evidence": "\"1st Choice has been running hot shots for me for years. Destiny and Richard are phenomenal...\" Darwin Paz, Google review. \"Amazing service! Timely communication any time of day...\" Kristin Mayeshiba, Google review. Each with Read on Google, plus More customer reviews.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A buyer believes another shipper sooner than they believe you, and a named review they can click through to is one they can check.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "trust",
+      "status": "working",
+      "headline": "Your WBENC certification is on the homepage with its number",
+      "evidence": "\"Woman-owned, WBENC certified. Certified by the Women's Business Enterprise National Council. National Certification Number 2005128103.\" Also \"Established 2012\".",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Buyers with supplier diversity targets look for exactly this, and a number makes it checkable.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "accessibility",
+      "status": "costing",
+      "headline": "Four of the 71 things to tap on a phone are smaller than a fingertip",
+      "evidence": "Measured at 390px: 4 small tap targets of 71.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "A small link is easy to miss with a thumb, and a missed tap is a visitor who gives up.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Every link and button at least a fingertip in size."
+    },
+    {
+      "category": "accessibility",
+      "status": "working",
+      "headline": "Text is readable, headings run in order and the page declares its language",
+      "evidence": "lang=\"en\"; 0 of 114 sampled text elements below the contrast minimum; heading order intact (one h1, then h2 and h3); 0 pieces of tiny text on a phone; no sideways scrolling at 390px.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Everyone who opens the site can read it, including on a small phone in a truck cab.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "retention",
+      "status": "costing",
+      "headline": "We couldn't find any way to sign up for updates from you",
+      "evidence": "The rendered homepage has no email field (0 inputs on the page). The only ways to stay in touch are the LinkedIn and Facebook links in the footer.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "Most shippers who look at a broker are not moving a load that day. Without a way to hear from you, the next time they need one they may not remember your name.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A short sign up for a monthly note on capacity, rates and lanes, and an email that goes to everyone who asked for a quote."
+    },
+    {
+      "category": "retention",
+      "status": "working",
+      "headline": "Your past articles are kept in one archive anyone can read",
+      "evidence": "Blog Archive page listing articles from 2020 to 2022, such as \"How to choose a freight broker\" and \"4 ways to prevent cargo damage\".",
+      "source": "https://www.1stchoicelogistics.us/blog/",
+      "observed": "2026-12-08",
+      "why": "A buyer doing homework before they quote can read what you know, which is a reason to come back.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "tracking",
+      "status": "costing",
+      "headline": "No Google Ads or Meta tag loaded on the homepage",
+      "evidence": "The network log of the homepage shows one tag, Google Analytics 4. No Google Ads conversion tag and no Meta pixel.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "If you paid for ads, there would be nothing on the site to tell you which quote requests they brought in, so you could not tell good spend from bad.",
+      "not_checked_because": null,
+      "fixed_looks_like": "The ad accounts' tags on the site before the first ad runs, each counting a quote request and a tap to call."
+    },
+    {
+      "category": "tracking",
+      "status": "working",
+      "headline": "Google Analytics is running, so visits are counted",
+      "evidence": "Google Analytics 4 G-03J1RDMH3H loaded from www.googletagmanager.com on the homepage.",
+      "source": "https://www.1stchoicelogistics.us/",
+      "observed": "2026-12-08",
+      "why": "You can see how many people visit and which pages they read.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    }
+  ],
+  "warnings": [],
+  "produced_by": "in-house"
+}

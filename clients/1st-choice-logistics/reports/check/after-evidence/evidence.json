@@ -1,0 +1,1445 @@
+{
+  "input": {
+    "url": "https://www.1stchoicelogistics.us",
+    "resolvedUrl": "https://www.1stchoicelogistics.us/"
+  },
+  "budget": "prerun",
+  "tier": "fetch+browser",
+  "cadence": {
+    "pattern": "no-posts",
+    "totalPosts": 0,
+    "latest": null,
+    "earliest": null,
+    "daysSinceLatest": null,
+    "postsLast12Months": 0,
+    "postsLast3Months": 0,
+    "perMonthLast12": 0,
+    "longestGapMonths": 0,
+    "consecutiveMonths": 0,
+    "summary": "We couldn't find any published posts."
+  },
+  "lastmod": null,
+  "crawledPages": [],
+  "copy": {
+    "wordCount": 834,
+    "youCount": 22,
+    "weCount": 22,
+    "youWeRatio": 1,
+    "showsPrices": false,
+    "priceExamples": [],
+    "avgSentenceWords": 14.89,
+    "longestSentenceWords": 89,
+    "jargon": [],
+    "trademarkedHeadings": []
+  },
+  "duplication": null,
+  "browser": {
+    "url": "https://www.1stchoicelogistics.us/full-truckload/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lcpMs": 192,
+    "desktopLcpMs": 288,
+    "domContentLoadedMs": 115,
+    "requests": [
+      {
+        "url": "https://www.1stchoicelogistics.us/",
+        "resourceType": "document",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/Base.D_7y64T1.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/index.1wT19wgD.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/Commitments.CFnTR2Lj.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/fcl-logo-trimmed.Ft96BKBh_Z2q2Loq.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/sprinter-hero-wide.CHmVgEQZ_2h2vtQ.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/schibsted-grotesk-latin-wght-normal.Bb8VGrTG.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/instrument-sans-latin-wght-normal.BbzFLZTg.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/who-3pl-crossdock.lGlTXXvx_Z1CgtTq.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/who-shipper-plant.DN8H-MwP_15tGo2.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.google-analytics.com/g/collect?tid=G-03J1RDMH3H",
+        "resourceType": "fetch",
+        "method": "POST",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/wbenc-women-owned.BalODl-f_16XaqC.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/flatbed-desert.WYyjHgen_23RH3w.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/fcl-logo-trimmed.Ft96BKBh_2jbT8K.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/millwork-load.T6kJWjmC_Z1JbmeR.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "load"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/full-truckload/",
+        "resourceType": "document",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/Base.D_7y64T1.css",
+        "resourceType": "stylesheet",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/fcl-logo-trimmed.Ft96BKBh_Z2q2Loq.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/truck-sunset-resized.NuIYRqdC_WivLz.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H",
+        "resourceType": "script",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/fcl-logo-trimmed.Ft96BKBh_2jbT8K.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/wbenc-women-owned.BalODl-f_16XaqC.webp",
+        "resourceType": "image",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/schibsted-grotesk-latin-wght-normal.Bb8VGrTG.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "booking-path"
+      },
+      {
+        "url": "https://www.1stchoicelogistics.us/_astro/instrument-sans-latin-wght-normal.BbzFLZTg.woff2",
+        "resourceType": "font",
+        "method": "GET",
+        "phase": "booking-path"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "rendered": {
+      "text": "Skip to content Your Freight. Our Commitment. Reliable transportation solutions backed by real people who care. An experienced freight brokerage providing 3PLs, freight forwarders, and direct shippers with dependable capacity, proactive communication, and personalized service throughout the United States and Canada. Request a Freight Quote Explore Our Services Freight is the service. Peace of mind is the product. Why Choose 1st Choice Logistics A boutique freight brokerage that combines personalized attention with the capabilities of a nationwide carrier network. An extension of your team We take ownership of the transportation details, from the first quote to the final delivery, so you can focus on running your business. Proactive communication A consistent point of contact and timely shipment updates, so you never have to chase us for answers. Dependable carrier network Qualified, vetted motor carriers, selected for each shipment's equipment, service and delivery requirements. Your Time Matters to Us 5 min Email acknowledgment Our goal is to acknowledge customer emails within five minutes during staffed operating hours. 15 min Pricing & availability For live shipment requests, our goal is to provide pricing and availability within 15 minutes during staffed quoting hours. Proactive communication, from quote to delivery. We keep our customers informed throughout the transportation process so they don't have to constantly follow up for updates. During staffed hours. Complex or specialized shipments may require additional time. Who We Serve Equal care for the partners who move freight for others and the businesses that ship their own. 3PLs & Freight Forwarders Your customers. Our commitment. Dependable capacity, expedited transportation, and proactive communication that help protect your customer relationships. We act as an extension of your team, working to find transportation solutions when you need them most. Solutions for 3PLs & Freight Forwarders Direct Shippers Your business. Our support. Customized freight solutions for manufacturers, distributors, fabricators, construction companies, and businesses that value reliability and personalized attention. We manage the transportation details so you can focus on running your business. Solutions for Direct Shippers Our Transportation Services The right equipment and the right carrier for each shipment, coordinated across the United States, Canada and Mexico. Expedited & Hot Shot Time-sensitive freight by Sprinter van, straight truck or hot shot, with updates as it moves. Full Truckload Dry van capacity on 53 foot trailers, matched to your schedule. Flatbed & Heavy Haul Flatbed, step deck, Conestoga and oversize freight, planned around permits and site access. LTL & Partials Smaller and partial shipments, with the paperwork and appointments handled for you. Intermodal & Drayage Domestic intermodal and international container drayage through major U.S. ports and rail ramps. Trade Shows & Events Exhibits and displays planned around the venue's schedule, and home again after the show. Project & Job-Site Deliveries High-value, custom-built products delivered around construction and installation schedules. Ready to move your freight? Request a Freight Quote Specialized Millwork & Project Deliveries Custom millwork, casework, architectural metal, fixtures and high-end building materials, coordinated with contractors and installers and delivered around the job-site schedule. Millwork & Project Deliveries What Our Customers Say More customer reviews 1st Choice has been running hot shots for me for years. Destiny and Richard are phenomenal. They get back quotes quickly and ensure the loads go smoothly and communicate if there are any issues. Not much more you could ask for. On top of that, they are really good people. Darwin Paz, Google review Read on Google Amazing service! Timely communication any time of day, any day of the week. Incredibly knowledgeable of the industry, pays attention to details, when requesting specific equipment or pick up/delivery parameters. When you use their service you know your load is in good hands! Kristin Mayeshiba, Google review Read on Google Company Credentials and Experience Established 2012 Coordinating freight for forwarders, 3PLs, manufacturers and direct shippers since 2012. Woman-owned, WBENC certified Certified by the Women's Business Enterprise National Council. National Certification Number 2005128103. Qualified motor carriers We coordinate transportation through qualified carriers and prioritize compliance, insurance, safety and shipment security. North American coverage Transportation throughout the United States, Canada and Mexico, subject to lane and equipment availability. Request a Freight Quote Tell us about your shipment and our team will review your requirements and follow up with pricing and availability. Request a Freight Quote Call 702-946-3700 Freight is the service. Peace of mind is the product. A boutique, woman-owned freight brokerage in Henderson, Nevada. We coordinate expedited, truckload, flatbed, LTL, intermodal, drayage, trade show and project freight through a network of qualified motor carriers across the United States, Canada and Mexico, subject to lane and equipment availability. Call 702-946-3700 info@1stchoicelogistics.us 2831 St Rose Pkwy, Suite 200/284, Henderson, NV 89052 LinkedIn Facebook Transportation services Expedited & Hot Shot Full Truckload Flatbed & Heavy Haul LTL & Partials Intermodal & Drayage Trade Shows & Events Project & Job-Site Deliveries Industries served 3PLs & Freight Forwarders Direct Shippers Millwork & Architectural Products Manufacturing & Fabrication Construction & Contractors Retail & Distribution Trade Shows & Exhibits Company About Us Request a Quote Contact Resources Blog archive Established 2012 FCL LLC dba 1st Choice Logistics Terms and Conditions Privacy Policy Do not sell or share my personal information © 2026 1st Choice Logistics Call 702-946-3700 Request a Freight Quote",
+      "wordCount": 869,
+      "truncated": false
+    },
+    "aboveFold": {
+      "text": "Your Freight. Our Commitment. Reliable transportation solutions backed by real people who care. An experienced freight brokerage providing 3PLs, freight forwarders, and direct shippers with dependable capacity, proactive communication, and personalized service throughout the United States and Canada. Request a Freight Quote Explore Our Services",
+      "headings": [
+        "Your Freight. Our Commitment."
+      ],
+      "overlayHeadings": [],
+      "actions": [
+        {
+          "label": "1st Choice Logistics",
+          "hasVisibleText": false,
+          "href": "/",
+          "top": 8,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 70,
+          "height": 60,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Freight Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 716,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 56,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Explore Our Services",
+          "hasVisibleText": true,
+          "href": "/services/",
+          "top": 784,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 56,
+          "coveredByOverlay": true
+        },
+        {
+          "label": "Call 702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:+17029463700",
+          "top": 792,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Freight Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 792,
+          "aboveFold": true,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Skip to content",
+          "hasVisibleText": true,
+          "href": "#main",
+          "top": -64,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 148,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Services",
+          "hasVisibleText": true,
+          "href": "/services/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Services",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Expedited & Hot Shot",
+          "hasVisibleText": true,
+          "href": "/expedited/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Full Truckload",
+          "hasVisibleText": true,
+          "href": "/full-truckload/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Flatbed & Heavy Haul",
+          "hasVisibleText": true,
+          "href": "/flatbed-heavy-haul/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "LTL & Partials",
+          "hasVisibleText": true,
+          "href": "/ltl/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Intermodal & Drayage",
+          "hasVisibleText": true,
+          "href": "/intermodal/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Trade Shows & Events",
+          "hasVisibleText": true,
+          "href": "/trade-shows/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Project & Job-Site Deliveries",
+          "hasVisibleText": true,
+          "href": "/millwork/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Who We Serve",
+          "hasVisibleText": true,
+          "href": "/industries/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Who We Serve",
+          "hasVisibleText": false,
+          "href": null,
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "3PLs & Freight Forwarders",
+          "hasVisibleText": true,
+          "href": "/partners/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Direct Shippers",
+          "hasVisibleText": true,
+          "href": "/direct-shippers/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Millwork & Architectural Products",
+          "hasVisibleText": true,
+          "href": "/industries/#millwork",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Manufacturing & Fabrication",
+          "hasVisibleText": true,
+          "href": "/industries/#manufacturing",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Construction & Contractors",
+          "hasVisibleText": true,
+          "href": "/industries/#construction",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Retail & Distribution",
+          "hasVisibleText": true,
+          "href": "/industries/#retail",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Trade Shows & Exhibits",
+          "hasVisibleText": true,
+          "href": "/industries/#trade-shows",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "All Industries We Serve",
+          "hasVisibleText": true,
+          "href": "/industries/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "About Us",
+          "hasVisibleText": true,
+          "href": "/about/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Resources",
+          "hasVisibleText": true,
+          "href": "/documents/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Contact",
+          "hasVisibleText": true,
+          "href": "/quote/#contact",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": true,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Call 702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:+17029463700",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Freight Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 0,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 0,
+          "height": 0,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/services/",
+          "top": 144,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/expedited/",
+          "top": 196,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/full-truckload/",
+          "top": 240,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/flatbed-heavy-haul/",
+          "top": 284,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/ltl/",
+          "top": 328,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/intermodal/",
+          "top": 372,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/trade-shows/",
+          "top": 416,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/millwork/",
+          "top": 460,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/",
+          "top": 520,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/partners/",
+          "top": 572,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/direct-shippers/",
+          "top": 623,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/#millwork",
+          "top": 667,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/#manufacturing",
+          "top": 718,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/#construction",
+          "top": 769,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/#retail",
+          "top": 820,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/#trade-shows",
+          "top": 864,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/industries/",
+          "top": 916,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 175,
+          "height": 51,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/about/",
+          "top": 976,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/documents/",
+          "top": 1028,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "/quote/#contact",
+          "top": 1080,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 52,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "tel:+17029463700",
+          "top": 1132,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "",
+          "hasVisibleText": false,
+          "href": "mailto:info@1stchoicelogistics.us",
+          "top": 1176,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 195,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Solutions for 3PLs & Freight Forwarders",
+          "hasVisibleText": true,
+          "href": "/partners/",
+          "top": 3630,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 300,
+          "height": 71,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Solutions for Direct Shippers",
+          "hasVisibleText": true,
+          "href": "/direct-shippers/",
+          "top": 4363,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 300,
+          "height": 48,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Expedited & Hot Shot Time-sensitive freight by Sprinter van, straight truck or h",
+          "hasVisibleText": true,
+          "href": "/expedited/",
+          "top": 4712,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 244,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Full Truckload Dry van capacity on 53 foot trailers, matched to your schedule.",
+          "hasVisibleText": true,
+          "href": "/full-truckload/",
+          "top": 4972,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 220,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Flatbed & Heavy Haul Flatbed, step deck, Conestoga and oversize freight, planned",
+          "hasVisibleText": true,
+          "href": "/flatbed-heavy-haul/",
+          "top": 5209,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 244,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "LTL & Partials Smaller and partial shipments, with the paperwork and appointment",
+          "hasVisibleText": true,
+          "href": "/ltl/",
+          "top": 5469,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 244,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Intermodal & Drayage Domestic intermodal and international container drayage thr",
+          "hasVisibleText": true,
+          "href": "/intermodal/",
+          "top": 5728,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 244,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Trade Shows & Events Exhibits and displays planned around the venue's schedule, ",
+          "hasVisibleText": true,
+          "href": "/trade-shows/",
+          "top": 5988,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 244,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Project & Job-Site Deliveries High-value, custom-built products delivered around",
+          "hasVisibleText": true,
+          "href": "/millwork/",
+          "top": 6249,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 243,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Freight Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 6604,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 255,
+          "height": 48,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Millwork & Project Deliveries",
+          "hasVisibleText": true,
+          "href": "/millwork/",
+          "top": 7352,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 263,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "More customer reviews",
+          "hasVisibleText": true,
+          "href": "/about/#reviews",
+          "top": 7564,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 213,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Read on Google",
+          "hasVisibleText": true,
+          "href": "https://www.google.com/maps/place/FCL+LLC+dba+1st+Choice+Logistics/@36.0084149,-115.1112394,17z/data=!3m1!4b1!4m6!3m5!1s0x808f79851651cc3f:0x5073e571c1f5d34!8m2!3d36.0084149!4d-115.1112394!16s%2Fg%2F11h1dp2fx3",
+          "top": 8016,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 133,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Read on Google",
+          "hasVisibleText": true,
+          "href": "https://www.google.com/maps/place/FCL+LLC+dba+1st+Choice+Logistics/@36.0084149,-115.1112394,17z/data=!3m1!4b1!4m6!3m5!1s0x808f79851651cc3f:0x5073e571c1f5d34!8m2!3d36.0084149!4d-115.1112394!16s%2Fg%2F11h1dp2fx3",
+          "top": 8493,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 132,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Freight Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 10151,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 340,
+          "height": 54,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Call 702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:+17029463700",
+          "top": 10217,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 340,
+          "height": 54,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "1st Choice Logistics",
+          "hasVisibleText": false,
+          "href": "/",
+          "top": 10384,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 154,
+          "height": 128,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Call 702-946-3700",
+          "hasVisibleText": true,
+          "href": "tel:+17029463700",
+          "top": 10782,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "info@1stchoicelogistics.us",
+          "hasVisibleText": true,
+          "href": "mailto:info@1stchoicelogistics.us",
+          "top": 10830,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "LinkedIn",
+          "hasVisibleText": true,
+          "href": "https://www.linkedin.com/company/1st-choice-logistics-llc",
+          "top": 10930,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 90,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Facebook",
+          "hasVisibleText": true,
+          "href": "https://www.facebook.com/1stchoicelogistics/",
+          "top": 10930,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 97,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Expedited & Hot Shot",
+          "hasVisibleText": true,
+          "href": "/expedited/",
+          "top": 11054,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Full Truckload",
+          "hasVisibleText": true,
+          "href": "/full-truckload/",
+          "top": 11098,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Flatbed & Heavy Haul",
+          "hasVisibleText": true,
+          "href": "/flatbed-heavy-haul/",
+          "top": 11142,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "LTL & Partials",
+          "hasVisibleText": true,
+          "href": "/ltl/",
+          "top": 11186,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Intermodal & Drayage",
+          "hasVisibleText": true,
+          "href": "/intermodal/",
+          "top": 11230,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Trade Shows & Events",
+          "hasVisibleText": true,
+          "href": "/trade-shows/",
+          "top": 11274,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Project & Job-Site Deliveries",
+          "hasVisibleText": true,
+          "href": "/millwork/",
+          "top": 11318,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "3PLs & Freight Forwarders",
+          "hasVisibleText": true,
+          "href": "/partners/",
+          "top": 11442,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Direct Shippers",
+          "hasVisibleText": true,
+          "href": "/direct-shippers/",
+          "top": 11486,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Millwork & Architectural Products",
+          "hasVisibleText": true,
+          "href": "/industries/#millwork",
+          "top": 11530,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Manufacturing & Fabrication",
+          "hasVisibleText": true,
+          "href": "/industries/#manufacturing",
+          "top": 11574,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Construction & Contractors",
+          "hasVisibleText": true,
+          "href": "/industries/#construction",
+          "top": 11618,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Retail & Distribution",
+          "hasVisibleText": true,
+          "href": "/industries/#retail",
+          "top": 11662,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Trade Shows & Exhibits",
+          "hasVisibleText": true,
+          "href": "/industries/#trade-shows",
+          "top": 11706,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "About Us",
+          "hasVisibleText": true,
+          "href": "/about/",
+          "top": 11830,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Request a Quote",
+          "hasVisibleText": true,
+          "href": "/quote/",
+          "top": 11874,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Contact",
+          "hasVisibleText": true,
+          "href": "/quote/#contact",
+          "top": 11918,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Resources",
+          "hasVisibleText": true,
+          "href": "/documents/",
+          "top": 11962,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Blog archive",
+          "hasVisibleText": true,
+          "href": "/blog/",
+          "top": 12006,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 350,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Terms and Conditions",
+          "hasVisibleText": true,
+          "href": "/terms/",
+          "top": 12169,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 138,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Privacy Policy",
+          "hasVisibleText": true,
+          "href": "/privacy/",
+          "top": 12169,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 85,
+          "height": 44,
+          "coveredByOverlay": false
+        },
+        {
+          "label": "Do not sell or share my personal information",
+          "hasVisibleText": true,
+          "href": "/do-not-sell/",
+          "top": 12213,
+          "aboveFold": false,
+          "inCollapsedMenu": false,
+          "width": 277,
+          "height": 44,
+          "coveredByOverlay": false
+        }
+      ],
+      "brokenImages": [],
+      "imageCount": 9
+    },
+    "mobile": {
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowingElements": [
+        "<div.bar__group>",
+        "<a.bar__ghead>",
+        "<div.bar__gkids>",
+        "<a>",
+        "<a.bar__hub>",
+        "<svg>",
+        "<use>",
+        "<a.bar__plink>"
+      ],
+      "tinyTextCount": 0,
+      "smallTapTargets": 4,
+      "tapTargetsTotal": 71
+    },
+    "design": {
+      "fontFamilies": [
+        "instrument sans variable",
+        "schibsted grotesk variable"
+      ],
+      "bodyFontIsDefault": false,
+      "bodyFontFamily": "schibsted grotesk variable",
+      "textColours": [
+        "rgb(255, 255, 255)",
+        "rgb(28, 25, 23)",
+        "rgb(231, 229, 228)",
+        "rgb(68, 64, 60)",
+        "rgb(71, 85, 105)",
+        "rgb(214, 211, 209)",
+        "rgb(12, 10, 9)",
+        "rgb(161, 98, 7)",
+        "rgb(224, 166, 58)",
+        "rgb(245, 245, 244)"
+      ],
+      "headingsOverImages": [],
+      "foldHasHeading": true
+    },
+    "accessibility": {
+      "pageLanguage": "en",
+      "lowContrastCount": 0,
+      "contrastSampled": 114,
+      "worstContrast": null,
+      "unlabelledInputs": 0,
+      "inputsTotal": 0,
+      "unnamedControls": 22,
+      "headingOrderBroken": false,
+      "headingOutline": [
+        "h1 Your Freight. Our Commitment.",
+        "h2 Why Choose 1st Choice Logistics",
+        "h3 An extension of your team",
+        "h3 Proactive communication",
+        "h3 Dependable carrier network",
+        "h2 Your Time Matters to Us",
+        "h2 Who We Serve",
+        "h3 3PLs & Freight Forwarders",
+        "h3 Direct Shippers",
+        "h2 Our Transportation Services",
+        "h3 Expedited & Hot Shot",
+        "h3 Full Truckload",
+        "h3 Flatbed & Heavy Haul",
+        "h3 LTL & Partials",
+        "h3 Intermodal & Drayage",
+        "h3 Trade Shows & Events",
+        "h3 Project & Job-Site Deliveries",
+        "h3 Ready to move your freight?",
+        "h2 Specialized Millwork & Project Deliveries",
+        "h2 What Our Customers Say"
+      ]
+    },
+    "resources": {
+      "transferBytes": 709379,
+      "requestCount": 15,
+      "imageBytes": 417083,
+      "scriptBytes": 183023,
+      "renderBlockingCount": 3,
+      "oversizedImages": 1,
+      "worstOversizedImage": {
+        "url": "https://www.1stchoicelogistics.us/_astro/fcl-logo-trimmed.Ft96BKBh_Z2q2Loq.webp?dpl=dpl_SmCYxjhJZS8gBkGmtoKhWxWGcgwG",
+        "naturalWidth": 234,
+        "renderedWidth": 70
+      },
+      "partial": false
+    },
+    "floatingWidgets": [
+      {
+        "label": "1st Choice Logistics",
+        "viewportShare": 0.09004739336492891,
+        "coversLowerThird": false,
+        "coversFoldAction": null
+      },
+      {
+        "label": "1st Choice Logistics",
+        "viewportShare": 0.06279620853080568,
+        "coversLowerThird": true,
+        "coversFoldAction": "Explore Our Services"
+      }
+    ],
+    "bookingPath": {
+      "taps": 1,
+      "outcome": "phone-only",
+      "trail": [
+        "Full Truckload Dry van capacity on 53 foot trailers, matched to your schedule."
+      ],
+      "landedOn": "https://www.1stchoicelogistics.us/full-truckload/",
+      "vendor": null,
+      "requiredFields": null,
+      "stoppedBecause": null
+    },
+    "footerYear": 2026,
+    "durationMs": 12073,
+    "degraded": null
+  },
+  "network": {
+    "tags": [
+      {
+        "id": "ga4",
+        "vendor": "Google Analytics 4",
+        "category": "analytics",
+        "accountId": "G-03J1RDMH3H",
+        "evidenceUrl": "https://www.googletagmanager.com/gtag/js?id=G-03J1RDMH3H"
+      }
+    ],
+    "thirdPartyHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "requests": 1
+      },
+      {
+        "host": "www.google-analytics.com",
+        "requests": 1
+      }
+    ],
+    "requestCount": 16
+  },
+  "checks": [
+    {
+      "name": "homepage",
+      "status": "ok",
+      "durationMs": 116
+    },
+    {
+      "name": "robots.txt",
+      "status": "ok",
+      "durationMs": 451
+    },
+    {
+      "name": "sitemap.xml",
+      "status": "failed",
+      "durationMs": 539,
+      "detail": "HTTP 404 Not Found"
+    },
+    {
+      "name": "llms.txt",
+      "status": "ok",
+      "durationMs": 560,
+      "detail": "exists=false"
+    },
+    {
+      "name": "cadence",
+      "status": "ok",
+      "durationMs": 0,
+      "detail": "no post sitemap found"
+    },
+    {
+      "name": "browser",
+      "status": "ok",
+      "durationMs": 12073,
+      "detail": "25 requests, 0 errors, LCP 192ms"
+    }
+  ],
+  "errors": [
+    {
+      "check": "sitemap.xml",
+      "failure": {
+        "kind": "http",
+        "status": 404,
+        "statusText": "Not Found"
+      }
+    }
+  ],
+  "durationMs": 12337,
+  "fatal": null
+}
