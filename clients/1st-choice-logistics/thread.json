@@ -4578,6 +4578,47 @@
       "from": "system",
       "text": "Approved. ADVANCED   1st-choice-logistics / modifications -> current: deploy\nCHECKPOINT: the client approves the staged site before any of it is public before continuing",
       "kind": "advance"
+    },
+    {
+      "id": "8138f0458387",
+      "at": "2026-12-08T09:00:13Z",
+      "from": "system",
+      "text": "Saved 6 file(s) to the client repository (74db166).",
+      "run": null,
+      "kind": "commit"
+    },
+    {
+      "id": "6884f1b3289b",
+      "at": "2026-12-08T09:00:15Z",
+      "from": "system",
+      "text": "Pulled the client repository (fast-forward).",
+      "run": "d5d3b49baa69",
+      "kind": "git"
+    },
+    {
+      "id": "6ee275834ffe",
+      "at": "2026-12-08T09:00:15Z",
+      "from": "system",
+      "text": "Running deploy.",
+      "run": "d5d3b49baa69"
+    },
+    {
+      "id": "20165041a4b3",
+      "at": "2026-12-08T09:01:53Z",
+      "from": "agent",
+      "text": "Ran the deploy ledger: the site is in production at 1st-choice-logistics.vercel.app and the custom domain is attached and verified. The only remaining work is the client's GoDaddy DNS record for www, then the domain check.",
+      "run": "d5d3b49baa69",
+      "stage": "deploy",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "3a7c66905dcf",
+      "at": "2026-12-08T09:01:53Z",
+      "from": "system",
+      "text": "One step for you on the Go live tab: Point www.1stchoicelogistics.us at the new site. Mark it done there and the agent carries on.",
+      "run": "d5d3b49baa69",
+      "stage": "deploy",
+      "kind": "note"
     }
   ],
   "asks": [
@@ -8457,6 +8498,32 @@
       "integration": "google-sheets",
       "sessionId": "6d3f2885-f52d-46b5-85e0-bd6ba1c8aefd",
       "model": "claude-opus-5-5"
+    },
+    {
+      "id": "d5d3b49baa69",
+      "stage": "deploy",
+      "sessionId": "88745695-3c24-4637-a8f5-4f4b36b5853b",
+      "resumedFrom": null,
+      "trigger": "scheduler",
+      "by": "scheduler",
+      "started": "2026-12-08T09:00:14Z",
+      "finished": "2026-12-08T09:01:53Z",
+      "status": "done",
+      "result": {
+        "status": "BLOCKED",
+        "question": "Waiting on the Go live tab: dns",
+        "summary": "Ran the deploy ledger: the site is in production at 1st-choice-logistics.vercel.app and the custom domain is attached and verified. The only remaining work is the client's GoDaddy DNS record for www, then the domain check.",
+        "artifacts": [
+          "clients/1st-choice-logistics/reports/deploy/report.md",
+          "clients/1st-choice-logistics/deploy/ledger.json"
+        ],
+        "parsedBy": "json"
+      },
+      "cost": 0.22483519999999999,
+      "turns": 6,
+      "durationMs": 97759,
+      "error": null,
+      "model": "claude-sonnet-5-5"
     }
   ]
 }

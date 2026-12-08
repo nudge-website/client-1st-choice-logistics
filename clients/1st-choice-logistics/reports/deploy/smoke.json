@@ -1,0 +1,131 @@
+{
+  "url": "https://1st-choice-logistics.vercel.app",
+  "ran": "2026-12-08T09:01:15.600Z",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/ltl/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/quote/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/terms/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/privacy/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/millwork/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/partners/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/services/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/documents/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/expedited/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/industries/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/intermodal/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/do-not-sell/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/trade-shows/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/full-truckload/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/direct-shippers/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/flatbed-heavy-haul/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/happy-new-year/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/wbenc-certified/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/cvsa-2022-roadcheck/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/new-eldt-regulations/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/logistics-partner-networks/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/blog/how-to-choose-communication/",
+      "status": 200,
+      "redirect": null
+    }
+  ]
+}

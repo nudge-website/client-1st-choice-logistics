@@ -1,0 +1,22 @@
+{
+  "slug": "1st-choice-logistics",
+  "ran": "2026-12-08T09:01:15Z",
+  "built": false,
+  "url": "https://1st-choice-logistics.vercel.app",
+  "mode": "production",
+  "live": {
+    "url": "https://1st-choice-logistics.vercel.app",
+    "mode": "production",
+    "status": 200,
+    "headers": {
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "content-security-policy": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+      "server": "Vercel"
+    }
+  },
+  "findings": []
+}

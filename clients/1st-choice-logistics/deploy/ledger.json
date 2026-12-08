@@ -333,7 +333,7 @@
       "id": "production-deploy",
       "title": "Deploy to production",
       "owner": "agent",
-      "state": "ready",
+      "state": "done",
       "needs": [
         "vercel-project",
         "deploy-check",
@@ -346,15 +346,21 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
+      "value": {
+        "url": "https://1st-choice-logistics.vercel.app",
+        "deployment": "dpl_SmCYxjhJZS8gBkGmtoKhWxWGcgwG",
+        "commit": "74db16664fe4ddd7925d7ae5b700cf1f26aa30b0",
+        "state": "READY",
+        "target": "production"
+      },
+      "evidence": "reports/deploy/production-deploy.json",
       "note": null
     },
     {
       "id": "smoke",
       "title": "Check the live routes answer",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "production-deploy"
       ],
@@ -363,18 +369,44 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "production-deploy"
-      ]
+      "value": {
+        "url": "https://1st-choice-logistics.vercel.app",
+        "routes": [
+          "/",
+          "/ltl/",
+          "/blog/",
+          "/about/",
+          "/quote/",
+          "/terms/",
+          "/privacy/",
+          "/millwork/",
+          "/partners/",
+          "/services/",
+          "/documents/",
+          "/expedited/",
+          "/industries/",
+          "/intermodal/",
+          "/do-not-sell/",
+          "/trade-shows/",
+          "/full-truckload/",
+          "/direct-shippers/",
+          "/flatbed-heavy-haul/",
+          "/blog/happy-new-year/",
+          "/blog/wbenc-certified/",
+          "/blog/cvsa-2022-roadcheck/",
+          "/blog/new-eldt-regulations/",
+          "/blog/logistics-partner-networks/",
+          "/blog/how-to-choose-communication/"
+        ]
+      },
+      "evidence": "reports/deploy/smoke.json",
+      "note": null
     },
     {
       "id": "security-live",
       "title": "Check the live site is safe",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "smoke"
       ],
@@ -383,18 +415,20 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "smoke"
-      ]
+      "value": {
+        "url": "https://1st-choice-logistics.vercel.app",
+        "mode": "production",
+        "failing": 0,
+        "advisories": 0
+      },
+      "evidence": "reports/deploy/security-production.json",
+      "note": null
     },
     {
       "id": "custom-domain",
       "title": "Attach the custom domain",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "production-deploy"
       ],
@@ -403,32 +437,58 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "production-deploy"
-      ]
+      "value": {
+        "host": "www.1stchoicelogistics.us",
+        "verified": true,
+        "records": [
+          {
+            "type": "CNAME",
+            "name": "www",
+            "value": "955fce9a42c11436.vercel-dns-016.com"
+          }
+        ],
+        "current": {
+          "nameservers": [
+            "ns34.domaincontrol.com",
+            "ns33.domaincontrol.com"
+          ],
+          "a": [
+            "192.124.249.157"
+          ],
+          "cnames": [
+            "1stchoicelogistics.us."
+          ],
+          "managed_at": "GoDaddy",
+          "live_today": true
+        },
+        "redirects": [],
+        "removed": [],
+        "method": "records-only"
+      },
+      "evidence": "reports/deploy/custom-domain.json",
+      "note": null
     },
     {
       "id": "dns",
       "title": "Point www.1stchoicelogistics.us at the new site",
       "owner": "operator",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "custom-domain"
       ],
-      "why": "Points www.1stchoicelogistics.us at the new site. The exact records appear here once the site is live and the domain is attached to it.",
+      "why": "Points www.1stchoicelogistics.us at the new site. Add records only: do not change the nameservers, and do not use any \"connect to Vercel\" option, because both replace every record on the domain, email included.",
       "then": "The agent checks the domain answers with the new site over https, which usually takes minutes and can take a few hours (it checks again every ten minutes), then runs the security check on the domain.",
-      "steps": [],
+      "steps": [
+        "Log in to GoDaddy and open the DNS records for **1stchoicelogistics.us**.",
+        "Delete every A, AAAA and CNAME record whose host is `www` (today it points at 192.124.249.157, 1stchoicelogistics.us., a parking page or the old site). Leave every other record alone, MX and TXT above all: they are the email.",
+        "Add a **CNAME** record. Host: `www`. Value: `955fce9a42c11436.vercel-dns-016.com`. TTL: leave the default.",
+        "Check the list now shows exactly that record for `www`, and nothing else for them."
+      ],
       "expects": "confirm",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "custom-domain"
-      ]
+      "note": null
     },
     {
       "id": "domain-live",
@@ -454,7 +514,7 @@
       "id": "deployed-mark",
       "title": "Record the deployment on the board",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "smoke",
         "security-live"
@@ -464,14 +524,14 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
+      "value": {
+        "url": "https://1st-choice-logistics.vercel.app",
+        "project": "1st-choice-logistics",
+        "checkpoint": "deployed"
+      },
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "smoke",
-        "security-live"
-      ]
+      "note": null
     }
   ],
-  "updated": "2026-12-08T09:00:11Z"
+  "updated": "2026-12-08T09:01:45Z"
 }

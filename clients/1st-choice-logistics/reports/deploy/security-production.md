@@ -1,0 +1,17 @@
+# Security check: 1st-choice-logistics (production)
+
+Ran 2026-12-08T09:01:15Z against https://1st-choice-logistics.vercel.app. Nothing fails the check.
+
+| Severity | What | Where | Fix |
+|---|---|---|---|
+| | nothing found | | |
+
+## Headers the live site sends
+
+- `strict-transport-security: max-age=63072000; includeSubDomains; preload`
+- `x-content-type-options: nosniff`
+- `x-frame-options: SAMEORIGIN`
+- `referrer-policy: strict-origin-when-cross-origin`
+- `permissions-policy: camera=(), microphone=(), geolocation=()`
+- `content-security-policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests`
+- `server: Vercel`

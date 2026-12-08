@@ -1,0 +1,81 @@
+{
+  "host": "www.1stchoicelogistics.us",
+  "domain": {
+    "name": "www.1stchoicelogistics.us",
+    "apexName": "1stchoicelogistics.us",
+    "projectId": "prj_ck4NAFQAKPYGJHmiQugG22bcsAh8",
+    "redirect": null,
+    "redirectStatusCode": null,
+    "gitBranch": null,
+    "customEnvironmentId": null,
+    "updatedAt": 1796720477185,
+    "createdAt": 1796720477185,
+    "verified": true
+  },
+  "config": {
+    "configuredBy": null,
+    "nameservers": [
+      "ns34.domaincontrol.com",
+      "ns33.domaincontrol.com"
+    ],
+    "serviceType": "external",
+    "cnames": [
+      "1stchoicelogistics.us."
+    ],
+    "aValues": [
+      "192.124.249.157"
+    ],
+    "conflicts": [],
+    "acceptedChallenges": [],
+    "recommendedIPv4": [
+      {
+        "rank": 1,
+        "value": [
+          "216.150.1.1",
+          "216.150.16.1"
+        ]
+      },
+      {
+        "rank": 2,
+        "value": [
+          "76.76.21.21"
+        ]
+      }
+    ],
+    "recommendedCNAME": [
+      {
+        "rank": 1,
+        "value": "955fce9a42c11436.vercel-dns-016.com."
+      },
+      {
+        "rank": 2,
+        "value": "cname.vercel-dns.com."
+      }
+    ],
+    "ipStatus": null,
+    "misconfigured": true
+  },
+  "records": [
+    {
+      "type": "CNAME",
+      "name": "www",
+      "value": "955fce9a42c11436.vercel-dns-016.com"
+    }
+  ],
+  "current": {
+    "nameservers": [
+      "ns34.domaincontrol.com",
+      "ns33.domaincontrol.com"
+    ],
+    "a": [
+      "192.124.249.157"
+    ],
+    "cnames": [
+      "1stchoicelogistics.us."
+    ],
+    "managed_at": "GoDaddy",
+    "live_today": true
+  },
+  "redirects": [],
+  "removed": []
+}

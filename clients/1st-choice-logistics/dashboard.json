@@ -21,11 +21,28 @@
       "at": "2026-12-08T09:00:11Z",
       "by": "kushal",
       "note": "approved the finished site"
+    },
+    "deployed": {
+      "done": true,
+      "at": "2026-12-08T09:01:17Z",
+      "by": "studio-deploy",
+      "note": "1st-choice-logistics",
+      "url": "https://1st-choice-logistics.vercel.app"
     }
   },
   "stages": {},
   "notes": [],
   "log": [
+    {
+      "at": "2026-12-08T09:01:17Z",
+      "by": "studio-deploy",
+      "event": "checkpoint.deployed",
+      "payload": {
+        "done": true,
+        "note": "1st-choice-logistics",
+        "files": []
+      }
+    },
     {
       "at": "2026-12-08T09:00:11Z",
       "by": "kushal",
