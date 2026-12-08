@@ -155,7 +155,8 @@
         "Open https://1st-choice-logistics-staging.vercel.app/quote/",
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
-        "Open the sheet: your request is a new row on the **Test leads** tab, under the agent's own Nudge connection test row. The staging link always writes there, and real quotes from the live site go on the **Leads** tab"
+        "Open the sheet: your request is a new row on the **Test leads** tab, under the agent's own Nudge connection test row. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
+        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment"
       ],
       "expects": "confirm",
       "state": "ready",
@@ -164,9 +165,9 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:45:45Z"
+      "ticked_at": "2026-12-08T08:45:47Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:45:45Z"
+  "updated": "2026-12-08T08:45:47Z"
 }
