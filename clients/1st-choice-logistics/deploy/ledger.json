@@ -168,7 +168,7 @@
     },
     {
       "id": "env-vars",
-      "title": "Set 3 environment variable(s)",
+      "title": "Set 4 environment variable(s)",
       "owner": "agent",
       "state": "done",
       "needs": [
@@ -183,7 +183,8 @@
         "set": [
           "RESEND_API_KEY",
           "FORMS_FROM",
-          "LEADS_KEY"
+          "LEADS_KEY",
+          "LEADS_SHEET_URL"
         ]
       },
       "evidence": null,
@@ -228,9 +229,9 @@
       "value": {
         "url": "https://1st-choice-logistics-staging.vercel.app",
         "alias": "1st-choice-logistics-staging.vercel.app",
-        "deployment": "dpl_CbzKZsqzHhDCFFzHS6cL1uxK9nDo",
-        "hashed": "https://1st-choice-logistics-cfyvp6sft-kushalriqs-projects.vercel.app",
-        "commit": "6533fef80b9db7d754a07b2dcd286691133cc867",
+        "deployment": "dpl_JSM1KkpNh7QAepkU2kHaoiqYKv9A",
+        "hashed": "https://1st-choice-logistics-7yg1zefvg-kushalriqs-projects.vercel.app",
+        "commit": "20b897090f0ed372a081b681a70c4a99dd2b1955",
         "state": "READY",
         "target": "staging"
       },
@@ -475,5 +476,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T08:40:38Z"
+  "updated": "2026-12-08T08:49:54Z"
 }

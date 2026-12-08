@@ -123,7 +123,7 @@
         "site-sends",
         "make-sheet"
       ],
-      "why": "Opening the address must answer {\"ok\":true,\"app\":\"nudge-leads-sheet\"} and one test row must land on the Test leads tab before the site is given it. Putting the address on Vercel is the next staging run: its env-vars task sees the site reads LEADS_SHEET_URL and sets it",
+      "why": "Opening the address must answer {\"ok\":true,\"app\":\"nudge-leads-sheet\"} and one test row must land on the Test leads tab before the site is given it. Putting the address on Vercel is the next staging run's env-vars task",
       "steps": [],
       "ticked": [],
       "expects": null,
@@ -140,37 +140,31 @@
       "needs": [
         "connect-site"
       ],
-      "why": "The one real send through the form is the proof that the website, not just the agent's test, reaches the sheet. Staging first is what puts the sheet's address on the website",
+      "why": "The first try found no row because the 08:40 staging put the sheet code up without the sheet's address (LEADS_SHEET_URL was never set on Vercel), so the form only emailed. That is fixed in the go live checklist: the next Stage sets the address first, then deploys. The site's own code did not change",
       "steps": [
-        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row",
-        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
+        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. This time the staging run first sets the sheet's address on the website (Set environment variables, on the Go live checklist), then puts the site up",
+        "Open https://1st-choice-logistics-staging.vercel.app/quote/ in a fresh tab (or reload it, so it is the new version)",
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
-        "Open the sheet: your request is a new row on the **Test leads** tab, under the agent's own Nudge connection test row. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
+        "Open the sheet and click the **Test leads** tab at the bottom (not Leads). Your request is a new row under the agent's own Nudge connection test row. The staging link always writes there; real quotes from the live site go on **Leads**",
         "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
-        "Mark done, or write what went wrong"
+        "In the box below, write the row number your request is on, or what you saw instead (for example: only the Nudge connection test row is on Test leads)"
       ],
       "ticked": [
-        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row",
-        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
-        "Open the sheet: your request is a new row on the **Test leads** tab, under the agent's own Nudge connection test row. The staging link always writes there, and real quotes from the live site go on the **Leads** tab",
-        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment",
-        "Mark done, or write what went wrong"
+        "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment"
       ],
-      "expects": "confirm",
+      "expects": "text",
       "state": "failed",
       "paste": "i dont see any lead on the google sheet",
-      "value": null,
+      "value": "done",
       "evidence": null,
       "note": "reported a problem: i dont see any lead on the google sheet",
-      "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:45:48Z",
       "answered_by": "kushal",
-      "answered": "2026-12-08T08:46:55Z"
+      "answered": "2026-12-08T08:49:44Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:46:55Z"
+  "updated": "2026-12-08T08:49:44Z"
 }
