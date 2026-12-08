@@ -88,20 +88,18 @@
     },
     {
       "id": "test-send",
-      "title": "Send one test quote from the staging link and check it reaches dj@1stchoicelogistics.us",
+      "title": "Check a quote request reaches both quotes@ and dj@1stchoicelogistics.us",
       "owner": "operator",
       "needs": [
         "keys-on-site",
         "forms-to"
       ],
-      "why": "The one real send is the proof; nothing else posts to a live form",
+      "why": "Since 2026-12-08 every lead is emailed to both addresses from the live site; one real email at each is the proof",
       "steps": [
-        "Stage the site again from the Modifications tab, so the staging link carries the new address",
-        "Open https://1st-choice-logistics-staging.vercel.app/quote/",
-        "Fill in every required field, with your own email address in the email field",
-        "Press Get a Free Quote and check the thank you line appears",
-        "Ask the client whether an email titled [Test] Quote request arrived at dj@1stchoicelogistics.us (check spam too)",
-        "Check that pressing reply on it addresses your own email",
+        "Wait for the next quote request from https://www.1stchoicelogistics.us, or send one yourself on https://www.1stchoicelogistics.us/quote/ with TEST in the company name and your own email address",
+        "Ask the client whether the email titled Quote request arrived at both quotes@1stchoicelogistics.us and dj@1stchoicelogistics.us (check spam too)",
+        "Check that pressing reply on it addresses the customer (your own email, for a test)",
+        "If it was a test, delete its row from the **Leads** tab of the Google Sheet",
         "Mark done, or write what went wrong"
       ],
       "ticked": [],
@@ -110,11 +108,9 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:42:48Z"
+      "note": null
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:42:48Z"
+  "updated": "2026-12-08T10:04:36Z"
 }

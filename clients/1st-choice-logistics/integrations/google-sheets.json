@@ -160,17 +160,17 @@
         "In the box below, write the row number your request is on, or what you saw instead (for example: only the Nudge connection test row is on Test leads)"
       ],
       "expects": "text",
-      "state": "failed",
-      "paste": "i dont see any lead on the google sheet",
-      "value": "done",
+      "state": "done",
+      "paste": "A new row appeared on the Test leads tab for the test quote sent from the staging link once the site was staged again with the sheet address (confirmed by kushal, 2026-12-08)",
+      "value": "A new row appeared on the Test leads tab for the test quote sent from the staging link once the site was staged again with the sheet address (confirmed by kushal, 2026-12-08)",
       "evidence": null,
-      "note": "reported a problem: i dont see any lead on the google sheet",
+      "note": null,
       "answered_by": "kushal",
-      "answered": "2026-12-08T08:49:44Z",
+      "answered": "2026-12-08T10:04:35Z",
       "ticked_by": "kushal",
       "ticked_at": "2026-12-08T08:59:46Z"
     }
   ],
-  "status": "needs-you",
-  "updated": "2026-12-08T08:59:46Z"
+  "status": "done",
+  "updated": "2026-12-08T10:04:35Z"
 }
