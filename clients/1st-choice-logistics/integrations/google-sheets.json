@@ -160,15 +160,17 @@
         "Mark done, or write what went wrong"
       ],
       "expects": "confirm",
-      "state": "ready",
-      "paste": null,
+      "state": "failed",
+      "paste": "i dont see any lead on the google sheet",
       "value": null,
       "evidence": null,
-      "note": null,
+      "note": "reported a problem: i dont see any lead on the google sheet",
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:45:48Z"
+      "ticked_at": "2026-12-08T08:45:48Z",
+      "answered_by": "kushal",
+      "answered": "2026-12-08T08:46:55Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:45:48Z"
+  "updated": "2026-12-08T08:46:55Z"
 }
