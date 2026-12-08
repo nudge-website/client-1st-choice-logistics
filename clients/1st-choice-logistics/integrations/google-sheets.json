@@ -85,7 +85,8 @@
         "Click **Untitled spreadsheet** at the top left and name it `1st Choice Logistics website quotes`",
         "Click **Extensions**, then **Apps Script**. A code editor opens in a new tab. Click **Untitled project** at the top and name it `Website quotes`",
         "In the editor, select everything and delete it. Copy all of the script from step 1, paste it in, and press Cmd+S to save",
-        "Click **Deploy** at the top right, then **New deployment**. Click the cog beside Select type and choose **Web app**"
+        "Click **Deploy** at the top right, then **New deployment**. Click the cog beside Select type and choose **Web app**",
+        "Set Execute as to **Me** and Who has access to **Anyone** (not \"Anyone with Google account\"). Click **Deploy**"
       ],
       "provides": [
         {
@@ -102,7 +103,7 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:33:06Z"
+      "ticked_at": "2026-12-08T08:33:07Z"
     },
     {
       "id": "connect-site",
@@ -154,5 +155,5 @@
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:33:06Z"
+  "updated": "2026-12-08T08:33:07Z"
 }
