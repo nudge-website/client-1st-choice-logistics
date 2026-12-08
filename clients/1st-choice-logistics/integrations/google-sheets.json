@@ -151,7 +151,8 @@
         "Mark done, or write what went wrong"
       ],
       "ticked": [
-        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row"
+        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. Until then the form still emails but writes no row",
+        "Open https://1st-choice-logistics-staging.vercel.app/quote/"
       ],
       "expects": "confirm",
       "state": "ready",
@@ -160,9 +161,9 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:44:55Z"
+      "ticked_at": "2026-12-08T08:44:56Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:44:55Z"
+  "updated": "2026-12-08T08:44:56Z"
 }
