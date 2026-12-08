@@ -4675,6 +4675,56 @@
       "text": "Saved 2 file(s) to the client repository (588341e).",
       "run": null,
       "kind": "commit"
+    },
+    {
+      "id": "3dcab8fa66d0",
+      "at": "2026-12-08T09:42:39Z",
+      "from": "system",
+      "text": "Saved 2 file(s) to the client repository (5e5ede0).",
+      "run": null,
+      "kind": "commit"
+    },
+    {
+      "id": "3d90b3d40e17",
+      "at": "2026-12-08T09:42:39Z",
+      "from": "operator",
+      "text": "Go live, \"Point www.1stchoicelogistics.us at the new site\": done.",
+      "by": "kushal",
+      "stage": "deploy",
+      "kind": "answer"
+    },
+    {
+      "id": "e2a56d7a8721",
+      "at": "2026-12-08T09:42:40Z",
+      "from": "system",
+      "text": "Pulled the client repository (fast-forward).",
+      "run": "e4ebef2393ee",
+      "kind": "git"
+    },
+    {
+      "id": "9f47815e0a71",
+      "at": "2026-12-08T09:42:40Z",
+      "from": "system",
+      "text": "Running deploy.",
+      "run": "e4ebef2393ee"
+    },
+    {
+      "id": "383a4289bb15",
+      "at": "2026-12-08T09:42:46Z",
+      "from": "agent",
+      "text": "I ran the deploy ledger after the operator marked DNS done. Production, the smoke test and the security checks are done. The only task left is domain-live, which is waiting for the apex domain's certificate.",
+      "run": "e4ebef2393ee",
+      "stage": "deploy",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "72f381b57a09",
+      "at": "2026-12-08T09:42:46Z",
+      "from": "system",
+      "text": "The DNS records are in. The domain has not caught up yet, so it is checked again every ten minutes, with nothing for you to do.",
+      "run": "e4ebef2393ee",
+      "stage": "deploy",
+      "kind": "note"
     }
   ],
   "asks": [
@@ -8578,6 +8628,31 @@
       "cost": 0.22483519999999999,
       "turns": 6,
       "durationMs": 97759,
+      "error": null,
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "id": "e4ebef2393ee",
+      "stage": "deploy",
+      "sessionId": "797b9714-0cf3-481b-9842-68b70e33b572",
+      "resumedFrom": null,
+      "trigger": "answer",
+      "by": "kushal",
+      "started": "2026-12-08T09:42:39Z",
+      "finished": "2026-12-08T09:42:46Z",
+      "status": "done",
+      "result": {
+        "status": "BLOCKED",
+        "question": "Waiting on DNS: domain-live",
+        "summary": "I ran the deploy ledger after the operator marked DNS done. Production, the smoke test and the security checks are done. The only task left is domain-live, which is waiting for the apex domain's certificate.",
+        "artifacts": [
+          "clients/1st-choice-logistics/deploy/ledger.json"
+        ],
+        "parsedBy": "json"
+      },
+      "cost": 0.1478874,
+      "turns": 2,
+      "durationMs": 5112,
       "error": null,
       "model": "claude-sonnet-5-5"
     }

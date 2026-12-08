@@ -529,7 +529,8 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": "www.1stchoicelogistics.us is live. 1stchoicelogistics.us does not answer over https yet (ERR_TLS_CERT_ALTNAME_INVALID): Vercel issues its certificate once its A record is the new one. Checked again in ten minutes",
+      "retry_after": "2026-12-08T09:52:43Z"
     },
     {
       "id": "deployed-mark",
@@ -554,5 +555,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:42:38Z"
+  "updated": "2026-12-08T09:42:43Z"
 }
