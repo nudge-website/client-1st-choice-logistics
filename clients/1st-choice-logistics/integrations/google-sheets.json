@@ -80,7 +80,8 @@
         "Share the sheet with the client from its **Share** button whenever you are ready. Quotes arrive in it either way"
       ],
       "ticked": [
-        "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open"
+        "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open",
+        "Open https://sheets.new, signed in to the Google account that should own the sheet. A blank spreadsheet opens"
       ],
       "provides": [
         {
@@ -97,7 +98,7 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:32:56Z"
+      "ticked_at": "2026-12-08T08:32:58Z"
     },
     {
       "id": "connect-site",
@@ -149,5 +150,5 @@
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:32:56Z"
+  "updated": "2026-12-08T08:32:58Z"
 }
