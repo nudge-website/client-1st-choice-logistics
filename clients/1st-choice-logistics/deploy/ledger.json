@@ -518,7 +518,7 @@
       "id": "domain-live",
       "title": "Check www.1stchoicelogistics.us serves the new site",
       "owner": "agent",
-      "state": "ready",
+      "state": "done",
       "needs": [
         "dns"
       ],
@@ -527,10 +527,19 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": "www.1stchoicelogistics.us is live. 1stchoicelogistics.us does not answer over https yet (ERR_TLS_CERT_ALTNAME_INVALID): Vercel issues its certificate once its A record is the new one. Checked again in ten minutes",
-      "retry_after": "2026-12-08T09:52:43Z"
+      "value": {
+        "url": "https://www.1stchoicelogistics.us",
+        "a": [],
+        "status": 200,
+        "security": {
+          "url": "https://www.1stchoicelogistics.us",
+          "mode": "production",
+          "failing": 0,
+          "advisories": 0
+        }
+      },
+      "evidence": "reports/deploy/security-domain.json",
+      "note": null
     },
     {
       "id": "deployed-mark",
@@ -555,5 +564,5 @@
       "note": null
     }
   ],
-  "updated": "2026-12-08T09:42:43Z"
+  "updated": "2026-12-08T09:45:10Z"
 }

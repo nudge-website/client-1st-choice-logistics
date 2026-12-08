@@ -24,15 +24,25 @@
     },
     "deployed": {
       "done": true,
-      "at": "2026-12-08T09:01:17Z",
+      "at": "2026-12-08T09:45:10Z",
       "by": "studio-deploy",
       "note": "1st-choice-logistics",
-      "url": "https://1st-choice-logistics.vercel.app"
+      "url": "https://www.1stchoicelogistics.us"
     }
   },
   "stages": {},
   "notes": [],
   "log": [
+    {
+      "at": "2026-12-08T09:45:10Z",
+      "by": "studio-deploy",
+      "event": "checkpoint.deployed",
+      "payload": {
+        "done": true,
+        "note": "1st-choice-logistics",
+        "files": []
+      }
+    },
     {
       "at": "2026-12-08T09:01:17Z",
       "by": "studio-deploy",
