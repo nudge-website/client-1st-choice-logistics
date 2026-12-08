@@ -83,7 +83,8 @@
         "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open",
         "Open https://sheets.new, signed in to the Google account that should own the sheet. A blank spreadsheet opens",
         "Click **Untitled spreadsheet** at the top left and name it `1st Choice Logistics website quotes`",
-        "Click **Extensions**, then **Apps Script**. A code editor opens in a new tab. Click **Untitled project** at the top and name it `Website quotes`"
+        "Click **Extensions**, then **Apps Script**. A code editor opens in a new tab. Click **Untitled project** at the top and name it `Website quotes`",
+        "In the editor, select everything and delete it. Copy all of the script from step 1, paste it in, and press Cmd+S to save"
       ],
       "provides": [
         {
@@ -100,7 +101,7 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:33:00Z"
+      "ticked_at": "2026-12-08T08:33:02Z"
     },
     {
       "id": "connect-site",
@@ -152,5 +153,5 @@
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:33:00Z"
+  "updated": "2026-12-08T08:33:02Z"
 }
