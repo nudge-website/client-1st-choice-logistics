@@ -81,7 +81,8 @@
       ],
       "ticked": [
         "Open [the script for the sheet](/api/clients/1st-choice-logistics/raw?path=integrations/google-sheets-script.txt) and keep that tab open",
-        "Open https://sheets.new, signed in to the Google account that should own the sheet. A blank spreadsheet opens"
+        "Open https://sheets.new, signed in to the Google account that should own the sheet. A blank spreadsheet opens",
+        "Click **Untitled spreadsheet** at the top left and name it `1st Choice Logistics website quotes`"
       ],
       "provides": [
         {
@@ -98,7 +99,7 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:32:58Z"
+      "ticked_at": "2026-12-08T08:32:59Z"
     },
     {
       "id": "connect-site",
@@ -150,5 +151,5 @@
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:32:58Z"
+  "updated": "2026-12-08T08:32:59Z"
 }
