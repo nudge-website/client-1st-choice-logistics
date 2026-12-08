@@ -151,6 +151,7 @@
         "In the box below, write the row number your request is on, or what you saw instead (for example: only the Nudge connection test row is on Test leads)"
       ],
       "ticked": [
+        "On the Website section, open **Review** and press **Stage**. Wait until it says the client is seeing the latest version. This time the staging run first sets the sheet's address on the website (Set environment variables, on the Go live checklist), then puts the site up",
         "Fill in every required field with made up shipment details and your own email address, then send it",
         "Check the thank you line appears on the page",
         "quotes@1stchoicelogistics.us gets it as a [Test] email as before, and you get the acknowledgment"
@@ -162,9 +163,11 @@
       "evidence": null,
       "note": "reported a problem: i dont see any lead on the google sheet",
       "answered_by": "kushal",
-      "answered": "2026-12-08T08:49:44Z"
+      "answered": "2026-12-08T08:49:44Z",
+      "ticked_by": "kushal",
+      "ticked_at": "2026-12-08T08:59:42Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:49:44Z"
+  "updated": "2026-12-08T08:59:42Z"
 }
