@@ -104,9 +104,7 @@
         "Check that pressing reply on it addresses your own email",
         "Mark done, or write what went wrong"
       ],
-      "ticked": [
-        "Stage the site again from the Modifications tab, so the staging link carries the new address"
-      ],
+      "ticked": [],
       "expects": "confirm",
       "state": "ready",
       "paste": null,
@@ -114,9 +112,9 @@
       "evidence": null,
       "note": null,
       "ticked_by": "kushal",
-      "ticked_at": "2026-12-08T08:42:41Z"
+      "ticked_at": "2026-12-08T08:42:48Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-12-08T08:42:41Z"
+  "updated": "2026-12-08T08:42:48Z"
 }
