@@ -104,15 +104,19 @@
         "Check that pressing reply on it addresses your own email",
         "Mark done, or write what went wrong"
       ],
-      "ticked": [],
+      "ticked": [
+        "Stage the site again from the Modifications tab, so the staging link carries the new address"
+      ],
       "expects": "confirm",
       "state": "ready",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": null,
+      "ticked_by": "kushal",
+      "ticked_at": "2026-12-08T08:42:41Z"
     }
   ],
   "status": "needs-you",
-  "updated": "2026-11-26T12:55:43Z"
+  "updated": "2026-12-08T08:42:41Z"
 }
